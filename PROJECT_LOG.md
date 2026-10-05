@@ -170,9 +170,42 @@ Recorded because each would have produced a wrong published number.
 at 300 DPI scores BLEU 100.00, CER 1.27, WER 0.00. The engine is fine; figure
 geometry is the problem.
 
----
+## 2026-10-06 — RapidOCR dropped, project logged, private repo opened
 
-## Open items
+**RapidOCR removed** from the OCR pipeline. It recovered 0 of 1,478 Bangla words,
+so there was nothing further to measure. Its output stays in `ocr_subset.json` so
+the decision remains auditable.
+
+**`PROJECT_LOG.md` created.** No narrative log existed before; `pipeline/README.md`
+documents code and `ocr/OCR_RESULTS.md` documents the OCR work, but neither
+carries history. Every subsequent milestone gets a dated entry there.
+
+**Credentials scrubbed.** Ten files carried hardcoded API keys — five Google
+`AQ.` keys in `vlm_*.py`, one dead Google `AIza` key in `vlm_analyze.py`, one
+OpenRouter key in `vlm_analyze_v2.py`, and — my own mistake — a live key quoted
+into `pipeline_reference.md`. All now read from `~/.config/opencode/keys.md`
+through `secrets_loader.py`, which lives outside every repository.
+
+**Private repo opened:** https://github.com/abdu11ahmahm00d/bangla-multimodal-benchmark
+First commit `b04d816`, 148 files, 6.09 MB, branch `main`.
+
+Deliberately not committed:
+
+| Excluded | Size | Reason |
+|---|---|---|
+| `dataset/` | 1,029 MB | VMMU corpus, belongs to the upstream authors |
+| `nctb_bangla/` | 319 MB | duplicate renders and templates |
+| `collected bangla data/` | 139 MB | **NCTB textbook figures, not ours to redistribute** |
+| `VMMU/`, `*.pdf`, `paper_text.txt` | 53 MB | upstream clone and someone else's paper |
+| figure copies under `bangla_audit/`, `issue-showcase/` | 88 images | duplicates of the textbook figures, same copyright status |
+
+The figure paths are all recoverable from `pipeline/out/master.json`, so the
+repository is self-describing without redistributing the images.
+
+One lesson from the setup: `git rm --cached` fails silently when a file is
+staged with content differing from both the index and HEAD, and `.gitignore`
+has no effect on already-tracked files. `git reset` then `git add -A` is the
+reliable sequence.
 
 | Item | State |
 |---|---|
