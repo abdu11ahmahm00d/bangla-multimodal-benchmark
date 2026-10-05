@@ -1,0 +1,66 @@
+{
+ "generated_at": "2026-10-05T01:18:09",
+ "note": "identical question + options + subject submitted by more than one person. Reported, not collapsed. The dataset keeps abdullah_questions.xlsx because it resolves to images while the Jinar rows marked \"missing\" are the ones whose file was never submitted.",
+ "groups": [
+  {
+   "question": "চিত্র 8.17-এ প্রদর্শিত পরীক্ষাটি সম্পন্ন হওয়ার পর পানির তাপমাত্রার কী পরিবর্তন হবে এবং এটি কোন ধরনের প্রক্রিয়া?",
+   "subject": "Chemistry",
+   "copies": [
+    {
+     "who": "Jinar",
+     "file": "Jinar_template.xlsx",
+     "sheet": "Questions",
+     "row": 2,
+     "img": ""
+    },
+    {
+     "who": "abdullah",
+     "file": "abdullah_questions.xlsx",
+     "sheet": "Questions",
+     "row": 2,
+     "img": "Chemistry_page_207.png"
+    }
+   ]
+  },
+  {
+   "question": "যদি কোনো খাদ্যে ১০ গ্রাম আমিষ এবং ৫ গ্রাম চর্বি থাকে, তাহলে মোট কত খাদ্য ক্যালরি পাওয়া যাবে?",
+   "subject": "Biology",
+   "copies": [
+    {
+     "who": "Jinar",
+     "file": "Jinar_template.xlsx",
+     "sheet": "Questions",
+     "row": 3,
+     "img": ""
+    },
+    {
+     "who": "abdullah",
+     "file": "abdullah_questions.xlsx",
+     "sheet": "Questions",
+     "row": 3,
+     "img": "Biology_page_109.png"
+    }
+   ]
+  },
+  {
+   "question": "চিত্র 8.33 এর আলোকে প্রতিফলন কোণের মান কত?",
+   "subject": "Physics",
+   "copies": [
+    {
+     "who": "Jinar",
+     "file": "Jinar_template.xlsx",
+     "sheet": "Questions",
+     "row": 4,
+     "img": ""
+    },
+    {
+     "who": "abdullah",
+     "file": "abdullah_questions.xlsx",
+     "sheet": "Questions",
+     "row": 4,
+     "img": "Physics_page_245.png"
+    }
+   ]
+  }
+ ]
+}

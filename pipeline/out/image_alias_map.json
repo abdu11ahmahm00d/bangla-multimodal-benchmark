@@ -1,0 +1,682 @@
+{
+ "generated_at": "2026-10-05T01:18:09",
+ "aliases": {
+  "Jinar|chemi_pg_12(a).png": [
+   "chem_pg_12(a).png"
+  ],
+  "Maria|physics_page_16": [
+   "physics_page_16.png"
+  ],
+  "Maria|physics_page_18": [
+   "physics_page_18.png"
+  ],
+  "Maria|physics_page_21": [
+   "physics_page_21.png"
+  ],
+  "Maria|physics_page_38": [
+   "physics_page_38.png"
+  ],
+  "Maria|physics_page_43": [
+   "physics_page_43.png",
+   "physics_page_43.png",
+   "physics_page_43.png",
+   "physics_page_43.png"
+  ],
+  "Maria|physics_page_52": [
+   "physics_page_52.png",
+   "physics_page_52.png",
+   "physics_page_52.png",
+   "physics_page_52.png"
+  ],
+  "Maria|physics_page_78": [
+   "physics_page_78.png",
+   "physics_page_78.png",
+   "physics_page_78.png"
+  ],
+  "Maria|physics_page_84": [
+   "physics_page_84.png",
+   "physics_page_84.png"
+  ],
+  "Maria|physics_page_66": [
+   "physics_page_66.png",
+   "physics_page_66.png",
+   "physics_page_66.png",
+   "physics_page_66.png"
+  ],
+  "Maria|physics_page_54": [
+   "physics_page_54.png",
+   "physics_page_54.png"
+  ],
+  "Maria|physics_page_84_1": [
+   "physics_page_84_1.png"
+  ],
+  "Maria|physics_page_91": [
+   "physics_page_91.png",
+   "physics_page_91.png",
+   "physics_page_91.png"
+  ],
+  "Maria|physics_page_56": [
+   "physics_page_56.png",
+   "physics_page_56.png"
+  ],
+  "Maria|physics_page_79": [
+   "physics_page_79.png",
+   "physics_page_79.png"
+  ],
+  "Maria|physics_page_129": [
+   "physics_page_129.png",
+   "physics_page_129.png"
+  ],
+  "Maria|physics_page_146": [
+   "physics_page_146.png",
+   "physics_page_146.png"
+  ],
+  "Maria|physics_page_80": [
+   "physics_page_80.png"
+  ],
+  "Maria|physics_page_80_1": [
+   "physics_page_80_1.png"
+  ],
+  "Maria|physics_page_81": [
+   "physics_page_81.png"
+  ],
+  "Maria|physics_page_82": [
+   "physics_page_82.png"
+  ],
+  "Maria|physics_page_85": [
+   "physics_page_85.png",
+   "physics_page_85.png",
+   "physics_page_85.png"
+  ],
+  "Maria|physics_page_86": [
+   "physics_page_86.png",
+   "physics_page_86.png",
+   "physics_page_86.png"
+  ],
+  "Maria|physics_page_87": [
+   "physics_page_87.png",
+   "physics_page_87.png",
+   "physics_page_87.png",
+   "physics_page_87.png"
+  ],
+  "Maria|physics_page_88": [
+   "physics_page_88.png"
+  ],
+  "Maria|physics_page_89": [
+   "physics_page_89.png"
+  ],
+  "Maria|physics_page_92": [
+   "physics_page_92.png"
+  ],
+  "Maria|physics_page_89_1": [
+   "physics_page_89_1.png"
+  ],
+  "Maria|physics_page_100": [
+   "physics_page_100.png",
+   "physics_page_100.png"
+  ],
+  "Maria|physics_page_103": [
+   "physics_page_103.png"
+  ],
+  "Maria|physics_page_104": [
+   "physics_page_104.png",
+   "physics_page_104.png",
+   "physics_page_104.png"
+  ],
+  "Maria|physics_page_106": [
+   "physics_page_106.png"
+  ],
+  "Maria|physics_page_110": [
+   "physics_page_110.png"
+  ],
+  "Maria|physics_page_114": [
+   "physics_page_114.png"
+  ],
+  "Maria|physics_page_119": [
+   "physics_page_119.png"
+  ],
+  "Maria|physics_page_120": [
+   "physics_page_120.png",
+   "physics_page_120.png"
+  ],
+  "Maria|physics_page_121": [
+   "physics_page_121.png"
+  ],
+  "Maria|physics_page_131": [
+   "physics_page_131.png",
+   "physics_page_131.png"
+  ],
+  "Maria|physics_page_135": [
+   "physics_page_135.png",
+   "physics_page_135.png"
+  ],
+  "Maria|physics_page_129_1": [
+   "physics_page_129_1.png",
+   "physics_page_129_1.png",
+   "physics_page_129_1.png",
+   "physics_page_129_1.png"
+  ],
+  "Maria|physics_page_134": [
+   "physics_page_134.png"
+  ],
+  "Maria|physics_page_137": [
+   "physics_page_137.png",
+   "physics_page_137.png"
+  ],
+  "Maria|physics_page_141": [
+   "physics_page_141.png"
+  ],
+  "Maria|physics_page_141_1": [
+   "physics_page_141_1.png"
+  ],
+  "Maria|physics_page_144": [
+   "physics_page_144.png",
+   "physics_page_144.png",
+   "physics_page_144.png",
+   "physics_page_144.png"
+  ],
+  "Maria|physics-page_131": [
+   "physics_page_131.png",
+   "physics_page_131.png",
+   "physics_page_131.png",
+   "physics_page_131.png"
+  ],
+  "Maria|physics-page_151": [
+   "physics_page_151.png"
+  ],
+  "Maria|physics-page_134_1": [
+   "physics_page_134_1.png",
+   "physics_page_134_1.png"
+  ],
+  "Maria|physics-page_134": [
+   "physics_page_134.png"
+  ],
+  "Maria|physics-page_135": [
+   "physics_page_135.png",
+   "physics_page_135.png",
+   "physics_page_135.png",
+   "physics_page_135.png"
+  ],
+  "Maria|physics-page_137": [
+   "physics_page_137.png",
+   "physics_page_137.png"
+  ],
+  "Maria|physics_page_167": [
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png",
+   "physics_page_167.png"
+  ],
+  "Maria|physics_page_173": [
+   "physics_page_173.png"
+  ],
+  "Maria|physics_page_172": [
+   "physics_page_172.png",
+   "physics_page_172.png",
+   "physics_page_172.png",
+   "physics_page_172.png",
+   "physics_page_172.png",
+   "physics_page_172.png",
+   "physics_page_172.png",
+   "physics_page_172.png"
+  ],
+  "Maria|physics_page_165": [
+   "physics_page_165.png"
+  ],
+  "Maria|physics_page_165_1": [
+   "physics_page_165_1.png",
+   "physics_page_165_1.png"
+  ],
+  "Maria|physics_page_168": [
+   "physics_page_168.png"
+  ],
+  "Maria|physics_page_171": [
+   "physics_page_171.png"
+  ],
+  "Maria|physics_page_176": [
+   "physics_page_176.png",
+   "physics_page_176.png",
+   "physics_page_176.png",
+   "physics_page_176.png",
+   "physics_page_176.png",
+   "physics_page_176.png",
+   "physics_page_176.png",
+   "physics_page_176.png",
+   "physics_page_176.png"
+  ],
+  "Maria|physics_page_182": [
+   "physics_page_182.png",
+   "physics_page_182.png",
+   "physics_page_182.png",
+   "physics_page_182.png",
+   "physics_page_182.png",
+   "physics_page_182.png",
+   "physics_page_182.png",
+   "physics_page_182.png",
+   "physics_page_182.png"
+  ],
+  "Maria|physics_page_196": [
+   "physics_page_196.png",
+   "physics_page_196.png",
+   "physics_page_196.png",
+   "physics_page_196.png",
+   "physics_page_196.png",
+   "physics_page_196.png",
+   "physics_page_196.png",
+   "physics_page_196.png",
+   "physics_page_196.png"
+  ],
+  "Maria|physics_page_197": [
+   "physics_page_197.png"
+  ],
+  "Maria|physics_page_197_1": [
+   "physics_page_197_1.png"
+  ],
+  "Maria|physics_page_195": [
+   "physics_page_195.png",
+   "physics_page_195.png"
+  ],
+  "Maria|physics_page_198": [
+   "physics_page_198png.png"
+  ],
+  "Maria|physics_page_199": [
+   "physics_page_199.png",
+   "physics_page_199.png",
+   "physics_page_199.png",
+   "physics_page_199.png",
+   "physics_page_199.png",
+   "physics_page_199.png",
+   "physics_page_199.png",
+   "physics_page_199.png",
+   "physics_page_199.png"
+  ],
+  "Maria|physics_page_202": [
+   "physics_page_202.png",
+   "physics_page_202.png"
+  ],
+  "Maria|physics_page_203": [
+   "physics_page_203.png"
+  ],
+  "Maria|physics_page_205": [
+   "physics_page_205.png"
+  ],
+  "Maria|physics_page_200": [
+   "physics_page_200.png"
+  ],
+  "Maria|physics_page_201": [
+   "physics_page_201.png"
+  ],
+  "Maria|physics_page_212": [
+   "physics_page_212.png",
+   "physics_page_212.png",
+   "physics_page_212.png"
+  ],
+  "Maria|physics_page_214": [
+   "physics_page_214.png"
+  ],
+  "Maria|physics_page_215": [
+   "physics_page_215.png",
+   "physics_page_215.png"
+  ],
+  "Maria|physics_page_216": [
+   "physics_page_216.png",
+   "physics_page_216.png",
+   "physics_page_216.png",
+   "physics_page_216.png"
+  ],
+  "Maria|physics_page_216_1": [
+   "physics_page_216_1.png",
+   "physics_page_216_1.png"
+  ],
+  "Maria|physics_page_218": [
+   "physics_page_218.png"
+  ],
+  "Maria|physics_page_218_1": [
+   "physics_page_218_1.png",
+   "physics_page_218_1.png"
+  ],
+  "Maria|physics_page_219": [
+   "physics_page_219.png",
+   "physics_page_219.png"
+  ],
+  "Maria|physics_page_220": [
+   "physics_page_220.png",
+   "physics_page_220.png"
+  ],
+  "Maria|physics_page_221": [
+   "physics_page_221.png",
+   "physics_page_221.png"
+  ],
+  "Maria|physics_page_224": [
+   "physics_page_224.png",
+   "physics_page_224.png"
+  ],
+  "Maria|physics_page_232": [
+   "physics_page_232.png",
+   "physics_page_232.png"
+  ],
+  "Maria|physics_page_234": [
+   "physics_page_234.png"
+  ],
+  "Maria|physics_page_150": [
+   "physics_page_150.png",
+   "physics_page_150.png",
+   "physics_page_150.png",
+   "physics_page_150.png",
+   "physics_page_150.png",
+   "physics_page_150.png",
+   "physics_page_150.png"
+  ],
+  "Maria|physics_page_170": [
+   "physics_page_170.png",
+   "physics_page_170.png",
+   "physics_page_170.png",
+   "physics_page_170.png",
+   "physics_page_170.png",
+   "physics_page_170.png",
+   "physics_page_170.png",
+   "physics_page_170.png"
+  ],
+  "Maria|physics_page_174": [
+   "physics_page_174.png",
+   "physics_page_174.png",
+   "physics_page_174.png",
+   "physics_page_174.png",
+   "physics_page_174.png",
+   "physics_page_174.png",
+   "physics_page_174.png",
+   "physics_page_174.png"
+  ],
+  "Maria|physics_page_178": [
+   "physics_page_178.png",
+   "physics_page_178.png",
+   "physics_page_178.png",
+   "physics_page_178.png",
+   "physics_page_178.png",
+   "physics_page_178.png",
+   "physics_page_178.png",
+   "physics_page_178.png"
+  ],
+  "Maria|physics_page_189": [
+   "physics_page_189.png",
+   "physics_page_189.png",
+   "physics_page_189.png",
+   "physics_page_189.png",
+   "physics_page_189.png",
+   "physics_page_189.png",
+   "physics_page_189.png",
+   "physics_page_189.png"
+  ],
+  "Maria|physics_page_192": [
+   "physics_page_192.png",
+   "physics_page_192.png",
+   "physics_page_192.png",
+   "physics_page_192.png",
+   "physics_page_192.png",
+   "physics_page_192.png",
+   "physics_page_192.png",
+   "physics_page_192.png"
+  ],
+  "Maria|physics_page_193": [
+   "physics_page_193.png",
+   "physics_page_193.png",
+   "physics_page_193.png",
+   "physics_page_193.png",
+   "physics_page_193.png",
+   "physics_page_193.png",
+   "physics_page_193.png",
+   "physics_page_193.png"
+  ],
+  "Maria|physics_page_199_1": [
+   "physics_page_199_1.png",
+   "physics_page_199_1.png",
+   "physics_page_199_1.png",
+   "physics_page_199_1.png",
+   "physics_page_199_1.png",
+   "physics_page_199_1.png",
+   "physics_page_199_1.png",
+   "physics_page_199_1.png"
+  ],
+  "Maria|physics_page_208": [
+   "physics_page_208.png",
+   "physics_page_208.png",
+   "physics_page_208.png",
+   "physics_page_208.png",
+   "physics_page_208.png",
+   "physics_page_208.png",
+   "physics_page_208.png",
+   "physics_page_208.png"
+  ],
+  "Maria|physics_page_301": [
+   "physics_page_301.png",
+   "physics_page_301.png",
+   "physics_page_301.png",
+   "physics_page_301.png",
+   "physics_page_301.png",
+   "physics_page_301.png",
+   "physics_page_301.png",
+   "physics_page_301.png"
+  ],
+  "Maria|physics_page_302": [
+   "physics_page_302.png",
+   "physics_page_302.png",
+   "physics_page_302.png",
+   "physics_page_302.png",
+   "physics_page_302.png",
+   "physics_page_302.png",
+   "physics_page_302.png",
+   "physics_page_302.png"
+  ],
+  "Maria|physics_page_305": [
+   "physics_page_305.png",
+   "physics_page_305.png",
+   "physics_page_305.png",
+   "physics_page_305.png",
+   "physics_page_305.png",
+   "physics_page_305.png",
+   "physics_page_305.png",
+   "physics_page_305.png"
+  ],
+  "Maria|physics_page_306": [
+   "hysics_page_306.png",
+   "hysics_page_306.png",
+   "hysics_page_306.png",
+   "hysics_page_306.png",
+   "hysics_page_306.png",
+   "hysics_page_306.png",
+   "hysics_page_306.png",
+   "hysics_page_306.png"
+  ],
+  "Maria|physics_page_306_1": [
+   "physics_page_306_1.png",
+   "physics_page_306_1.png",
+   "physics_page_306_1.png",
+   "physics_page_306_1.png",
+   "physics_page_306_1.png",
+   "physics_page_306_1.png",
+   "physics_page_306_1.png"
+  ],
+  "Maria|physics_page_307": [
+   "physics_page_307.png",
+   "physics_page_307.png",
+   "physics_page_307.png",
+   "physics_page_307.png",
+   "physics_page_307.png",
+   "physics_page_307.png",
+   "physics_page_307.png",
+   "physics_page_307.png"
+  ],
+  "Maria|physics_page_307_1": [
+   "physics_page_307_1.png",
+   "physics_page_307_1.png",
+   "physics_page_307_1.png",
+   "physics_page_307_1.png",
+   "physics_page_307_1.png",
+   "physics_page_307_1.png",
+   "physics_page_307_1.png",
+   "physics_page_307_1.png"
+  ],
+  "Maria|physics_page_312": [
+   "physics_page_312.png",
+   "physics_page_312.png",
+   "physics_page_312.png",
+   "physics_page_312.png",
+   "physics_page_312.png",
+   "physics_page_312.png",
+   "physics_page_312.png",
+   "physics_page_312.png"
+  ],
+  "Maria|physics_page_313": [
+   "physics_page_313.png",
+   "physics_page_313.png",
+   "physics_page_313.png",
+   "physics_page_313.png",
+   "physics_page_313.png",
+   "physics_page_313.png",
+   "physics_page_313.png",
+   "physics_page_313.png"
+  ],
+  "Meem|BGS_Page_4৪.jpg": [
+   "BGS_Page_44.jpg"
+  ],
+  "Nuha|Bio_page_10_flowcart.png": [
+   "Bio_page_10_flowchart.png"
+  ],
+  "Nuha|Bio_Page_20_photo_2.01.png": [
+   "Bio_Page_20_photo 2.01.png",
+   "Bio_Page_20_photo 2.01.png",
+   "Bio_Page_20_photo 2.01.png"
+  ],
+  "Nuha|Bio_Page_20_photo_2.02.png": [
+   "Bio_Page_20_photo 2.02.png"
+  ],
+  "Nuha|Bio_Page_20_photo_2.01-2.02.png": [
+   "Bio_Page_20_photo 2.01-2.02.png"
+  ],
+  "Nuha|Bio_Page_21_photo_2.03.png": [
+   "Bio_Page_21_photo 2.03.png",
+   "Bio_Page_21_photo 2.03.png",
+   "Bio_Page_21_photo 2.03.png",
+   "Bio_Page_21_photo 2.03.png",
+   "Bio_Page_21_photo 2.03.png"
+  ],
+  "Nuha|Bio_Page_22_photo_2.04.png": [
+   "Bio_Page_22_photo 2.04.png",
+   "Bio_Page_22_photo 2.04.png",
+   "Bio_Page_22_photo 2.04.png",
+   "Bio_Page_22_photo 2.04.png",
+   "Bio_Page_22_photo 2.04.png"
+  ],
+  "Nuha|Bio_Page_23_photo_2.05.png": [
+   "Bio_Page_23_photo 2.05.png",
+   "Bio_Page_23_photo 2.05.png",
+   "Bio_Page_23_photo 2.05.png",
+   "Bio_Page_23_photo 2.05.png",
+   "Bio_Page_23_photo 2.05.png",
+   "Bio_Page_23_photo 2.05.png"
+  ],
+  "Nuha|Bio_Page_25_photo_2.07.png": [
+   "Bio_Page_25_photo 2.07.png",
+   "Bio_Page_25_photo 2.07.png",
+   "Bio_Page_25_photo 2.07.png"
+  ],
+  "Nuha|Bio_Page_25_photo_2.08.png": [
+   "Bio_Page_25_photo 2.08.png",
+   "Bio_Page_25_photo 2.08.png",
+   "Bio_Page_25_photo 2.08.png"
+  ],
+  "Nuha|Bio_Page_26_photo_2.09.png": [
+   "Bio_Page_26_photo 2.09.png",
+   "Bio_Page_26_photo 2.09.png",
+   "Bio_Page_26_photo 2.09.png"
+  ],
+  "Nuha|Bio_Page_27_photo_2.10.png": [
+   "Bio_Page_27_photo 2.10.png",
+   "Bio_Page_27_photo 2.10.png",
+   "Bio_Page_27_photo 2.10.png"
+  ],
+  "Nuha|Bio_Page_28_photo_2.11.png": [
+   "Bio_Page_28_photo 2.11.png",
+   "Bio_Page_28_photo 2.11.png",
+   "Bio_Page_28_photo 2.11.png"
+  ],
+  "Nuha|Bio_Page_29_photo_2.12.png": [
+   "Bio_Page_29_photo 2.12.png",
+   "Bio_Page_29_photo 2.12.png",
+   "Bio_Page_29_photo 2.12.png",
+   "Bio_Page_29_photo 2.12.png",
+   "Bio_Page_29_photo 2.12.png",
+   "Bio_Page_29_photo 2.12.png"
+  ],
+  "Nuha|Bio_Page_30_photo_2.13.png": [
+   "Bio_Page_30_photo 2.13.png",
+   "Bio_Page_30_photo 2.13.png",
+   "Bio_Page_30_photo 2.13.png"
+  ],
+  "Nuha|Bio_Page_31_photo_2.14.png": [
+   "Bio_Page_31_photo 2.14.png",
+   "Bio_Page_31_photo 2.14.png",
+   "Bio_Page_31_photo 2.14.png"
+  ],
+  "Nuha|Bio_Page_32_photo_2.15.png": [
+   "Bio_Page_32_photo 2.15.png",
+   "Bio_Page_32_photo 2.15.png",
+   "Bio_Page_32_photo 2.15.png"
+  ],
+  "Nuha|Bio_Page_34_photo_2.16.png": [
+   "Bio_Page_34_photo 2.16.png",
+   "Bio_Page_34_photo 2.16.png",
+   "Bio_Page_34_photo 2.16.png"
+  ],
+  "Nuha|Bio_Page_34_photo_2.17.png": [
+   "Bio_Page_34_photo 2.17.png",
+   "Bio_Page_34_photo 2.17.png",
+   "Bio_Page_34_photo 2.17.png"
+  ],
+  "Nuha|Bio_Page_34_photo_2.18.png": [
+   "Bio_Page_34_photo 2.18.png",
+   "Bio_Page_34_photo 2.18.png",
+   "Bio_Page_34_photo 2.18.png"
+  ],
+  "Nuha|Bio_Page_35_photo_2.19.png": [
+   "Bio_Page_35_photo 2.19.png",
+   "Bio_Page_35_photo 2.19.png",
+   "Bio_Page_35_photo 2.19.png"
+  ],
+  "Nuha|Bio_Page_35_photo_2.20.png": [
+   "Bio_Page_35_photo 2.20.png",
+   "Bio_Page_35_photo 2.20.png",
+   "Bio_Page_35_photo 2.20.png"
+  ],
+  "Nuha|Bio_Page_36_photo_2.21.png": [
+   "Bio_Page_36_photo 2.21.png",
+   "Bio_Page_36_photo 2.21.png",
+   "Bio_Page_36_photo 2.21.png"
+  ],
+  "Nuha|Bio_Page_37_photo_2.22.png": [
+   "Bio_Page_37_photo 2.22.png",
+   "Bio_Page_37_photo 2.22.png",
+   "Bio_Page_37_photo 2.22.png",
+   "Bio_Page_37_photo 2.22.png"
+  ],
+  "Nuha|Bio_Page_309_diagram_14.01.png": [
+   "Bio_Page_309_diagram_14.01.pngA",
+   "Bio_Page_309_diagram_14.01.pngA",
+   "Bio_Page_309_diagram_14.01.pngA",
+   "Bio_Page_309_diagram_14.01.pngA",
+   "Bio_Page_309_diagram_14.01.pngA",
+   "Bio_Page_309_diagram_14.01.pngA",
+   "Bio_Page_309_diagram_14.01.pngA"
+  ]
+ }
+}

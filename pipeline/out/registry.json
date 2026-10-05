@@ -1,0 +1,48 @@
+{
+ "submissions": {
+  "Jinar/Jinar_template.xlsx": {
+   "who": "Jinar",
+   "file": "Jinar_template.xlsx",
+   "sha256_prefix": "3751d311b838e327",
+   "rows_seen": 24966,
+   "first_seen": "2026-10-01T23:58:27"
+  },
+  "Maria/Maria_questions.xlsx": {
+   "who": "Maria",
+   "file": "Maria_questions.xlsx",
+   "sha256_prefix": "de2294be6dccc019",
+   "rows_seen": 18924,
+   "first_seen": "2026-10-01T23:58:27"
+  },
+  "Meem/meem_questions.xlsx": {
+   "who": "Meem",
+   "file": "meem_questions.xlsx",
+   "sha256_prefix": "fb099c8e9890b644",
+   "rows_seen": 3572,
+   "first_seen": "2026-10-01T23:58:27"
+  },
+  "Nuha/Copy of Nuha_questions.xlsx": {
+   "who": "Nuha",
+   "file": "Copy of Nuha_questions.xlsx",
+   "sha256_prefix": "74eaf0b62f0d8c07",
+   "rows_seen": 22116,
+   "first_seen": "2026-10-01T23:58:27"
+  },
+  "Nuha/Nuha_questions.xlsx": {
+   "who": "Nuha",
+   "file": "Nuha_questions.xlsx",
+   "sha256_prefix": "b63bfdab5d26bfaa",
+   "rows_seen": 34732,
+   "first_seen": "2026-10-01T23:58:27"
+  },
+  "abdullah/abdullah_questions.xlsx": {
+   "who": "abdullah",
+   "file": "abdullah_questions.xlsx",
+   "sha256_prefix": "b306b8d068805853",
+   "rows_seen": 114,
+   "first_seen": "2026-10-01T23:58:27"
+  }
+ },
+ "generated_at": "2026-10-01T23:58:27",
+ "last_run": "2026-10-05T01:18:09"
+}

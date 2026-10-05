@@ -1,0 +1,82 @@
+[
+ {
+  "model": "gemini-3.1-pro-preview",
+  "correct": 0,
+  "letters": [
+   "X",
+   "X"
+  ],
+  "detail": "QUOTA/rate limited; QUOTA/rate limited",
+  "times": []
+ },
+ {
+  "model": "gemini-3-flash-preview",
+  "correct": 0,
+  "letters": [
+   "X",
+   "X"
+  ],
+  "detail": "ERR ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur; ERR ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur",
+  "times": []
+ },
+ {
+  "model": "gemini-3.1-flash-lite-preview",
+  "correct": 2,
+  "letters": [
+   "B",
+   "A"
+  ],
+  "detail": "",
+  "times": [
+   "3.2",
+   "34.7"
+  ]
+ },
+ {
+  "model": "gemini-3.5-flash",
+  "correct": 1,
+  "letters": [
+   "B",
+   "X"
+  ],
+  "detail": "ERR ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur",
+  "times": [
+   "13.7"
+  ]
+ },
+ {
+  "model": "gemini-3.8-flash",
+  "correct": 1,
+  "letters": [
+   "B",
+   "X"
+  ],
+  "detail": "ERR ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur",
+  "times": [
+   "10.3"
+  ]
+ },
+ {
+  "model": "gemini-2.5-pro",
+  "correct": 0,
+  "letters": [
+   "X",
+   "X"
+  ],
+  "detail": "NOT FOUND; NOT FOUND",
+  "times": []
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "correct": 2,
+  "letters": [
+   "B",
+   "A"
+  ],
+  "detail": "",
+  "times": [
+   "3.2",
+   "5.1"
+  ]
+ }
+]

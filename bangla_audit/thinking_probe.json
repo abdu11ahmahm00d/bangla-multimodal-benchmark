@@ -1,0 +1,62 @@
+{
+ "gemini-3.1-pro-preview": {
+  "answer": null,
+  "times": 0.934673547744751,
+  "outcome": "QUOTA"
+ },
+ "gemini-3.1-flash-live-extended-thinking": {
+  "answer": null,
+  "times": 0.5746631622314453,
+  "outcome": "NOT FOUND"
+ },
+ "gemini-pro-latest": {
+  "answer": null,
+  "times": 0.4490029811859131,
+  "outcome": "QUOTA"
+ },
+ "gemini-flash-latest": {
+  "answer": "B",
+  "times": 14.626883745193481,
+  "outcome": "ok"
+ },
+ "gemini-2.5-flash": {
+  "answer": "B",
+  "times": 3.3872668743133545,
+  "outcome": "ok"
+ },
+ "gemini-2.5-pro": {
+  "answer": null,
+  "times": 1.5014920234680176,
+  "outcome": "NOT FOUND"
+ },
+ "gemini-3.1-pro-preview [Zero]": {
+  "answer": null,
+  "times": 0.5437030792236328,
+  "outcome": "QUOTA"
+ },
+ "gemini-3.1-flash-live-extended-thinking [Zero]": {
+  "answer": null,
+  "times": 0.9639987945556641,
+  "outcome": "NOT FOUND"
+ },
+ "gemini-pro-latest [Zero]": {
+  "answer": null,
+  "times": 0.6447768211364746,
+  "outcome": "QUOTA"
+ },
+ "gemini-flash-latest [Zero]": {
+  "answer": "B",
+  "times": 7.267038583755493,
+  "outcome": "ok"
+ },
+ "gemini-2.5-flash [Zero]": {
+  "answer": "B",
+  "times": 3.886565923690796,
+  "outcome": "ok"
+ },
+ "gemini-2.5-pro [Zero]": {
+  "answer": null,
+  "times": 0.5504822731018066,
+  "outcome": "NOT FOUND"
+ }
+}

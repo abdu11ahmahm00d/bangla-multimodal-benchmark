@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>Bangla dataset — 10 problems</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+  body {
+    margin: 0; background: #070a0f; color: #eef2f7;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  .bn { font-family: system-ui, sans-serif; }
+  #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+  .clip { position: absolute; inset: 0; display: block; }
+
+  /* ---------- intro ---------- */
+  #intro { display: grid; place-content: center; text-align: center;
+            background: radial-gradient(1200px 700px at 50% 42%, #16243a 0%, #070a0f 68%); }
+  #intro .kicker { font-size: 22px; letter-spacing: .34em; color: #7d90ad; }
+  #intro .figs { display: flex; gap: 74px; justify-content: center;
+                  align-items: flex-end; margin: 34px 0 30px; }
+  #intro .fig b { display: block; font-size: 132px; line-height: .92;
+                   font-weight: 700; letter-spacing: -.03em; }
+  #intro .fig span { font-size: 19px; color: #8595ae; letter-spacing: .16em; }
+  #intro .fig.bad b { color: #ff7b6b; }
+  #intro h1 { font-size: 46px; font-weight: 600; margin: 0 0 14px; }
+  #intro p.sub { font-size: 24px; color: #93a3ba; margin: 0; max-width: 1080px;
+                  line-height: 1.45; }
+  #bar { position: absolute; left: 0; bottom: 0; height: 5px;
+          background: linear-gradient(90deg,#4f8cff,#3ddc97); }
+
+  /* ---------- cards ---------- */
+  .card { padding: 84px 92px; }
+  .card .grid { display: grid; grid-template-columns: 852px 1fr;
+                 gap: 74px; height: 100%; align-items: center; }
+  .card .visual { display: flex; flex-direction: column; }
+  .card .num { display: flex; align-items: baseline; gap: 8px;
+                margin-bottom: 16px; }
+  .card .num span { font-size: 78px; font-weight: 700; color: #6b7f9c;
+                     letter-spacing: -.04em; }
+  .card .num i { font-style: normal; font-size: 24px; color: #7d90ad; }
+
+  .shots { display: grid; gap: 16px; }
+  .shots.one { grid-template-columns: 1fr; }
+  .shots.two { grid-template-columns: 1fr 1fr; }
+  .shots.four { grid-template-columns: 1fr 1fr; }
+  .shot { margin: 0; background: #fff; border-radius: 12px; overflow: hidden;
+           display: grid; place-items: center; padding: 16px;
+           min-height: 430px; }
+  .shot img { max-width: 100%; max-height: 380px; object-fit: contain;
+               image-rendering: -webkit-optimize-contrast; }
+  .shot figcaption { font-size: 15px; color: #43506b; padding-top: 12px;
+                      text-align: center; font-family: system-ui, sans-serif; }
+  .notfound { margin-top: 16px; border: 2px dashed #ff7b6b; border-radius: 10px;
+               padding: 14px 18px; color: #ff9c8f; font-size: 21px; }
+  .notfound code { font-family: ui-monospace, monospace; font-size: 20px;
+                    color: #ffc4bb; }
+
+  .chart { background: #121a28; border: 1px solid #26344b; border-radius: 12px;
+            padding: 30px 34px 26px; }
+  .chart-hd { font-size: 19px; color: #8b9cb6; margin-bottom: 26px;
+               font-family: ui-monospace, monospace; }
+  .chart-ft { font-size: 17px; color: #6f8099; margin-top: 24px;
+               padding-top: 18px; border-top: 1px solid #26344b; }
+  .bars { list-style: none; margin: 0; padding: 0; }
+  .bars li { display: flex; align-items: center; gap: 18px; margin-bottom: 20px; }
+  .bars li:last-child { margin-bottom: 0; }
+  .bars .k { width: 40px; height: 40px; flex: none; border-radius: 8px;
+               background: #1e2b40; color: #93a3ba; display: grid;
+               place-items: center; font-size: 21px; font-weight: 650; }
+  .bars .track { position: relative; flex: 1; height: 30px;
+                  background: #16202f; border-radius: 6px; }
+  .bars .track i { position: absolute; left: 0; top: 0; bottom: 0;
+                     border-radius: 6px; background: #3d6fd0; display: block; }
+  .bars .track i.over { background: #ff7b6b; }
+  .bars .track i.under { background: #4f8cff; }
+  .bars .track u { position: absolute; top: -6px; bottom: -6px; width: 2px;
+                     background: #8595ae; }
+  .bars .pct { width: 76px; text-align: right; font-size: 26px;
+                font-variant-numeric: tabular-nums; color: #dbe4f0; }
+
+  .sheet { background: #121a28; border: 1px solid #26344b; border-radius: 12px;
+            overflow: hidden; }
+  .sheet-hd { font-size: 17px; color: #7f91ad; padding: 15px 22px;
+               border-bottom: 1px solid #26344b; font-family: ui-monospace, monospace; }
+  .sheet-ft { font-size: 18px; color: #8595ae; padding: 16px 22px;
+               border-top: 1px solid #26344b; line-height: 1.4; }
+  .opts { list-style: none; margin: 0; padding: 8px 0; }
+  .opt { display: flex; align-items: center; gap: 16px; padding: 15px 22px;
+          font-size: 26px; }
+  .opt .k { width: 34px; height: 34px; flex: none; border-radius: 7px;
+             background: #1e2b40; color: #93a3ba; display: grid;
+             place-items: center; font-size: 19px; font-weight: 600; }
+  .opt .v { font-family: ui-monospace, monospace; }
+  .opt.bnq .v, .opt .v.bn { font-family: system-ui, sans-serif; }
+  .opt em { font-style: normal; margin-left: auto; font-size: 15px;
+             letter-spacing: .1em; color: #ff9c8f; text-transform: uppercase; }
+  .opt.bad { background: rgba(255,123,107,.11); }
+  .opt.bad .k { background: #ff7b6b; color: #1a0f0d; }
+  .opt.bad .v { color: #ff9c8f; }
+
+  .card .text .kicker { display: inline-block; font-size: 15px; letter-spacing: .18em;
+                         color: var(--c); border: 1px solid var(--c); border-radius: 999px;
+                         padding: 7px 15px; margin-bottom: 26px; }
+  .card h2 { font-size: 62px; line-height: 1.06; margin: 0 0 20px;
+              font-weight: 650; letter-spacing: -.02em; }
+  .card .prov { font-size: 21px; color: #7d90ad; font-family: ui-monospace, monospace;
+                 margin-bottom: 22px; }
+  .card .q { font-size: 25px; color: #b9c6da; line-height: 1.5; margin-bottom: 22px;
+              padding-left: 18px; border-left: 3px solid #2f4460; }
+  .card .why { font-size: 26px; line-height: 1.52; color: #dbe4f0; margin: 0; }
+
+  /* ---------- outro ---------- */
+  #outro { padding: 78px 92px; display: grid; align-content: center; }
+  #outro h2 { font-size: 54px; margin: 0 0 14px; font-weight: 650; letter-spacing: -.02em; }
+  #outro .lede { font-size: 27px; color: #93a3ba; margin: 0 0 44px; max-width: 1240px;
+                  line-height: 1.45; }
+  #outro .strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px;
+                   margin-bottom: 46px; }
+  #outro .th { position: relative; background: #121a28; border: 1px solid #26344b;
+                border-radius: 10px; height: 168px; display: grid;
+                place-items: center; overflow: hidden; }
+  #outro .th img { max-width: 86%; max-height: 130px; object-fit: contain;
+                    background: #fff; border-radius: 6px; padding: 8px; }
+  #outro .th span { position: absolute; left: 10px; top: 8px; font-size: 15px;
+                      color: #8595ae; font-family: ui-monospace, monospace; }
+  #outro .tally { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
+  #outro .t { border: 1px solid #26344b; border-radius: 12px; padding: 24px 28px;
+               background: #0e1520; }
+  #outro .t b { display: block; font-size: 44px; margin-bottom: 8px; }
+  #outro .t span { font-size: 19px; color: #8595ae; line-height: 1.4; display: block; }
+  #outro .t.ok b { color: #3ddc97; }
+  #outro .t.warn b { color: #ffc857; }
+  #outro .t.bad b { color: #ff7b6b; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0"
+     data-width="1920" data-height="1080" data-duration="71.00">
+
+  <section class="clip" id="intro" data-start="0" data-duration="4.6">
+    <div class="kicker">BANGLA MULTIMODAL DATASET</div>
+    <div class="figs">
+      <div class="fig ok"><b>1,527</b><span>QUESTIONS CLEAN</span></div>
+      <div class="fig bad"><b>82</b><span>HELD BACK</span></div>
+      <div class="fig"><b>23</b><span>FIXED SO FAR</span></div>
+    </div>
+    <h1>Ten of them, and what each one teaches</h1>
+    <p class="sub">Every case below is a real row from the submissions &mdash;
+       the actual figure, the actual question, the actual reason it was held back.</p>
+    <div id="bar"></div>
+  </section>
+
+
+<section class="clip card" data-start="4.60" data-duration="6.0"
+         data-track-index="1">
+  <div class="grid">
+    <div class="visual">
+      <div class="num"><span>01</span><i>/10</i></div>
+      <div class="sheet"><div class="sheet-hd">Maria_questions.xlsx &middot; Questions &middot; row 288</div><ul class="opts"><li class="opt bad"><span class="k">A</span><span class="v">#ERROR!</span><em>answer key</em></li><li class="opt"><span class="k">B</span><span class="v">-1.5 V</span></li><li class="opt"><span class="k">C</span><span class="v">0 V</span></li><li class="opt"><span class="k">D</span><span class="v">3.0 V</span></li></ul><div class="sheet-ft">Excel stored this cell as a formula, failed to evaluate it, and saved the error text</div></div>
+    </div>
+    <div class="text">
+      <div class="kicker" style="--c:#3ddc97">FIXED AUTOMATICALLY</div>
+      <h2>The correct answer is the error string</h2>
+      <div class="prov">Maria &middot; Questions · row 288</div>
+      <div class="q bn">চিত্র (a) এ টার্মিনালের বৈদ্যুতিক বিভব কত নির্দেশ করা হয়েছে?</div>
+      <p class="why">A cell holding &quot;+1.5 V&quot; was read by Excel as a formula, so it failed and saved as #ERROR!. The sheet marked that cell as the right answer. Recoverable — the formula is still in the file.</p>
+    </div>
+  </div>
+</section>
+<section class="clip card" data-start="10.60" data-duration="6.0"
+         data-track-index="2">
+  <div class="grid">
+    <div class="visual">
+      <div class="num"><span>02</span><i>/10</i></div>
+      <div class="shots two"><figure class="shot"><img src="assets/issues/Jinar_Chem_pg_156(a).png" alt="" /><figcaption>(a)  SiCl4 + H2O</figcaption></figure><figure class="shot"><img src="assets/issues/Jinar_Chem_pg_156(b).png" alt="" /><figcaption>(b)  CuSO4 · 5H2O</figcaption></figure></div>
+    </div>
+    <div class="text">
+      <div class="kicker" style="--c:#3ddc97">FIXED AUTOMATICALLY</div>
+      <h2>Two panels, one filename</h2>
+      <div class="prov">Jinar &middot; chptr 07 · row 62</div>
+      <div class="q bn">উপরের বিক্রিয়াটি কোন ধরনের?</div>
+      <p class="why">The figure was split into Chem_pg_156(a) and (b). The row names the base file, so it matches both. Panel (a) is the SiCl4 hydrolysis; panel (b) is a CuSO4 hydration. Eight rows affected.</p>
+    </div>
+  </div>
+</section>
+<section class="clip card" data-start="16.60" data-duration="6.0"
+         data-track-index="3">
+  <div class="grid">
+    <div class="visual">
+      <div class="num"><span>03</span><i>/10</i></div>
+      <div class="shots two"><figure class="shot"><img src="assets/issues/Nuha_Bio_Page_212_flowchart.png" alt="" /><figcaption>named: সময়তন্ত্র</figcaption></figure><figure class="shot"><img src="assets/issues/Nuha_Bio_Page_214_diagram_10.03.png" alt="" /><figcaption>actual: মস্তিষ্ক ও মেরুরজ্জু</figcaption></figure></div>
+    </div>
+    <div class="text">
+      <div class="kicker" style="--c:#3ddc97">FIXED AUTOMATICALLY</div>
+      <h2>Right topic, wrong figure</h2>
+      <div class="prov">Nuha &middot; Chapter 10 · row 7</div>
+      <div class="q bn">চিত্রে প্রদর্শিত প্রবাহচিত্র অনুযায়ী মানব স্নায়ুতন্ত্রের কেন্দ্রীয় স্নায়ুতন্ত্র (CNS) কোন দুটি প্রধান অংশ নিয়ে গঠিত?</div>
+      <p class="why">Four nervous-system questions pointed at a life-history timeline. The nervous-system figure was in the same folder, three pages on.</p>
+    </div>
+  </div>
+</section>
+<section class="clip card" data-start="22.60" data-duration="6.0"
+         data-track-index="4">
+  <div class="grid">
+    <div class="visual">
+      <div class="num"><span>04</span><i>/10</i></div>
+      <div class="chart"><div class="chart-hd">correct answer letter, share of 1,527 questions</div><ul class="bars"><li><span class="k">A</span><span class="track"><i style="width:75.2%" class="over"></i><u style="left:62.5%"></u></span><span class="pct">30.1%</span></li><li><span class="k">B</span><span class="track"><i style="width:91.2%" class="over"></i><u style="left:62.5%"></u></span><span class="pct">36.5%</span></li><li><span class="k">C</span><span class="track"><i style="width:56.5%" class="under"></i><u style="left:62.5%"></u></span><span class="pct">22.6%</span></li><li><span class="k">D</span><span class="track"><i style="width:27.0%" class="under"></i><u style="left:62.5%"></u></span><span class="pct">10.8%</span></li></ul><div class="chart-ft">the tick is 25%, where an even key would put every letter</div></div>
+    </div>
+    <div class="text">
+      <div class="kicker" style="--c:#5bc0eb">NEEDS A DECISION</div>
+      <h2>The answer key is not balanced</h2>
+      <div class="prov">all three &middot; whole dataset · multiple rows</div>
+      
+      <p class="why">Across 1,527 questions the correct letter lands on B 36.5% of the time and D only 10.8%, against 25% each if the writers were guessing blind. A model that simply learned to avoid D would score above 10% without reading a single question.</p>
+    </div>
+  </div>
+</section>
+<section class="clip card" data-start="28.60" data-duration="6.0"
+         data-track-index="5">
+  <div class="grid">
+    <div class="visual">
+      <div class="num"><span>05</span><i>/10</i></div>
+      <div class="shots one"><figure class="shot"><img src="assets/issues/Nuha_Bio_Page_88_photo(Ca).png" alt="" /><figcaption>on disk: page 88</figcaption></figure></div><div class="notfound">row asks for <code>Bio_Page_89_photo(Ca).png</code></div>
+    </div>
+    <div class="text">
+      <div class="kicker" style="--c:#ffc857">NEEDS A NAME</div>
+      <h2>Page 89 written, 88 on disk</h2>
+      <div class="prov">Nuha &middot; Chapter 02 · multiple rows</div>
+      
+      <p class="why">Five figures in one chapter are written as page 89. The folder has page 88. Fifteen rows depend on the answer, and all five point the same way — so it is one mistake, not fifteen.</p>
+    </div>
+  </div>
+</section>
+<section class="clip card" data-start="34.60" data-duration="6.0"
+         data-track-index="6">
+  <div class="grid">
+    <div class="visual">
+      <div class="num"><span>06</span><i>/10</i></div>
+      <div class="shots one"><figure class="shot"><img src="assets/issues/Jinar_Chem_pg_145.png" alt="" /><figcaption>nearest: page 145</figcaption></figure></div><div class="notfound">row asks for <code>Chem_pg_144.png</code></div>
+    </div>
+    <div class="text">
+      <div class="kicker" style="--c:#ff7b6b">NEEDS THE FIGURE</div>
+      <h2>Eight rows, no figure</h2>
+      <div class="prov">Jinar &middot; chptr 07 · multiple rows</div>
+      
+      <p class="why">Chem_pg_144.png was never uploaded. There is no page 144 in the folder at all — the nearest is 145. Eight questions sit idle until it turns up.</p>
+    </div>
+  </div>
+</section>
+<section class="clip card" data-start="40.60" data-duration="6.0"
+         data-track-index="7">
+  <div class="grid">
+    <div class="visual">
+      <div class="num"><span>07</span><i>/10</i></div>
+      <div class="shots four"><figure class="shot"><img src="assets/issues/Jinar_Chem_pg_33(a).png" alt="" /><figcaption>(a)</figcaption></figure><figure class="shot"><img src="assets/issues/Jinar_Chem_pg_33(b).png" alt="" /><figcaption>(b)</figcaption></figure><figure class="shot"><img src="assets/issues/Jinar_Chem_pg_33(c).png" alt="" /><figcaption>(c)</figcaption></figure><figure class="shot"><img src="assets/issues/Jinar_Chem_pg_33(d).png" alt="" /><figcaption>(d)</figcaption></figure></div>
+    </div>
+    <div class="text">
+      <div class="kicker" style="--c:#ff7b6b">NEEDS THE FIGURE</div>
+      <h2>Four filenames in one cell</h2>
+      <div class="prov">Jinar &middot; chptr 07 · multiple rows</div>
+      
+      <p class="why">One cell holds &quot;Chem_pg_33(a).png Chem_pg_33(b).png Chem_pg_33(c).png Chem_pg_33(d).png&quot; — a four-panel figure typed as four names in a single filename field. All four files exist; nothing can match the reference.</p>
+    </div>
+  </div>
+</section>
+<section class="clip card" data-start="46.60" data-duration="6.0"
+         data-track-index="8">
+  <div class="grid">
+    <div class="visual">
+      <div class="num"><span>08</span><i>/10</i></div>
+      <div class="shots two"><figure class="shot"><img src="assets/issues/Nuha_Bio_page_8_diagram_1.02(a).png" alt="" /><figcaption>(a)</figcaption></figure><figure class="shot"><img src="assets/issues/Nuha_Bio_page_8_diagram_1.02(b).png" alt="" /><figcaption>(b)</figcaption></figure></div>
+    </div>
+    <div class="text">
+      <div class="kicker" style="--c:#3ddc97">FIXED AUTOMATICALLY</div>
+      <h2>Both panels are valid</h2>
+      <div class="prov">Nuha &middot; Chapter 01 · row 4</div>
+      <div class="q bn">চিত্র ১.০২-এ প্রদর্শিত জীবগুলোর কোষ বিভাজন সাধারণত কোন পদ্ধতিতে ঘটে?</div>
+      <p class="why">Figure 1.02 is two bacteria. Both divide by binary fission, so the question does not distinguish them. Harmless here, but it shows a filename pattern that will bite on a figure where the panels differ.</p>
+    </div>
+  </div>
+</section>
+<section class="clip card" data-start="52.60" data-duration="6.0"
+         data-track-index="9">
+  <div class="grid">
+    <div class="visual">
+      <div class="num"><span>09</span><i>/10</i></div>
+      <div class="shots one"><figure class="shot"><img src="assets/issues/Maria_physics_page_212.png" alt="" /><figcaption>already used by another row</figcaption></figure></div>
+    </div>
+    <div class="text">
+      <div class="kicker" style="--c:#3ddc97">FIXED AUTOMATICALLY</div>
+      <h2>The image was simply forgotten</h2>
+      <div class="prov">Maria &middot; Questions · row 151</div>
+      <div class="q bn">চিত্র-এ দেখানো লেখচিত্র অনুযায়ী মানুষের চোখ সবচেয়ে বেশি সংবেদনশীল কোন তরঙ্গদৈর্ঘ্যের আলোতে?</div>
+      <p class="why">This exact question already exists in the same workbook, pointing at the wavelength graph. The duplicate was typed again and the image cell left empty.</p>
+    </div>
+  </div>
+</section>
+<section class="clip card" data-start="58.60" data-duration="6.0"
+         data-track-index="10">
+  <div class="grid">
+    <div class="visual">
+      <div class="num"><span>10</span><i>/10</i></div>
+      <div class="sheet"><div class="sheet-hd">Maria_questions.xlsx &middot; Questions &middot; row 87</div><ul class="opts bnq"><li class="opt"><span class="k">A</span><span class="v bn">চাপ বাড়ে</span></li><li class="opt"><span class="k">B</span><span class="v bn">চাপ কমে</span></li><li class="opt"><span class="k">C</span><span class="v bn">চাপ অপরিবর্তিত থাকে</span></li><li class="opt bad"><span class="k">D</span><span class="v bn">চাপ অপরিবর্তিত থাকে</span><em>identical</em></li></ul></div>
+    </div>
+    <div class="text">
+      <div class="kicker" style="--c:#c98cff">NEEDS A PERSON</div>
+      <h2>Two identical options</h2>
+      <div class="prov">Maria &middot; Questions · row 87</div>
+      <div class="q bn">গ্রাফ অনুযায়ী উচ্চতা বৃদ্ধির সাথে বায়ুর চাপের কী পরিবর্তন হয়?</div>
+      <p class="why">Options C and D are the same string. A question where two choices are identical has no single right answer, so it cannot be scored. Needs a new distractor written by a person.</p>
+    </div>
+  </div>
+</section>
+
+  <section class="clip" id="outro" data-start="64.60"
+           data-duration="6.4" data-track-index="11">
+    <h2>What the ten have in common</h2>
+    <p class="lede">None of these were caught by asking whether the file existed.
+       They were caught by looking at the file. That is the argument for checking
+       the data, not just the schema.</p>
+    <div class="strip"><div class="th"><img src="assets/issues/Jinar_Chem_pg_156(a).png" alt="" /><span>02</span></div><div class="th"><img src="assets/issues/Nuha_Bio_Page_212_flowchart.png" alt="" /><span>03</span></div><div class="th"><img src="assets/issues/Nuha_Bio_Page_88_photo(Ca).png" alt="" /><span>05</span></div><div class="th"><img src="assets/issues/Jinar_Chem_pg_145.png" alt="" /><span>06</span></div><div class="th"><img src="assets/issues/Jinar_Chem_pg_33(a).png" alt="" /><span>07</span></div><div class="th"><img src="assets/issues/Nuha_Bio_page_8_diagram_1.02(a).png" alt="" /><span>08</span></div><div class="th"><img src="assets/issues/Maria_physics_page_212.png" alt="" /><span>09</span></div></div>
+    <div class="tally">
+      <div class="t ok"><b>6</b><span>solved automatically &mdash; the evidence
+        was in the file or in the row itself</span></div>
+      <div class="t warn"><b>1</b><span>is one question, not many: page 89 vs 88</span></div>
+      <div class="t bad"><b>3</b><span>need a person: a new distractor, a figure,
+        a filename</span></div>
+    </div>
+  </section>
+</div>
+<script>
+const D = [4.6, 6.0, 71.0];
+const tl = gsap.timeline({ paused: true });
+
+// ---- intro
+tl.from("#intro .kicker", { y: 26, opacity: 0, duration: .5, ease: "power3.out" }, 0.1)
+  .from("#intro .fig", { y: 40, opacity: 0, duration: .55, stagger: .09, ease: "power3.out" }, 0.32)
+  .from("#intro h1", { y: 26, opacity: 0, duration: .5, ease: "power3.out" }, 0.78)
+  .from("#intro p.sub", { y: 20, opacity: 0, duration: .5, ease: "power3.out" }, 0.95)
+  .fromTo("#bar", { width: 0 }, { width: "100%", duration: D[0], ease: "none" }, 0);
+
+// ---- one entrance per card, on its own inner nodes
+const cards = document.querySelectorAll(".card");
+cards.forEach((card, i) => {
+  const t = 4.6 + i * 6.0;
+  const shots = card.querySelectorAll(".shot, .sheet");
+  const prov = card.querySelector(".prov");
+  const q = card.querySelector(".q");
+  const why = card.querySelector(".why");
+  tl.from(card.querySelector(".num"),
+     { x: -34, opacity: 0, duration: .42, ease: "power3.out" }, t + .06);
+  if (shots.length) {
+    tl.from(shots, { scale: .965, opacity: 0, duration: .46,
+                     stagger: .07, ease: "power3.out" }, t + .1);
+  }
+  tl.from(card.querySelector(".kicker"),
+     { x: -22, opacity: 0, duration: .34, ease: "power2.out" }, t + .26)
+    .from(card.querySelector("h2"),
+         { y: 26, opacity: 0, duration: .44, ease: "power3.out" }, t + .32);
+  if (prov) {
+    tl.from(prov, { y: 14, opacity: 0, duration: .3, ease: "power2.out" }, t + .46);
+  }
+  if (q) {
+    tl.from(q, { y: 14, opacity: 0, duration: .3, ease: "power2.out" }, t + .56);
+  }
+  if (why) {
+    tl.from(why, { y: 20, opacity: 0, duration: .46, ease: "power3.out" }, t + .66);
+  }
+});
+
+// ---- outro
+const to = 64.6;
+tl.from("#outro h2", { y: 28, opacity: 0, duration: .5, ease: "power3.out" }, to + .08)
+  .from("#outro .lede", { y: 20, opacity: 0, duration: .5, ease: "power3.out" }, to + .22)
+  .from("#outro .th", { y: 30, opacity: 0, duration: .4, stagger: .06, ease: "power3.out" }, to + .4)
+  .from("#outro .t", { y: 26, opacity: 0, duration: .42, stagger: .1, ease: "power3.out" }, to + .72);
+
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

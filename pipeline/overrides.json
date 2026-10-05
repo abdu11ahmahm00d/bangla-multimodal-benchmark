@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "note": "Hand-checked corrections applied on top of the submitted workbooks. The contributors' files are never modified. Each entry records why, so any decision can be audited or reversed. 'confidence' is 'certain' when the evidence was unambiguous, 'likely' when it is a well-supported inference, and 'candidate' when a person still needs to confirm it.",
+  "overrides": [
+    {
+      "who": "Jinar",
+      "file": "Jinar_template.xlsx",
+      "sheet": "chptr 07",
+      "row": 62,
+      "fields": {
+        "image_file": "Chem_pg_156(a).png",
+        "visual_type": "formula"
+      },
+      "reason": "Panel (a) reads SiCl4 + H2O -> Si(OH)4 + 4HCl. Panel (b) is CuSO4 + 5H2O -> CuSO4.5H2O, a hydration reaction, which is what the other six rows in this block describe instead.",
+      "decided_by": "visual inspection of both panels",
+      "confidence": "certain"
+    },
+    {
+      "who": "Jinar",
+      "file": "Jinar_template.xlsx",
+      "sheet": "chptr 07",
+      "row": 63,
+      "fields": {
+        "image_file": "Chem_pg_156(a).png",
+        "visual_type": "formula"
+      },
+      "reason": "Same panel (a). The question asks what water acts as in this reaction; only panel (a) shows water.",
+      "decided_by": "visual inspection of both panels",
+      "confidence": "certain"
+    },
+    {
+      "who": "Jinar",
+      "file": "Jinar_template.xlsx",
+      "sheet": "chptr 07",
+      "row": 64,
+      "fields": {
+        "image_file": "Chem_pg_156(a).png",
+        "visual_type": "formula"
+      },
+      "reason": "Same panel (a). SiCl4 appears only in panel (a).",
+      "decided_by": "visual inspection of both panels",
+      "confidence": "certain"
+    },
+    {
+      "who": "Jinar",
+      "file": "Jinar_template.xlsx",
+      "sheet": "chptr 07",
+      "row": 65,
+      "fields": {
+        "image_file": "Chem_pg_156(a).png",
+        "visual_type": "formula"
+      },
+      "reason": "Same panel (a). The coefficient 4 before HCl is visible in panel (a) only.",
+      "decided_by": "visual inspection of both panels",
+      "confidence": "certain"
+    },
+    {
+      "who": "Jinar",
+      "file": "Jinar_template.xlsx",
+      "sheet": "chptr 07",
+      "row": 67,
+      "fields": {
+        "image_file": "Chem_pg_156(a).png",
+        "visual_type": "formula"
+      },
+      "reason": "Same panel (a). Si(OH)4 appears only in panel (a).",
+      "decided_by": "visual inspection of both panels",
+      "confidence": "certain"
+    },
+    {
+      "who": "Jinar",
+      "file": "Jinar_template.xlsx",
+      "sheet": "chptr 07",
+      "row": 68,
+      "fields": {
+        "image_file": "Chem_pg_156(a).png",
+        "visual_type": "formula"
+      },
+      "reason": "Same panel (a). Asks why the reaction is also called a precipitation reaction, which follows from the insoluble Si(OH)4 shown there.",
+      "decided_by": "visual inspection of both panels",
+      "confidence": "certain"
+    },
+    {
+      "who": "Jinar",
+      "file": "Jinar_template.xlsx",
+      "sheet": "chptr 07",
+      "row": 69,
+      "fields": {
+        "image_file": "Chem_pg_156(a).png",
+        "visual_type": "formula"
+      },
+      "reason": "Same panel (a). The row asks what generally happens in a hydrolysis reaction, and panel (a) is the hydrolysis example.",
+      "decided_by": "visual inspection of both panels",
+      "confidence": "certain"
+    },
+    {
+      "who": "Jinar",
+      "file": "Jinar_template.xlsx",
+      "sheet": "chptr 07",
+      "row": 61,
+      "fields": {
+        "visual_type": "formula"
+      },
+      "reason": "Chem_pg_155.png is the equation NaCl(aq) + AgNO3(aq) -> AgCl(s) + NaNO3(aq). That is a chemical equation, not a diagram.",
+      "decided_by": "visual inspection",
+      "confidence": "certain"
+    },
+    {
+      "who": "Jinar",
+      "file": "Jinar_template.xlsx",
+      "sheet": "chptr 02",
+      "row": 36,
+      "fields": {
+        "visual_type": "diagram"
+      },
+      "reason": "Chem_pg_32.png is a labelled sublimation apparatus for AlCl3, with callouts for the sample layer, lid, wire gauze and Bunsen burner.",
+      "decided_by": "visual inspection",
+      "confidence": "certain"
+    },
+    {
+      "who": "Jinar",
+      "file": "Jinar_template.xlsx",
+      "sheet": "chptr 02",
+      "row": 37,
+      "fields": {
+        "visual_type": "diagram"
+      },
+      "reason": "Same apparatus figure as row 36.",
+      "decided_by": "visual inspection",
+      "confidence": "certain"
+    },
+    {
+      "who": "Nuha",
+      "file": "Nuha_questions.xlsx",
+      "sheet": "Chapter 01",
+      "row": 4,
+      "fields": {
+        "image_file": "Bio_page_8_diagram_1.02(a).png"
+      },
+      "reason": "Both panels are bacteria, so both divide by binary fission and either satisfies the question. Panel (a) is the plain rod-shaped cell, so it is the one to keep. The original figure 1.02 has two panels; only one can be attached to a single-image row.",
+      "decided_by": "visual inspection of both panels",
+      "confidence": "likely"
+    },
+    {
+      "who": "Nuha",
+      "file": "Nuha_questions.xlsx",
+      "sheet": "Chapter 10",
+      "row": 7,
+      "fields": {
+        "image_file": "Bio_Page_214_diagram_10.03.png",
+        "visual_type": "diagram"
+      },
+      "reason": "Bio_Page_214_diagram_10.03.png is a human body outline labelled brain, spinal cord and nerves. The row asks for the central nervous system, which is exactly the brain and spinal cord shown there. Bio_Page_212_flowchart.png, previously referenced, is a life-history timeline. The figure type is a diagram, not a flowchart; visual_type was corrected to match the new image.",
+      "decided_by": "visual inspection of all 10 Chapter 10 figures",
+      "confidence": "certain"
+    },
+    {
+      "who": "Nuha",
+      "file": "Nuha_questions.xlsx",
+      "sheet": "Chapter 10",
+      "row": 8,
+      "fields": {
+        "image_file": "Bio_Page_214_diagram_10.03.png",
+        "visual_type": "diagram"
+      },
+      "reason": "Same figure. The row asks about the autonomic nervous system, which is the peripheral nerve network drawn in this figure. The figure type is a diagram, not a flowchart; visual_type was corrected to match the new image.",
+      "decided_by": "visual inspection",
+      "confidence": "certain"
+    },
+    {
+      "who": "Nuha",
+      "file": "Nuha_questions.xlsx",
+      "sheet": "Chapter 10",
+      "row": 9,
+      "fields": {
+        "image_file": "Bio_Page_214_diagram_10.03.png",
+        "visual_type": "diagram"
+      },
+      "reason": "Same figure. The row asks about involuntary control of internal organs, which the nerve branches to the body show. The figure type is a diagram, not a flowchart; visual_type was corrected to match the new image.",
+      "decided_by": "visual inspection",
+      "confidence": "certain"
+    },
+    {
+      "who": "Nuha",
+      "file": "Nuha_questions.xlsx",
+      "sheet": "Chapter 10",
+      "row": 10,
+      "fields": {
+        "image_file": "Bio_Page_214_diagram_10.03.png",
+        "visual_type": "diagram"
+      },
+      "reason": "Same figure. The row asks about cranial nerves from the brain and spinal nerves from the spinal cord, which is what the figure labels. The figure type is a diagram, not a flowchart; visual_type was corrected to match the new image.",
+      "decided_by": "visual inspection",
+      "confidence": "certain"
+    },
+    {
+      "who": "Nuha",
+      "file": "Nuha_questions.xlsx",
+      "sheet": "Chapter 03",
+      "row": 22,
+      "fields": {
+        "subject": "Biology",
+        "visual_type": "diagram"
+      },
+      "reason": "Subject is Biology because every other row in this Biology workbook carries it. Bio_Page_59_photo_3.09.png shows a meiosis sequence, 2n to n to n, so the figure type is a diagram.",
+      "decided_by": "workbook context plus visual inspection",
+      "confidence": "certain"
+    },
+    {
+      "who": "Maria",
+      "file": "Maria_questions.xlsx",
+      "sheet": "Questions",
+      "row": 151,
+      "fields": {
+        "image_file": "physics_page_212.png",
+        "visual_type": "graph"
+      },
+      "reason": "The identical question already exists in this workbook against physics_page_212.png, which is the visible-light wavelength graph with the eye sensitivity curve. The row is a duplicate whose image cell was simply left empty. physics_page_212.png is a graph (visible-light wavelength against sensitivity), so visual_type was corrected from diagram to graph.",
+      "decided_by": "matched against an existing row in the same workbook",
+      "confidence": "certain"
+    },
+    {
+      "who": "Maria",
+      "file": "Maria_questions.xlsx",
+      "sheet": "Questions",
+      "row": 78,
+      "fields": {
+        "image_file": "physics_page_137.png",
+        "visual_type": "diagram"
+      },
+      "reason": "CANDIDATE, NEEDS CONFIRMATION. physics_page_137.png shows liquid in a beaker with a submerged body and depths marked h, h1, h2, which matches the concept of pressure at different depths. But the figure is labelled with depths, not P1 and P2 as the question says, so this may be a different figure. physics_page_137.png is a labelled apparatus diagram, so visual_type was corrected to diagram.",
+      "decided_by": "visual inspection, unconfirmed",
+      "confidence": "candidate"
+    }
+  ],
+  "visual_type_note": "Keyed by the image file's own name, because visual_type is a property of the figure, not of any one row. Contributors frequently wrote the visual_type column to agree with the filename they typed rather than with the figure itself, so once the descriptor tier matched the sheet to the real file these became checkable. Each entry was confirmed by looking at the image.",
+  "visual_type_by_image": {
+    "Bio_Page_53_3.03 (01).png": {
+      "visual_type": "diagram",
+      "reason": "Labelled plant cell in metaphase: spindle fibres, chromosomes and leader lines. The sheet called it 'photo' because the filename it referenced carried the word photo.",
+      "confidence": "certain"
+    },
+    "Bio_Page_54_3.04.png": {
+      "visual_type": "diagram",
+      "reason": "Two labelled cell-division diagrams, plant and animal, with spindle, chromosome, equatorial plate and cell plate named. Sheet said 'photo'.",
+      "confidence": "certain"
+    },
+    "Bio_Page_55_3.05.png": {
+      "visual_type": "diagram",
+      "reason": "Anaphase in plant and animal cell with a chromosome-count legend. Sheet said 'photo'.",
+      "confidence": "certain"
+    },
+    "Bio_Page_55_3.06.png": {
+      "visual_type": "diagram",
+      "reason": "Telophase and cytokinesis with nuclear membrane, chromosome, cell plate and new wall labelled. Sheet said 'photo'.",
+      "confidence": "certain"
+    },
+    "Bio_Page_142_table.png": {
+      "visual_type": "table",
+      "reason": "A green-bordered grid of karyotypes, one per blood group. The sheet named the file 'Bio_Page_142_flowchart.png' and set visual_type to flowchart, but the questions themselves read 'prodyita sarani anusar' - according to the given table.",
+      "confidence": "certain"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# Normalise line endings in the repository; keep working-tree behaviour native.
+# Without this, every file churns between CRLF and LF depending on which
+# machine touched it last.
+* text=auto
+
+*.py    text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.js    text eol=lf
+*.ts    text eol=lf
+*.html  text eol=lf
+*.css   text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.txt   text eol=lf
+*.csv   text eol=lf
+
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.pdf   binary
+*.xlsx  binary
+*.ttf   binary
+*.otf   binary

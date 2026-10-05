@@ -1,0 +1,186 @@
+# Project log
+
+Chronological record of what was done, what was decided, and what the numbers
+were at the time. Newest entry at the bottom. Dates are file-change dates.
+
+**Project:** a Bengali multimodal reasoning benchmark, reproducing VMMU
+(Vietnamese, 2508.13680v4) for Bangla. Sources are NCTB Class 9–10 textbook
+figures; questions are written by student annotators, per instructor
+instruction.
+
+---
+
+## 2026-07-13 — Study VMMU
+
+Cloned the VMMU repository, extracted all 47 pages of the paper, and pulled the
+2,548-question Vietnamese dataset.
+
+Built a dual-modality analysis corpus. Tesseract OCR for text, Gemini 2.5 Flash
+for visual structure. 1,381 images processed. OCR proved near-useless on IQ
+figures (gibberish) while VLM read 4×4 number grids and geometric matrices
+cleanly — which set the pattern for everything after: OCR alone loses the
+diagram, VLM alone loses fine text.
+
+**Paper findings recorded** (these are the targets we reproduce):
+OCR not the bottleneck · SOTA 66% · thinking models 73–86% · Split-MM +6pp ·
+English translation −2.3pp · visual ablation −21pp · open-source 35.5%
+
+## 2026-07-22 — Vision pipeline protocol written down
+
+Discovered other sessions could not reproduce the OCR+VLM approach. Wrote
+`vision_pipeline_universal.md` as a generic, agent-agnostic protocol and
+registered it as a loadable skill.
+
+## 2026-07-24 — Novice collection pipeline
+
+Instructor decision: student annotators are novices and will not write JSON, so
+collection is an Excel template. Built `merge_submissions.py` to convert
+contributor spreadsheets plus an `images/` folder into a single JSON.
+
+**Schema agreed with instructor:** image + question + 4 MCQ options + correct
+answer + description of why. Bangla only. English deferred.
+
+## 2026-07-25 — Four formats, and the Bangla font problem
+
+Generated VMMU's four question representations from Split-MM. First attempt used
+PIL/matplotlib and produced **unreadable Bangla** — both render character by
+character with no OpenType shaping, so conjuncts broke.
+
+**Fix:** switched to Chromium via Playwright, which has HarfBuzz built in.
+Bangla conjuncts then rendered correctly. This is why `generate_formats_final.py`
+exists and the earlier `generate_formats*.py` files do not.
+
+## 2026-08-07 — Dataset collection plan
+
+`bangla_dataset_plan.md`. 1,000–1,800 questions target, Physics/Chemistry/
+Biology first, NCTB Class 9–10 as source.
+
+## 2026-10-01 — Student submissions arrive and are audited
+
+Five contributors: Jinar (Chemistry), Nuha (Biology), Maria (Physics),
+Meem (BGS), abdullah (3 demo rows).
+
+First audit found **1,087 duplicate rows** and a chaotic spreadsheet structure
+(one workbook with 1,000 rows of which only ~100 filled; two workbooks from
+Jinar; a stale "Copy of" workbook). Answer keys were skewed to B at 36%.
+
+## 2026-10-02 → 10-04 — Ingest pipeline built
+
+`pipeline/` — idempotent, re-runnable, growth-tolerant.
+
+| Decision | Reason |
+|---|---|
+| IDs are content hashes, not counters | a counter renumbers everything on every ingest |
+| Quarantine, never silently fix | a broken row leaves master with a reason attached |
+| Dedupe on (contributor, question, options) | including the image name kept both copies of Nuha's renamed figures alive |
+| Contributor workbooks never modified | overrides applied on top, reversible by deletion |
+
+**Image-name recovery:** 107 references resolved only after canonicalisation —
+separator folding (`physics-page-131` → `physics_page_131.png`), typo folding
+(`flowcart` → `flowchart`), panel handling, and Bengali-digit normalisation.
+
+**Figure-level override channel:** discovered that `visual_type` had been written
+to match the filename each annotator typed, not the actual figure. Five figures
+corrected (four mitosis diagrams `photo`→`diagram`, one karyotype grid
+`flowchart`→`table`). Rows corrected this way report `visual_type_conf =
+confirmed` rather than `guess`, so they read differently in reports.
+
+**State at end of this phase: 1,551 clean rows, 58 held back, 0.4% of rows lost
+to deduplication, verified idempotent across two runs.**
+
+`bangla_audit/PROBLEMATIC_ROWS.md` — 55 rows needing a human, grouped by
+contributor with sheet and row number. Meem excluded at the user's request.
+
+## 2026-10-05 — Answer-key audit
+
+Stratified random sample, seed 20261005, proportional by contributor. I read
+each figure and judged the key myself.
+
+**65 sampled. 1 wrong key. 0 wrong in the 62 rows outside Meem.**
+
+Meem's row 3 is genuinely wrong: the question asks which discrimination the table
+reveals, the key says "defence or military", and the table has no such row —
+only services, education and illiteracy.
+
+Earlier I had claimed four Meem planet-label errors. **I withdrew all four** —
+at 3–5× zoom the label `A` sits next to an orbit ring with no leader line to any
+body, and I had inferred the answer from orbital position rather than reading a
+label that attaches to it.
+
+**A defect only reading can find:** 2 of 22 images inspected did not support
+their question (`physics_page_172.png` is a thermometer with no A or C points;
+`physics_page_84.png` is an empty recording table, but the question asks for a
+graph). No automated check catches this — the blank-image detector found nothing
+because both images carry a full table's or diagram's worth of ink.
+
+## 2026-10-05 — Model access: everything changed
+
+| Finding | Detail |
+|---|---|
+| Original Gemini key dead | 400 `API_KEY_INVALID` — the `AIza` key in `vlm_analyze.py` expired |
+| `~/.config/opencode/keys.md` found | my earlier "no working API" conclusion was wrong; I had only searched the project directory |
+| OpenRouter works, with a hard cap | 465 models, 134 vision, but per-model prompt-token ceilings of 191–1434 block **every image prompt** on Sonnet-4, GPT-4.1, GPT-5, o3, o4-mini, Qwen2.5-VL-72B |
+| Google `AQ.` keys work directly | different key format from the dead `AIza` one; 61 models, no OpenRouter cap |
+| **No thinking model is reachable** | `gemini-3.1-pro-preview` and `gemini-pro-latest` return QUOTA on both AQ keys; `gemini-2.5-pro` is NOT FOUND |
+
+Confirmed usable with images: Gemini-2.5-Flash, Gemini-3-Flash,
+Gemini-2.5-Flash-Lite, Gemini-3.1-Flash-Lite-Preview, `gemini-flash-latest`,
+Gemma-3-27B, Mistral-Small-3.2, Llama-4-Maverick.
+
+**Hardware is a dead end for this:** GTX 1080 Max-Q has 8 GB VRAM and a current
+driver, but torch is `2.13.0+cpu` so it cannot see the GPU at all, and only ~7 GB
+disk is free. Not an evaluation machine.
+
+Decision taken: OpenRouter ruled out, direct Gemini only, OCR experiment first.
+
+## 2026-10-05 → 10-06 — OCR experiment (VMMU §4.1 reproduction)
+
+**Subset:** 210 questions seeded and stratified by visual type, collapsed to 155
+distinct figures; 131 contain embedded text.
+
+**Reference:** Gemini, image only. Deliberately never shown the question or
+options — otherwise it reconstructs labels from context and "reads" text that is
+genuinely illegible, which would penalise the OCR engines for the wrong reason.
+Verified 5 of 7 sampled references by eye; all faithful, one spelling error found
+and corrected (`অ্যাদ্রেনাল` → `অ্যাডরেনাল`).
+
+**Result:** Tesseract BLEU 19.19 · token-F1 31.33 · bag-CER 55.04 · WER 80.64.
+RapidOCR 0/1478 Bangla words — dropped.
+
+**Conclusion:** for Bangla textbook figures classical OCR is unusable. VMMU found
+OCR was *not* the bottleneck for Vietnamese. This is the opposite and stronger.
+
+## 2026-10-06 — Three measurement bugs found in my own work
+
+Recorded because each would have produced a wrong published number.
+
+1. **`TESSDATA_PREFIX` hid `eng.traineddata`.** It pointed at a custom dir with
+   only `ben` and `vie`, so Tesseract silently missed every Latin and chemical
+   symbol. Copied `eng` in and re-ran.
+2. **Wrong page-segmentation mode.** Used `--psm 6`, which assumes one uniform
+   text block — wrong for scattered diagram labels. A sweep of psm 3/4/6/11/12
+   showed psm 6 worst, understating English recovery by 15 points. Now PSM 11.
+   Also learned PSM 6 scores a deceptively good bag-CER by over-emitting, so a
+   metric must be cross-checked against over-emission.
+3. **Sequence-CER was the wrong primary metric.** It is order-sensitive, and
+   figure labels have no reading order, so it charges for reordering. Added
+   multiset bag-CER as primary.
+
+**The control test that should have come first:** Tesseract on clean English prose
+at 300 DPI scores BLEU 100.00, CER 1.27, WER 0.00. The engine is fine; figure
+geometry is the problem.
+
+---
+
+## Open items
+
+| Item | State |
+|---|---|
+| Three of four formats not generated | waiting on user confirmation |
+| No thinking model reachable | blocks the thinking-vs-non-thinking contrast |
+| Answer key skewed: A 30.2 / B 36.4 / C 22.7 / D 10.8 | run raw first, then rebalance, compare |
+| 55 rows held back | waiting on the next batch of images |
+| 69 figures need a `visual_type` decision | `photo` cannot be bulk-remapped; 62 figures, 154 rows |
+| 2 rows per contributor with image/question mismatch | needs a grounding pass |
+| No git repository | `.git` exists but contains only `hooks/` — not a repo |
+| 10 files contain hardcoded credentials | must not be committed; see below |

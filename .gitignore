@@ -1,0 +1,73 @@
+# ---------------------------------------------------------------------------
+# Never commit credentials. Keys live in ~/.config/opencode/keys.md, which is
+# outside every repository; scripts read them via secrets_loader.py.
+# ---------------------------------------------------------------------------
+keys.md
+*.key
+*.pem
+.env
+.env.*
+secrets.py
+*_secrets.py
+
+# ---------------------------------------------------------------------------
+# Corpora and third-party material. Roughly 1.5 GB, none of it ours to publish.
+#
+#   dataset/               VMMU corpus, ~1 GB, belongs to the upstream authors
+#   collected bangla data/ NCTB Class 9-10 textbook figures -- Bangladesh
+#                          National Curriculum, copyrighted. Not ours to
+#                          redistribute, even on a private repo it is a poor
+#                          default. Reconstruct from master.json paths.
+#   nctb_bangla/           duplicate renders and templates, 319 MB
+#   VMMU/                  upstream clone of the VMMU repository
+#   fonts/                 third-party Noto fonts (SIL OFL), not ours to vend
+#   research_prelearning/  superseded scratch output
+# ---------------------------------------------------------------------------
+dataset/
+collected bangla data/
+nctb_bangla/
+VMMU/
+fonts/
+research_prelearning/
+
+# The VMMU paper and text extracted from it. Someone else's copyright.
+*.pdf
+paper_text.txt
+
+# ---------------------------------------------------------------------------
+# Tooling caches and agent internals
+# ---------------------------------------------------------------------------
+.opencode/
+.cortexkit/
+.code-nexus/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Rendered output. Reproducible from the code in this repo.
+issue-showcase/renders/
+issue-showcase/snapshots/
+issue-showcase/.hyperframes/
+ocr/control/*.png
+ocr/control/*.pdf
+
+# Copies of NCTB textbook figures. These are duplicates of
+# "collected bangla data/", which is already excluded above, so they carry the
+# same copyright status and must not be committed either. The JSON sidecars
+# (audit verdicts, fix lists, scores) are ours and stay.
+bangla_audit/audit/*.png
+bangla_audit/audit/*.jpg
+bangla_audit/audit/*.jpeg
+bangla_audit/zoom/*
+issue-showcase/assets/issues/*
+ocr/control/page*.png
+
+# Local scratch
+scratch/
+tmp/
+*.log
+.DS_Store
+Thumbs.db

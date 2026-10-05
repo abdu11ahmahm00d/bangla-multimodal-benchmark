@@ -1,0 +1,114 @@
+{
+ "generated_at": "2026-10-05T01:18:09",
+ "note": "spreadsheet rows that contain no question text at all. Not data, not errors to fix individually — just delete the empty rows before resubmitting.",
+ "rows_by_sheet": [
+  {
+   "who": "Jinar",
+   "file": "Jinar_template.xlsx",
+   "sheet": "chptr 04",
+   "rows": 30
+  },
+  {
+   "who": "Jinar",
+   "file": "Jinar_template.xlsx",
+   "sheet": "chptr 12",
+   "rows": 19
+  },
+  {
+   "who": "Maria",
+   "file": "Maria_questions.xlsx",
+   "sheet": "Questions",
+   "rows": 142
+  },
+  {
+   "who": "Meem",
+   "file": "meem_questions.xlsx",
+   "sheet": "Copy of Questions",
+   "rows": 38
+  },
+  {
+   "who": "Meem",
+   "file": "meem_questions.xlsx",
+   "sheet": "Questions",
+   "rows": 14
+  },
+  {
+   "who": "Nuha",
+   "file": "Copy of Nuha_questions.xlsx",
+   "sheet": " Chapter 03",
+   "rows": 74
+  },
+  {
+   "who": "Nuha",
+   "file": "Copy of Nuha_questions.xlsx",
+   "sheet": "Chapter 01",
+   "rows": 91
+  },
+  {
+   "who": "Nuha",
+   "file": "Copy of Nuha_questions.xlsx",
+   "sheet": "Chapter 02",
+   "rows": 9
+  },
+  {
+   "who": "Nuha",
+   "file": "Copy of Nuha_questions.xlsx",
+   "sheet": "Chapter 04",
+   "rows": 62
+  },
+  {
+   "who": "Nuha",
+   "file": "Copy of Nuha_questions.xlsx",
+   "sheet": "Chapter 05",
+   "rows": 25
+  },
+  {
+   "who": "Nuha",
+   "file": "Copy of Nuha_questions.xlsx",
+   "sheet": "Chapter 07",
+   "rows": 8
+  },
+  {
+   "who": "Nuha",
+   "file": "Nuha_questions.xlsx",
+   "sheet": " Chapter 03",
+   "rows": 74
+  },
+  {
+   "who": "Nuha",
+   "file": "Nuha_questions.xlsx",
+   "sheet": "Chapter 01",
+   "rows": 91
+  },
+  {
+   "who": "Nuha",
+   "file": "Nuha_questions.xlsx",
+   "sheet": "Chapter 02",
+   "rows": 9
+  },
+  {
+   "who": "Nuha",
+   "file": "Nuha_questions.xlsx",
+   "sheet": "Chapter 04",
+   "rows": 62
+  },
+  {
+   "who": "Nuha",
+   "file": "Nuha_questions.xlsx",
+   "sheet": "Chapter 05",
+   "rows": 25
+  },
+  {
+   "who": "Nuha",
+   "file": "Nuha_questions.xlsx",
+   "sheet": "Chapter 06",
+   "rows": 25
+  },
+  {
+   "who": "Nuha",
+   "file": "Nuha_questions.xlsx",
+   "sheet": "Chapter 07",
+   "rows": 8
+  }
+ ]
+}
