@@ -15,28 +15,53 @@ first and dropped: it recovered **0 of 1,478 Bangla words**, so it has no
 Bengali capability to evaluate. Its output is retained in `ocr_subset.json` so
 the decision stays auditable, but it is not a contender and is not scored.
 
-| System | BLEU ↑ | token-F1 ↑ | CER ↓ | CER-seq ↓ | WER ↓ | n |
-|---|---|---|---|---|---|---|
-| Tesseract 5.5.0 (`ben+eng`, PSM 11) | 19.19 | 31.33 | **55.04** | 69.07 | 80.64 | 131 |
+Two settings, and the difference between them is the entire result:
 
-Not usable. For scale, VMMU reports BLEU 89.01 / F1 94.30 / CER 6.59 / WER 9.33
-for five proprietary VLMs on **Vietnamese**. Those are not directly comparable —
-different systems, different language — but the gap is large.
+| Setting | BLEU ↑ | token-F1 ↑ | CER(seq) ↓ | WER ↓ | Bangla words |
+|---|---|---|---|---|---|
+| **Plain Bangla prose**, Tesseract `ben` | **88.81** | **94.47** | **8.91** | **8.78** | **91.7%** |
+| *VMMU, Vietnamese, 5 proprietary VLMs (mean)* | *89.01* | *94.30* | *6.59* | *9.33* | — |
+| **Bangla textbook figures**, Tesseract `ben+eng` | 19.19 | 31.33 | 55.04 | 80.64 | 42.1% |
 
-## Control: is Tesseract's English model actually working?
+**Tesseract on plain Bengali prose performs on par with the five frontier VLMs
+that VMMU scored on Vietnamese.** BLEU 88.81 against 89.01. token-F1 94.47
+against 94.30. WER 8.78, which is *better* than their 9.33.
 
-A 253-word English prose document rendered at 300 DPI and read back:
+**Bengali is not the problem. The figure is.**
 
-| System | BLEU | token-F1 | CER | WER |
-|---|---|---|---|---|
-| Tesseract 5.5.0, `eng`, clean prose | **100.00** | **100.00** | **1.27** | **0.00** |
+## Controls: is Tesseract's engine working, and is the Bengali model working?
 
-**Tesseract reads clean English essentially perfectly.** Nothing is wrong with
-the engine. The gap on our figures is figure geometry — scattered callout
-labels, small type, subscripts, rotation — not a broken language pack.
+Two plain-prose controls, same font, same size, same 300 DPI, same engine, the
+only variable being the script. `control_english.py` and `control_bangla.py`.
 
-This control was run *after* the first results looked implausible, and it
-overturned part of them. It should have been run first.
+| Control | pages | CER(bag) | CER(seq) | WER | token-F1 | BLEU | words recovered |
+|---|---|---|---|---|---|---|---|
+| English prose, `eng` | 1 | 1.10 | 1.65 | 0.39 | 99.80 | 99.64 | 254/254 (100.0%) |
+| **Bengali prose, `ben`** | 1 | **7.97** | 8.91 | 8.78 | 94.47 | 88.81 | 188/205 (91.7%) |
+| Bengali prose, `ben+eng` | 1 | 9.38 | 10.43 | 9.76 | 93.47 | 86.40 | 90.7% |
+
+**Both language models work.** English is essentially perfect. Bengali recovers
+91.7% of words on clean prose — 7.3x worse than English in relative terms, but
+still excellent in absolute terms.
+
+So the 55.04 bag-CER on textbook figures is **not** a language-model deficiency
+and **not** a broken engine. It is figure geometry: labels scattered around a
+drawing, small type, subscripts, rotation, no column structure to lock onto.
+
+### Why this was not obvious, and what it cost
+
+This control was run **after** the figure results were reported, twice. The
+first version only tested English, which proved the engine was fine but said
+nothing about `ben`. An earlier version ran `ben` and `eng` as **two separate
+Tesseract passes and concatenated the outputs**, which made the hypothesis longer
+than the reference and pushed WER to 105% — an artefact of my own method, which
+would have looked like catastrophic Bengali failure. Tesseract combining
+languages inside one pass is what the real pipeline does, and that is what both
+controls now use.
+
+A third bug: the combined-language recall was computed with `Counter(h2)` on a
+string, counting characters instead of word tokens, and reported 0.0% while
+token-F1 sat at 93.47. Fixed.
 
 ## Page-segmentation mode matters, and the first run used the wrong one
 
@@ -163,20 +188,40 @@ OCR reporting.
    whole exam-page regions.
 5. **Verification depth.** 5 references inspected by eye out of 131.
 
-## What this does and does not support
+## What this supports — and the earlier version of this claim was wrong
 
-**Supported:** for Bengali textbook figures, classical OCR is not a bottleneck
-that can be tuned — it is a wall. Any pipeline that reads text out of these
-images with Tesseract will fail, and will fail invisibly unless measured. This
-is a stronger negative result than VMMU's, which found OCR was *not* the
-bottleneck.
+**First draft of this report said:** "for Bengali textbook figures, classical OCR
+is not a bottleneck that can be tuned — it is a wall." That is too strong and the
+Bengali prose control refutes its likely reading.
 
-**Not supported:** any claim about Bengali *VLM* OCR quality. That needs a VLM,
-and none was reliably reachable. That is the open question, and it is the
-interesting one — if classical OCR fails this badly, does a Gemini-class VLM read
-these figures well? VMMU's answer for Vietnamese was a clear yes. Whether that
-transfers to Bengali is the experiment worth running next, and the
-155-figure reference set is already built for it.
+**Corrected claim:**
+
+1. **Bengali prose OCR is not a bottleneck.** Tesseract's `ben` model matches
+   VMMU's Vietnamese VLM numbers on clean text. Any claim that Bengali is
+   intrinsically harder to OCR than Vietnamese is unsupported by this data —
+   the two are 7.3x apart on prose, but both are good.
+
+2. **Figure geometry is a wall.** 55.04 bag-CER and 80.64 WER come from
+   scattered callout labels with no column structure. This is a *content-type*
+   problem, and it is specific to how we collected: NCTB textbook figures.
+   VMMU's figures were exam-page regions where text sits in a column.
+
+3. **So VMMU's conclusion probably transfers, but for a different reason than
+   they had.** Their claim was "OCR is not the bottleneck" because their models
+   read Vietnamese well. Our claim would be "OCR is not the bottleneck *for
+   Bengali prose* either — but our figures are harder than theirs, and that
+   difference is untested on VLMs."
+
+**Not supported:** any claim about Bengali *VLM* OCR quality. Still no VLM
+reachable. That remains the open and now more interesting question: classical OCR
+reads Bengali prose at 94 token-F1 but collapses to 31 on these figures, so the
+test is whether a Gemini-class model bridges a gap that Tesseract cannot. The
+155-figure reference set is built for it.
+
+**Also not supported:** that our figure geometry is unusually hard in absolute
+terms. We have no Vietnamese figure control. A fairer test would OCR the VMMU
+corpus with the same Tesseract settings; if it scores better, our figures are
+simply denser, and that is a dataset-composition fact worth knowing.
 
 ## Files
 
@@ -187,7 +232,8 @@ transfers to Bengali is the experiment worth running next, and the
 | `ocr/transcribe_reference.py` | Gemini reference transcription, resumable |
 | `ocr/run_ocr.py` | Tesseract at PSM 11 over the subset |
 | `ocr/score.py` | scoring and breakdowns |
-| `ocr/control_english.py` | clean-prose control test |
+| `ocr/control_english.py` | clean-prose English control |
+| `ocr/control_bangla.py` | clean-prose Bengali control, same font/size/DPI |
 | `ocr/psm_sweep.py` | PSM 3/4/6/11/12 comparison |
 | `ocr/ocr_subset.json` | 155 figures: reference + Tesseract + dropped RapidOCR |
 | `ocr/ocr_scores.json` | per-figure and aggregate scores |

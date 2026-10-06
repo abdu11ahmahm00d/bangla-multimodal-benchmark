@@ -263,6 +263,59 @@ is still required.
 
 ---
 
+## 2026-10-06 - The Bengali prose control overturned the headline finding
+
+Ran the same control as English, but in Bengali: plain prose, same font, same
+size, 300 DPI, same engine, only the script changing.
+
+| Setting | BLEU | token-F1 | CER(seq) | WER | Bangla words |
+|---|---|---|---|---|---|
+| **Plain Bangla prose**, Tesseract `ben` | **88.81** | **94.47** | **8.91** | **8.78** | **91.7%** |
+| VMMU Vietnamese, 5 proprietary VLMs (mean) | 89.01 | 94.30 | 6.59 | 9.33 | — |
+| Bangla textbook figures, Tesseract | 19.19 | 31.33 | 55.04 | 80.64 | 42.1% |
+
+**Tesseract on plain Bengali prose matches the five frontier VLMs that VMMU
+scored on Vietnamese.** BLEU 88.81 against 89.01. token-F1 94.47 against 94.30.
+WER 8.78, better than their 9.33.
+
+### The earlier claim was wrong
+
+OCR_RESULTS.md said "classical OCR is not a bottleneck that can be tuned, it is a
+wall." Too strong, and this control refutes the natural reading. Corrected: **the
+Bengali language is not the bottleneck, figure geometry is.** The `ben` model is
+fine. What fails is text scattered around a drawing with no column structure —
+and that is a fact about *NCTB textbook figures*, not about Bengali, and not
+about Tesseract.
+
+This also means VMMU's figures may simply be easier than ours, since their
+figures were exam-page regions with text in a column. We have no Vietnamese
+figure control and should not claim otherwise. Running our Tesseract settings
+over the VMMU corpus would settle it.
+
+### Three bugs this control caught, two of them mine
+
+1. **Two-pass contamination.** An earlier version read the Bengali page with `ben`
+   and `eng` as two separate Tesseract passes and concatenated them. The
+   hypothesis became longer than the reference and WER came out at **105%** — my
+   own method masquerading as catastrophic Bengali failure. Tesseract combining
+   languages inside one pass is what the pipeline does; both controls now do
+   that.
+2. **`Counter(string)` counts characters.** The combined-language word recall ran
+   `Counter(h2)` on a raw string rather than a token list, so it reported **0.0%**
+   while token-F1 sat at 93.47 on the same text. Self-contradictory and I shipped
+   it into the results file before noticing.
+3. **PyMuPDF cannot shape Bengali.** Writing the control PDF with
+   `page.insert_text()` would have laid out conjuncts as disconnected codepoints,
+   measuring our renderer instead of Tesseract. Routed through Chromium instead,
+   which shapes via HarfBuzz — the same reason `formats/build_formats.py` uses a
+   browser.
+
+The English-only control ran first and proved the engine worked, but said nothing
+about `ben`. The Bengali control is the one that mattered, and it should have been
+the first one.
+
+---
+
 ## Open items
 
 | Item | State |
