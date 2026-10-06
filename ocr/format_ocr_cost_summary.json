@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "C": {
+      "question_recall": null,
+      "figure_recall": 29.91,
+      "total_recall": 29.91,
+      "question_cer": null,
+      "n": 136
+    },
+    "B": {
+      "question_recall": 79.36,
+      "figure_recall": 33.77,
+      "total_recall": 61.45,
+      "question_cer": 0.0,
+      "n": 136
+    },
+    "D": {
+      "question_recall": 78.48,
+      "figure_recall": 28.27,
+      "total_recall": 57.67,
+      "question_cer": 0.0,
+      "n": 136
+    }
+  },
+  "b_minus_d_mean": 3.77,
+  "b_wins": 54,
+  "d_wins": 16,
+  "ties": 66,
+  "psm": 11
+}

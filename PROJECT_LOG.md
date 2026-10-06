@@ -207,13 +207,71 @@ staged with content differing from both the index and HEAD, and `.gitignore`
 has no effect on already-tracked files. `git reset` then `git add -A` is the
 reliable sequence.
 
+---
+
+## 2026-10-06 - Format OCR cost measured without a VLM
+
+VMMU attributes its ~6-point Split-MM vs Integrated-MM gap to layout interference:
+text and figure in one image force the model to OCR its own question. That claim
+normally needs a VLM. It does not — we know exactly what we rendered, so a
+deterministic OCR engine can measure how much survives the round trip through
+pixels. 136 figures, Tesseract `ben+eng` PSM 11.
+
+### Split-MM gives the question away free
+
+| Format | question text | recovered |
+|---|---|---|
+| C Split-MM | passed as text | **100% by construction** |
+| B Text-in-image-MM | rendered as pixels | **79.4%** |
+| D Integrated-MM | rendered as pixels | **78.5%** |
+
+About a fifth of the question is lost before reasoning starts — worse in Bangla,
+the harder script. Figure text fares far worse either way (~34%).
+
+### Layout interference, strictly controlled
+
+The first pass was confounded and nearly reported. B and D embedded the figure at
+**different widths** (760px vs 920px), so **107 of 136 figures were upscaled**,
+median 1.68x in B and 2.03x in D. The raw B-vs-D gap of +3.77 mixed layout with
+resolution, and "B beats C on figure recall" was purely a resolution artefact.
+
+`controlled_b_vs_d.py` re-renders both arms with the figure pinned to 760px, so
+only the layout differs:
+
+| metric | B | D | B − D |
+|---|---|---|---|
+| question + option words | 61.35% | 59.03% | **+2.32** |
+| figure words only | 34.96% | 33.60% | **+1.36** |
+| question + options, **Bangla only** | 73.12% | 69.55% | **+3.57** |
+
+B better on 76 items, D better on 31, identical on 29.
+
+**Interleaving costs 2.3 points, and most of that cost falls on Bangla** — the
+mechanism VMMU proposes, observed directly, worst exactly where reading was
+already hardest. D had *more* pixels and still read worse; pinning to equal size
+*reduced* the gap from +3.77 to +2.32, so the resolution advantage D held was
+masking part of the effect rather than creating it.
+
+Full write-up: `ocr/FORMAT_OCR_COST.md`.
+
+### What this does not establish
+
+How much of the 2.3 points a VLM actually suffers. VLMs differ enormously in OCR
+ability and VMMU's central finding is that good ones lose almost nothing here.
+This predicts the *direction* of the format gap, not its magnitude. The VLM run
+is still required.
+
+---
+
+## Open items
+
 | Item | State |
 |---|---|
-| Three of four formats not generated | waiting on user confirmation |
+| All four formats generated | done — 1,551 records each, `formats/` |
+| **VLM evaluation not yet run** | next. Needs a reachable model; no thinking model available |
 | No thinking model reachable | blocks the thinking-vs-non-thinking contrast |
 | Answer key skewed: A 30.2 / B 36.4 / C 22.7 / D 10.8 | run raw first, then rebalance, compare |
 | 55 rows held back | waiting on the next batch of images |
 | 69 figures need a `visual_type` decision | `photo` cannot be bulk-remapped; 62 figures, 154 rows |
 | 2 rows per contributor with image/question mismatch | needs a grounding pass |
-| No git repository | `.git` exists but contains only `hooks/` — not a repo |
-| 10 files contain hardcoded credentials | must not be committed; see below |
+| VMMU OCR reference not single-model | 135 of 155 references from `gemini-3.1-flash-lite-preview` after quota fallback |

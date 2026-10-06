@@ -62,6 +62,10 @@ formats/integrated_mm/
 formats/text_in_image_mm/
 formats/_longtest_*.png
 
+# Controlled B-vs-D render pairs from the format OCR experiment: 136 pairs,
+# 760px figure pinned in both arms. Reproducible via ocr/controlled_b_vs_d.py.
+ocr/controlled/
+
 # Copies of NCTB textbook figures. These are duplicates of
 # "collected bangla data/", which is already excluded above, so they carry the
 # same copyright status and must not be committed either. The JSON sidecars
