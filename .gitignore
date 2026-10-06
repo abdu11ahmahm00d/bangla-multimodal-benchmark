@@ -54,6 +54,14 @@ issue-showcase/.hyperframes/
 ocr/control/*.png
 ocr/control/*.pdf
 
+# The two rendered image formats: 1,551 files each, 220 MB combined, and fully
+# reproducible with `python formats/build_formats.py`. The text-only format is
+# only 0.6 MB so it IS tracked, along with the manifest that joins every
+# format back to pipeline/out/master.json.
+formats/integrated_mm/
+formats/text_in_image_mm/
+formats/_longtest_*.png
+
 # Copies of NCTB textbook figures. These are duplicates of
 # "collected bangla data/", which is already excluded above, so they carry the
 # same copyright status and must not be committed either. The JSON sidecars
