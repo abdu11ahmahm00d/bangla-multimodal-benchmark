@@ -316,6 +316,70 @@ the first one.
 
 ---
 
+## 2026-10-06 — VMMU's 15 models, verified against the paper text
+
+Read out of `paper_text.txt` rather than recalled, because getting this list
+wrong would corrupt every comparison we plan to publish.
+
+**5 proprietary (§4.1)** — mean 68.70% on Integrated-MM
+
+| Model | Thinking | Acc |
+|---|---|---|
+| Gemini-2.5-Flash | no | 50.71 |
+| Sonnet-4.0 | no | 54.10 |
+| GPT-4.1 | no | 60.19 |
+| o3 | yes | 79.62 ± 4.03 |
+| Gemini-3.0-Pro | yes | 73.20 |
+
+**10 open-source (§A.6)** — mean 35.53%, five families paired small/large
+
+| Family | Small | Large |
+|---|---|---|
+| Aya-Vision | 8B — 9.66 | 32B — 20.07 |
+| Gemma-3 | 4B — 25.45 | 27B — 39.09 |
+| Mistral | Small-3.2-24B — 31.88 | Medium-3 — 37.78 |
+| Llama-4 | Scout — **stronger** | Maverick — **weaker** |
+| Qwen-2.5-VL | 32B — **52.13** (best open) | 72B — 18.49 |
+
+Three things worth copying into our own design:
+
+1. **Aya-Vision-8B scored 9.66%, below the 25.9% random baseline.** Its OCR F1 was
+   0.23 with CER 229% — it reads embedded text as nothing at all. A model can
+   score below chance, and that is a data point about the model, not the
+   benchmark.
+2. **Scaling helps in only 3 of 5 families.** Gemma 4B→27B gained 13.6 points,
+   but Qwen 32B→72B *lost* 33.6 and Llama-4 got worse going up. "Bigger is
+   better" is unsafe as a default for a model list.
+3. **The proprietary/open divide is not clean.** Qwen-2.5-VL-32B (52.13) beats
+   Gemini-2.5-Flash (50.71) and nearly matches Sonnet-4.0 (54.10). The real
+   separator is **thinking vs non-thinking**: 79.62 / 73.20 against
+   60.19 / 54.10 / 50.71.
+
+### Which of those 15 we can currently run
+
+| VMMU model | Status |
+|---|---|
+| Gemini-2.5-Flash | ✅ direct Google + OpenRouter |
+| Gemma-3-27B | ✅ OpenRouter (2/2) |
+| Mistral-Small-3.2-24B | ✅ OpenRouter (2/2) |
+| Llama-4-Maverick | ✅ OpenRouter (1/2) |
+| Llama-4-Scout | ✅ reachable, 0/2 |
+| Gemini-3.1-Flash-Lite | ✅ direct Google (not a VMMU model; extra) |
+| o3 | ⛔ OpenRouter prompt cap 458 < ~1,559 needed |
+| Sonnet-4.0 | ⛔ cap **191** — tightest in the list |
+| GPT-4.1 | ⛔ cap 286 |
+| Gemini-3.0-Pro | ❌ QUOTA on both AQ keys; `gemini-2.5-pro` NOT FOUND |
+| Aya-Vision 8B / 32B | untested — expect the same collapse we measured |
+| Gemma-3-4B, Mistral-Medium-3, Qwen-2.5-VL-32B | untested |
+| Qwen-2.5-VL-72B | ⛔ cap 717 |
+
+**6 of 15 reachable, and the exact non-thinking proprietary baseline is among
+them. The entire thinking tier is missing** — o3 and Gemini-3.0-Pro are the two
+models that produce VMMU's headline contrast. Until one is reachable we can
+reproduce the Split-MM vs Integrated-MM finding but not the thinking gap.
+
+---
+
 ## Open items
 
 | Item | State |
