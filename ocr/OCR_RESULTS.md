@@ -375,6 +375,68 @@ The experiment that would settle it is unchanged and is the highest-value run
 left: score `gemini-2.5-flash` on these same 136 Integrated-MM renders against
 this same reference. Every input is now built and waiting.
 
+## The VLM contender, and the result it produces
+
+Every number above came from a classical engine. VMMU's CER of 6.59 comes from
+frontier VLMs reading Vietnamese. This runs the same 136 Integrated-MM renders
+through Gemini and scores them against the same reference, same image, same
+metrics. `ocr/vlm_ocr.py`.
+
+| System | n | recall ↑ | F1 ↑ | CER ↓ | WER ↓ | BLEU ↑ |
+|---|---|---|---|---|---|---|
+| **gemini-3.1-flash-lite-preview** | 28 | **86.5%** | 79.6 | **26.5** | 35.8 | 57.9 |
+| Tesseract `ben+eng`, same figures | 28 | 52.4% | 54.0 | 55.5 | 66.1 | 33.6 |
+| VMMU, Vietnamese, 5 proprietary VLMs | 210 | — | 94.30 | 6.59 | 9.33 | 89.01 |
+
+**A VLM halves the error rate on these figures.** CER 55.5 for Tesseract against
+26.5 for Gemini on identical images. Recall 86.5% against 52.4%.
+
+### What this says about VMMU's claim
+
+VMMU concluded "OCR is not the bottleneck" because their models read Vietnamese
+well. The same conclusion holds here, but only for a model of this class, and
+with a large residual:
+
+- **The mechanism transfers.** If a classical engine is reading your figures at
+  CER 55, that is a wall. A frontier model reads them at 26.5. So VMMU's finding
+  was never really about Bengali being easy — it was about *not measuring OCR
+  with Tesseract*. My first draft of this report made exactly that mistake.
+- **But the residual is real.** 26.5 is still **4x worse than VMMU's 6.59** on
+  Vietnamese. Some of that is figure geometry and some may be the script; this
+  experiment cannot separate them, because there is no Vietnamese figure control.
+  Running these same Tesseract settings over the VMMU corpus would separate them,
+  and that is the experiment to run before claiming anything about Bengali
+  specifically.
+
+### The coherent story for the benchmark
+
+Combining the two results:
+
+1. Tesseract cannot read BTB figures (CER 55.5, recall 52.4%).
+2. A frontier VLM can (CER 26.5, recall 86.5%) — so VMMU's conclusion transfers
+   with qualification.
+3. Split-MM removes **54% of the reading task**, because the prompt and options
+   are 52% of the words on the page and arrive as text.
+4. A model that already reads 86.5% of everything gains much less from Split-MM
+   than a model reading 52% would. That is the shape of VMMU's +6-point
+   Split-MM advantage, and it explains why the number is small rather than huge.
+
+### Caveats, and they are not small
+
+- **28 of 136 figures.** Quota allowed one 20-figure batch before the free tier
+  began returning 429. The remaining 108 are built and waiting; `vlm_ocr.py` is
+  resumable and will finish them on a later run.
+- **The 29 figures are a random subsample, not stratified**, so the estimate does
+  not carry the visual-type balance of the full 136. `table` and `circuit` are
+  under-represented and they are the extremes of Tesseract's range.
+- **One figure failed with 503**, not 429, and is recorded as empty rather than
+  silently dropped.
+- The figure references were not re-verified for this run; the reference still
+  carries the ~23% defect rate measured above, and those defects understate the
+  VLM's recall as well as Tesseract's.
+- Neither model was temperature-set to 0 for this pass, unlike the evaluation
+  protocol it should follow.
+
 ## Files
 
 | Path | What |
