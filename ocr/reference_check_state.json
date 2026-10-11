@@ -1,0 +1,158 @@
+{
+ "PHYS_19fa8e02": {
+  "visual_type": "circuit",
+  "verdict": "ok",
+  "note": "All 27 labels verified present: circuit (a) 1Ω/B/A/3V/I/2Ω/D/C, circuit (b) 6V/V1/R1=5Ω/R4=20Ω/R2=10Ω/V2/R3=15Ω/V3/A/B/E/D/C.",
+  "corrected_reference": null
+ },
+ "BIO_69fe7738": {
+  "visual_type": "diagram",
+  "verdict": "ok",
+  "note": "Mendel cross complete: parents, gametes, F1 (all tall), F2 (3 tall : 1 short), Punnett square ♀♂ t t / T Tt Tt / T Tt Tt. F2 ratio matches the square.",
+  "corrected_reference": null
+ },
+ "BIO_0ed3fe13": {
+  "visual_type": "flowchart",
+  "verdict": "ok",
+  "note": "Ecosystem hierarchy complete and correctly nested: 3 top boxes, 2 sub-boxes, producers/consumers/decomposers, 4 consumer levels. Confirms the earlier reading of this figure.",
+  "corrected_reference": null
+ },
+ "CHEM_bfec3331": {
+  "visual_type": "formula",
+  "verdict": "ok",
+  "note": "ΔH = products' total internal energy (H2) - reactants' total internal energy (H1). Matches character for character including subscripts.",
+  "corrected_reference": null
+ },
+ "PHYS_578e2467": {
+  "visual_type": "graph",
+  "verdict": "ok",
+  "note": "Axes and caption exact: বাতাসের চাপ (atm) 1.0 down to 0.2, উচ্চতা (km) 0-25, চিত্র ৫.০৯ caption. Curve is the expected falling exponential.",
+  "corrected_reference": null
+ },
+ "BIO_b1df99ec": {
+  "visual_type": "photo",
+  "verdict": "ok",
+  "note": "Metaphase pair. Plant cell labels মেরু/স্পিন্ডল যন্ত্র/ক্রোমোজোম/লুপ্তপ্রায় নিউক্লিওলাস/লুপ্তপ্রায় নিউক্লিয়ার মেমব্রেন, animal cell সেন্ট্রিওল/ক্রোমোজোম/স্পিন্ডল যন্ত্র/অ্যাস্টার রশ্মি. 'লুপ্তপ্রায়' is the correct textbook term and is what is printed.",
+  "corrected_reference": null
+ },
+ "CHEM_7f46d08f": {
+  "visual_type": "table",
+  "verdict": "ok",
+  "note": "Table exact: headers আইসোটোপ / পর্যাপ্ততার শতকরা পরিমাণ, rows 146X->25 and 154X->75, plus the note under the table about X being symbolic. Header wraps across two lines, transcribed as two lines correctly.",
+  "corrected_reference": null
+ },
+ "PHYS_0f23091b": {
+  "visual_type": "circuit",
+  "verdict": "ok",
+  "note": "Nodes A-F, 2V source, R1=3Ω, R2=6Ω, and all three currents I/I1/I2 with their arrow directions. Nothing missing, nothing invented.",
+  "corrected_reference": null
+ },
+ "CHEM_94332ba2": {
+  "visual_type": "diagram",
+  "verdict": "ok",
+  "note": "H· + ·H → H··H transcribed exactly. Only three tokens but this is a complete transcription of the figure.",
+  "corrected_reference": null
+ },
+ "BIO_3dbaf513": {
+  "visual_type": "flowchart",
+  "verdict": "ok",
+  "note": "All seven taxonomic ranks with both Bangla and English in parentheses, in correct descending order Kingdom to Species. Division is present alongside Phylum as printed.",
+  "corrected_reference": null
+ },
+ "PHYS_36bd03d5": {
+  "visual_type": "formula",
+  "verdict": "ok",
+  "note": "R = ρL/A with L over A as a stacked fraction. Transcription reads linearly but records the correct symbols.",
+  "corrected_reference": null
+ },
+ "PHYS_713969ca": {
+  "visual_type": "graph",
+  "verdict": "partial",
+  "note": "Y ticks 0.1/0/-0.1 and X ticks 1/2/3/4 confirmed, and the horizontal axis label দূরত্ব (m) is legible. The vertical axis label is rotated 90 degrees and I could not read it with confidence, so the reference's claim that it says বিচ্যুতি (m) is unconfirmed by me even though it is the physically correct label for a displacement-vs-distance plot.",
+  "corrected_reference": null
+ },
+ "BIO_09eaa46d": {
+  "visual_type": "table",
+  "verdict": "partial",
+  "note": "76-word food-energy table, both panels. 75 of 76 correct. One wrong word: reference reads 'পালংশাক' where the figure prints 'কলমিশাক' (water spinach). Same numerical row value of 28, so only the food name is wrong. This is the same class of error a classical OCR engine makes - two visually similar Bangla words - and it is the first real reference error found in 22 figures.",
+  "corrected_reference": "x"
+ },
+ "PHYS_0053e4ac": {
+  "visual_type": "circuit",
+  "verdict": "ok",
+  "note": "Four battery groups labelled 1.5 V, 3 V, +1.5 V, -1.5 V and -3 V; the third group carries both a +1.5 V and a -1.5 V label. All five transcribed.",
+  "corrected_reference": null
+ },
+ "PHYS_3fb79454": {
+  "visual_type": "graph",
+  "verdict": "ok",
+  "note": "Y ticks 100/80/60/40/20/0, rotated Y label তাপমাত্রা (°C), X label সময় (s). The X axis has no printed tick numbers and the reference correctly invents none.",
+  "corrected_reference": null
+ },
+ "PHYS_04eb32aa": {
+  "visual_type": "formula",
+  "verdict": "ok",
+  "note": "P = W/t with W over t as a stacked fraction, transcribed as linear text with the symbols correct.",
+  "corrected_reference": null
+ },
+ "BIO_55d67a7e": {
+  "visual_type": "diagram",
+  "verdict": "partial",
+  "note": "Embryo sac: the reference misses 6 of 24 printed labels on the stamen side - পরাগকোষ, বিকাশী পরাগধরণী, দাঁতপূর্ণি, পুষ্পলজ্জা - and on the ovule side মাইক্রোপাইল and ফুনিপলি (ধর্মপত্রিকা). It also transcribes the antipodal-cell label as 'প্রতিপাদ কোষ' where the figure prints 'অ্যান্টিপোডাল কোষ'. Incompleteness of this size understates any contender's recall, because labels that exist in the figure are absent from the reference and cannot be scored as recovered.",
+  "corrected_reference": null
+ },
+ "PHYS_64eb1d83": {
+  "visual_type": "circuit",
+  "verdict": "ok",
+  "note": "Two battery groups, (a) +1.5 V and (b) -1.5 V, each earthed. All four labels present.",
+  "corrected_reference": null
+ },
+ "BIO_dd07dbc2": {
+  "visual_type": "diagram",
+  "verdict": "partial",
+  "note": "BMI chart: heading, পুরুষ, নারী, four weight categories and four numeric ranges all correct and correctly duplicated across both panels. The one label the reference misses is the 'শ্রেণি' tab at the top of each panel. 24 of 25 labels recovered.",
+  "corrected_reference": null
+ },
+ "BIO_0dc9ed0b": {
+  "visual_type": "photo",
+  "verdict": "ok",
+  "note": "Microscope, figure rotated in place. All eight part labels present and correctly transcribed: লেন্স, নল, ক্লিপ, মঞ্চ, স্থিরক, দণ্ড, দর্পণ, ভিত্তি. Rotation did not corrupt the transcription.",
+  "corrected_reference": null
+ },
+ "CHEM_fc711770": {
+  "visual_type": "table",
+  "verdict": "partial",
+  "note": "Group 17 halogens, all six elements with number/mass/symbol/English/Bangla. The English names are transcribed exactly as printed, including the textbook's own misspelling 'Cholorine', which is correct behaviour. One error: the reference writes 'Tenessine' where the figure prints 'Tennessine' with a doubled n.",
+  "corrected_reference": null
+ },
+ "BIO_e59d9a4d": {
+  "visual_type": "photo",
+  "verdict": "ok",
+  "note": "Two-panel cell anatomy figure, 32 labels. Plant cell and animal cell both complete, including both captions চিত্র ২.০১ / চিত্র ২.০২ with the figures' own Bengali numerals. Every organelle label verified present.",
+  "corrected_reference": null
+ },
+ "CHEM_5809d80d": {
+  "visual_type": "formula",
+  "verdict": "ok",
+  "note": "n = V / 22.4 with 22.4 as the denominator. Transcribed correctly.",
+  "corrected_reference": null
+ },
+ "PHYS_22b920d8": {
+  "visual_type": "graph",
+  "verdict": "ok",
+  "note": "Velocity-time graph: rotated Y label বেগ, X label সময়, and the four curve markers A B C D. All six present.",
+  "corrected_reference": null
+ },
+ "BIO_063c0779": {
+  "visual_type": "formula",
+  "verdict": "ok",
+  "note": "Fermentation equation complete: C6H12O6 গ্লুকোজ, এনজাইম over the arrow, 2C2H5OH ইথাইল অ্যালকোহল, 2CO2, and শক্তি (56 k Cal / Mole). Subscripts normalised to plain digits as elsewhere.",
+  "corrected_reference": null
+ },
+ "BGS_da052511": {
+  "visual_type": "diagram",
+  "verdict": "unreadable",
+  "note": "This is the figure I earlier ruled illegible, and the earlier claim was wrong in its specifics but right in substance. I can now read box two as বিমান চলাচলের উপযোগী, which the reference has correctly. But box one and box three do not resolve: the reference reads বায়ু স্থির and ঝড়বৃষ্টির প্রাদুর্ভাব নেই, while at this resolution I read them differently. The file is a small blurred jpg. No confident transcription exists for this figure from either source, so it must be excluded from OCR scoring rather than scored against a reference nobody can verify.",
+  "corrected_reference": null
+ }
+}

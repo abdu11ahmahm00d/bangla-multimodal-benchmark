@@ -1,0 +1,822 @@
+{
+ "PHYS_0053e4ac": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_302.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "1.5 V\n3 V\n+1.5 V\n-1.5 V\n-3 V",
+  "secs": 3.7
+ },
+ "PHYS_0f23091b": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_313.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "A\n2 V\nI\nB\nI1\nR1 = 3Ω\nI2\nR2 = 6Ω\nC\nI\nD\nE\nF",
+  "secs": 15.3
+ },
+ "PHYS_19fa8e02": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_312.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "A\n1Ω\nB\n3 V\nI\n2Ω\nV1\nA\nR1 = 5Ω\nB\nO E\n6 V\nR4 = 20Ω\nR2 = 10Ω\nV2\nR3 = 15Ω\nD\nC\n(a)\nD\nV3\nC\n(b)",
+  "secs": 3.8
+ },
+ "PHYS_64eb1d83": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_301.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "+1.5 V\n-1.5 V\n(a)\n(b)",
+  "secs": 2.4
+ },
+ "BGS_1c6d315c": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_27.jpg",
+  "model": "gemini-2.5-flash",
+  "ref2": "হ,\nসূর্য\nশুক্র\nA\nপৃথিবী\nমঙ্গল\nগ্রহাণুপুঞ্জ\nD\nB\nC\nইউরেনাস\nনেপচুন",
+  "secs": 2.9
+ },
+ "BGS_a7fe4f76": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_27(8).jpg",
+  "model": "gemini-2.5-flash",
+  "ref2": "A\nB\nC",
+  "secs": 2.6
+ },
+ "BGS_da052511": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_30(2).jpg",
+  "model": "gemini-2.5-flash",
+  "ref2": "বায়ু স্থির\nবিমান চলাচলের\nউপযোগী\nঝড়বৃষ্টির\nপ্রাদুর্ভাব নেই",
+  "secs": 3.2
+ },
+ "BGS_fbcafaab": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_41.jpg",
+  "model": "gemini-2.5-flash",
+  "ref2": "সূর্য\nচ ও\nপৃথিবী\nচন্দ্র",
+  "secs": 5.9
+ },
+ "BIO_0554c672": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 07\\Bio_Page_167_diagram_7.05.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "শ্বাস গ্রহণ\nবা প্রশ্বাস\nবক্ষ\n(প্রসারিত)\nফুসফুস\nমধ্যচ্ছদা\n(সংকুচিত)\nশ্বাস ত্যাগ\nবা নিঃশ্বাস\nবক্ষ\n(সংকুচিত)\nফুসফুস\nমধ্যচ্ছদা\n(প্রসারিত)",
+  "secs": 5.8
+ },
+ "BIO_0fe596e1": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 09\\Bio_Page_192_diagram_9.01.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "বক্ষঃপিঞ্জর\nকরোটি\nক্রেনিকা\nম্যাক্সিলা\nম্যান্ডিবল\nহিউমেরাস\nরেডিয়াস\nআলনা\nকার্পাল\nমেটাকার্পাল\nফ্যালাঞ্জেস\nস্টার্নাম\nপর্শুকা\nফিমার\nপ্যাটেল্লা\nটিবিয়া\nফিবুলা\nমেরুদণ্ড\nশ্রোণিচক্র\nটার্সাল\nমেটাটার্সাল\nফ্যালাঞ্জেস\nকশেরুকা\nইলিয়া\nস্যাক্রাম\nকক্সিক্স\nপিউবিস\nইশ্চিয়াম",
+  "secs": 5.9
+ },
+ "BIO_17867832": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 14\\Bio_Page_309_diagram_14.01.pngA",
+  "model": "gemini-2.5-flash",
+  "ref2": "নমুনা টিস্যু\nনমুনা টিস্যু\nকালচার স্থাপন\nক্যালাস তৈরি\nঅঙ্কুরোদগমির জন্য\nক্যালাস থেকে আলাদা\nকরা কোষ\nঅঙ্কুর\nমূল উৎপাদিককারী\nকালচার\nপ্রাকৃতিক পরিবেশে বাপ\nবাছানোর জন্য মাটিতে স্থানান্তর",
+  "secs": 3.5
+ },
+ "BIO_18fa1b33": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 10\\Bio_Page_213_diagram_10.02.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "করোটি\nকরপাস\nক্যালোসাম\nসেরিব্রাম\nঅগ্র\nথ্যালামাস\nমস্তিষ্ক\nহাইপোথ্যালামাস\nমধ্যমস্তিষ্ক\nসেরিবেলাম\nপশ্চাৎ\nপনস\nমস্তিষ্ক\nমেডুলা অবলংগাটা\nসুষুম্না কান্ড",
+  "secs": 6.7
+ },
+ "BIO_20c2c908": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_247_diagram_11.12.png",
+  "model": "gemini-flash-latest",
+  "ref2": "গর্ভবতীর খাদ্য ও অক্সিজেন\nগর্ভফুলে বহনকারী ধমনি\nআম্বিলিক্যাল রজ্জু\nCO₂ ও অন্যান্য বর্জ্যপদার্থ\nমাতৃ রক্তে স্থানান্তর\nজরায়ু\nঅ্যামনিওন\nগর্ভবতীর রক্তে পূর্ণ প্রকোষ্ঠ\nগর্ভফুলে বর্জ্যপদার্থ\nবহনকারী ধমনি\nগর্ভবতীর চলাফেরাকালে\nভ্রূণকে ধাক্কা লাগা বা আঘাত\nথেকে রক্ষাকারী তরল পদার্থ\nগর্ভফুল থেকে খাদ্য ও\nঅক্সিজেন বহনকারী শিরা",
+  "secs": 40.0
+ },
+ "BIO_233153d0": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_241_diagram_11.09.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "স্পোরোফাইট (2n)\nপাপড়ি\nগর্ভাশয়\nপরাগধানী\nগর্ভদণ্ড\nডিম্বক\nপুং\n♂ পুং গ্যামেটোফাইট\nপুষ্প\n♀ স্ত্রী গ্যামেটোফাইট\nকোষেস্পোরাঞ্জিয়াম\nমিয়োসিস\nমেগাস্পোর\nমাইটোসিস\nভ্রূণস্থলী\nবীজের অঙ্কুরোদগম\nমাইক্রোস্পোরাঞ্জিয়াম\n(2n)\nপুং রেণুমাতৃকোষ\n(2n)\nমিয়োসিস\nচারটি অপত্য\nপরাগরেণু বা\nমাইক্রোস্পোর (n)\nমাইটোসিস\nডিম্বাণু\nবীজানুক\nভ্রূণ\nস্বপরাগমকান\nবা পরাগরেণু (n)\nভ্রূণস্থলী\nপরাগনালি",
+  "secs": 8.5
+ },
+ "BIO_244d2b9f": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 10\\Bio_Page_214_diagram_10.03.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "মস্তিষ্ক\nমেরুদণ্ড\nস্নায়ু",
+  "secs": 3.4
+ },
+ "BIO_25a5e8dc": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 06\\Bio_Page_146_diagram_6.13.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "মহাধমনি\nফুসফুসীয় ধমনি\nউর্ধ্ব অলিন্দ\nফুসফুসীয় শিরা\nট্রাইকাসপিড ভালভ\nবাম অলিন্দ\nবাইকাসপিড ভালভ\nনিম্ন মহশিরা\nডান নিলয়\nবাম নিলয়",
+  "secs": 3.2
+ },
+ "BIO_55d67a7e": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_242_diagram_11.10.png",
+  "model": "gemini-flash-latest",
+  "ref2": "",
+  "secs": 30.8,
+  "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAIL"
+ },
+ "BIO_55f40927": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_279_diagram_12.14.png",
+  "model": "gemini-flash-latest",
+  "ref2": "",
+  "secs": 32.9
+ },
+ "BIO_59001526": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_290_diagram_13.03.png",
+  "model": "gemini-flash-latest",
+  "ref2": "জুপ্লাংকটন\nবড় মাছ\nশৈবাল\nছোট মাছ\nবাজ পাখি",
+  "secs": 35.5
+ },
+ "BIO_620bf839": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_297_diagram_13.08.png",
+  "model": "gemini-flash-latest",
+  "ref2": "নডিউল\nনডিউল\nব্যাকটেরিয়া\nমূল\nমূল\n(ক)\n(খ)",
+  "secs": 33.3
+ },
+ "BIO_658b9459": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 03\\Bio_Page_59_photo_3.09.png",
+  "model": "gemini-flash-latest",
+  "ref2": "(n)\n(n)\n(n)\n(n)\nজনন মাতৃকোষ\n(2n)\n(n)\n(n)",
+  "secs": 41.3
+ },
+ "BIO_67ea30a1": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 10\\Bio_Page_220_diagram_10.09.png",
+  "model": "gemini-flash-latest",
+  "ref2": "হাইপোথ্যালামাস\nপিটুইটারি\nথাইরয়েড\nপ্যারাথাইরয়েড\nথাইমাস\nঅ্যাড্রেনাল\nঅগ্ন্যাশয়\nগর্ভাশয়\nশুক্রাশয়",
+  "secs": 32.3
+ },
+ "BIO_68353e0b": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_111_diagram_5.07.png",
+  "model": "gemini-flash-latest",
+  "ref2": "নাসিকা গহ্বর\nমুখ গহ্বর\nগলবিল\nঅন্ননালি\nযকৃৎ\nডায়াফ্রাম\nপিত্তথলি\nপাকস্থলী\nডিওডেনাম\nঅগ্ন্যাশয়\nবৃহদন্ত্র\nকোলন\nসিকাম\nঅ্যাপেনডিক্স\nমলাশয়\nইলিয়াম\nপায়ুছিদ্র",
+  "secs": 35.0
+ },
+ "BIO_69fe7738": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_263_diagram_12.05.png",
+  "model": "gemini-flash-latest",
+  "ref2": "T T\nt t\nমাতা পিতা\nT\nT\nt\nt\nগ্যামেট\nF₁ উদ্ভিদ\n(সকলেই লম্বা)\nTt\nTt\n♂\n♀\nt\nt\nT\nTt\nTt\nT\nTt\nTt\nT\nt\nT\nt\nF₂ উদ্ভিদ\n(তিন ভাগ লম্বা,\nএকভাগ খাটো )\nT T\nTt\nTt\nt t",
+  "secs": 36.2
+ },
+ "BIO_78111d99": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_256_diagram_12.01.png",
+  "model": "gemini-flash-latest",
+  "ref2": "",
+  "secs": 27.5,
+  "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAIL"
+ },
+ "BIO_7aedbb64": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 04\\Bio_Page_70_diagram_4.04.png",
+  "model": "gemini-flash-latest",
+  "ref2": "আলো\nH₂O\nCO₂\nNADP⁺\nADP\n+ Pi\nগ্রানামচক্র বা থাইলাকয়েড\n(আলোক বিক্রিয়ার কেন্দ্রস্থল)\nআলোকনির্ভর\nপর্যায়\nক্যালভিন\nচক্র\nATP\nNADPH\nস্ট্রোমা\n(অন্ধকার বিক্রিয়ার\nকেন্দ্রস্থল)\nO₂\nশর্করা",
+  "secs": 34.8
+ },
+ "BIO_82a58281": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 09\\Bio_Page_198_diagram_9.05.png",
+  "model": "gemini-flash-latest",
+  "ref2": "",
+  "secs": 30.9,
+  "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAIL"
+ },
+ "BIO_8a5ebe56": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 07\\Bio_Page_164_diagram_7.03.png",
+  "model": "gemini-flash-latest",
+  "ref2": "নাসিকা গহ্বর\nনাসারন্ধ্র\nগলবিল\nস্বরযন্ত্র\nট্রাকিয়া\nফুসফুস\nব্রঙ্কাস\nব্রঙ্কিওল\nচিত্র ৭.০৩: নাসাপথ ও গলবিল",
+  "secs": 31.2
+ },
+ "BIO_8dba8036": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_269_diagram_12.12.png",
+  "model": "gemini-flash-latest",
+  "ref2": "r\nথ্যালাসেমিয়া জিন\nR\nসুস্থ জিন\nসুস্থ কিন্তু\nথ্যালাসেমিয়া\nরোগের বাহক মা\nসুস্থ কিন্তু\nথ্যালাসেমিয়া\nরোগের বাহক বাবা\nR\nr\nR\nr\nr\nr\nR\nr\nR\nr\nR\nR\nথ্যালাসেমিয়া\nআক্রান্ত শিশু\n(সম্ভাবনা চার\nভাগের এক ভাগ)\nসুস্থ কিন্তু বাহক শিশু\n(সম্ভাবনা চার ভাগের দুই ভাগ)\nসুস্থ শিশু\n(সম্ভাবনা চার\nভাগের এক ভাগ)",
+  "secs": 33.1
+ },
+ "BIO_91925c7e": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 09\\Bio_Page_195_diagram_9.02.png",
+  "model": "gemini-flash-latest",
+  "ref2": "",
+  "secs": 29.6,
+  "error": "ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAIL"
+ },
+ "BIO_976b749a": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 14\\Bio_Page_314_diagram_14.02.png",
+  "model": "gemini-flash-latest",
+  "ref2": "E. coli\n১ দুটি উৎস (E. coli ও দাতাকোষ) থেকে DNA-র পৃথকীকরণ\nদাতাকোষ\n(প্রাণিকোষ, উদ্ভিদকোষ, ছত্রাককোষ, অণুজীবকোষ ইত্যাদি)\nপ্লাজমিড\n২ রেস্ট্রিকশন এনজাইমের সাহায্যে উভয় DNA-কে খণ্ডিত করণ\nগাঁথন প্রান্ত\nকাঙ্ক্ষিত জিন\n৩ DNA লাইগেজের সহায়তায় উভয় DNA-র সংযোজন এবং রিকম্বিনেন্ট DNA সৃষ্টি\nরিকম্বিনেন্ট DNA-প্লাজমিড\nকাঙ্ক্ষিত জিন\n৪ ট্রান্সফরমেশন প্রক্রিয়ায় রিকম্বিনেন্ট DNA প্লাজমিড-এর ব্যাকটেরিয়ামে প্রবেশ\n৫ ব্যাকটেরিয়ামের ক্লোনিং",
+  "secs": 45.2
+ },
+ "BIO_9a404d86": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 09\\Bio_Page_197_diagram_9.04.png",
+  "model": "gemini-flash-latest",
+  "ref2": "বাইসেপস\nপেশি\nবাইসেপস পেশি\nট্রাইসেপস পেশি\nট্রাইসেপস পেশি",
+  "secs": 30.8
+ },
+ "BIO_9d49a3cc": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_272_diagram_12.13.png",
+  "model": "gemini-flash-latest",
+  "ref2": "পাখি\nস্থলজ উদ্ভিদ\nসরীসৃপ\nস্তন্যপায়ী\nউভচর\nমাছ\nকীট\nসামুদ্রিক\nআগাছা\nএকাইনোডার্মাটা\nমেরুদণ্ডী\nস্পঞ্জ\nসিলেনটেরেটা\nউদ্ভিদ\nপ্রোটোজোয়া\nপ্রোটিস্টা",
+  "secs": 35.2
+ },
+ "BIO_9f49d7c0": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 08\\Bio_Page_183_diagram_8.04.png",
+  "model": "gemini-flash-latest",
+  "ref2": "বোম্যান ক্যাপসুলের\nভিতরে গ্লোমেরুলাস\nইউরিয়ামুক্ত পরিশোধিত\nরক্ত শিরায় প্রত্যাবর্তন\nইউরিয়া ও অন্যান্য\nবর্জ্যপদার্থ নিয়ে\nধমনিতে রক্তের প্রবেশ\nবৃক্ক নালিকা থেকে রক্তে\nপ্রয়োজনীয় উপাদানের\nসর্বশেষ শোষণ ও নিঃসরণ\nরক্ত থেকে ইউরিয়া, পানি,\nগ্লুকোজ ও খনিজ লবণ বৃক্ক\nনালিকায় প্রবেশ\nগ্লুকোজ ও প্রয়োজনীয় খনিজ\nলবণের আবার রক্তে প্রত্যাবর্তন\nবৃক্ক নালিকার\nসংগ্রাহক নালিকা থেকে\nমূত্র নালিকায় গমন\nবৃক্ক নালিকা থেকে রক্তে\nপ্রয়োজনীয় পানির প্রত্যাবর্তন",
+  "secs": 33.5
+ },
+ "BIO_a0a36f77": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_249_diagram_11.14.png",
+  "model": "gemini-flash-latest",
+  "ref2": "ফসফোলিপিড লেয়ার\nGP 120\nGP 41\nক্যাপসিড\nRNA\nগ্লাইকোপ্রোটিন\nরিভার্স ট্রান্সক্রিপ্টেজ",
+  "secs": 29.8
+ },
+ "BIO_a59bdc05": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_257_diagram_12.02.png",
+  "model": "gemini-flash-latest",
+  "ref2": "S\nA\nT\nS\nS\nG\nC\nS\nS\nT\nA\nS\nS\nA\nT\nS\nS\nC\nG\nS\nA\nT\nS\nG\nC\nS\nC\nG",
+  "secs": 34.7
+ },
+ "BIO_aab1970f": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_112_diagram_5.08.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_af0df358": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_96_diagram_5.04.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_b5618117": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 03\\Bio_Page_55_3.05.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_be22f59f": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 04\\Bio_Page_69_photo_4.03.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_c4888244": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_240_diagram_11.08.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_d280433c": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 07\\Bio_Page_165_diagram_7.04.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_dd07dbc2": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_107_diagram_5.06.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_eaa6adac": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_291_diagram_13.04.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_006caaed": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_239.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_06da92e5": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_137.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_09f79e26": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_208(a).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_0cc950df": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_258.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_11e9ec41": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_255.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_18b9ca9e": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_243.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_217df875": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_300.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_33f182f5": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_44(b).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_356a178a": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_23.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_45fccc0c": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_41(a).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_478e6ee5": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_240.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_50fff27c": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_246.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_52ea37c7": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_185.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_6a5d6bb9": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_175(b).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_6ccf5827": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_210.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_7424d0b1": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_115(b).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_846c9fec": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_26.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_8859235d": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_285.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_8afa4e56": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_69(b).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_94332ba2": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_98(a).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_ca10df22": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_20.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_cc953d2c": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_102.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_ce1f3d94": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_156(b).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "CuSO₄ + 5H₂O\nCuSO₄.5H₂O\n(পেন্টা হাইড্রোট কপার সালফেট)",
+  "secs": 9.6
+ },
+ "CHEM_d993e3c1": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_198(b).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "$^{2}_{1}\\text{H}$\n+\n$^{3}_{1}\\text{H}$\n$^{4}_{2}\\text{He}$\n+\n$^{1}_{0}\\text{n}$\n+\nপ্রচুর শক্তি",
+  "secs": 3.4
+ },
+ "CHEM_df74a6c0": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_133.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "Mg\nMg\nO\nO\nMg\nMg\nO\nO\nO\nO\nO\nO\nMg\nO\nO\nMg\nO\nO\nMg\nO\nO\nMg\nO\nO\nO\nO\nMg\nম্যাগনেসিয়াম পরমাণু\nO\nO\nঅক্সিজেন অণু\nMg\nO\nম্যাগনেসিয়াম অক্সাইড অণু\nচিত্র ৬.০২: এখানে ম্যাগনেসিয়াম ধাতু লিমিটিং বিক্রিয়ক",
+  "secs": 4.3
+ },
+ "CHEM_e9d808cc": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_264.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "20°C\nপেট্রোলিয়াম গ্যাস\n70°C\nগ্যাসোলিন (পেট্রোল)\nঅপরিশোধিত\nপেট্রোলিয়াম\n120°C\nন্যাপথা\n170°C\nকেরোসিন\n270°C\nডিজেল তেল\nলুব্রিকেটিং তেল,\nপ্যারাফিন মোম\n340°C\nজ্বালানি তেল\nচুঙ্গি\n(furnace)\nবিটুমিম (পিচ)\n340°C\nচিত্র ১১.০১: পেট্রোলিয়ামের আংশিক পাতন",
+  "secs": 3.4
+ },
+ "CHEM_ea3a9b72": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_146(c).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "N₂ (g)\n+\n3H₂ (g)\nFe\n⇌\n200-250 atm\n450°C-550°C\n2NH₃ (g)\n+\n92 kJ\nনাইট্রোজেন\nহাইড্রোজেন\nঅ্যামোনিয়া\nতাপ",
+  "secs": 3.5
+ },
+ "CHEM_f05f40b6": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_157(b).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "n(CH₂=CH₂)\nO₂\n(-CH₂-CH₂-)n\nইথিলিন\n200°C, 1000 atm\nপলিথিন",
+  "secs": 3.4
+ },
+ "CHEM_f555ebe2": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_62(a).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_04c29525": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_199_1.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_1e580e68": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_208.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_389293c6": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_150.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_5e45d5ad": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_189.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_914cc433": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_216.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_a052e9cd": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_193.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_b19380b6": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_137.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_c3a9a44e": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_172.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_c54908b6": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_215.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_0ed3fe13": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_286_flowchart.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_3dbaf513": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 01\\Bio_page_10_flowchart.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_063c0779": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 04\\Bio_Page_77_formula.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_14335d5a": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_51.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_14c46ff5": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_135.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_19627669": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_113(a).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_2da066cd": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_116.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_5809d80d": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_113(b).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_5a8f13a3": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_124.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_62cc9bc6": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_119.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_a20c4414": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_219.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_bfec3331": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_172.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_dab90c00": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_44(c).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_04eb32aa": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_120.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_2badde65": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_305.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_36bd03d5": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_306_1.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_440399d2": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_234.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_7a000a89": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_195.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_8c0cc89b": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_129.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_968bda3d": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_89.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_9a270c10": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_174.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_a8e3ee11": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_104.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_c588b606": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_307_1.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_ed77ebc0": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_170.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_22b920d8": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_43.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_3fb79454": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_176.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_578e2467": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_144.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_713969ca": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_196.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_758565d3": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_78.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_770a6b25": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_135.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BGS_350b6fd1": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_04.jpg",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_0dc9ed0b": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_43_photo_2.26.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_7982898c": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_31_photo 2.14.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_8c5beef0": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_21_photo 2.03.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_a894f0d3": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_299_photo_13.10.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_b1df99ec": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 03\\Bio_Page_53_photo_3.03.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_bf76d95b": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_41_photo_2.25.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_e59d9a4d": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_20_photo 2.01-2.02.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BGS_de095fb7": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_28.jpg",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_066a2b17": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_98_table.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_09eaa46d": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_99_table.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "BIO_f75f8be1": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_92_table.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_0bda6403": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_62(d).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_322f21ac": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_63(c).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_483a4d8c": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_46.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_48e13b39": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_63(d).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_51330e0a": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_175(a).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_7f46d08f": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_57.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_86e0e8cb": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_149.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_8d0767e9": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_62(c).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_ad691ad1": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_48.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "CHEM_fc711770": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_63(a).png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_22f115e0": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_131.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ },
+ "PHYS_610cd018": {
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_307.png",
+  "model": "gemini-2.5-flash",
+  "ref2": "",
+  "error": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https"
+ }
+}

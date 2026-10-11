@@ -1,0 +1,639 @@
+[
+ {
+  "id": "PHYS_0053e4ac",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_302.png",
+  "agreement": 0.0,
+  "reference": "1.5 V\n3 V\n+1.5 V\n-1.5 V\n-3 V",
+  "tesseract": "id\nal\n “t\na\nAsy\n+"
+ },
+ {
+  "id": "PHYS_0f23091b",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_313.png",
+  "agreement": 0.0,
+  "reference": "A\nB\nC\nI\nI₁\nR₁ = 3Ω\nI₂\nR₂ = 6Ω\n2 V\nD\nI\nE\nF",
+  "tesseract": "a\ngnc"
+ },
+ {
+  "id": "PHYS_19fa8e02",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_312.png",
+  "agreement": 0.0,
+  "reference": "1Ω\nA\nB\n3V\nI\n2Ω\nD\nC\n(a)\n6V\nV₁\nA\nB\nR₁= 5Ω\nR₄= 20Ω\nE\nR₂= 10Ω\nV₂\nR₃= 15Ω\nV₃\nD\nC\n(b)",
+  "tesseract": "|»\n08\nfie SO\nRam 200\nav\nv=\nve\na;\n=\nRE 150\nc\n| |\n17)\ntbh"
+ },
+ {
+  "id": "PHYS_64eb1d83",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_301.png",
+  "agreement": 0.0,
+  "reference": "+1.5 V\n-1.5 V\n(a)\n(b)",
+  "tesseract": "|\n|"
+ },
+ {
+  "id": "BGS_1c6d315c",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_27.jpg",
+  "agreement": 0.0,
+  "reference": "সূর্য\nবুধ\nশুক্র\nপৃথিবী\nA\nমঙ্গল\nগ্রহাণুপুঞ্জ\nC\nD\nB\nইউরেনাস\nনেপচুন",
+  "tesseract": ""
+ },
+ {
+  "id": "BGS_a7fe4f76",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_27(8).jpg",
+  "agreement": 0.0,
+  "reference": "A\nB\nC",
+  "tesseract": "y"
+ },
+ {
+  "id": "BGS_fbcafaab",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_41.jpg",
+  "agreement": 0.0,
+  "reference": "সূর্য\n8মী\nপৃথিবী\nচন্দ্র",
+  "tesseract": "Qa"
+ },
+ {
+  "id": "BIO_0fe596e1",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 09\\Bio_Page_192_diagram_9.01.png",
+  "agreement": 0.0,
+  "reference": "বক্ষপিঞ্জর\nকরোটি\nক্রেনিকা\nম্যাক্সিলা\nম্যান্ডিবল\nরেডিয়াস\nআলনা\nকার্পাল\nমেটাকার্পাল\nফ্যালাঞ্জেস\nহিউমেরাস\nবক্ষপিঞ্জর\nস্টার্নাম\nপর্শুকা\nফিমার\nমেরুদণ্ড\nশ্রোণিচক্র\nকশেরুকা\nইলিয়াম\nস্যাক্রাম\nকক্সিক্স\nপিউবিস\nইশ্চিয়াম\nপ্যাটেলা\nটিবিয়া\nফিবুলা\nটার্সাল\nমেটাটার্সাল\nফ্যালাঞ্জেস",
+  "tesseract": "রি\nছা\nSe |\nসা\n|\nsd i\nyA\n(\n“|\nwom -\nCC --\n|\ncnr\n'পিউবিস\ntet -\nwear - |\ni!"
+ },
+ {
+  "id": "BIO_233153d0",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_241_diagram_11.09.png",
+  "agreement": 0.0,
+  "reference": "স্পোরোফাইট (2n)\nপরাগধানী\nপরাগদণ্ড\nগর্ভাশয়\nডিম্বক\nপুং গ্যামেটোফাইট\nস্ত্রী গ্যামেটোফাইট\nপুং\nবীজের অঙ্কুরোদগম\nমেগাস্পোরানজিয়াম\nমিয়োসিস\nমেগাস্পোর\nমাইটোসিস\nভ্রূণস্থলী\nসস্য\nডিম্বাণু\nভ্রূণ\nমাইক্রোস্পোরানজিয়াম (2n)\nপুং মাতৃকোষ (2n)\nমিয়োসিস\nচারটি অপক্ক পরাগরেণু বা মাইক্রোস্পোর (n)\nমাইটোসিস\nঅপক্ক পরাগরেণু বা পরাগরেণু (n)\nপুংরেণু\nপরাগনালি",
+  "tesseract": "ra (2):\nতম\nemerone |গী\n\"QW\n0)\nSnel\nseme\n=\nআগ see\nzs"
+ },
+ {
+  "id": "BIO_244d2b9f",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 10\\Bio_Page_214_diagram_10.03.png",
+  "agreement": 0.0,
+  "reference": "মস্তিষ্ক\nমেরুরজ্জু\nস্নায়ু",
+  "tesseract": "\\"
+ },
+ {
+  "id": "BIO_25a5e8dc",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 06\\Bio_Page_146_diagram_6.13.png",
+  "agreement": 0.0,
+  "reference": "মহামনি\nফুসফুসীয় ধমনি\nফুসফুসীয় শিরা\nবাম অলিন্দ\nবাইকাসপিড ভালভ\nবাম নিলয়\nডান অলিন্দ\nট্রাইকাসপিড ভালভ\nনিম্ন মহাশির\nডান নিলয়",
+  "tesseract": "me\nate\nfate\nvate"
+ },
+ {
+  "id": "BIO_55d67a7e",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_242_diagram_11.10.png",
+  "agreement": 0.0,
+  "reference": "পরাগরেণু\nপরাগমুণ্ড\nপরাগনালীকা\nডিম্বাশয়\nডিম্বক\nপুষ্পবৃন্ত\nডিম্বকূল\nভ্রূণপোষক টিস্যু (শস্যসেল)\nপ্রতিপাদ কোষ\nসেকেন্ডারি নিউক্লিয়াস\nভ্রূণস্থলী\nডিম্বাণু\nসহকারী কোষ\nঅন্তর্গভক\nবহির্গভক\nডিম্বকত্বক\nডিম্বকনাভি\nডিম্বকনাড়ী",
+  "tesseract": "we\nual’\nSemcon\nদেবের Re\noko\n4\na"
+ },
+ {
+  "id": "BIO_55f40927",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_279_diagram_12.14.png",
+  "agreement": 0.0,
+  "reference": "[TRANSCRIPTION FAILED]",
+  "tesseract": "না! / 5\n- =i\nees 2 606%\n050 ©. og 659\n35043 8s 31 0303"
+ },
+ {
+  "id": "BIO_59001526",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_290_diagram_13.03.png",
+  "agreement": 0.0,
+  "reference": "শৈবাল\nজুপ্ল্যাংকটন\nবড় মাছ\nছোট মাছ\nবাজ পাখি",
+  "tesseract": "তে পা\nae,\nmai"
+ },
+ {
+  "id": "BIO_620bf839",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_297_diagram_13.08.png",
+  "agreement": 0.0,
+  "reference": "নডিউল\nমূল\n(ক)\nনডিউল\nব্যাকটেরিয়া\nমূল\n(খ)",
+  "tesseract": "রদ\nwom\nry\nলা"
+ },
+ {
+  "id": "BIO_658b9459",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 03\\Bio_Page_59_photo_3.09.png",
+  "agreement": 0.0,
+  "reference": "জনন মাতৃকোষ\n(2n)\n(n)\n(n)\n(n)\n(n)\n(n)",
+  "tesseract": "Qe"
+ },
+ {
+  "id": "BIO_67ea30a1",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 10\\Bio_Page_220_diagram_10.09.png",
+  "agreement": 0.0,
+  "reference": "হাইপোথ্যালামাস\nপিটুইটারি\nথাইরয়েড\nপ্যারাথাইরয়েড\nথাইমাস\nঅ্যাডরেনাল\nঅগ্ন্যাশয়\nগর্ভাশয়\nশুক্রাশয়",
+  "tesseract": "দর\n|"
+ },
+ {
+  "id": "BIO_68353e0b",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_111_diagram_5.07.png",
+  "agreement": 0.0,
+  "reference": "নাসিকা গহ্বর\nমুখ গহ্বর\nগলবিল\nঅন্ননালি\nডায়াফ্রাম\nযকৃৎ\nপিত্তথলি\nপাকস্থলী\nডিওডেনাম\nঅগ্ন্যাশয়\nবৃহদন্ত্র\nকোলন\nসিকাম\nঅ্যাপেন্ডিক্স\nমলাশয়\nইলিয়াম\nপায়ুছিদ্র",
+  "tesseract": "eS\n9)\n=]\nFras -t"
+ },
+ {
+  "id": "BIO_78111d99",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_256_diagram_12.01.png",
+  "agreement": 0.0,
+  "reference": "হিস্টোন\nক্রোমাটিন\nনিউক্লিওজোম\nDNA হেলিক্স",
+  "tesseract": "» ="
+ },
+ {
+  "id": "BIO_7aedbb64",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 04\\Bio_Page_70_diagram_4.04.png",
+  "agreement": 0.0,
+  "reference": "[TRANSCRIPTION FAILED]",
+  "tesseract": "আলো al\nরর wor’ “\\\nগ্রানামচকর ব থাইলাকয়েড eed “s N\noma SS\n।ভলম্ধকার fafa base = =\nrr\nOo, Sa"
+ },
+ {
+  "id": "BIO_8dba8036",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_269_diagram_12.12.png",
+  "agreement": 0.0,
+  "reference": "r থ্যালাসেমিয়া\nজিন\nR সুস্থ জিন\nসুস্থ কিন্তু\nথ্যালাসেমিয়া\nরোগের বাহক মা\nসুস্থ কিন্তু\nথ্যালাসেমিয়া\nরোগের বাহক বাবা\nR r R r\nr r R r R r R R\nথ্যালাসেমিয়া\nআক্রান্ত শিশু\n(সম্ভাবনা চার\nবারের এক বার)\nসুস্থ কিন্তু বাহক শিশু\n(সম্ভাবনা চার বারের দুই বার)\nসুস্থ শিশু\n(সম্ভাবনা চার\nবারের এক বার)",
+  "tesseract": "Oro\ntt"
+ },
+ {
+  "id": "BIO_91925c7e",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 09\\Bio_Page_195_diagram_9.02.png",
+  "agreement": 0.0,
+  "reference": "স্পঞ্জি অস্থি\nপেরিঅস্টিয়াম\nদৃঢ় অস্থি\nতন্তুময় ঝিল্লি\nসাইনোভিয়াল ঝিল্লি\nসাইনোভিয়াল গহ্বর (সাইনোভিয়াল তরল)\nতরুণাস্থি\nলিগামেন্ট\nআর্টিকুলার ক্যাপসুল",
+  "tesseract": "aun\nwf অসি\nae\noe বিলি\nসাইলোজিয়ান বিল্ল\nশইমেছ্িয়ল ae\nRee"
+ },
+ {
+  "id": "BIO_9d49a3cc",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_272_diagram_12.13.png",
+  "agreement": 0.0,
+  "reference": "পাখি\nস্থলজ উদ্ভিদ\nসরীসৃপ\nস্তন্যপায়ী\nউভচর\nমাছ\nমেরুদণ্ডী\nকীট\nসামুদ্রিক আগাছা\nএকাইনোডার্মাটা\nস্পঞ্জ\nসিলেন্টেরাটা\nউদ্ভিদ\nপ্রোটোজোয়া\nপ্রোটিস্টা",
+  "tesseract": "পট\na\n*y|\n=...\nBaer\nSpe He\nOpe\nOe\nYP laa"
+ },
+ {
+  "id": "BIO_a0a36f77",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_249_diagram_11.14.png",
+  "agreement": 0.0,
+  "reference": "ফসফোলিপিড লেয়ার\nGP 120\nGP 41\nক্যাপসিড\nRNA\nগ্লাইকোপ্রোটিন\nরিভার্স ট্রান্সক্রিপ্টেজ",
+  "tesseract": "ou\nverte তাত\n0.\net wre\ne&"
+ },
+ {
+  "id": "BIO_a59bdc05",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_257_diagram_12.02.png",
+  "agreement": 0.0,
+  "reference": "A\nT\nG\nC\nT\nA\nA\nT\nC\nG\nG\nC\nS\nS\nS\nS\nS\nS\nS\nS\nS\nS\nS\nS\nA\nT\nC\nG",
+  "tesseract": "হু\nকৃ\nনে শে\nচা"
+ },
+ {
+  "id": "BIO_b5618117",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 03\\Bio_Page_55_3.05.png",
+  "agreement": 0.0,
+  "reference": "অপত্য ক্রোমোজোম\nলুপ্তপ্রায় স্পিন্ডল তন্তু\nমেরু\nউদ্ভিদকোষ\nপ্রাণিকোষ\n- V আকৃতি\n- L আকৃতি\n- J আকৃতি\n- I আকৃতি",
+  "tesseract": "eres কোমোজোম\n“\n>"
+ },
+ {
+  "id": "BIO_c4888244",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_240_diagram_11.08.png",
+  "agreement": 0.0,
+  "reference": "স্ত্রী রেণু মাতৃকোষ\nচারটি স্ত্রী রেণু কোষ\nতিনটি নষ্ট প্রায় স্ত্রী রেণু\nপ্রতিপাদ কোষ\nগৌণ কেন্দ্রিকা\nডিম্বাণু\nসহকারী কোষ",
+  "tesseract": "[: tee:\n464\n2505"
+ },
+ {
+  "id": "BIO_dd07dbc2",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_107_diagram_5.06.png",
+  "agreement": 0.0,
+  "reference": "বডি মাস ইনডেক্স\nপুরুষ\nবডি মাস ইনডেক্স\nনারী\nকম ওজন\nসঠিক ওজন\nবেশি ওজন\nস্থূল\n< 18.5\n18.5 - 24.9\n25 - 29.9\n> 30\nকম ওজন\nসঠিক ওজন\nবেশি ওজন\nস্থূল\n< 18.5\n18.5 - 24.9\n25 - 29.9\n> 30",
+  "tesseract": "11888\nree ttt}"
+ },
+ {
+  "id": "BIO_eaa6adac",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_291_diagram_13.04.png",
+  "agreement": 0.0,
+  "reference": "খরগোশ\nমানুষ\nগুইসাপ\nসবুজ উদ্ভিদ\nব্যাঙ\nসাপ\nময়ূর\nশামুক\nহরিণ\nবাঘ",
+  "tesseract": "|\n=\nAo\nae |"
+ },
+ {
+  "id": "CHEM_0cc950df",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_258.png",
+  "agreement": 0.0,
+  "reference": "বায়ু\nলোহার\nতারকাটা\nঅনর্দ্র\nCaCl2\nফুটানো পানি\nবায়ু\nতৈলের\nস্তর\nফুটানো\nপানি\nঅক্সিজেন\nটাটকা পানি",
+  "tesseract": "402"
+ },
+ {
+  "id": "CHEM_50fff27c",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_246.png",
+  "agreement": 0.0,
+  "reference": "[TRANSCRIPTION FAILED]",
+  "tesseract": "পের\n\" we\nlad ot X (গরম বায়ু\n“so - ST re\nগলিত -Y my\nআয়রন 2a a ধাতুমণ"
+ },
+ {
+  "id": "CHEM_94332ba2",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_98(a).png",
+  "agreement": 0.0,
+  "reference": "H· + ·H → H··H",
+  "tesseract": "H-+-H --->H-H"
+ },
+ {
+  "id": "CHEM_ca10df22",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_20.png",
+  "agreement": 0.0,
+  "reference": "[TRANSCRIPTION FAILED]",
+  "tesseract": "জোট"
+ },
+ {
+  "id": "PHYS_04c29525",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_199_1.png",
+  "agreement": 0.0,
+  "reference": "পাম্প",
+  "tesseract": "Es"
+ },
+ {
+  "id": "PHYS_a052e9cd",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_193.png",
+  "agreement": 0.0,
+  "reference": "λ\nλ",
+  "tesseract": "রা\nটু\nযদ Se\n3\nAke"
+ },
+ {
+  "id": "PHYS_b19380b6",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_137.png",
+  "agreement": 0.0,
+  "reference": "A\nA\nh\nh1\nh2",
+  "tesseract": "C=\nty"
+ },
+ {
+  "id": "PHYS_c54908b6",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_215.png",
+  "agreement": 0.0,
+  "reference": "অভিলম্ব\nX\nX'\nপ্রথম মাধ্যম\n90°\nθi\nθr\nO\nদ্বিতীয় মাধ্যম",
+  "tesseract": "i"
+ },
+ {
+  "id": "BIO_0ed3fe13",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_286_flowchart.png",
+  "agreement": 0.0,
+  "reference": "বাস্তুতন্ত্রের উপাদানসমূহ\nজড় উপাদান\nভৌত উপাদান\nজীব উপাদান\nঅজৈব বস্তু\nজৈব বস্তু\nউৎপাদক\nখাদক\nবিয়োজক\nতৃণভোজী (1ম স্তরের খাদক)\nমাংসাশী (2য় স্তরের খাদক)\n3য় স্তরের খাদক\nসর্বোচ্চ খাদক",
+  "tesseract": "gece উপালানসমূহ\n==]\na] ew] C=) (=) ee)\nনয় স্তর খল\nCato)\naor)"
+ },
+ {
+  "id": "CHEM_19627669",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_113(a).png",
+  "agreement": 0.0,
+  "reference": "n = w/M",
+  "tesseract": ""
+ },
+ {
+  "id": "CHEM_5809d80d",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_113(b).png",
+  "agreement": 0.0,
+  "reference": "n = V / 22.4",
+  "tesseract": "-224"
+ },
+ {
+  "id": "CHEM_a20c4414",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_219.png",
+  "agreement": 0.0,
+  "reference": "pH = -log[H+]",
+  "tesseract": ""
+ },
+ {
+  "id": "CHEM_dab90c00",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_44(c).png",
+  "agreement": 0.0,
+  "reference": "hν = hc/λ",
+  "tesseract": "he\nhyv=-"
+ },
+ {
+  "id": "PHYS_04eb32aa",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_120.png",
+  "agreement": 0.0,
+  "reference": "P = W/t",
+  "tesseract": ""
+ },
+ {
+  "id": "PHYS_2badde65",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_305.png",
+  "agreement": 0.0,
+  "reference": "I = V/R",
+  "tesseract": ""
+ },
+ {
+  "id": "PHYS_36bd03d5",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_306_1.png",
+  "agreement": 0.0,
+  "reference": "R = ρL/A",
+  "tesseract": "R=py"
+ },
+ {
+  "id": "PHYS_440399d2",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_234.png",
+  "agreement": 0.0,
+  "reference": "m = l'/l",
+  "tesseract": "U\nm=-"
+ },
+ {
+  "id": "PHYS_7a000a89",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_195.png",
+  "agreement": 0.0,
+  "reference": "v = fλ",
+  "tesseract": "v=fAa"
+ },
+ {
+  "id": "PHYS_8c0cc89b",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_129.png",
+  "agreement": 0.0,
+  "reference": "P = F/A",
+  "tesseract": ""
+ },
+ {
+  "id": "PHYS_968bda3d",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_89.png",
+  "agreement": 0.0,
+  "reference": "f_s = μ_sN",
+  "tesseract": "£ লতার"
+ },
+ {
+  "id": "PHYS_9a270c10",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_174.png",
+  "agreement": 0.0,
+  "reference": "PV = nRT",
+  "tesseract": ""
+ },
+ {
+  "id": "PHYS_a8e3ee11",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_104.png",
+  "agreement": 0.0,
+  "reference": "[TRANSCRIPTION FAILED]",
+  "tesseract": "1\nT=- 2\ngm"
+ },
+ {
+  "id": "PHYS_c588b606",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_307_1.png",
+  "agreement": 0.0,
+  "reference": "σ = 1/ρ",
+  "tesseract": "ঢেনল্_"
+ },
+ {
+  "id": "PHYS_ed77ebc0",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_170.png",
+  "agreement": 0.0,
+  "reference": "γ = 3α",
+  "tesseract": ""
+ },
+ {
+  "id": "PHYS_22b920d8",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_43.png",
+  "agreement": 0.0,
+  "reference": "বেগ\nA\nB\nC\nD\nসময়",
+  "tesseract": "44,"
+ },
+ {
+  "id": "BGS_350b6fd1",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_04.jpg",
+  "agreement": 0.0,
+  "reference": "শহীদদের\nস্মৃতি রক্ষার্থে\nনির্মিত স্মৃতিস্তম্ভ\n1952\nশহীদদের\nস্মৃতি রক্ষার্থে\nনির্মিত স্মৃতিস্তম্ভ\n1952",
+  "tesseract": "1\nরে!\n=\neae\n[1"
+ },
+ {
+  "id": "BIO_0dc9ed0b",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_43_photo_2.26.png",
+  "agreement": 0.0,
+  "reference": "লেন্স\nনল\nক্লিপ\nমঞ্চ\nস্থিরক\nদণ্ড\nদর্পণ\nভিত্তি",
+  "tesseract": "oe\n----\na. AAS\nya\n-&"
+ },
+ {
+  "id": "BIO_a894f0d3",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_299_photo_13.10.png",
+  "agreement": 0.0,
+  "reference": "অস্টোরিয়া\nহস্টোরিয়াম\nঅনুপ্রস্থ\nচ্ছেদ",
+  "tesseract": "|\nae es\nRe\nচা |\n8"
+ },
+ {
+  "id": "BIO_b1df99ec",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 03\\Bio_Page_53_photo_3.03.png",
+  "agreement": 0.0,
+  "reference": "মেরু\nস্পিন্ডল যন্ত্র\nক্রোমোজোম\nলুপ্তপ্রায় নিউক্লিওলাস\nলুপ্তপ্রায় নিউক্লিয়ার মেমব্রেন\nউদ্ভিদকোষ\nসেন্ট্রিওল\nক্রোমোজোম\nস্পিন্ডল যন্ত্র\nঅ্যাস্টার রশ্মি\nপ্রাণিকোষ",
+  "tesseract": "ASS\nPome\npee নিরলস\nfren\n|\nere heer\na"
+ },
+ {
+  "id": "BIO_976b749a",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 14\\Bio_Page_314_diagram_14.02.png",
+  "agreement": 0.0185,
+  "reference": "E. coli\nদুটি উৎস (E. coli ও দাতা কোষ) থেকে DNA-র পৃথকীকরণ\nদাতা কোষ (প্রাণিকোষ, উদ্ভিদকোষ, ছত্রাককোষ, অণুজীবকোষ ইত্যাদি)\nরেস্ট্রিকশন এনজাইমের সাহায্যে উভয় DNA-কে খণ্ডিত করণ\nপ্লাজমিড\nগাঁথন প্রান্ত\nকাঙ্ক্ষিত জিন\nDNA লাইগেজের সহায়তায় উভয় DNA-র সংযোজন এবং রিকম্বিনেন্ট DNA সৃষ্টি\nরিকম্বিনেন্ট DNA-প্লাজমিড\nকাঙ্ক্ষিত জিন\nট্রান্সফরমেশন প্রক্রিয়ায় রিকম্বিনেন্ট DNA প্লাজমিড-এর ব্যাকটেরিয়াতে প্রবেশ\nব্যাকটেরিয়ার ক্লোনিং",
+  "tesseract": "© Pom cet নাগা)\nSev ona tees\nCogan\nseewern epee Es\nea\nজাতে,\nনে\n906\n260 60\nNO se fan\n06 পরার men দা\nDate ome ce ees\nle\nome\n- ati জিন\noo Senor\nNA pwn লে ere\n[esac\nOw\nQe"
+ },
+ {
+  "id": "BIO_20c2c908",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_247_diagram_11.12.png",
+  "agreement": 0.0233,
+  "reference": "অধিনাল রন্ধ্র\nজরায়ু\nঅ্যামনিয়ন\nগর্ভস্থর খাদ্য ও অক্সিজেন\nবহনকারী ধমনি\nCO₂ ও অন্যান্য বর্জ্যপদার্থ\nমাতৃ রক্তে স্থানান্তরিত\nগর্ভস্থর রক্তে পূর্ণ প্রকোষ্ঠ\nবর্জ্যপদার্থ\nবহনকারী ধমনি\nগর্ভস্থ ভ্রূণকে আঘাত\nথেকে রক্ষা করা বা আঘাত\nথেকে রক্ষাকারী তরল পদার্থ\nভ্রূণ থেকে খাদ্য ও\nঅক্সিজেন বহনকারী শিরা",
+  "tesseract": "sete sere\nye sce ee\nLate\n-0, ও খাল wit\n} a\nretreat et\nstearic\ntote rece\nShen\nronereew\nsercevons\nNose seat\nae"
+ },
+ {
+  "id": "BIO_bf76d95b",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_41_photo_2.25.png",
+  "agreement": 0.0303,
+  "reference": "মুখবিবর\nখাদ্যনালি\nযকৃৎ\nবৃহদন্ত্র\nমলাশয়\nপায়ু\nপরিপাকতন্ত্র\nশ্বাসনালি\nফুসফুস\nডায়াফ্রাম\nশ্বসনতন্ত্র\nচুল\nত্বক\nনখ\nত্বকতন্ত্র\nবৃক্ক\nইউরেটার\nমূত্রথলি\nমূত্রনালি\nরেচনতন্ত্র\nমস্তিষ্ক\nমেরুরজ্জু\nস্নায়ু\nস্নায়ুতন্ত্র\nপিটুইটারি\nথাইরয়েড\nপ্যারাথাইরয়েড\nঅ্যাড্রেনাল\nঅগ্ন্যাশয়\nগর্ভাশয়\nশুক্রাশয়\nঅন্তঃক্ষরা গ্রন্থি",
+  "tesseract": "om\naria,\n\\- 7\nWAY\nAN\nপরিপাকতন্ত্র\n|\n|\" মুত্রনালি\n\\\n\\/\\\n|\n\\\nsame {116\nwrorent aft"
+ },
+ {
+  "id": "BIO_18fa1b33",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 10\\Bio_Page_213_diagram_10.02.png",
+  "agreement": 0.0588,
+  "reference": "করোটি\nকরপাস ক্যালোসাম\nসেরিব্রাম\nথ্যালামাস\nহাইপোথ্যালামাস\nঅগ্র মস্তিষ্ক\nমধ্যমস্তিষ্ক\nসেরিবেলাম\nপনস\nপশ্চাৎ মস্তিষ্ক\nমেডুলা অবলগাটা\nসুষুম্না কাণ্ড",
+  "tesseract": "-- efter\nf\n'\nes\nমধ্যমস্তিম্ক -\nY\\@\n7 poe\nসুবুদ্ধা কা\nমেডুলা অবলংগাটা"
+ },
+ {
+  "id": "BIO_17867832",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 14\\Bio_Page_309_diagram_14.01.pngA",
+  "agreement": 0.0741,
+  "reference": "নমুনা টিস্যু\nনমুনা টিস্যু\nকালচার স্থাপন\nক্যালাস তৈরি\nঅণুচারা তৈরির জন্য\nক্যালাস থেকে আলাদা\nকরা কোষ\nঅণুচারা\nমূল উৎপত্তিকারী\nকালচার\nপ্রাকৃতিক পরিবেশে খাপ\nখাওয়ানোর জন্য মাটিতে স্থানান্তর",
+  "tesseract": "sat\noro,\nSemcon want\nany\n=\nআচ তৈরি জা\nকলস ce আদল\nmae\n® Si)\n6\n00\n=\n-\n7\nys\nos\npes পরিবেশে বণ\npeer"
+ },
+ {
+  "id": "BIO_0554c672",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 07\\Bio_Page_167_diagram_7.05.png",
+  "agreement": 0.1111,
+  "reference": "শ্বাস গ্রহণ\nবা প্রশ্বাস\nবক্ষ\n(প্রসারিত)\nফুসফুস\nমধ্যচ্ছদা\n(সংকুচিত)\nশ্বাস ত্যাগ\nবা নিঃশ্বাস\nবক্ষ\n(সংকুচিত)\nফুসফুস\nমধ্যচ্ছদা\n(প্রসারিত)",
+  "tesseract": "12977\nস্বাসপ্রহণ\nশ্বাস ত্যাগ\nবানিঃশ্বাস\nপপ্রসারিত)\naN\nrr\n)\nZ\neonfie,\nG"
+ },
+ {
+  "id": "CHEM_8859235d",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_285.png",
+  "agreement": 0.1667,
+  "reference": "বিক্রিয়া:\nCH₃-C≡CH\nBr₂\nX\nBr₂\nY",
+  "tesseract": "বিক্রিয়া:\nBr,\nBr,\nCH,-C=CH"
+ },
+ {
+  "id": "PHYS_914cc433",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_216.png",
+  "agreement": 0.1667,
+  "reference": "আয়না (M₂) আয়না (M₁)\nd₂ d₂ d₁ d₁\nd₃\nd₄ x x' d₃\nx'' x' d₄ x'' x'''",
+  "tesseract": "আয়না (M,) আয়না (4)\nd\n5,\n07966]\n)\n0\ni\nom)\ni\nh\nSs\nAh\n00,\n1:\nd\nx\nx\nd\nx xe"
+ },
+ {
+  "id": "CHEM_11e9ec41",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_255.png",
+  "agreement": 0.1875,
+  "reference": "সালফার\nশুষ্ক বায়ু\nভাট্টি\nSO₂ + O₂\nSO₂\nভ্যানাডিয়াম পেন্টা\nঅক্সাইড প্রভাবক\n450°C\nSO₃\nঘন সালফিউরিক এসিড\nবর্জ্য\nওলিয়াম\nH₂S₂O₇\nপানি\nসালফিউরিক এসিড\nH₂SO₄\nচিত্র 10.13: স্পর্শ পদ্ধতিতে সালফিউরিক এসিড (H₂SO₄) প্রস্তুতি",
+  "tesseract": "Wa সলক্ষিউরিক এসিড\n'ভ্যানািয়াম পেন্ট\nowes প্রহাবক\n= 8 শপ\nসালকার 9.\n‘a\n4 $034 Gs\nAAAA\nFay.\nme STS\nH)S:0>\nবাবি-\nলাগফিষউরিক এসির\n150.\nচিত্র 10.13:স্পর্শ পদ্ধতিতে সালফিউরিক এসিড (82504) প্রস্তুতি"
+ },
+ {
+  "id": "PHYS_5e45d5ad",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_189.png",
+  "agreement": 0.2,
+  "reference": "a\nv = 0\nv\nv = 0\nv\nv = 0\nv\nv = 0\nv\nv = 0\n(0) (1) (2) (3) (4) (5) (6) (7) (8) (9)",
+  "tesseract": "v=0\nনু\nলে\nv=0\n(0)\n(i)\nQ)\n(3)\n(4)\n()\n(6)\n7)\n(8)\n(9)"
+ },
+ {
+  "id": "PHYS_3fb79454",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_176.png",
+  "agreement": 0.2,
+  "reference": "100\n80\n60\n40\n20\n0\nতাপমাত্রা (°C)\nসময় (s)",
+  "tesseract": "100]\n40\nসময় (5)"
+ },
+ {
+  "id": "BIO_69fe7738",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_263_diagram_12.05.png",
+  "agreement": 0.2083,
+  "reference": "মাতা পিতা\nগ্যামেট\nF1 উদ্ভিদ\n(সকলেই লম্বা)\nF2 উদ্ভিদ\n(তিন ভাগ লম্বা,\nএকভাগ খাটো)\n♀ ♂ t t\nT Tt Tt\nT Tt Tt",
+  "tesseract": "oe মাতা পিতা\nDome\n8600\noe জজ\nসকলেই ল্য)\nAI\ntt\nq 3\n5 »\nদেবের\nod\nther\n© (তিন ভাগ লন্যা,\nee\n¥\né\nএকভাগ খাটো।"
+ },
+ {
+  "id": "BIO_af0df358",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_96_diagram_5.04.png",
+  "agreement": 0.25,
+  "reference": "স্নেহ বা ফ্যাট গ্রুপ\nভিটামিন ও খনিজ গ্রুপ\nআমিষ গ্রুপ\nশর্করা গ্রুপ",
+  "tesseract": "oe oe\nভিটামিন ও খনিজ\nat\ni \"0\nBar"
+ },
+ {
+  "id": "CHEM_356a178a",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_23.png",
+  "agreement": 0.2667,
+  "reference": "NH4Cl এর সাদা ধোঁয়া\nHCl এসিড দ্রবণ দিয়ে ভেজানো তুলা\nNH4OH দ্রবণ দিয়ে ভেজানো তুলা",
+  "tesseract": "NH, এর সানা ধৌরা\n-S কা)\nHO এসিন্ত শ্রবণ দিয়ে তেজান্দে তুলা\nNH,OH দ্রবণ দিযে ভে"
+ },
+ {
+  "id": "CHEM_df74a6c0",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_133.png",
+  "agreement": 0.28,
+  "reference": "Mg\nMg\nMg\nMg\nMg\nMg\nMg\nMg\nMg\nMg\nMg\nম্যাগনেসিয়াম\nপরমাণু\nঅক্সিজেন\nঅণু\nম্যাগনেসিয়াম অক্সাইড\nঅণু\nচিত্র 6.02: এখানে ম্যাগনেসিয়াম ধাতু লিমিটিং বিক্রিয়ক",
+  "tesseract": "6$4\n5008\n9% |=\n4 0216\n°@\n43 6p\n@ wer Ose @-O weer অক্সহড\nচিত্র 6.02: এখানে ম্যাগনেসিয়াম ধাতু লিমিটিং বিক্রিয়ক"
+ },
+ {
+  "id": "CHEM_8afa4e56",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_69(b).png",
+  "agreement": 0.2857,
+  "reference": "Cl (1s²2s²2p⁶3s²3p⁵) + e⁻ ⟶ Cl⁻ (1s²2s²2p⁶3s²3p⁶)",
+  "tesseract": "Cl (151251208%35%305) + 6 ------» CTI (1s?2s2p°3s”3p°)"
+ },
+ {
+  "id": "CHEM_33f182f5",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_44(b).png",
+  "agreement": 0.2963,
+  "reference": "n = 2\nn = 1\nশক্তিস্তর\nn = 2\nn = 1\nশক্তি নির্গত হচ্ছে\nধনাত্মক চার্জযুক্ত নিউক্লিয়াস\nশক্তি শোষিত হচ্ছে\nচিত্র 3.03: বোরের পরমাণু মডেল",
+  "tesseract": "n=2\nnh=2\n=f fife হচ্ছে\nHTS চার্জ\nশত্তি শোষিত হচ্ছে\nচিত্র 3.03: বোরের পরমাণু মডেল"
+ },
+ {
+  "id": "BIO_063c0779",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 04\\Bio_Page_77_formula.png",
+  "agreement": 0.3125,
+  "reference": "এনজাইম\nC6H12O6 ----------------------> 2C2H5OH + 2CO2 + শক্তি (56 k Cal / Mole)\nগ্লুকোজ\nইথাইল অ্যালকোহল",
+  "tesseract": "Cc\ncHOs -- 9\nএনজাইম\n2C2HsOH +\n(\nগ্লুকোজ\nইথাইল আ্যালকোহল\n2002 + Berea woe |"
+ },
+ {
+  "id": "PHYS_c3a9a44e",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_172.png",
+  "agreement": 0.3333,
+  "reference": "সঙ্কু বক্রতা\nপারদ",
+  "tesseract": "<- সু wer\n|< পারদ"
+ },
+ {
+  "id": "PHYS_610cd018",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_307.png",
+  "agreement": 0.3333,
+  "reference": "পদার্থ | আপেক্ষিক রোধ (Ω m)\nরুপা | 1.59 × 10⁻⁸\nতামা | 1.68 × 10⁻⁸\nসোনা | 2.44 × 10⁻⁸\nগ্রাফাইট | 2.50 × 10⁻⁶\nহীরা | 1.00 × 10¹²\nবাতাস | 1.30 × 10¹⁶",
+  "tesseract": "আপেক্ষিক রোধ (Q m)\n1.59 x 10-8\nরুপা\nতামা\n1.68 x 1078\n2.44 x 1078\n2.50 1075\n1.00 x 1012\nবাতাস\n1.30 x 1016"
+ },
+ {
+  "id": "BIO_e59d9a4d",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_20_photo 2.01-2.02.png",
+  "agreement": 0.3509,
+  "reference": "মসৃণ এন্ডোপ্লাজমিক জালিকা\nপ্লাজমা মেমব্রেন\nসাইটোপ্লাজমীয় ধাত্র\nঅমসৃণ এন্ডোপ্লাজমিক জালিকা\nনিউক্লিয়ার রন্ধ্র\nনিউক্লিওলাস\nনিউক্লিয়ার আবরণী\nক্রোমাটিন তন্তু\nনিউক্লিওপ্লাজম\nনিউক্লিয়াস\nআস্তঃকোষীয় ফাঁক\nগলজি বস্তু\nমাইটোকন্ড্রিয়া\nক্লোরোপ্লাস্ট\nলাইসোসোম\nকোষগহ্বর\nকোষপ্রাচীর\nচিত্র 2.01: উদ্ভিদকোষের প্রধান অঙ্গাণুসমূহ\nমাইক্রোভিলাস\nএন্ডোপ্লাজমিক রেটিকুলাম (মসৃণ)\nমাইটোকন্ড্রিয়া\nগলজি বস্তু\nসেন্ট্রোজোম\nনিউক্লিয় পর্দা\nনিউক্লিওলাস\nক্রোমাটিন\nনিউক্লিওপ্লাজম\nনিউক্লিয়াস\nএন্ডোপ্লাজমিক রেটিকুলাম (অমসৃণ)\nলাইসোসোম\nগহ্বর\nচিত্র 2.02: প্রাণিকোষের প্রধান অঙ্গাণুসমূহ",
+  "tesseract": "--_ pl এন্ডোপ্রাজমিক জালিকা\nপ্লাজমা মেমব্রেন\nসাইটোপ্লাজমীয় ধাতর\nwre acer জালিকা\neee\n_-__নিউক্লিওলাস\nডা\nনিউক্লিয়ার আবরণী\nক্রোমাটিন তু\n___ জল্তঃকোরীয় ফাঁক\nAN\nsf বন্ধ\nIN sy ~\nater\nara\nচিত্র 2.01: উদ্ভিদকোষের প্রধান অঙ্গাণুসমূহ\nP|\nএড্োপ্লাজ্মিক রেটিকুলাম মসৃণ\nSalli\nনিউক্লিও পর্দা\n্\n708]\n'রেটিকুলাম ie\nচিত্র 202: প্রাণিকোষের প্রধান অ্াগুসমূহ"
+ },
+ {
+  "id": "CHEM_483a4d8c",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_46.png",
+  "agreement": 0.3537,
+  "reference": "পারমাণবিক সংখ্যা\nমৌল\nK\nL\nM\nN\n1\nH\n1\n2\nHe\n2\n3\nLi\n2\n1\n4\nBe\n2\n2\n5\nB\n2\n3\n6\nC\n2\n4\n7\nN\n2\n5\n8\nO\n2\n6\n9\nF\n2\n7\n10\nNe\n2\n8\n11\nNa\n2\n8\n1\n12\nMg\n2\n8\n2\n13\nAl\n2\n8\n3\n14\nSi\n2\n8\n4\n15\nP\n2\n8\n5\nপারমাণবিক সংখ্যা\nমৌল\nK\nL\nM\nN\n16\nS\n2\n8\n6\n17\nCl\n2\n8\n7\n18\nAr\n2\n8\n8\n19\nK\n2\n8\n8\n1\n20\nCa\n2\n8\n8\n2\n21\nSc\n2\n8\n9\n2\n22\nTi\n2\n8\n10\n2\n23\nV\n2\n8\n11\n2\n24\nCr\n2\n8\n13\n1\n25\nMn\n2\n8\n13\n2\n26\nFe\n2\n8\n14\n2\n27\nCo\n2\n8\n15\n2\n28\nNi\n2\n8\n16\n2\n29\nCu\n2\n8\n18\n1\n30\nZn\n2\n8\n18\n2",
+  "tesseract": "পারমাণবিক | মৌল | 1\nIL,\nM|N\nপারমাণবিক | মৌল | K\nIL,\nM|N\nসংখ্যা\nসংখ্যা\n16\nHe\n17\ncl\nLi\n18\nAr\nBe\n19\n20\nCa\n21\nSc\n22\nTi\n10\n23\n11\n24\nCr\n13\n10\nNe\n25\nMn\n13\n11\nNa\n26\nFe\n14\n12\nMg\n27\nCo\n15\n13\nAl\n2\n28\nNi\n16\n14\nSi\n2\n29\nCu\n18\n15\n30\nzn\n18"
+ },
+ {
+  "id": "BIO_8a5ebe56",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 07\\Bio_Page_164_diagram_7.03.png",
+  "agreement": 0.3571,
+  "reference": "নাসিকা গহ্বর\nনাসারন্ধ্র\nগলবিল\nস্বরযন্ত্র\nট্রাকিয়া\nফুসফুস\nব্রঙ্কাস\nব্রঙ্কিওল\nচিত্র 7.03: নাসাপথ ও গলবিল",
+  "tesseract": "'লগপিকা eet\n- hfe\nrr\n}_ ges\nচিত্র 7.03: নাসাপথ ও গলবিল"
+ },
+ {
+  "id": "CHEM_478e6ee5",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_240.png",
+  "agreement": 0.3571,
+  "reference": "চৌম্বক ধর্ম বিশিষ্ট চাকা\nঅচৌম্বক পদার্থ\nচৌম্বক পদার্থ\nঘূর্ণায়মান বেল্ট\nচিত্র 10.06: চৌম্বকীয় পৃথকীকরণ",
+  "tesseract": "tres যদ বিশিষ্ট ঢাকা\npo odie lite\nWines co\n- are\nচিত্র 10.06: চৌম্বকীয় পৃথকীকরণ"
+ },
+ {
+  "id": "PHYS_713969ca",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_196.png",
+  "agreement": 0.3636,
+  "reference": "0.1\n0\n-0.1\nবিচ্যুতি (m)\n1\n2\n3\n4\nদূরত্ব (m)",
+  "tesseract": "0.1\nre\n1686\n1 2 3\nদূরত্ব)"
+ },
+ {
+  "id": "PHYS_758565d3",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_78.png",
+  "agreement": 0.3636,
+  "reference": "বেগ (m/s)\n200\n100\n0\n5\n10\n15\n20\nসময় (s)\nঅবস্থান (km)\n2.0\n1.0\n0\n5\n10\n15\n20\nসময় (s)",
+  "tesseract": "25200\n20-\n© 100\ni.\nr\n|\nT\n0\n15\n5\n0\n15\n20\nals\nসময় (5)"
+ },
+ {
+  "id": "CHEM_ad691ad1",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_48.png",
+  "agreement": 0.3922,
+  "reference": "টেবিল 3.08: শক্তিস্তরে ইলেকট্রন বিন্যাস (n = 1 থেকে 4 পর্যন্ত)\nশক্তিস্তর\nn\nশক্তিস্তর অনুযায়ী\nউপশক্তিস্তর l-এর\nমান\nl অনুযায়ী\nঅরবিটালের\nনাম\nঅরবিটালের\nপ্রতীক\nঅরবিটালে মোট\nইলেকট্রন সংখ্যা\n2(2l + 1)\nশক্তিস্তরে মোট\nইলেকট্রন সংখ্যা\n2n²\n1\n0\ns\n1s\n2\n2\n2\n0\ns\n2s\n2\n2 + 6 = 8\n1\np\n2p\n6\n3\n0\ns\n3s\n2\n2 + 6 + 10\n1\np\n3p\n6\n= 18\n2\nd\n3d\n10\n4\n0\ns\n4s\n2\n2 + 6 + 10 +\n1\np\n4p\n6\n14 = 32\n2\nd\n4d\n10\n3\nf\n4f\n14",
+  "tesseract": "টেবিল 3.08ঃ শত্তিসতরে ইলেকট্রন বিন্যাস (0 = 1 থেকে 4 পর্যন্ত)\nn\nউপশত্তিস্তর [-এর | অরবিটালের | প্রতীক\nইলেকট্রন সংখ্যা\nইলেকট্রন সংখ্যা\nমান\nনাম\n2102\n201+1)\n0\n5\n1s\n2\n2\n2s\n2\n2+6=8\n2p\n6\n3s\n2\n2+6+10\n3p\n=\n18\n3d\n10\n45\n4p\n2+6+ 10+\n4d\n10\n14 = 32\n4f\n14"
+ },
+ {
+  "id": "CHEM_09f79e26",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_208(a).png",
+  "agreement": 0.4,
+  "reference": "HCl(aq) → H⁺(aq) + Cl⁻(aq)",
+  "tesseract": "HCl(aq)\n-----> _ H*(aq) + 0080)"
+ },
+ {
+  "id": "CHEM_d993e3c1",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_198(b).png",
+  "agreement": 0.4,
+  "reference": "²₁H + ³₁H ⟶ ⁴₂He + ¹₀n + প্রচুর শক্তি",
+  "tesseract": "*H + 0 --> 4He + In + প্রচুর শত্তি"
+ },
+ {
+  "id": "CHEM_2da066cd",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_116.png",
+  "agreement": 0.4,
+  "reference": "w = SVM / 1000",
+  "tesseract": "SVM\nw=\n1000"
+ },
+ {
+  "id": "CHEM_6ccf5827",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_210.png",
+  "agreement": 0.4286,
+  "reference": "Mg + H₂SO₄ ⟶ MgSO₄ + H₂↑",
+  "tesseract": "Mg + 02304\n---> Mgs0, + Ht"
+ },
+ {
+  "id": "BIO_8c5beef0",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_21_photo 2.03.png",
+  "agreement": 0.4286,
+  "reference": "মধ্য পর্দা\nপ্রাথমিক প্রাচীর\nবহিঃস্তর\nমধ্যস্তর\nঅন্তঃস্তর\nগৌণপ্রাচীরের তিনটি স্তর\n(ক) প্রস্থচ্ছেদ\n(খ) লম্বচ্ছেদ",
+  "tesseract": "মধ্য পর্দা\nপ্রাথমিক প্রাচীর\nfi\n“a\nSe\nজল্তঃ্তর\nতিনটি a\nক প্রন্থচ্ছে\n= লম্বচ্ছেদ"
+ },
+ {
+  "id": "BIO_d280433c",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 07\\Bio_Page_165_diagram_7.04.png",
+  "agreement": 0.4583,
+  "reference": "হৃৎপিণ্ড থেকে ফুসফুসে\nকার্বন ডাই-অক্সাইড যুক্ত রক্তের প্রবেশ\nহৃৎপিণ্ডে অক্সিজেনযুক্ত\nরক্তের প্রবেশ\nপালমোনারি ধমনি\nপালমোনারি শিরা\nব্রঙ্কাস\nব্রঙ্কিওল\nঅ্যালভিওলাই\nক্ষুদ্রাকার রক্তজালিকা বা\nকৈশিক জালিকা",
+  "tesseract": "RAS থেকে ফ্কুসফুসে\nকার্বন ডাই-অস্সাইড যুক্ত রক্তের প্রবেশ\nহৎপিন্ডে অক্সিজেনযুর । \\\nপালমোনারি ধমনি\nFae প্রবেশ\nপালমোনারি শিল্পা\n=’\n_\neo লী\nware রত্ন্ভালিকা বা\nবকৈশিক জালিকা"
+ }
+]

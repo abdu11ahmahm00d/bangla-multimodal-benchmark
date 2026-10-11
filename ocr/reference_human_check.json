@@ -1,0 +1,82 @@
+[
+ {
+  "id": "PHYS_19fa8e02",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_312.png",
+  "visual_type": "circuit",
+  "agreement": 0.667,
+  "ref1": "1Ω\nA\nB\n3V\nI\n2Ω\nD\nC\n(a)\n6V\nV₁\nA\nB\nR₁= 5Ω\nR₄= 20Ω\nE\nR₂= 10Ω\nV₂\nR₃= 15Ω\nV₃\nD\nC\n(b)",
+  "ref2": "A\n1Ω\nB\n3 V\nI\n2Ω\nV1\nA\nR1 = 5Ω\nB\nO E\n6 V\nR4 = 20Ω\nR2 = 10Ω\nV2\nR3 = 15Ω\nD\nC\n(a)\nD\nV3\nC\n(b)",
+  "human_verdict": null,
+  "human_correction": null
+ },
+ {
+  "id": "CHEM_d993e3c1",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_198(b).png",
+  "visual_type": "diagram",
+  "agreement": 0.5,
+  "ref1": "²₁H + ³₁H ⟶ ⁴₂He + ¹₀n + প্রচুর শক্তি",
+  "ref2": "$^{2}_{1}\\text{H}$\n+\n$^{3}_{1}\\text{H}$\n$^{4}_{2}\\text{He}$\n+\n$^{1}_{0}\\text{n}$\n+\nপ্রচুর শক্তি",
+  "human_verdict": null,
+  "human_correction": null
+ },
+ {
+  "id": "CHEM_ea3a9b72",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_146(c).png",
+  "visual_type": "diagram",
+  "agreement": 0.833,
+  "ref1": "N2 (g) + 3H2 (g) Fe 2NH3 (g) + 92 kJ\nনাইট্রোজেন হাইড্রোজেন 200-250 atm অ্যামোনিয়া তাপ\n450°C-550°C",
+  "ref2": "N₂ (g)\n+\n3H₂ (g)\nFe\n⇌\n200-250 atm\n450°C-550°C\n2NH₃ (g)\n+\n92 kJ\nনাইট্রোজেন\nহাইড্রোজেন\nঅ্যামোনিয়া\nতাপ",
+  "human_verdict": null,
+  "human_correction": null
+ },
+ {
+  "id": "CHEM_ce1f3d94",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_156(b).png",
+  "visual_type": "diagram",
+  "agreement": 0.778,
+  "ref1": "CuSO₄ + 5H₂O → CuSO₄.5H₂O\n(পেন্টা হাইড্রেট কপার সালফেট)",
+  "ref2": "CuSO₄ + 5H₂O\nCuSO₄.5H₂O\n(পেন্টা হাইড্রোট কপার সালফেট)",
+  "human_verdict": null,
+  "human_correction": null
+ },
+ {
+  "id": "CHEM_df74a6c0",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_133.png",
+  "visual_type": "diagram",
+  "agreement": 0.88,
+  "ref1": "Mg\nMg\nMg\nMg\nMg\nMg\nMg\nMg\nMg\nMg\nMg\nম্যাগনেসিয়াম\nপরমাণু\nঅক্সিজেন\nঅণু\nম্যাগনেসিয়াম অক্সাইড\nঅণু\nচিত্র 6.02: এখানে ম্যাগনেসিয়াম ধাতু লিমিটিং বিক্রিয়ক",
+  "ref2": "Mg\nMg\nO\nO\nMg\nMg\nO\nO\nO\nO\nO\nO\nMg\nO\nO\nMg\nO\nO\nMg\nO\nO\nMg\nO\nO\nO\nO\nMg\nম্যাগনেসিয়াম পরমাণু\nO\nO\nঅক্সিজেন অণু\nMg\nO\nম্যাগনেসিয়াম অক্সাইড অণু\nচিত্র ৬.০২: এখানে ম্যাগনেসিয়াম ধাতু লিমিটিং বিক্রিয়ক",
+  "human_verdict": null,
+  "human_correction": null
+ },
+ {
+  "id": "BGS_a7fe4f76",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_27(8).jpg",
+  "visual_type": "diagram",
+  "agreement": 1.0,
+  "ref1": "A\nB\nC",
+  "ref2": "A\nB\nC",
+  "human_verdict": null,
+  "human_correction": null
+ },
+ {
+  "id": "PHYS_0053e4ac",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_302.png",
+  "visual_type": "circuit",
+  "agreement": 1.0,
+  "ref1": "1.5 V\n3 V\n+1.5 V\n-1.5 V\n-3 V",
+  "ref2": "1.5 V\n3 V\n+1.5 V\n-1.5 V\n-3 V",
+  "human_verdict": null,
+  "human_correction": null
+ },
+ {
+  "id": "CHEM_f05f40b6",
+  "img": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_157(b).png",
+  "visual_type": "diagram",
+  "agreement": 1.0,
+  "ref1": "n(CH₂=CH₂)\nইথিলিন\nO₂\n200°C, 1000 atm\n(-CH₂-CH₂-)n\nপলিথিন",
+  "ref2": "n(CH₂=CH₂)\nO₂\n(-CH₂-CH₂-)n\nইথিলিন\n200°C, 1000 atm\nপলিথিন",
+  "human_verdict": null,
+  "human_correction": null
+ }
+]

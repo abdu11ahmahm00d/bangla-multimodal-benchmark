@@ -223,6 +223,93 @@ terms. We have no Vietnamese figure control. A fairer test would OCR the VMMU
 corpus with the same Tesseract settings; if it scores better, our figures are
 simply denser, and that is a dataset-composition fact worth knowing.
 
+## How much of the reference survives checking
+
+VMMU had a native speaker verify and correct all 210 reference transcriptions.
+Ours were produced by one Gemini pass and verified by me on **5 of 131** when
+the headline numbers were first written. That is the largest unfinished part of
+the experiment, since every metric is scored against these references.
+
+A second independent Gemini pass was attempted to bound reference reliability
+remotely. It got **37 of 136 figures** before the free tier returned
+`429 RESOURCE_EXHAUSTED`, so it cannot serve as a reliability estimate. Two
+models also fail identically on the same blurry label, which is precisely the
+error that most needs catching.
+
+So the reference was checked by eye instead, stratified across visual types.
+
+| Verdict | Figures | Share |
+|---|---|---|
+| ok | 20 | 77% |
+| partial | 5 | 19% |
+| unreadable | 1 | 4% |
+| **checked** | **26** | **19% of 136** |
+
+**Six of 26 checked figures carry a defect**, all in the figures hardest to read:
+
+| Defect | Example |
+|---|---|
+| Omission | `BIO_55d67a7e` embryo sac: 6 of 24 printed labels missing |
+| Substitution | `BIO_09eaa46d`: reference reads `পালংশাক`, figure prints `কলমিশাক` |
+| Transcription slip | `CHEM_fc711770`: `Tenessine` for `Tennessine`, one dropped letter |
+| Unresolvable | `BGS_da052511`: small blurred jpg, reference and reader disagree |
+
+Correct behaviour worth recording: `CHEM_fc711770` transcribes the textbook's own
+misspelling `Cholorine` faithfully rather than "fixing" it. A reference should
+record what is printed, not what is correct.
+
+### The effect on the scores is real but not measurable on 26 figures
+
+Omissions *shrink* the reference, so a label that exists in the figure but is
+absent from the reference cannot be scored as recovered by anyone. Every OCR
+number is therefore an under-estimate by an unknown amount. Substitutions
+mis-score a word. Both bias the result.
+
+An attempt to measure that bias produced a confounded comparison which nearly
+shipped:
+
+| Set | word recall | token-F1 | CER |
+|---|---|---|---|
+| all references, as published | 39.5% | 32.4 | 72.1 |
+| verdict `ok` only | 27.1% | 21.8 | 66.8 |
+
+That looks like verification *costing* 12 points. It does not. The `ok` set
+contains **one table** and four circuits; the `partial` set contains **two
+tables**. Tables recall at 82-88% and circuits at 0%, so composition alone
+explains the difference. Broken down by type, defective references are *worse*
+on diagrams (0.0% vs 10.4%), the opposite of the headline.
+
+**Within-type comparison is the only valid test, and on 26 figures it has no
+power.** The honest statement: the published numbers carry an unquantified
+downward bias from reference omissions, and the direction of any further
+comparison is unknown.
+
+### What is robust on the verified subset
+
+Format dominates, and this survives the confound because it is computed within
+type rather than across verdicts:
+
+| visual_type | n | Tesseract word recall |
+|---|---|---|
+| **table** | 3 | **84.6%** |
+| flowchart | 2 | 50.0% |
+| graph | 4 | 27.6% |
+| formula | 4 | 23.2% |
+| diagram | 5 | 19.2% |
+| photo | 3 | 11.7% |
+| **circuit** | 4 | **0.0%** |
+
+Four of four circuits recover **zero** words. The full-set analysis produced the
+same ordering, so this is not an artefact of the verified subsample.
+
+### Consequence
+
+The headline CER of 55.04 should be read as **an upper bound on error and a
+lower bound on the shortfall**: some of it is reference incompleteness rather
+than Tesseract failure. To publish, either finish verifying all 136 references,
+or score only the verified ones and say so. Scripts are in place and the work is
+resumable with nothing redone.
+
 ## Files
 
 | Path | What |
