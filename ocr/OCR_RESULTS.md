@@ -310,6 +310,71 @@ than Tesseract failure. To publish, either finish verifying all 136 references,
 or score only the verified ones and say so. Scripts are in place and the work is
 resumable with nothing redone.
 
+## The experiment rebuilt on VMMU's terms
+
+The first attempt measured the wrong thing in three ways, all now corrected. The
+paper says: *"We construct OCR ground truth via human-AI collaboration on a
+210-question subset. We first ask o3 to transcribe all embedded text, **including
+the prompt and answer options**, then a human annotator verifies and edits."*
+
+| | First attempt | VMMU | Now |
+|---|---|---|---|
+| Unit | 131 figures | 210 questions | **136 questions** |
+| Sample share | unstated | 8.2% of 2548 | **8.8% of 1551** |
+| Reference scope | figure labels only | prompt + options + figure | **prompt + options + figure** |
+| Human verification | 5 of 131 | 210 of 210 | **26 of 136** |
+| Contenders | Tesseract | 15 VLMs | **Tesseract** |
+
+The reference scope was the substantive error. Excluding the prompt and options
+made VMMU's central claim untestable, because the prompt and options are exactly
+the text that Split-MM supplies for free.
+
+### Results, Tesseract `ben+eng` PSM 11 reading the Integrated-MM render
+
+| | n | recall ↑ | F1 ↑ | CER ↓ | WER ↓ | BLEU ↑ |
+|---|---|---|---|---|---|---|
+| all questions | 136 | **54.2%** | 55.3 | 55.0 | 64.9 | 33.6 |
+| reference verdict `ok` | 20 | 53.7% | 54.4 | 57.4 | 66.7 | 35.1 |
+| reference verdict `partial` | 5 | 38.9% | 44.7 | 63.2 | 74.9 | 29.2 |
+| reference unverified | 110 | 54.8% | 55.9 | 54.0 | 64.0 | 33.6 |
+
+CER 55.0 is the number to compare against VMMU's 6.59, with the caveat below
+about what kind of system produced it.
+
+### The finding that actually matters
+
+Mean text a reader is expected to get off one Integrated-MM page, in words:
+
+| Component | Words | Share |
+|---|---|---|
+| question (prompt) | 11.4 | 27.0% |
+| options A-D | 11.5 | 27.1% |
+| figure labels | 19.4 | 45.9% |
+| **total** | **42.2** | |
+
+**Separating text from figure removes 54% of the OCR burden.** B and D make the
+model read 42.2 words per question; Split-MM hands it 22.9 as text and asks it to
+read only 19.4. Figure labels are under half the task.
+
+This is the mechanism behind VMMU's +6-point Split-MM advantage, now quantified
+for Bengali without needing a VLM: the advantage comes mostly from *not having to
+read the question*, not from reading the figure better.
+
+Note the direction of the verdict split, which runs opposite to the confounded
+comparison above: `partial` references score *worse* (38.9% vs 53.7%), as
+expected if omissions understate recall. Composition by visual type is now close
+between the groups, so the earlier confound does not apply here.
+
+### Still not comparable to VMMU, and why
+
+VMMU's CER 6.59 comes from **frontier VLMs** reading Vietnamese. Our 55.0 comes
+from **a 2011-era classical engine** reading Bengali. Two different things are
+being measured and the gap between them is not a statement about Bengali.
+
+The experiment that would settle it is unchanged and is the highest-value run
+left: score `gemini-2.5-flash` on these same 136 Integrated-MM renders against
+this same reference. Every input is now built and waiting.
+
 ## Files
 
 | Path | What |
