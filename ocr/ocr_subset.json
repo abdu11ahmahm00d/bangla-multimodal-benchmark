@@ -2726,7 +2726,10 @@
   "rapidocr_secs": 1.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "উপরের চিত্রে আ্যানোডে কোন গ্যাস উৎপন্ন হয়?\nক্লোরিন গ্যাস হাইড্রোজেন গ্যাস\nক. হাইড্রোজেন\nখ. ক্লোরিন\nNaCl\nগ. BSCE\n'ঘ. নাইট্রোজেন\nNaOH\n‘--[p\n1 BR\nচিত্র 8.05: সোডিয়াম ক্লোরাইড দ্রবণের তড়িৎ বিশ্লেষণ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_5809d80d",
@@ -2842,7 +2845,10 @@
   "rapidocr_secs": 2.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "উৎপাদগুলোর মোট বন্ধন শক্তি (42) কত?\nCH, + Cl > CHCl + HCI বিক্রিয়ার বিক্রিয়া তাপের পরিবর্তন (AH) হিসাব করো।\nক. 1900 kJ/mol\nখ. 1999 kJ/mol\n51. 1568 kJ/mol\n© 431 kJ/mol",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_6ccf5827",
@@ -2870,7 +2876,10 @@
   "rapidocr_secs": 2.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "এই afar কোনটি বিজারিত হয়?\nMg + H,SO,\n---> _gs0, + Hot\nMg\n2H\naS\nXo",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_7424d0b1",
@@ -2898,7 +2907,10 @@
   "rapidocr_secs": 1.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "ঘন দ্রবণ তৈরি করতে কী করতে হবে?\nক. বেশি দ্রাবক যোগ করতে হবে\nখ. বেশি দ্রব যোগ করতে হবে\nগ. কম দ্রব যোগ করতে হবে\nঘ.তাপদিতে হবে\nচিত্র 6.01: লঘু দ্রবণ এবং গাঢ় দ্রবণ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_7f46d08f",
@@ -2958,7 +2970,10 @@
   "rapidocr_secs": 1.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "উপরের চিত্রটি কোন পরীক্ষা নির্দেশ করছে?\nক. তরলের সৃফুটনাসঙ্ক নির্ণয়\nখ. কঠিনের গলনাঙ্ক নির্ণয়\nগ. গ্যাসের ব্যাপন\nঘ. তরলের ব্যাপন\nচিত্র2.06: ইউরিয়ার গলনাঙ্ক নির্ণয়",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_86e0e8cb",
@@ -3014,7 +3029,10 @@
   "rapidocr_secs": 1.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "উদ্দীপকের x’ ote (i) সংযোজন বিক্রিয়া দেয় (ii) প্লাস্টিক তৈরিতে\nবিক্রিয়া:\nCHy-CSCH\n- + x\nBr.\nY\nব্যবহৃত হয় (iii) Y অপেক্ষা কম সক্রিয় নিচের কোনটি সঠিক?\nBisii\nii Sil\nWi Sil\nBi ii Sil",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_8afa4e56",
