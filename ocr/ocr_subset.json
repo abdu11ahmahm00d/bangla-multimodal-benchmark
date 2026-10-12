@@ -3853,7 +3853,10 @@
   "rapidocr_secs": 1.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "স্থির তাপমাত্রায় গ্যাসের চাপ (2) এবং আয়তন (V) এর সম্পর্ক কেমন?\nক. সমানুপাতিক\nখ.ব্যস্তানুপাতিক\nগ. সমান\nঘ. বর্গের সমানুপাতিক\nee\nচিত্র5.12: আবদ্ধ বাতাসে চাপ প্রয়োগ করলে বাতাস সংকুচিত হয়।",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_3fb79454",
@@ -3973,7 +3976,10 @@
   "rapidocr_secs": 2.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রের বিভিন্ন দশা (0 থেকে 9) ক্রমানুসারে কী প্রকাশ করছে?\nক. একটি পূর্ণ স্পন্দনের বিভিন্ন মুহূর্তের অবস্থা\nখ. তাপমাত্রার পরিবর্তন\nঘ. বিদ্যুৎ প্রবাহ\n0\n;\nv\n6\neee\nq\nved\n(}\niO)\nQ\n8\n4\n(5\n@\nঢা\n1\n6)",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_610cd018",
@@ -4205,7 +4211,10 @@
   "rapidocr_secs": 2.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "দুটি আয়নার মধ্যে মোমবাতি রাখলে একাধিক প্রতিবিম্ব সৃষ্টি হওয়ার\nআয়না (স.) আয়না 1)\nমূল কারণ কী?\nae\nDif\nক. আলোর শোষণ\nATE\n{fh\na\ni\n|)\n1\nখ. আলোর বারবার প্রতিফলন\nmx\nkeg\nগ. আলোর প্রতিসরণ\n'ঘ আলোর বিচ্ঞুরণ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_968bda3d",
@@ -4314,7 +4323,10 @@
   "rapidocr_secs": 0.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "প্রদত্ত চিত্রে শব্দ তরঙ্গের সঞ্চালনের সাথে কোন প্রতীকটি ব্যবহার করে\nতরঙ্গদৈর্ঘ্য নির্দেশ করা হয়েছে?\nAe\nক.) (Lambda)\nLy (Mu)\n%\n91. v (Nu)\nঘ্যা(স)\nsae",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_a8e3ee11",
@@ -4368,7 +4380,10 @@
   "rapidocr_secs": 0.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে নিমভ্ভিত বস্তুর নিচের পৃষ্ঠে 02 এবং উপরের পৃষ্ঠে 01 চাপের ক্ষেত্রে\nকোনটি সঠিক?\nক.ঢাস22\n_-\nXL P1=P2\nOT. P2>P1\nঘ. উভয় চাপই শূন্য\naman\nhi\nh\nli",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_b60111de",
@@ -4421,7 +4436,10 @@
   "rapidocr_secs": 0.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে 4 বিন্দুটি কী নির্দেশ করে?\nক. প্রকৃত প্রসারণ\nখ. পাত্রের প্রসারণের কারণে তরলের তল নেমে যাওয়া\nগ. বাষ্পীভবন বিন্দু\nঘ. স্থির তাপমাত্রা বিন্দু\n- qe\nএ পারদ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_c54908b6",
