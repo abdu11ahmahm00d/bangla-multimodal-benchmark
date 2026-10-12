@@ -445,14 +445,24 @@ instead: **dots.ocr** (rednote-hilab), Q4_K_M, via `llama-server` CUDA with the
 F16-quantised mmproj, `-ngl 99 -fa on`, context 8192, temperature 0, on the same
 136 Integrated-MM renders and the same reference.
 
-| system | n | recall | token-F1 | CER | WER | BLEU |
-|---|---|---|---|---|---|---|
-| dots.ocr (OCR specialist, local) | 136 | **62.1%** | **64.4** | 60.1 | **54.1** | **34.0** |
-| Tesseract `ben+eng` | 136 | 58.5% | 59.4 | **49.7** | 61.2 | **34.2** |
+| system | n | recall | token-F1 | CER-seq | CER-bag | WER | BLEU | ANLS-W | ANLS-C |
+|---|---|---|---|---|---|---|---|---|---|
+| dots.ocr (local) | 136 | **62.1** | **64.4** | 60.1 | **24.5** | **54.1** | 34.0 | **36.6** | **45.5** |
+| Tesseract `ben+eng` | 136 | 58.5 | 59.4 | **49.7** | 25.6 | 61.2 | **34.2** | 19.4 | 34.9 |
+| degeneracy | | | | | | | | ok 136 / empty 0 / runaway 0, both systems | |
 
 *Both systems read the same Integrated-MM renders (PSM 11 for Tesseract). Input-matched
 as of the Section-2 re-run; the earlier table, in which Tesseract read the bare source
-figure, is superseded.*
+figure, is superseded. CER-seq is order-sensitive Levenshtein over graphemes; CER-bag is
+the order-insensitive multiset version and is the primary figure-OCR measure, since diagram
+labels have no true reading order. ANLS-W/C follow OCRBench v2 (threshold 0.5, mean over
+items); ok-only columns equal the headline here because neither system produced a
+degenerate hypothesis in this run.*
+
+*Reading the dissociation: dots.ocr wins on words (recall, F1, WER, both ANLS) and Tesseract
+wins on sequence CER, while bag-CER is nearly tied (24.5 vs 25.6). ANLS is the sharpest
+separator — dots.ocr nearly doubles Tesseract on ANLS-W (36.6 vs 19.4) — because the 0.5
+threshold zeroes total misses, which is most of what separates the two on hard figures.*
 | gemini-3.1-flash-lite (quota-capped) | 29 | 85.2% | 78.9 | 27.2 | 36.5 | 57.5 |
 
 dots.ocr wins on recall, token-F1, WER and BLEU; **Tesseract keeps the lower CER**.

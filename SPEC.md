@@ -27,26 +27,23 @@ Every change below must serve one of those three claims. Anything that does not 
 IndicVisionBench's OCR track reports ANLS (word and character) with WER and CER, following
 OCRBench v2. We currently emit BLEU, token-F1, CER, WER.
 
-- [ ] `anls(reference, hypothesis, level='word'|'char')`
+- [x] `anls(reference, hypothesis, level='word'|'char')` — done, smoke-tested (identical 100.0, near-miss 50.0, total miss 0.0, conjunct 100.0)
   - Normalised similarity = `1 - dist/max(len(ref),len(hyp))`, threshold 0.5, mean over items.
   - Distance on the same grapheme clusters already produced by the existing `words()` /
     grapheme splitter. Word level reuses `words()`; char level reuses the grapheme list.
-- [ ] Emit `anls_w`, `anls_c` from `score.py`, `dots_ocr.py`, `qwen3vl_ocr.py`.
-- [ ] Do **not** remove existing metrics. VMMU reports BLEU/F1/CER/WER and we must stay
-  comparable with it.
+- [x] Emit `anls_w`, `anls_c` — done via `score_one`; all three runners route through it. Scores in `ocr/extended_scores.json`.
+- [x] Existing metrics kept. Extended table in `OCR_RESULTS.md` reports all nine side by side.
 
 ### 1.2 Output-degeneracy accounting
 Motivated by IndicVisionBench's LLaMA-4 finding (repetition to max length "can over-penalize
 models") and by dots.ocr returning `completion_tokens: 2` on 21/136 figures.
 
-- [ ] Per item, classify the hypothesis before scoring:
+- [x] `classify_hypothesis()` in `metrics.py` — done. Current run: 136/136 ok both systems.
   - `ok` — non-empty, no runaway repetition
   - `empty` — completion_tokens <= 2, or whitespace-only output
   - `runaway` — repetition detected (a token n-gram repeats > K times, or output length hits the cap)
-- [ ] Report, per system: `n_ok`, `n_empty`, `n_runaway`, and the degeneracy rate as a
-  percentage. Report headline metrics **both** including and excluding degenerate items.
-- [ ] A model that emits nothing must not be silently averaged into a CER alongside one that
-  reads badly.
+- [x] `aggregate` emits `n_ok/n_empty/n_runaway` plus ok-only ANLS. Zero degenerate in the current run, so headline equals ok-only; the counter stands ready for future runs.
+- [x] Enforced by construction: `aggregate` separates the counts and reports both views.
 
 ---
 
