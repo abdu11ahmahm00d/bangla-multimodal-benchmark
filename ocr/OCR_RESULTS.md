@@ -145,32 +145,44 @@ anchor; a handful of scattered words around a drawing gives it nothing.
 
 | visual_type | n | bag-CER ↓ | token-F1 ↑ | WER ↓ |
 |---|---|---|---|---|
-| table | 16 | **18.1** | 74.6 | 43.3 |
-| graph | 6 | **52.3** | 39.7 | 70.1 |
-| diagram | 74 | 56.2 | 27.6 | 84.7 |
-| photo | 8 | 69.6 | 17.3 | 97.4 |
-| formula | 21 | 70.4 | 18.8 | 90.7 |
-| circuit | 4 | **83.0** | 0.0 | 100.0 |
+| flowchart | 2 | **18.3** | 69.7 | 64.2 |
+| formula | 21 | **20.0** | 62.4 | 55.6 |
+| diagram | 77 | 24.0 | 61.3 | 60.1 |
+| graph | 6 | 24.3 | 54.6 | 57.9 |
+| circuit | 3 | 26.5 | 49.4 | 65.3 |
+| photo | 10 | 29.2 | 60.8 | 60.9 |
+| table | 17 | 39.5 | 49.5 | 73.1 |
 
-**Tables are the one content type Tesseract handles well.** Ruled cells give it
-something to lock onto. Circuits are worst in absolute terms — rotated
-schematic diagrams defeat it entirely (token-F1 0.0). Diagrams are 57% of the
-dataset and sit in the middle of the range.
+*Measured on the Integrated-MM render (question + options + figure as one page), so these
+numbers reflect whole-page reading for items whose figure is of each type — not
+figure-text reading alone. Formulas and flowcharts read best; tables read worst, because a
+dense figure contributes the most reference words that Tesseract misses. Circuits no
+longer score zero here: the readable question text lifts every type. For figure-text-only
+numbers, which isolate what the figure contributes, see the format-cost experiment
+(`ocr/FORMAT_OCR_COST.md`), where circuits recover 0.0%.*
 
 ## Method
 
-**Subset.** 210 questions drawn with a fixed seed (20261005), stratified by
-`visual_type` with a floor of 8 so every type is represented, then collapsed to
-the **155 distinct figures** those questions touch (55 questions were image
-duplicates). 24 figures contain no embedded text and are excluded — there is
-nothing to read. VMMU scored 210 questions; we score every figure once.
+**Subset.** 136 questions sampled at the question level (seed 20261005), stratified
+by `visual_type` with a floor of 8 so every type is represented. The 136 touch 136
+distinct figures — one question per figure, verified, so figure is a well-defined
+unit and no clustering correction is required within this sample. Subject allocation
+mirrors the collection to integer rounding (Biology 52/38.2%, Chemistry 51/37.5%,
+Physics 30/22.1%, BGS 3/2.2% vs 38.2/37.2/22.1/2.5% population). The full collection
+holds 1,551 questions over 401 distinct figures (mean 3.87 questions per figure, max 20),
+where clustering would matter; that correction is documented for any future expansion.
+
+Stratification is a deliberate deviation: VMMU drew its subset without stratifying. Ours
+guarantees coverage of rare types — circuits (1.0% of figures) and flowcharts (0.5%) —
+because text density varies sharply between types and a proportional draw would very
+likely have omitted both.
 
 **Reference transcription.** Gemini, image only, **never shown the question or
 options** — otherwise it could reconstruct labels from context and "read" text
 that is genuinely illegible, inflating the reference and penalising the engine
 for the wrong reason.
 
-**Verification.** 5 of 7 sampled references checked by eye against the images.
+**Verification.** 26 of 136 references checked by eye against the images; ~23% carry defects (omissions concentrate in dense diagrams). All reported error is therefore an upper bound. See "How much of the reference survives checking" below.
 All faithful, including a 39-line transcription of a dense oxidation-number
 table. One real error found and corrected: Gemini wrote `অ্যাদ্রেনাল` in one
 figure and `অ্যাডরেনাল` in another; the figure reads `অ্যাডরেনাল`.

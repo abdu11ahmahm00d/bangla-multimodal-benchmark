@@ -85,23 +85,21 @@ inputs, dots.ocr scores 58.1% recall against Tesseract's 14.7% — not the 54.2%
 
 ---
 
-## 5. Restate the subset as a question-level sample
+## 5. Restate the subset as a question-level sample — DONE
 
-Current position: 136 figures carrying 8.8% of 1,551 questions, against VMMU's 210/2,548 = 8.2%,
-and IndicVisionBench's ~88 per language. 136 is defensible on both axes but was reached by
-arithmetic rather than design.
-
-- [ ] State in `OCR_RESULTS.md` and the eventual paper: sampling was **question-level** at
-      VMMU's proportion; the unit of OCR is the **figure**; figures-per-question averages 1.0
-      after subsetting (136 questions, 136 distinct figures — verify this is still true).
-- [ ] Report the figure-sharing rate in the full dataset (1,551 questions over ~371 distinct
-      figures) as the reason questions and figures diverge at dataset scale.
-- [ ] Document the stratification: by `visual_type` with a floor of 8, because diagrams are the
-      majority class and text density varies sharply between types. Note that **VMMU did not
-      stratify** — this is a deliberate deviation and must be declared as one.
-- [ ] Keep the seed (`20261005`) and state it, so the sample is reproducible.
-
----
+- [x] Method section in `OCR_RESULTS.md` rewritten: question-level sample (seed 20261005),
+  136 questions on 136 distinct figures (verified, one per figure), subject allocation
+  mirroring the collection (52/51/30/3), full-dataset sharing rate stated (1,551 over 401,
+  mean 3.87, max 20).
+- [x] Stratification deviation declared: by `visual_type` with floor of 8; VMMU did not
+  stratify. Rare-type oversampling justified by where the finding lives.
+- [x] By-visual-type table recomputed on the final subset over Integrated-MM renders, with
+  the caption stating it measures whole-page reading, not figure-text alone. Cross-pointer
+  to `FORMAT_OCR_COST.md` for the figure-only numbers.
+- [x] Verification line updated: 26 of 136, ~23% defects, error as upper bound.
+- [x] Mid-execution correction recorded: the proportional re-sample initially collided on
+  two figures (picker excluded used questions but not used figures); both re-picked to
+  distinct figures of the same type, preserving 136/136. Picker fixed, not just the data.
 
 ## 6. Reference verification
 
