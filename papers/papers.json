@@ -1,0 +1,14 @@
+{
+  "papers": [
+    {"title":"BanglaVerse Bengali culture VLM benchmark","author":"Tabib","file":"banglaverse-2026.pdf","source":"arxiv","url":"https://arxiv.org/pdf/2603.21165"},
+    {"title":"IndicVisionBench Indic VLM benchmark OCR","author":"","file":"indicvisionbench-2025.pdf","source":"arxiv","url":"https://arxiv.org/pdf/2511.04727"},
+    {"title":"LinguaMark Multimodal Models Speak Fairly","author":"","file":"linguamark-2025.pdf","source":"arxiv","url":"https://arxiv.org/pdf/2507.07274"},
+    {"title":"Evaluating LLMs Multilingual Capabilities for Bengali","author":"","file":"bengali-llm-eval-2025.pdf","source":"arxiv","url":"https://arxiv.org/pdf/2507.23248"},
+    {"title":"Bengali-Loop Bangla ASR diarization benchmark","author":"Tabib","file":"bengali-loop-2026.pdf","source":"arxiv","url":"https://arxiv.org/pdf/2602.14291"},
+    {"title":"M3-VQA multimodal multi-entity multi-hop benchmark","author":"Ma","file":"m3vqa-2026.pdf","url":"https://aclanthology.org/2026.acl-long.1888.pdf"},
+    {"title":"Bengali VQA benchmark","author":"Hasan","file":"bengali-vqa-2025.pdf","source":"arxiv"},
+    {"title":"Bengali Visual Question Answering VQA 2.0","author":"Rafi","file":"bengali-vqa2-2022.pdf","source":"arxiv"},
+    {"title":"Bengali CLEVR synthetic visual reasoning","author":"Hasan","file":"bengali-clever-2023.pdf","source":"arxiv"},
+    {"title":"BanglaProtha Bengali cultural multimodal","author":"Fahim","file":"banglaprotha-2026.pdf","source":"arxiv"}
+  ]
+}

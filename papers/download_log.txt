@@ -1,0 +1,43 @@
+[2026-10-12 16:12:24] === Bulk PDF Download Start ===
+[2026-10-12 16:12:24] PROCESS: BanglaVerse Bengali culture VLM benchmark -> banglaverse-2026.pdf.pdf
+[2026-10-12 16:12:24] FOUND: https://arxiv.org/pdf/2603.21165
+[2026-10-12 16:12:31] OK: banglaverse-2026.pdf.pdf — 6898216 bytes
+[2026-10-12 16:12:31] PROCESS: IndicVisionBench Indic VLM benchmark OCR -> indicvisionbench-2025.pdf.pdf
+[2026-10-12 16:12:31] FOUND: https://arxiv.org/pdf/2511.04727
+[2026-10-12 16:14:01] OK: indicvisionbench-2025.pdf.pdf — 44439074 bytes
+[2026-10-12 16:14:01] PROCESS: LinguaMark Multimodal Models Speak Fairly -> linguamark-2025.pdf.pdf
+[2026-10-12 16:14:01] FOUND: https://arxiv.org/pdf/2507.07274
+[2026-10-12 16:14:16] OK: linguamark-2025.pdf.pdf — 5819511 bytes
+[2026-10-12 16:14:16] PROCESS: Evaluating LLMs Multilingual Capabilities for Bengali -> bengali-llm-eval-2025.pdf.pdf
+[2026-10-12 16:14:16] FOUND: https://arxiv.org/pdf/2507.23248
+[2026-10-12 16:14:16] OK: bengali-llm-eval-2025.pdf.pdf — 1566420 bytes
+[2026-10-12 16:14:16] PROCESS: Bengali-Loop Bangla ASR diarization benchmark -> bengali-loop-2026.pdf.pdf
+[2026-10-12 16:14:16] FOUND: https://arxiv.org/pdf/2602.14291
+[2026-10-12 16:14:17] OK: bengali-loop-2026.pdf.pdf — 253636 bytes
+[2026-10-12 16:14:17] PROCESS: M3-VQA multimodal multi-entity multi-hop benchmark -> m3vqa-2026.pdf.pdf
+[2026-10-12 16:14:17] FOUND: https://aclanthology.org/2026.acl-long.1888.pdf
+[2026-10-12 16:14:52] OK: m3vqa-2026.pdf.pdf — 7799394 bytes
+[2026-10-12 16:14:52] PROCESS: Bengali VQA benchmark -> bengali-vqa-2025.pdf.pdf
+[2026-10-12 16:14:52] SEARCH: "Bengali VQA benchmark" Hasan filetype:pdf site:arxiv.org
+[2026-10-12 16:14:56] FOUND: https://arxiv.org/pdf/2508.19887
+[2026-10-12 16:14:58] OK: bengali-vqa-2025.pdf.pdf — 1545981 bytes
+[2026-10-12 16:14:58] PROCESS: Bengali Visual Question Answering VQA 2.0 -> bengali-vqa2-2022.pdf.pdf
+[2026-10-12 16:14:58] SEARCH: "Bengali Visual Question Answering VQA 2.0" Rafi filetype:pdf site:arxiv.org
+[2026-10-12 16:14:59] FOUND: https://arxiv.org/pdf/2603.21165
+[2026-10-12 16:15:08] OK: bengali-vqa2-2022.pdf.pdf — 6898216 bytes
+[2026-10-12 16:15:08] PROCESS: Bengali CLEVR synthetic visual reasoning -> bengali-clever-2023.pdf.pdf
+[2026-10-12 16:15:08] SEARCH: "Bengali CLEVR synthetic visual reasoning" Hasan filetype:pdf site:arxiv.org
+[2026-10-12 16:15:11] FOUND: https://arxiv.org/pdf/2603.21165
+[2026-10-12 16:15:22] OK: bengali-clever-2023.pdf.pdf — 6898216 bytes
+[2026-10-12 16:15:22] PROCESS: BanglaProtha Bengali cultural multimodal -> banglaprotha-2026.pdf.pdf
+[2026-10-12 16:15:22] SEARCH: "BanglaProtha Bengali cultural multimodal" Fahim filetype:pdf site:arxiv.org
+[2026-10-12 16:15:27] FAIL: No PDF URL found
+[2026-10-12 16:15:27] === Summary: Downloaded=9, Failed=1, Skipped=0 ===
+[2026-10-12 16:18:00] === Bulk PDF Download Start ===
+[2026-10-12 16:18:00] PROCESS: ChitroJera regionally relevant VQA Bangla -> chitrojera-2025.pdf.pdf
+[2026-10-12 16:18:00] FOUND: https://arxiv.org/pdf/2410.14991
+[2026-10-12 16:18:17] OK: chitrojera-2025.pdf.pdf — 10148451 bytes
+[2026-10-12 16:18:17] PROCESS: Bangla-Bayanno Bengali VQA LLM translation refinement -> bangla-bayanno-2025.pdf.pdf
+[2026-10-12 16:18:17] FOUND: https://arxiv.org/pdf/2508.19887
+[2026-10-12 16:18:18] OK: bangla-bayanno-2025.pdf.pdf — 1545981 bytes
+[2026-10-12 16:18:18] === Summary: Downloaded=2, Failed=0, Skipped=0 ===
