@@ -50,7 +50,11 @@
   "rapidocr_secs": 1.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "উল্লিখিত ছবিটি কী নির্দেশ করে?\nক. জাতীয় স্মৃতিসৌধ\nখ. জলেকেন্দ্রীয় শহীদ মিনার\nগ. প্রথম শহীদ মিনার\n'ঘ. সোহরাওয়ার্দী উদ্যান\ny",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "unreadable",
+  "verified_by": "eye",
+  "verify_note": "memorial photo, plaque text illegible at this resolution; reference supplies specific plaque wording that cannot have been read - inferred, not transcribed"
  },
  {
   "id": "BGS_a7fe4f76",
@@ -1057,7 +1061,10 @@
   "rapidocr_secs": 3.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত উপাদানগুলোর মধ্যে কোন কোষটির দুই প্রান্ত সরু ও\nক. ট্রাকিড (Tracheid)\nখ. ভেসেল\nগ. জাইলেম ফাইবার\n& সিভনল\n|\norm stem\nরা",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_7ad44080",
@@ -1202,7 +1209,10 @@
   "rapidocr_secs": 2.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত মধ্যপর্দাটি প্রাথমিকভাবে কোন রাসায়নিক পদার্থ দিয়ে\nগঠিত?\nevs oe\nad\nক. সেলুলোজ ও হেমিসেলুলোজ\nলা\nখ. লিগনিন ও সুবেরিন\nad\na\nগ. পেকটিন\nwere | ভিনটজ্দ\n'ঘ. কাইটিন ও পেপটিডোগ্লাইকান\nso meee\ncome",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_8dba8036",
@@ -1503,7 +1513,11 @@
   "rapidocr_secs": 1.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত 'ক' চিহ্নিত পরজীবী উদ্ভিদটি পোষক গাছের দেহে কোন\nবিশেষ চোষক অঙ্গ প্রবেশ করিয়ে খাদ্য শোষণ করে?\n1\nx\nক. হস্টোরিয়াম (Haustorium)\nখ. রাইজোয়েড\nSy\nx\nগ. মুলরোম\nঘ. টেস্ড্রিল",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "unreadable",
+  "verified_by": "eye",
+  "verify_note": "two panels (dodder on host + botanical sketch); right-panel labels too small to confirm, reference terms (অস্টোরিয়া/হস্টোরিয়াম/অনুপ্রস্থ/ছেদ) do not obviously correspond to what is visible"
  },
  {
   "id": "BIO_aab1970f",
@@ -1782,14 +1796,16 @@
   "visual_type": "photo",
   "reference": "I did not find any text in the image.",
   "ref_model": "gemini-3.1-flash-lite-preview",
-  "verified": false,
-  "verified_by": null,
+  "verified": true,
+  "verified_by": "eye",
   "errors": [],
   "tesseract": "ae = we\nNY\n4 810\n}\n8.\n16\nZ\nMt\naie\ntr\nSe",
   "tesseract_psm": 11,
   "tesseract_secs": 0.4,
   "tesseract_integrated": "চিত্রে প্রদর্শিত প্রাণী কোন বৈশিষ্ট্যের কারণে হেটারোট্রফিক (পরভোজী)?\n~ gh\nক. এদের কোষপ্রাচীর নেই বলে\nখ. এদের প্লাস্টিড নেই বলে\n~\n|\nগ. এদের মাইটোকস্তরিয়া নেই বলে\n€15\nঘ. এদের নিউক্লিয়াস নেই বলে\nron\nFa",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verdict": "exclude",
+  "verify_note": "tiger photograph, no text present; reference correctly says so, nothing to score"
  },
  {
   "id": "BIO_d280433c",
@@ -2090,14 +2106,16 @@
   "visual_type": "photo",
   "reference": "x",
   "ref_model": "gemini-3.1-flash-lite-preview",
-  "verified": false,
-  "verified_by": null,
+  "verified": true,
+  "verified_by": "eye",
   "errors": [],
   "tesseract": "",
   "tesseract_psm": 11,
   "tesseract_secs": 0.9,
   "tesseract_integrated": "নিচের চিহ্নটি কোন ধরনের পদার্থের বিপদ নির্দেশ করে?\nক. বিষাক্ত পদার্থ\n/ 9\noe >\nখ. উত্তেজক পদার্থ\nগস্বাস্থ্য ঝুঁকিপূর্ণ পদার্থ\nLy\n'ঘ. বিস্ফোরক পদার্থ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verdict": "exclude",
+  "verify_note": "pure illustration (sclerenchyma fibre), no text; reference value x is spurious"
  },
  {
   "id": "CHEM_06da92e5",
@@ -4048,7 +4066,10 @@
   "rapidocr_secs": 2.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "অনুসারে গ্রাফাইটের আপেক্ষিক রোধ কত?\nপদার্থ | আপেক্ষিক রোধ (ঠ m)\nক.2.50 x 10°-6 Om\nরুপা\n1.59 x 10-8\nখ.1.59 * 10*8Om\nগ.1.00 1012 07\nতামা\n1.68 x 1078\nঘ.130 x 10°(16} Om\nসোনা\n2.44 x 10-8\nগ্রাফাইট\n2.50 x 107°\nহীরা\n1.00 1012\nবাতাস\n1.30 1016",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_64eb1d83",
