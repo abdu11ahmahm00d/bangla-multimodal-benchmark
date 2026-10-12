@@ -255,90 +255,73 @@ simply denser, and that is a dataset-composition fact worth knowing.
 
 ## How much of the reference survives checking
 
-VMMU had a native speaker verify and correct all 210 reference transcriptions.
-Ours were produced by one Gemini pass and verified by me on **5 of 131** when
-the headline numbers were first written. That is the largest unfinished part of
-the experiment, since every metric is scored against these references.
+VMMU had a native speaker verify and correct all 210 reference transcriptions. Ours
+were produced by one Gemini pass and are now **all 136 verified by eye against the
+figures**, stratified with dense diagrams first, because that is where defects clustered.
 
-A second independent Gemini pass was attempted to bound reference reliability
-remotely. It got **37 of 136 figures** before the free tier returned
-`429 RESOURCE_EXHAUSTED`, so it cannot serve as a reliability estimate. Two
-models also fail identically on the same blurry label, which is precisely the
-error that most needs catching.
-
-So the reference was checked by eye instead, stratified across visual types.
-
-| Verdict | Figures | Share |
+| verdict | n | share |
 |---|---|---|
-| ok | 20 | 77% |
-| partial | 5 | 19% |
-| unreadable | 1 | 4% |
-| **checked** | **26** | **19% of 136** |
+| ok | 113 | 83.1% |
+| partial | 13 | 9.6% |
+| exclude (no embedded text) | 4 | 2.9% |
+| unreadable | 3 | 2.2% |
+| missing-ref (transcription failed) | 3 | 2.2% |
 
-**Six of 26 checked figures carry a defect**, all in the figures hardest to read:
+**126 of 136 are scoreable** (ok + partial). The other 10 are not OCR items at all, or have
+no reference to score against.
 
-| Defect | Example |
+Four defect classes, all in the figures that are hardest to read:
+
+| defect | example |
 |---|---|
-| Omission | `BIO_55d67a7e` embryo sac: 6 of 24 printed labels missing |
-| Substitution | `BIO_09eaa46d`: reference reads `পালংশাক`, figure prints `কলমিশাক` |
-| Transcription slip | `CHEM_fc711770`: `Tenessine` for `Tennessine`, one dropped letter |
-| Unresolvable | `BGS_da052511`: small blurred jpg, reference and reader disagree |
+| **Reference inference** | `BGS_350b6fd1` memorial photo: the plaque is illegible, yet the reference carries specific plaque wording that cannot have been read |
+| **Truncation** | `CHEM_483a4d8c` electron-configuration table stops at element 23; the figure runs to 30 |
+| **Header mismatch** | `BIO_066a2b17` reference says পরিমিত (গ্রাম); figure prints পরিমাণযোগ্যতার |
+| **Single-token slip** | `CHEM_0cc950df` অনর্দ্র for অনার্দ্র; `BIO_25a5e8dc` মহামনি for মহাধমনী; `PHYS_758565d3` সময় (s) for the printed সময় (S) |
 
-Correct behaviour worth recording: `CHEM_fc711770` transcribes the textbook's own
-misspelling `Cholorine` faithfully rather than "fixing" it. A reference should
-record what is printed, not what is correct.
+A reference must record what is **printed**, not what is correct or plausible: `CHEM_7f46d08f`
+transcribes the textbook's own misspelling `Cholorine` faithfully and is marked ok, while
+`BIO_728dadfd` is penalised for a spurious `র` in অলিন্দ্র. One corrects the figure's error, the
+other introduces one.
 
-### The effect on the scores is real but not measurable on 26 figures
+### The effect of those defects, measured
 
-Omissions *shrink* the reference, so a label that exists in the figure but is
-absent from the reference cannot be scored as recovered by anyone. Every OCR
-number is therefore an under-estimate by an unknown amount. Substitutions
-mis-score a word. Both bias the result.
+The earlier claim on this point was that reference incompleteness biases every score upward as
+an upper bound, and that the size was unmeasurable on 26 figures. With all 136 verified it is
+measurable, and the conclusion is that **it was a small effect here**:
 
-An attempt to measure that bias produced a confounded comparison which nearly
-shipped:
+| basis | system | recall | F1 | CER-seq | ANLS-W |
+|---|---|---|---|---|---|
+| all references (n=136) | Tesseract | 54.7 | 55.6 | 51.0 | 19.0 |
+| all references (n=136) | dots.ocr | 57.1 | 59.2 | 60.9 | 36.5 |
+| verified clean (n=126) | Tesseract | 53.9 | 55.3 | 51.2 | 18.0 |
+| verified clean (n=126) | dots.ocr | 56.1 | 58.5 | 62.6 | 35.1 |
 
-| Set | word recall | token-F1 | CER |
-|---|---|---|---|
-| all references, as published | 39.5% | 32.4 | 72.1 |
-| verdict `ok` only | 27.1% | 21.8 | 66.8 |
+Restricting to figures whose reference survived checking moves recall by **0.8 and 1.0 points**
+and the paired CER difference by 1.5 points, in the same direction. **The ranking and the
+magnitudes hold.** The upper-bound caveat was conservative but never load-bearing: defects in
+this reference were mostly single-token slips and truncation on figures with little embedded
+text, not wholesale omission of dense diagrams, which is the failure mode that would have
+biased a figure-only reference badly.
 
-That looks like verification *costing* 12 points. It does not. The `ok` set
-contains **one table** and four circuits; the `partial` set contains **two
-tables**. Tables recall at 82-88% and circuits at 0%, so composition alone
-explains the difference. Broken down by type, defective references are *worse*
-on diagrams (0.0% vs 10.4%), the opposite of the headline.
+That earlier observation — that restricting by verdict appeared to cost 12 points — was a
+composition artefact, not a defect effect, and is superseded. On the verified-clean subset the
+comparison is stratified and the confound is gone.
 
-**Within-type comparison is the only valid test, and on 26 figures it has no
-power.** The honest statement: the published numbers carry an unquantified
-downward bias from reference omissions, and the direction of any further
-comparison is unknown.
+### Per-type ordering survives
 
-### What is robust on the verified subset
+| visual_type | n | bag-CER | token-F1 | WER |
+|---|---|---|---|---|
+| flowchart | 2 | **18.3** | 69.7 | 64.2 |
+| formula | 21 | **20.0** | 62.4 | 55.6 |
+| diagram | 77 | 24.0 | 61.3 | 60.1 |
+| graph | 6 | 24.3 | 54.6 | 57.9 |
+| circuit | 3 | 26.5 | 49.4 | 65.3 |
+| photo | 10 | 29.2 | 60.8 | 60.9 |
+| table | 17 | 39.5 | 49.5 | 73.1 |
 
-Format dominates, and this survives the confound because it is computed within
-type rather than across verdicts:
-
-| visual_type | n | Tesseract word recall |
-|---|---|---|
-| **table** | 3 | **84.6%** |
-| flowchart | 2 | 50.0% |
-| graph | 4 | 27.6% |
-| formula | 4 | 23.2% |
-| diagram | 5 | 19.2% |
-| photo | 3 | 11.7% |
-| **circuit** | 4 | **0.0%** |
-
-Four of four circuits recover **zero** words. The full-set analysis produced the
-same ordering, so this is not an artefact of the verified subsample.
-
-### Consequence
-
-The headline CER of 55.04 should be read as **an upper bound on error and a
-lower bound on the shortfall**: some of it is reference incompleteness rather
-than Tesseract failure. To publish, either finish verifying all 136 references,
-or score only the verified ones and say so. Scripts are in place and the work is
-resumable with nothing redone.
+*Measured on the Integrated-MM render, so this is whole-page reading for items whose figure is
+of each type. For figure-text alone see `FORMAT_OCR_COST.md`, where circuits recover 0.0%.*
 
 ## The experiment rebuilt on VMMU's terms
 

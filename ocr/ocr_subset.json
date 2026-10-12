@@ -4464,7 +4464,11 @@
   "tesseract_secs": 0.5,
   "rapidocr_secs": 2.2,
   "tesseract_integrated": "1018 ভরের একটা স্থির বস্তুর উপর 105 ব্যাপী 1014 বল প্রয়োগ করা\nহয়েছে। 205 পর বস্তুটির গতিশক্তি কত?\nT=zmv\n® 250d\nখ. 5004\nগ. 17504\nঘ.10004",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "missing-ref",
+  "verified_by": "eye",
+  "verify_note": "figure clearly reads T = 1/2 mv^2; reference is [TRANSCRIPTION FAILED]; needs transcription before scoring"
  },
  {
   "id": "PHYS_b19380b6",
@@ -4610,7 +4614,10 @@
   "rapidocr_secs": 1.0,
   "tesseract_psm": 11,
   "tesseract_integrated": "খাঁটি পরিবাহী পদার্থের (যেমন রূপা বা তামা) পরিবাহিতা সাধারণ\nকুপরিবাহী পদার্থের তুলনায় কেমন হয়?\nঢেনল্_\nক. অনেক বেশি হয়\nখ. অনেক কম হয়\nগ শূন্য হয়\nঘ. সমান থাকে",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_c7cbc3d8",
@@ -4663,6 +4670,9 @@
   "rapidocr_secs": 1.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "আয়তন প্রসারণ GE (y) এবং দৈর্ঘ্য প্রসারণ GE (a) এর মধ্যে সঠিক\nসম্পর্ক কোনটি?\nক.-0\nLy=20\na. y=3a\nWy=als",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  }
 ]

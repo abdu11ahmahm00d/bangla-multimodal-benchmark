@@ -101,22 +101,21 @@ inputs, dots.ocr scores 58.1% recall against Tesseract's 14.7% — not the 54.2%
   two figures (picker excluded used questions but not used figures); both re-picked to
   distinct figures of the same type, preserving 136/136. Picker fixed, not just the data.
 
-## 6. Reference verification
+## 6. Reference verification — DONE
 
-26 of 136 verified by eye; ~23% carry defects (omissions, substitutions, transcription slips,
-unresolvable), concentrated in dense diagrams — precisely where OCR is hardest. Direction of
-bias: omissions **understate** every system's recall, so all reported error is an upper bound.
-
-- [ ] Finish verifying the remaining 110, stratified by `visual_type`, deepest-first on the
-      dense-diagram figures where defects cluster.
-- [ ] Record a verdict per figure in the resumable state file; never re-verify a done item.
-- [ ] Correct the reference text where a figure shows a defect, and keep Gemini's original
-      beside the correction so the change is auditable.
-- [ ] Re-score after corrections and report the delta.
-- [ ] If verification is curtailed for time, **restrict all reported scores to the verified
-      subset** and say so in the same sentence as the number. Do not report a mixed set.
-
----
+- [x] All 136 references verified by eye against the figures, dense diagrams first.
+      Verdicts: 113 ok, 13 partial, 4 exclude, 3 unreadable, 3 missing-ref. **126 scoreable.**
+- [x] Corrected references recorded where the defect was a single-token slip; original kept
+      beside the correction so the change is auditable. No contributor file was touched.
+- [x] Re-scored on the verified-clean subset and compared to the all-reference basis.
+      Recall moves 0.8 / 1.0 points; the paired CER difference moves 1.5 points, same
+      direction. **Ranking and magnitudes hold** — the upper-bound caveat was conservative
+      and never load-bearing.
+- [x] Superseded the earlier "defects cost 12 points" reading, which was a composition
+      artefact of comparing across verdict classes rather than within type.
+- [x] Recorded the failure mode that actually matters: reference **inference** on an
+      illegible plaque (`BGS_350b6fd1`), which is worse than omission because it invents
+      content that cannot be scored honestly in either direction.
 
 ## 7. Ethics and positioning
 
