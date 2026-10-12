@@ -1615,7 +1615,10 @@
   "rapidocr_secs": 2.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রটির পাশে প্রদর্শিত ক্রোমোজোমগুলোর মধ্যে সেন্স্রোমিয়ার ঠিক\n-\nমাঝখানে অবস্থান করলে ক্রোমোজোমটি কোন ইংরেজি অক্ষরের মতো\nভাত কোলে\nAver\nদেখায়?\nP sare\nBeet\nক. । আকৃতি (সাবেটাসেনট্রিক)\n| ethene\neng\n8 JOISTS (আযাক্রোসেন্ট্রিক)\nee\norca\nপ্রশিকোষ\nগ.আকৃতি (মেটাসেন্ট্রিক)\nঘ.। আকৃতি (টেলোসেন্ট্রিক)",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_be22f59f",
@@ -1643,7 +1646,10 @@
   "rapidocr_secs": 0.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত পত্ররসন্কের চারপাশের রক্ষীকোষগুলোতে কোন অঙ্গাপুটির\nউপস্থিতির কারণে এরা খাদ্য তৈরি করতে পারে?\nba ois\nRe.\nKo\nTAS\nক. মাইটোকন্ররিয়া\n141\nখ. সেন্ট্রিওল\nগার্ড সেল\nগ. লাইসোজোম\nSs",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_bf76d95b",
@@ -1725,7 +1731,10 @@
   "rapidocr_secs": 1.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত পরিণত স্রাপথলির (Embryo sac) অভ্যন্তরে মোট কতটি\noon\nma new\nনিউক্লিয়াস সভ্জিত থাকে?\nSee\nmee\nক. 2টি নিউক্লিয়াস\nA094\nখ. 4টি নিউক্লিয়াস\nগ. 8টি নিউক্লিয়াস (উভয় মেরুর 4টি করে মোট 8টি)\nঘ. 16টি নিউক্লিয়াস\nonce\nHO Goo",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_c723e65c",
@@ -1798,7 +1807,10 @@
   "rapidocr_secs": 2.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "মানবদেহের ডান ফুসফুস এবং বাম ফুসফুস যথা ক্রমে কয়টি করে খণ্ডে\nech থেকে ফুসফুসে\nকার্বন ডাই-অস্সাইভ মুক্ত রক্তের প্রবেশ\n(Lobes) বিভক্ত?\neh mE\nae প্রবেশ\nপপালমোনারি ধমনি\nক. ডান ফুসফুস 3টি এবং বাম ফুসফুস 2টি খণ্ডে বিভক্ত\nN\nখ. ডান ফুসফুস 2টি এবং বাম ফুসফুস 3টি খণ্ডে বিভক্ত\nপালমোলারি শিয়া\nগ. উভয় ফুসফুস 4টি করে খণ্ডে বিভক্ত\nঘ. উভয় ফুসফুস 1টি অবিভাজ্য খণ্ড\ni\nসাক ব্র্ালিক থা",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_d69a8edd",
@@ -1965,7 +1977,10 @@
   "rapidocr_secs": 0.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে সবুজ উদ্ভিদ > শামুক -> ব্যাঙ 1 সাপ -> ময়ুর' খাদ্যশিকলে\nসরীসৃপ প্রাণীটি (সাপ) কোন ট্রফিক স্তরের খাদক?\n]\nক. প্রথম স্তরের খাদক\n7\nখ. দ্বিতীয় স্তরের খাদক\nগ. তৃতীয় স্তরের খাদক (Tertiary consumer)\nSe,\nZi\n'ঘ. উৎপাদক\nএ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_f01141f6",
@@ -2046,7 +2061,10 @@
   "rapidocr_secs": 1.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "এই প্রক্রিয়ায় তেলের ভূমিকা কী?\nক. আকরিক গলাতে\nখ. আকরিকের কণা ভাসিয়ে তুলতে\nগ. গ্যাং দ্রবীভূত করতে\nস্পেল\nঘ. পানি পরিশোধন করতে\nচিত্র 10.05: তেল ফেনা ভাসমান প্রণালি",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_0305595f",
