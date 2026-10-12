@@ -61,21 +61,20 @@ inputs, dots.ocr scores 58.1% recall against Tesseract's 14.7% — not the 54.2%
 
 ---
 
-## 3. Re-anchoring the OCR discussion
+## 3. Re-anchoring the OCR discussion — DONE
 
-- [ ] Rewrite the OCR narrative to lead with IndicVisionBench's Bengali column, not VMMU's
-      Vietnamese 6.59 CER:
-      LLaMA-4 31.52/13.21, Gemma-3 42.15/24.41, GPT-4o 55.51/32.68 (WER/CER), 876 images.
-- [ ] State the content-difficulty caveat explicitly and in the abstract-level summary:
-      their images are clean document scans; ours are figures with labels scattered around a
-      drawing. Cross-study CER comparison is therefore invalid, and the gap is part script,
-      part content. We have **no Vietnamese figure control**, so we cannot apportion the two.
-- [ ] Keep VMMU's Vietnamese number in the table for comparability, but mark it as
-      not-comparable-in-kind.
-- [ ] Cite BanglaVerse's finding that Gemma-3 is weak in Bengali as independent corroboration
-      of cross-script degradation.
-
----
+- [x] Headline table now leads with IndicVisionBench-OCR Bengali (Gemma-3 42.15/24.41,
+  LLaMA-4 31.52/13.21, GPT-4o 55.51/32.68, 876 images). VMMU's Vietnamese 6.59 retained
+  for orientation, marked not-comparable-in-kind.
+- [x] Content-difficulty caveat stated in the Headline and abstract-level summary: clean
+  document scans vs scattered diagram labels; cross-study CER comparison cannot separate
+  content from script without a Vietnamese figure control, which does not exist.
+- [x] BanglaVerse's Gemma-3 Bengali weakness cited as independent corroboration of
+  cross-script degradation.
+- [x] VLM contender table re-anchored: Gemini 27.2 sits between IndicVisionBench Bengali
+  and our classical systems, consistent with partial bridging on harder content.
+- [ ] Micro-fix outstanding: the Tesseract `same figures` row in the VLM table still
+  reflects the n=28 subset; Gemini is now n=29. Re-score on the identical 29 before quoting.
 
 ## 4. RIBES (conditional)
 
