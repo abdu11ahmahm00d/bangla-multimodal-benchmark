@@ -3422,7 +3422,10 @@
   "rapidocr_secs": 2.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "এই প্রক্রিয়ায় কোন পাত্রে অপরিশোধিত পেট্রোলিয়াম গরম করা হয়?\n10°C\nক. চুল্লি (07906)\nপেট্রোলিয়াম গ্যাস\nখ. আংশিক পাতন টাওয়ার\nগ. কোল্ড কনডেন্সার\nগ্যাসোলিন (পেট্রোল)\nঘ.রি্লাক্স কলাম\n120°C\nal\n। 170°C\n'অপরিশেধিত\nপেঞ্টরোলিয়াম\n|\n270°C\nfort তেল\n-\nলুব্রিকেটিং তেল,\nপ্যারাফিন মোম\n340°C\narnt com\n(2.\n(furnace)\nবিটুমিন (পিচ)\n40°C\nচিত্র 11.01: পেট্রোলিয়ামের আংশিক পাতন",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_ea3a9b72",
@@ -3450,7 +3453,10 @@
   "rapidocr_secs": 1.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "বিক্রিয়াটিতে কত তাপমাত্রা প্রয়োজন?\nu@\n+\n3H @)\n9\n2NH, @)\n+\n92k\nক. 100°C-200°C\nতাপ\nনাইট্রোজেন হাইড্রোজেন 200-250 atm\nখ. 300°C-400°C\n450°C-550°C\n51. 450°C-550°C_\nঘ. 600°C-700°",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_f05f40b6",
@@ -3478,7 +3484,10 @@
   "rapidocr_secs": 2.4,
   "tesseract_psm": 11,
   "tesseract_integrated": "পলিমারকরণ বিক্রিয়ায় সাধারণত কী ঘটে?\nপপ\n7\nক. অসংখ্য মনোমার যুক্ত হয়ে পলিমার তৈরি করে\n1(00:5002)\n(002-0727»\nইথিলিন\n200°C, 1000 atm\nখ. পলিমার ভেঙে মনোমারে পরিণত হয়\nঘ. পলিমার দ্রাবক হিসেবে কাজ করে",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_f555ebe2",
@@ -3506,7 +3515,10 @@
   "rapidocr_secs": 0.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "ক্রোমিয়ামের ভরসংখ্যা কত?\nক.24\n24\n52\nখ.52\nগ.28\nঘ.76\nCr\nChromium\nক্রোমিয়াম",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_fc711770",
@@ -3623,7 +3635,10 @@
   "rapidocr_secs": 0.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "বয়ামের ভেতরের সম্পূর্ণ বাতাস বের করে নিলে বৈদ্যুতিক ঘণ্টার শব্দ কেন\nশোনা যায় না?\nক. শব্দ সঞধ্চালনের জন্য মাধ্যম (যেমন বায়ু) না থাকায়\nখ. ঘণ্টাটি নষ্ট হয়ে যাওয়ায়\nগ. বিদ্যুৎ চলে যাওয়ায়\nছাঁাা\nযা\n'ঘ. তাপমাত্রা অতিরিক্ত কমে যাওয়ায়\n|",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_04eb32aa",
@@ -3715,7 +3730,10 @@
   "rapidocr_secs": 1.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "প্রদত্ত চিত্রে শব্দের উৎস (3) থেকে দেয়ালের দুরত্ব কত মিটার দেওয়া\nহয়েছে?\nশঙ্দের কম্পাঞ্ক- 1200 Hz\nFB 18m\nবায়ুর তাপমাত্রা 30°C\n230m\n51.1200 m\n5 শব্দের উৎস\nঘ. 3321\n18m",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_22b920d8",
