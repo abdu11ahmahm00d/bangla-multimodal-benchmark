@@ -78,7 +78,10 @@
   "rapidocr_secs": 0.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "0' গ্রহের চেয়ে '4' গ্রহের মানুষ বসবাসের গুরুত্বপূর্ণ কারণ কোনটি?\nক. নাইট্রোজেন ও URSA শতকরা হার অন্যান্য গ্যাসের চেয়ে বেশি হওয়ায়\nখ. কার্বন ডাইঅস্রাইডের শতকরা হার অপরিবর্তিত\nগ. সূর্য থেকে নিঃসৃত তাপ মানুষের কাছে অসহনীয়\nঘ. ট্রোপোমণ্ডল walt সর্বোচ্চ স্তরে অবস্থিত\ny",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BGS_c809c00c",
@@ -159,7 +162,10 @@
   "rapidocr_secs": 1.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "প্রশ্বাসকালে বক্ষগহ্থরের আয়তন বৃদ্ধি পেলে ফুসফুসের অভ্যন্তরীণ\nবায়ুচাপের কী পরিবর্তন ঘটে যার ফলে বাতাস ভেতরে প্রবেশ করে?\nre এ\nwon Son\na\ntag,\nfy\n2B\nome\nগ. ভেতরের চাপ অপরিবর্তিত থাকে\nLZ\nঘ. ফুসফুসে শূন্যস্থান তো রি হওয়া বন্ধ হয়ে যায়\nmeses\nrae\nBZ\nxe\n43\nG",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_063c0779",
@@ -187,7 +193,11 @@
   "rapidocr_secs": 1.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "প্রদত্ত অবাত শ্বসন প্রক্রিয়াটি সাধারণত নিচের কোন অপুজীবের দেহে ঘটে\nএনজাইম\nজো\n20\nশ্ত (56 k Cal / Mole) )\nমুকোজ\nইথাইল আযালকোহল\nথাকে?\nক. BE (Yeast) ও কিছু অবাত ব্যাকটেরিয়ায়\nখ. উন্নত সবুজ উদ্ভিদে\nগ. মানবদেহের মায়ুকোষে\nঘ.্ঞন্যপায়ী প্রাণীর যকৃতে",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Fermentation equation complete: C6H12O6 গ্লুকোজ, এনজাইম over the arrow, 2C2H5OH ইথাইল অ্যালকোহল, 2CO2, and শক্তি (56 k Cal / Mole). Subscripts normalised to plain digits as elsewhere."
  },
  {
   "id": "BIO_066a2b17",
@@ -243,7 +253,11 @@
   "rapidocr_secs": 5.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "ছকের তথ্য অনুযায়ী শাকসবজি (যেমন: কলমিশাক 28 kcal, পুঁইশাক 26\nca নাম\nশত\nনাম\n(000 ata)\n(কিলোক্যালরি)\n(000 ara)\nkcal, বাঁধাকপি 27 kcal) কম ক্যালরিযুক্ত হওয়া সত্তেও সুষম খাদ্যে\n10\nসে\nনে\nপ্রতিদিন বেশি রাখার কারণ কী?\nie মাহ\nগম জট)\nEa)\nক. এগুলো শরীরকে WS সৃথুলকায় করে তোলে\n360\nকাতলা ময়\nঢা\nখ. এগুলো স্বল্প ক্যালরিতে প্রচুর ভিটামিন, খনিজ লবণ এবং খাদ্য আঁশ সরবরাহ\nmn\nEa\noy\nকরে ওজন ও রক্তচাপ নিয়ন্ত্রণে রাখে\nগাজর\n8\nগরুর মাল\nটা\nগ. এগুলোতে কোনো পানি থাকে না বলে\nযয\nডিম\nre\n28\nমুরগির মাংস\n109\n'ঘ. এগুলো সরাসরি রক্তে চর্বির মাত্রা বাড়ায়\nere\n%\nঝাসির মাংস\n13\nFH (ছোট)\nএ\nগরুর দুধ\no\nore\nBy\nমায়ের দুধ Or)\nনে\nral\n1”\nগরুর দুধের দি\n300\nবাঁধাকপি\nনে\n‘a তেল\n900\nবরবটি",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "76-word food-energy table, both panels. 75 of 76 correct. One wrong word: reference reads 'পালংশাক' where the figure prints 'কলমিশাক' (water spinach). Same numerical row value of 28, so only the food name is wrong. This is the same class of error a classical OCR engine makes - two visually similar B"
  },
  {
   "id": "BIO_0a23e1ba",
@@ -291,7 +305,11 @@
   "rapidocr_secs": 0.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত যন্ত্রটিতে দ্রষ্টব্য বস্তুর ওপর আলো প্রতিফলিত করে ফোকাস\nকরার জন্য নিচের কোন অংশটি ব্যবহৃত হয়?\nee\n-\nক.ক্লিপ\nখ. আয়না (Mirror)\nগ. টানানল\nSS\n-----\nঘ. হাতল\n(|\n-\n=\n-",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Microscope, figure rotated in place. All eight part labels present and correctly transcribed: লেন্স, নল, ক্লিপ, মঞ্চ, স্থিরক, দণ্ড, দর্পণ, ভিত্তি. Rotation did not corrupt the transcription."
  },
  {
   "id": "BIO_0ed3fe13",
@@ -319,7 +337,11 @@
   "rapidocr_secs": 1.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত প্রবাহচিত্র অনুযায়ী একটি বাস্ততন্ত্রকে প্রধান কোন তিনটি\nউপাদানে বিভক্ত করা হয়েছে?\nক. কেবলমাত্র উৎপাদক ও খাদক\nwy err\n॥\nwre |\nখ. পানি, বাতাস এবং মাটি\nod\n=\nRenee\nগ. জড় উপাদান, ভোত উপাদান এবং জীব উপাদান\nSera] [সদন\n'ঘ. তৃণভোজী ও মাংসালী প্রাণী\npremiere এপক।\nwork 2য় প্যের খালক।\nতথ পত্র বাক\n|\natv or",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Ecosystem hierarchy complete and correctly nested: 3 top boxes, 2 sub-boxes, producers/consumers/decomposers, 4 consumer levels. Confirms the earlier reading of this figure."
  },
  {
   "id": "BIO_0fe596e1",
@@ -347,7 +369,10 @@
   "rapidocr_secs": 1.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "মানুষের অগ্রবাহুতে (Forearm) বুড়ো আঙুলের দিকে এবং কনিষ্ঠা\nআঙুলের দিকে অবস্থিত অস্থি দুটি যথাক্রমে কী কী?\nied ee “\noy\nক. টিবিয়া ও ফিবুলা\n|\nখ. রেডিয়াস (Radius) এবং আলনা (78)\nগ. কার্পাল ও মেটাকার্পাল\n© ফিমার ও প্যাটেলা\n4\nদানে ।\nজার\n| |\nআছ)",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_10ec300a",
@@ -400,7 +425,10 @@
   "rapidocr_secs": 1.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "টিস্যু কালচারের টেস্টটিউব ও পুষ্টিমাধ্যমকে সম্পূর্ণ জীবাণুমুক্ত করার জন্য\nanh\nঅটোক্লেভ যন্ত্রে কোন আদর্শ তাপমাত্রা ও চাপে রাখা হয়?\noe,\nক. 100\" সেলসিয়াসে সাধারণ চাপে 10 মিনিট\nলা,\neee\nomen\ncoe\nখ. 121\" সেলসিয়াস তাপমাত্রা এবং 15 পাউন্ড/বর্সইঞ্চি চাপে 20 মিনিট\n-S-/\nwe\n9\n0)\nগ. 50\" সেলসিয়াসে ঠান্ডা বাতাসে\ngL\nGap\n'ঘ. 200\" সেলসিয়াসে 1 ঘণ্টা\nহত\nণৰ\n75\nGD\nee\nspe tee\npas)",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_1833589f",
@@ -453,7 +481,10 @@
   "rapidocr_secs": 1.4,
   "tesseract_psm": 11,
   "tesseract_integrated": "সেরিক্রামের বাইরের ধূসর বর্ণের স্তরকে এবং ভেতরের সাদা রঙের BAT\nযথাক্রমে কী বলা হয়?\nreer\ntees\nক. গ্রে ম্যাটার বা কর্টেক্স এবং হোয়াইট ম্যাটার বা CET\narbres\nes\ntpt\nখ. হোয়াইট ম্যাটার এবং গ্রে ম্যাটার\nরণ\nগ. রেনাল কর্টেক্স ও পেলভিস\n[> cevenem\n© কোষদেহ ও আ্যাক্সন\nanes |",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_19174d53",
@@ -506,7 +537,10 @@
   "rapidocr_secs": 2.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "মাতৃগর্ভে তরল আ্যামনিওটিক SIV সমৃদ্ধ যে পাতলা প্রতিরক্ষামূলক\nথলিটি ICH যেকোনো বাইরের ধাক্কা ও আঘাত থেকে রক্ষা করে তার নাম\nete seme\n- seen\n-\nকী?\nলও\nVa\nTST\na\nsetee ent\nখ. আ্যামনিওন বা দ্রাণবিল্লি (Amnion / Foetal membrane)\noe\nyourerece\nbay\nSecreto\nসপ পল\nসা\n'ঘ. মেনিনজেস",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_233153d0",
@@ -534,7 +568,10 @@
   "rapidocr_secs": 1.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "সপুষ্পক উদ্ভিদে প্রায় একই সাথে দুটি পুংজননকোষের একটি ডিম্বাপুর\nসাথে এবং অপরটি গৌণ নিউক্লিয়াসের সাথে মিলিত হওয়াকে কী বলে?\nrere (0)\nক. একক নিষেক\nwe\nখ.স্ব-পরাগায়ন\nay টি\nteen\nfencer\nগ. অযোন জনন\nকী\nঘ. দ্বিনিষেক (Double fertilization)\n0.\n9 O-\na)\n+ em\nএও\n-\n-\n024\nঠ-",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_244d2b9f",
@@ -562,7 +599,10 @@
   "rapidocr_secs": 1.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "করোটির পেছনে অবস্থিত কোন বৃহৎ ছিদ্রের 9/91791) মধ্য দিয়ে মস্তিষ্ক\nথেকে মেরুরজ্জু মেরুদণ্ডে প্রবেশ করে?\nক. সাইনোভিয়াল ক্যাভিটি\neA\nখ. ফোরামেন ম্যাগনাম (Foramen magnum)\n্ত\nগ. রেনাল সাইনাস\nKZ\n'ঘ. পালমোনারি খাঁজ\n|\nA\n“a\nti.\n|\n\\\\\n/))",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_25a5e8dc",
@@ -590,7 +630,11 @@
   "rapidocr_secs": 1.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রের বাম অলিন্দে ফুসফুস থেকে অস্পিজেনসমৃদ্ধ বিশুদ্ধ রক্ত নিয়ে\nকোন রক্তবাহিকাটি প্রবেশ করতে দেখা যাচ্ছে?\nক. ফুসফুসীয় শিরা (Pulmonary veins)\nBrey\nখ. উর্ধ্ব মহাশিরার\nচস\ncoma\nগ. ফুসফুসীয় ধমনি\nঙ\nxine\n'ঘ. কৈশিক নালী\nশির\nvate",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "ref says মহামনি, figure prints মহাধমনী; ref says নিম্ন মহাশির, figure prints নিম্ন মহাশিরা (missing া)"
  },
  {
   "id": "BIO_35c0a3be",
@@ -643,7 +687,11 @@
   "rapidocr_secs": 2.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "শ্রেণিবিন্যাসের এই ধাপ পদ্ধতিকে (উপরের ধাপ একটি বড় সেট এবং\nরাজ্য (Kingdom)\nনিচের ধাপ তার উপসেট) কী বলা হয়?\nপর্ব (Phylum)/ বিভাগ (Division)\nক. নেস্টেড হায়ারার্কি 46960 Hierarchy)\ncaf (Class)\nখ. দ্বিপদ নামকরণ পদ্ধতি\nবর্গ (Order)\nগ. বাইনারি ক্লাসিফিকেশন\nগোত্র (Family)\nঘ.ট্যাক্সোনমিক কি (Key)\nগণ (Genus)\nপ্রজাতি (Species)",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "All seven taxonomic ranks with both Bangla and English in parentheses, in correct descending order Kingdom to Species. Division is present alongside Phylum as printed."
  },
  {
   "id": "BIO_4ef4c086",
@@ -696,7 +744,11 @@
   "rapidocr_secs": 1.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "নিষেকের পর গর্ভাশয়ের অভ্যন্তরে থাকা ডিম্বকটি (Ovule) এবং সম্পূর্ণ\nwww\nগর্ভাশয়টি (Ovary) যথাক্রমে কিসে রূপান্তরিত হয়?\nual’\nSemcon\nক. ডিস্বক ফলে এবং গর্ভাশয় বীজে\nদেবের Re\nখ. উভয়ই পাতায় রূপান্তরিত হয়\nগ. ডিম্বকটি নষ্ট হয়ে যায়\nসম কেস\n'ঘ. ডিম্বকটি বীজে এবং গর্ভাশয়টি ফলে রূপান্তরিত হয়\newe",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "Embryo sac: the reference misses 6 of 24 printed labels on the stamen side - পরাগকোষ, বিকাশী পরাগধরণী, দাঁতপূর্ণি, পুষ্পলজ্জা - and on the ovule side মাইক্রোপাইল and ফুনিপলি (ধর্মপত্রিকা). It also transcribes the antipodal-cell label as 'প্রতিপাদ কোষ' where the figure prints 'অ্যান্টিপোডাল কোষ'. Inc"
  },
  {
   "id": "BIO_55f40927",
@@ -723,7 +775,11 @@
   "tesseract_secs": 0.5,
   "rapidocr_secs": 3.8,
   "tesseract_integrated": "চিত্রে প্রদর্শিত প্রাকৃতিক নির্বাচনের ধারায় নতুন প্রজাতির উৎপত্তির জন্য\nপাঠ্যবই অনুযায়ী কোষ বিভাজনের সময় কোষে ক্রোমোজে ম সংখ্যা বৃদ্ধি\nপাওয়ার ঘটনাকে কী বলা হয়?\nক. আইসোলেশন বা বিচ্ছিন্নতা\nbf\nখ. পলিপ্লয়েডি (Polyploidy)\nগ. হাইব্রিডাইজেশন বা সং:\n'ঘ. মাইটোসিস বিভাজন",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "exclude",
+  "verified_by": "eye",
+  "verify_note": "no embedded text in figure (crow/seed panels, arrows only); exclude from OCR scoring, do not count as defect"
  },
  {
   "id": "BIO_59001526",
@@ -751,7 +807,10 @@
   "rapidocr_secs": 1.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "খাদ্যজাল চিত্রে সবুজ উৎপাদক উপাদানটি সরাসরি কোন দুটি ভিন্ন জলজ\nপ্রাণীকে খাদ্য সরবরাহ করছে বলে Sia চিহ্নে দেখানো হয়েছে?\nDad\nক. জুপ্লাংকটন এবং ছোট মাছ\n-_\nখ. বড় মাছ ও বাজপাখি\no-'\nগ. কেবলমাত্র বাজপাখি\nam\nwe\nঘ. কেবলমাত্র বড় মাছ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_620bf839",
@@ -779,7 +838,10 @@
   "rapidocr_secs": 1.4,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত 'ক' চিহ্নিত উদ্ভিদের শিকড়ে সৃষ্ট ক্ষুদ্র ক্ষুদ্র গুটি বা\nনডিউলের ভেতরে কোন উপকারী ব্যাকটেরিয়া বাস করে?\nভন\nক. ই কোলাই ব্যাকটেরিয়া\nখ. রাইজোবিয়াম ব্যাকটেরিয়া (Rhizobium)\nowen\nগ. ভিন্রিও কলেরা\nঘ. ল্যাকটোব্যাসিলাস\nক",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_658b9459",
@@ -807,7 +869,10 @@
   "rapidocr_secs": 1.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত প্রক্রিয়াটি কোন ধরনের কোষ বিভাজন নির্দেশ করছে?\nক. আ্যামাইটোসিস\nখ. মাইটোসিস\nগ. মিয়োসিস\nঘ.দ্বিবিভাজন",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_67ea30a1",
@@ -835,7 +900,10 @@
   "rapidocr_secs": 1.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "উভয় বৃক্ধের উপরিভাগে অবস্থিত আ্যাড্রেনাল বা সুপ্রারেনাল গ্রন্থি থেকে\nনিঃসৃত কোন হরমোনটি জরুরি পরিস্থিতিতে মানসিক ও শারীরিক চাপ\nমোকাবিলায় সাহায্য করে?\nচপ\ntras\nmm)\nক. আ্যাড্রেনালিন (Adrenalin / Epinephrine)\nখ. থাইরক্সিন\nগ. গ্লুকাগন\n'ঘ. টেস্টোস্টেরন\n|",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_68353e0b",
@@ -863,7 +931,10 @@
   "rapidocr_secs": 1.4,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত পাকস্থলী প্রাচীরের গ্যাস্ট্রিক গ্রন্থি থেকে নিঃসৃত\nহাইড্রোক্লোরিক এসিডের (HCI) প্রধান কাজ কোনটি?\nক. খাদ্যকে সরাসরি HAT মাধ্যমে রূপান্তর করা\nমুখ গহরত\n9)\nখ. চর্বি জাতীয় খাদ্য শোষণ করা\nগ. অস্থির বৃদ্ধি ঘটানো\n'ঘ. খাদ্যের সাথে আসা ক্ষতিকর জীবাণু ধ্বংস করা এবং পেপসিনোজেন\nএনজাইমকে সক্রিয় করা\nrw}\n=\nA\n“কোলন",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_69fe7738",
@@ -891,7 +962,11 @@
   "rapidocr_secs": 1.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে ঢা জনুর সংকর লম্বা (Tt) উদ্ভিদের স্বপরাগায়নের পর 72 জনুর\nঢল\nATE মোট কতটি ভিন্ন প্রকৃতির জিনোটাইপ দেখতে পাওয়া যায়?\nয\n= মাতা পিতা\nনয\n1টি মাত্র জিনোটাইপ\n= গ্যামেট\nখ. 2টি জিনোটাইপ\nট\nড়\nগ. 3টি ভিন্ন জিনোটাইপ (TT, Tt এবং tt)\nPs,\noe.\nঘ. 4টি সম্পূর্ণ ভিন্ন জিনোটাইপ\noe Fon\nসকলেই ল্য)\n@)\nq\nDan\n|\n>\na\nQt\nt\naM\n~\nSS\nt[nlr\nনে,\nRs i, one\nof\nFf\n(0 © enema,\noe\nনে\nGe\nনল\nএকভাগ খাটো।",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Mendel cross complete: parents, gametes, F1 (all tall), F2 (3 tall : 1 short), Punnett square ♀♂ t t / T Tt Tt / T Tt Tt. F2 ratio matches the square."
  },
  {
   "id": "BIO_728dadfd",
@@ -904,14 +979,16 @@
   "visual_type": "diagram",
   "reference": "অলিন্দ প্রসারণ\n(ক) অলিন্দের ডায়াস্টোল\nঅলিন্দ্র সংকোচন\nনিলয়ের প্রসারণ\n(খ) অলিন্দের সিস্টোল\nনিলয়ের প্রসারণ\n(গ) নিলয়ের ডায়াস্টোল\nনিলয়ের সংকোচন\n(ঘ) নিলয়ের সিস্টোল",
   "ref_model": "gemini-2.5-flash",
-  "verified": false,
-  "verified_by": null,
+  "verified": true,
+  "verified_by": "eye",
   "errors": [],
   "tesseract": "এ Soo\nroms mero\nSone oes\nA\nt (sr আাযাস্টেশ\nromnrcon |\nee\ntia\nerento",
   "tesseract_psm": 11,
   "tesseract_secs": 1.3,
   "tesseract_integrated": "চিত্রের 'গ' ধাপে নিলয় দুটির শক্তিশালী সংকোচনের (Ventricular Systole)\nচে\nসময় রক্ত কোন দুটি প্রধান ধমনির মাধ্যমে হৃৎপিণ্ড থেকে বের হয়ে যায়?\nee\nক. মহাধমনি (Aorta) এবং ফুসফুসীয় ধমনি (Pulmonary artery)\né\n” f\nat omen\n® )\nNY\nখ. উর্ধ্ব মহাশিরার ও নিম্ন মহাশিরার\nণ্ঞ্স্ম্্স্টু\nগ. ফুসফুসীয় শিরা ও মহাধমনি\ntT.\n'ঘ. কেবলমাত্র কৈশিক জালিকা\nহে. kg _",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verdict": "partial",
+  "verify_note": "ref says অলিন্দ্র সংকোচন, figure prints অলিন্দ সংকোচন (spurious র)"
  },
  {
   "id": "BIO_78111d99",
@@ -939,7 +1016,10 @@
   "rapidocr_secs": 1.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে নিউক্লিয়াসের ক্রোমাটিন জালিকার গভীরে কোন গোল প্রোটিন\nগুচছকে কেন্দ্র করে ডিএনএ অণু বিন্যস্ত থাকতে দেখা যাচ্ছে?\nক. কেরাটিন প্রোটিন\nখ. হিমোগ্লোবিন প্রোটিন\nগ. আ্যালবুমিন প্রোটিন\nAPD\n‘ONA কে\nঘ. হিস্টোন প্রোটিন (Histone protein)",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_7982898c",
@@ -1018,7 +1098,11 @@
   "tesseract_secs": 0.6,
   "rapidocr_secs": 2.8,
   "tesseract_integrated": "হ্যাচ ও ATP চক্রে\nচক্রে (04 গতিপথ) প্রথম স্থায়ী পদার্থাটির নাম ও এতে কার্বন\n॥\n0\nসংখ্যা কত?\nক\nক. 3-ফসফোগ্লিসারিক এসিড (3-কার্বন)\n(সালেক বিকার co\nss ধরলকরেছ\nখ. গ্লুকোজ (6-কার্বন)\nগ. অস্পালোআ্যাসিটিক এসিড (4-কার্বনবিশিষ্ট OAA)\nবল\nae.\nes\nঘ. ম্যালিক এসিড (5-কার্বন)",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "missing-ref",
+  "verified_by": "eye",
+  "verify_note": "figure is text-rich chloroplast diagram but reference is [TRANSCRIPTION FAILED]; needs transcription before scoring; exclude until then"
  },
  {
   "id": "BIO_82a58281",
@@ -1046,7 +1130,10 @@
   "rapidocr_secs": 1.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "একটি অস্থির সাথে আরেকটি অস্থিকে শক্তভাবে আটকে রেখে স্থানচ্যুতি\nরোধ করে কোন স্থিতিস্থাপক বন্ধনীটি?\nক. টেনডন\nরান\nখ. পেশিতন্তু\nগ. লিগামেন্ট বা অস্থিবন্ধনী (Ligament)\n'ঘ. বক্ষপিঞ্জর\nচিত্র 9.05: টেনডন ও লিগামেন্ট",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_8a5ebe56",
@@ -1074,7 +1161,10 @@
   "rapidocr_secs": 1.4,
   "tesseract_psm": 11,
   "tesseract_integrated": "খাবার ও পানি গেলার সময় চিত্রে প্রদর্শিত কোন অঙ্গটি নাসাপথের\nপশ্চাৎপথ বন্ধ করে খাবারকে নাসারস্বে যেতে বাধা দেয়?\nক. ভোকাল কর্ড\nখ. আ্যালভিওলাস\nলগিকা গছৰ\nA TEP\n1 fer\n'ঘ. আলজিঁহ্মা বা কোমল তালু (Soft palate / Uvula)\n4ই\nচিত্র 7.03: নাসাপথ ও গলবিল",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_8c5beef0",
@@ -1130,7 +1220,10 @@
   "rapidocr_secs": 1.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে সম্পূর্ণ লাল রঙের মানব অবয়ব দ্বারা চিহ্নিত WAPOA আক্রান্ত\nOr\noa\n=\n(্যালাসেমিয়া মেজর)' শিশুটির জিনোটাইপিক অবস্থা কী?\nক. দুটি ত্রুটিপূর্ণ প্রচ্ছন্ন আযালিলযুক্ত ir অবস্থা\n=\noo\nPod\n=.\nখ. বিশুদ্ধ সুস্থ 'থ2' অবস্থা\nit\nগ.সুপ্ত TR Rr অবস্থা\nme\nঘ. লিঙ্গ ক্রোমোজোমযুক্ত XY\" অবস্থা\n00\nae\net re দে লে 8\n$44\n=\n=.\n=",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_8f076a64",
@@ -1183,7 +1276,10 @@
   "rapidocr_secs": 1.4,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত সাইনোভিয়াল অস্থিসন্ধির অস্থির প্রান্তভাগ দুটি কোন মসৃণ\nwate অসি\nকলা দ্বারা আবৃত থাকে?\nক. পেশিস্তর\nEN\nre\nখ. তরল রক্তরস\noe বিলি\nগ. তরুণাস্থি বা আর্টিকুলার কাটিলেজ (Cartilage)\nসাইলোজিয়ান fer\nঘ. শক্ত এনামেল\n2\nশইমেছ্িয়ল ae\nটে",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_976b749a",
@@ -1211,7 +1307,10 @@
   "rapidocr_secs": 2.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্লাজমিড এবং দাতা ডিএনএ-এর নির্দিষ্ট ক্ষারক অনুক্রমকে আণবিক\ncs sere)\nEe\nপাগল Seer\nকাঁচির মতো কেটে আলাদা করার জন্য কোন এনজাইমটি ব্যবহৃত হয়েছে?\nE.coli\nSev ona tees\nক. ডিএনএ লাইগেজ\nOe\n=e\n3)\nখ. ডিএনএ পলিমারেজ\ntes\nগ. রেস্ট্রিকশন এনজাইম (Restriction enzyme)\n'ঘ. হেলিকেজ\nO\n© Duss rem sates\nee ae ডল\nwer)\nron লি\nপে\nতল neers\nvarices\nJem\n-\nOw\nSew",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_9a404d86",
@@ -1239,7 +1338,10 @@
   "rapidocr_secs": 1.0,
   "tesseract_psm": 11,
   "tesseract_integrated": "ভাঁজ করা হাত বা কনুই পুনরায় সোজা করার সময় ট্রাইসেপস ও বাইসেপস\nপেশিতে কী পরিবর্তন ঘটে?\non\nবাইসেপস পেশি\nক. ট্রাইসেপস সংকুচিত হয় এবং বাইসেপস শিথিল হয়ে প্রসারিত হয়\nখ. বাইসেপস আরও বেশি সংকুচিত হয়\nগ. উভয় পেশিই একসাথে সংকুচিত হয়\nঘ. উভয় পেশিই নিষ্ক্রিয় হয়ে যায়\nঢাইসেপস পেশি\nDeo\naN",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_9d49a3cc",
@@ -1267,7 +1369,10 @@
   "rapidocr_secs": 0.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "কাণ্ডে সরীসৃপের উপরিভাগের দুটি শাখা থেকে সরাসরি কোন দুটি উন্নত\nচিত্রে প্রদর্শিত ফাইলোজেনেটিক বিবর্তনীয় বৃক্ষে মেরুদণ্ড প্রাণীদের মূল\nশ্রেণির উৎপত্তি দেখানো হয়েছে?\nAES\noy\nকু.\nক. মাছ ও উভচর\nট্্ট\nখ. স্পঞ্জ ও নিডারিয়া\nগ. কীটপতঙ্গ ও মাকড়সা\nBr\nSwe\n| VA\nঘ. পাখি (Aves) এবং BATS (Mammalia)\nKA\nOpe\nKK",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_9f49d7c0",
@@ -1295,7 +1400,10 @@
   "rapidocr_secs": 2.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "নেফ্রনে তৈরি মূত্র সংগ্রাহী নালিকা থেকে চূড়ান্তভাবে কোন পথে দেহের\ncos arose\ntet\nবাইরে নির্গত হয়?\nroe\nse\node ©\n27]\nক. সংগ্রাহী নালিকা-* রেনাল পেলভিস > ইউরেটার > Tar > মূত্রনালি\nনে\nশে\n(Urethra)\noer\nখ. সংগ্রাহী নালিকা > APS > হৃৎপিণ্ড > ফুসফুস\nগ. সংগ্রাহী নালিকা > অনশ্ননালি > পাকস্থলী > পায়ু\ncoe\nঘ. সংগ্রাহী নালিকা > রক্তনালি > মস্তিষ্ক\n=\nsalen sie cares",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_a0a36f77",
@@ -1323,7 +1431,10 @@
   "rapidocr_secs": 1.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত ভাইরাসটি দ্বারা সৃষ্ট এইডস (AIDS) রোগের পূর্ণ বৈজ্ঞানিক\nreve পাত\n0\nনাম কোনটি?\nob\nom\n® Acute Infection Disease System\nখ. Auto Immune Disorder Syndrome\nphot\n51. Acquired Immune Deficiency Syndrome\nen facta\n¥. Active Immune Development Stage",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_a59bdc05",
@@ -1351,7 +1462,10 @@
   "rapidocr_secs": 1.0,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে ডিএনএ সিঁড়ির ডাবল হেলিক্স মডেলের রঙের সংকেত অনুযায়ী লাল\n(Red) রঙের IAS '9'-এর বিপরীতে নীল (Blue) রঙের কোন স্ষারকটি\nযুক্ত দেখানো হয়েছে?\nক. সাইটোসিন TI C (Cytosine)\nখ. থায়মিন 0)\nগ. আ্যাডেনিন (A)\n'ঘ. ইউরাসিল (0)\nভু\n) mc A\n-T\nmum 0\n>=",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_a894f0d3",
@@ -1407,7 +1521,10 @@
   "rapidocr_secs": 0.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "কর্তন দাঁত\nচিত্রে প্রদর্শিত মানব চোয়ালের প্রতিটি পার্টিতে (উপরের বা নিচের) স্থায়ী\nদাঁতের সঠিক সংখ্যা ও বিন্যাস কোনটি?\nছেদন লা\nক. প্রতি পাটিতে 16টি করে মোট 32টি দাঁত (4টি কর্তন, 2টি ছেদন, 4টি\n+ অগ্রপেষণ\nDn\nঅগ্রপেষণ ও 6টি পেষণ)\nss\n761\nti\nখ. প্রতি পাটিতে 10টি করে মোট 20টি দাঁত\nগ. প্রতি পাটিতে 20টি করে মোট 40টি দাঁত\nSh om\nঘ. প্রতি পার্টিতে 8টি করে মোট 16টি দাঁত\n=m -\nড়\nচক,",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_af0df358",
@@ -1435,7 +1552,10 @@
   "rapidocr_secs": 1.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "পিরামিডে শর্করা স্তরের ঠিক ওপরে শাকসবজি ও ফল মূলের স্তর থাকার\nমূল স্বাস্থ্যগত তাৎপর্য কোনটি?\nক. প্রচুর চর্বি সরবরাহ করা\n. 2N>\nখ. দেহের বিপাক ও রোগ প্রতিরোধের জন্য পর্যাপ্ত ভিটামিন, খনিজ লবণ ও খাদ্য-\n- &~\n'ঘ. রক্ত জমাট বাঁধতে বাধা দেওয়া\nBac-",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "BIO_b1df99ec",
@@ -1463,7 +1583,11 @@
   "rapidocr_secs": 3.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে প্রদর্শিত প্রো-মেটাফেজ পর্যায়ে নিউক্লিয়ার মেমত্রেন ও\nPACER SATA অবস্থা কেমন থাকে?\nees\n1 acer\nj- কল্ঞলন\nwe ef অক্ষত ও সুস্পষ্ট থাকে\nfm\nখ. পুনরায় নতুন করে গঠিত হয়\n+ ere pe\nগ. বিলুপ্তি ঘটতে থাকে (লুপ্তপ্রায় অবস্থায় থাকে)\nsome\nঘ. আকারে দ্বিগুণ বৃদ্ধি পায়\nSear",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Metaphase pair. Plant cell labels মেরু/স্পিন্ডল যন্ত্র/ক্রোমোজোম/লুপ্তপ্রায় নিউক্লিওলাস/লুপ্তপ্রায় নিউক্লিয়ার মেমব্রেন, animal cell সেন্ট্রিওল/ক্রোমোজোম/স্পিন্ডল যন্ত্র/অ্যাস্টার রশ্মি. 'লুপ্তপ্রায়' is the correct textbook term and is what is printed."
  },
  {
   "id": "BIO_b5618117",
@@ -1752,7 +1876,11 @@
   "rapidocr_secs": 1.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "প্রদর্শিত মানবদেহের বিএমআই শারীরিক রূপরেখাগুলোর মধ্যে\nদীর্ঘমেয়াদে রোগমুক্ত জীবনের আদর্শ\nক. কম ওজন স্তর (2 18.5)\nখ. সঠিক ওজন স্তর (18.5 - 24.9)\nগ. অতিরিক্ত ওজন স্তর (25 - 29.9)\n1114\nস্থূলতা BA (> 30)\n===\ncat ees ae\n=",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "BMI chart: heading, পুরুষ, নারী, four weight categories and four numeric ranges all correct and correctly duplicated across both panels. The one label the reference misses is the 'শ্রেণি' tab at the top of each panel. 24 of 25 labels recovered."
  },
  {
   "id": "BIO_e59d9a4d",
@@ -1780,7 +1908,11 @@
   "rapidocr_secs": 9.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্র 2.02-এ কোষটির আকারটি অনিয়মিত/গোলাকার, কিন্তু প্রাণিকোষের\nমসৃণ এডো্লাজমিক জালিকা\nee মেমরেন\nপাশাপাশি চিত্র 2.01-এ কোষটির আকারটি আয়তাকার ও নির্দিষ্ট। কোষটির\nসাইটোতা্জহীয় ধার\nএই আকারগত পার্থক্যের কারণ কী?\nwep এডোসটাজমিক জালিকা\nক. প্রাণিকোষে কোষপ্রাচীর নেই, তাই আকার অনিয়মিত; উদ্ভিদকোষে শক্ত\nচারবার re\nবিউটি eet\n©)\n'কোমাটিন oy\n4\nখ. উদ্ভিদকোষে সেন্ট্রিওল নেই, তাই আকার নির্দিষ্ট\nwarty ফাঁক\nগতি বধু\n'ঘ. উদ্ভিদকোষে রাইবোসোম বেশি, তাই আকার নির্দিষ্ট\n- wre\nচিত্র 2.01: উদ্ভিদকোষের প্রধান অগাগুসমূহ\na\npe O\\ woe\nগলঙ্ি বন\n7)\nনিউকলিও পা\n-- নিচরিগপ্লাজম\n'রেটিকুলাম roo\nচিত্র 202: প্রাণিকোষের প্রধান অ্গাগুসমূহ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Two-panel cell anatomy figure, 32 labels. Plant cell and animal cell both complete, including both captions চিত্র ২.০১ / চিত্র ২.০২ with the figures' own Bengali numerals. Every organelle label verified present."
  },
  {
   "id": "BIO_e759fbeb",
@@ -2568,7 +2700,11 @@
   "rapidocr_secs": 1.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "এই সূত্রটি কোন অবস্থায় প্রযোজ্য?\nক. সাধারণ তাপমাত্রা ও চাপে\n-224\nখ. STP-CS (010 3 1 atm)\nগ. উচ্চ চাপে\nঘ. নিম্ন তাপমাত্রায়",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "n = V / 22.4 with 22.4 as the denominator. Transcribed correctly."
  },
  {
   "id": "CHEM_5a8f13a3",
@@ -2736,7 +2872,11 @@
   "rapidocr_secs": 2.0,
   "tesseract_psm": 11,
   "tesseract_integrated": "0 মৌলটির আপেক্ষিক পারমাণবিক ভর কত?\nক.148.0\nআইসোটোপ | পর্যাপ্ততার শতকরা\nখ.150.0\nপরিমাণ\nগ.152.0\nঘ.153.0\nছে\n25\n1540\n75\nএখানে X প্রতীকী অর্থে, প্রচলিত\nকোনো মৌলের প্রতীক নয়",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Table exact: headers আইসোটোপ / পর্যাপ্ততার শতকরা পরিমাণ, rows 146X->25 and 154X->75, plus the note under the table about X being symbolic. Header wraps across two lines, transcribed as two lines correctly."
  },
  {
   "id": "CHEM_846c9fec",
@@ -2904,7 +3044,11 @@
   "rapidocr_secs": 2.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "17: অপুতে প্রতিটি H পরমাণু কয়টি ইলেকট্রন লাভ করে?\n= oft\nH:+-H পম\nখাটি\nগ.2টি\nঘ.3টি",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "H· + ·H → H··H transcribed exactly. Only three tokens but this is a complete transcription of the figure."
  },
  {
   "id": "CHEM_a20c4414",
@@ -2988,7 +3132,11 @@
   "rapidocr_secs": 1.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "nt = উৎপাদসমূহের মোট অভান্তরীণ শত (7) - বিক্রিয়কসমূহের মোট অভ্যন্তরীণ MG (7) |\nক. তাপহারী\nখ. তাপ উৎপাদী\nগ. উভয়ই\n'ঘ. কোনোটিই নয়",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "ΔH = products' total internal energy (H2) - reactants' total internal energy (H1). Matches character for character including subscripts."
  },
  {
   "id": "CHEM_ca10df22",
@@ -3295,7 +3443,11 @@
   "rapidocr_secs": 9.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "উপরের চিত্রের মৌলগুলো কোন গ্রুপের অন্তর্গত?\nPP\nখ.গ্রুপ-2\nA. AAT\nঘ.গ্রুপ-8",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "Group 17 halogens, all six elements with number/mass/symbol/English/Bangla. The English names are transcribed exactly as printed, including the textbook's own misspelling 'Cholorine', which is correct behaviour. One error: the reference writes 'Tenessine' where the figure prints 'Tennessine' with a "
  },
  {
   "id": "PHYS_0053e4ac",
@@ -3323,7 +3475,11 @@
   "rapidocr_secs": 2.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "বিভিন্ন বিন্যাসে কোষ যুক্ত করে ভিন্ন ভিন্ন ভোল্টেজ পাওয়ার এই ধারণাটি\nপদার্থবিজ্ঞানের কোন অধ্যায়ের অংশ?\nay\nw\nase\nay\nক. চল তড়িৎ (Current Electricity)\nhe: cobs\nখ. স্থির তড়িৎ\nগ. আধুনিক পদার্থবিজ্ঞান\n1sv\nঘ. তরঙ্গ ও শব্দ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Four battery groups labelled 1.5 V, 3 V, +1.5 V, -1.5 V and -3 V; the third group carries both a +1.5 V and a -1.5 V label. All five transcribed."
  },
  {
   "id": "PHYS_0435aeeb",
@@ -3404,7 +3560,11 @@
   "rapidocr_secs": 1.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "প্রদত্ত সূত্র হতে ক্ষমতার মাত্রা কোনটি?\n[MT]\n& [MLT4]\n51. [ML?T=]\nঘা]",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "P = W/t with W over t as a stacked fraction, transcribed as linear text with the symbols correct."
  },
  {
   "id": "PHYS_0f23091b",
@@ -3432,7 +3592,11 @@
   "rapidocr_secs": 1.4,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রের বর্তনীতে সমান্তরালভাবে যুক্ত WS রোধ R_1 এবং R_2 এর মান\nকত?\n-\n॥\n8\nক. 1-30 এবং দ_2-60\nWR1=204eR2=40\n28\nR30\nR= 60\n|\nALR1=50R2=100\n-_-!\nঘ. সবগুলো রোধ সমান",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Nodes A-F, 2V source, R1=3Ω, R2=6Ω, and all three currents I/I1/I2 with their arrow directions. Nothing missing, nothing invented."
  },
  {
   "id": "PHYS_1e580e68",
@@ -3488,7 +3652,11 @@
   "rapidocr_secs": 1.0,
   "tesseract_psm": 11,
   "tesseract_integrated": "AICPA 6 অংশে বস্তুর ত্বরণ কত?\nক. ধনাত্মক\nখ. খণাত্মক\nগশ্ন্য\nঘ. অসীম",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Velocity-time graph: rotated Y label বেগ, X label সময়, and the four curve markers A B C D. All six present."
  },
  {
   "id": "PHYS_22f115e0",
@@ -3544,7 +3712,11 @@
   "rapidocr_secs": 0.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "সমীকরণে '0' (রো) প্রতীকটি কী নির্দেশ করে?\nক. আপেক্ষিক রোধ বা রেজিস্টিভিটি (Resistivity)\nখ. ঘনত্ব\nR=py\nগ. পরিবাহিতা\n'ঘ. বিভব পার্থক্য",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "R = ρL/A with L over A as a stacked fraction. Transcription reads linearly but records the correct symbols."
  },
  {
   "id": "PHYS_389293c6",
@@ -3600,7 +3772,11 @@
   "rapidocr_secs": 2.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "প্রদত্ত গ্রাফে y-BF (Vertical axis) কোন রাশিকে নির্দেশ করে?\nক. সময়\n100)\nখ. তাপমাত্রা\nপ্র রা রর\nগ.তাপ\nঘ.চাপ\niS\nZI\nসময়",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Y ticks 100/80/60/40/20/0, rotated Y label তাপমাত্রা (°C), X label সময় (s). The X axis has no printed tick numbers and the reference correctly invents none."
  },
  {
   "id": "PHYS_440399d2",
@@ -3656,7 +3832,11 @@
   "rapidocr_secs": 4.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "গ্রাফ থেকে কোন সিদ্ধান্তটি সঠিক?\nক. উচ্চতা বাড়লে বাযুমণ্ডলীয় চাপ বাড়ে\n10\nখ. উচ্চতা বাড়লে বায়ুমণ্ডলীয় চাপ কমে\nগ. উচ্চতা ও চাপের মধ্যে কোনো সম্পর্ক নেই\n06\nরর |\n06\nঘ. উচ্চতা বাড়লে চাপ অপরিবর্তিত থাকে\n04\n02\n0\n5\n10\n18\n20\nEs\nউচ্চতা (km)\nচিত্র5.09: উচ্চতার সাথে বাতাসের চাপ কমে যায়",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Axes and caption exact: বাতাসের চাপ (atm) 1.0 down to 0.2, উচ্চতা (km) 0-25, চিত্র ৫.০৯ caption. Curve is the expected falling exponential."
  },
  {
   "id": "PHYS_5e45d5ad",
@@ -3740,7 +3920,11 @@
   "rapidocr_secs": 1.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্র (4) এ টার্মিনালের বৈদ্যুতিক বিভব কত নির্দেশ করা হয়েছে?\nক.+15%\nখ.-15\nশা\nTOV\nT30V\nte)\n{b)",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye",
+  "verify_note": "Two battery groups, (a) +1.5 V and (b) -1.5 V, each earthed. All four labels present."
  },
  {
   "id": "PHYS_713969ca",
@@ -3768,7 +3952,11 @@
   "rapidocr_secs": 3.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "এই তরঙ্গের SOME (Frequency, f) কত হবে?\nক.0.517\n0.1\nখ.10177\n1.2.0 Hz\n1 5.0Hz\n$°\n0.1\nতা\n1\n2\n3\nদূরত্ব (0)",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "Y ticks 0.1/0/-0.1 and X ticks 1/2/3/4 confirmed, and the horizontal axis label দূরত্ব (m) is legible. The vertical axis label is rotated 90 degrees and I could not read it with confidence, so the reference's claim that it says বিচ্যুতি (m) is unconfirmed by me even though it is the physically corre"
  },
  {
   "id": "PHYS_758565d3",
