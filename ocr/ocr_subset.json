@@ -1702,7 +1702,11 @@
   "reference_corrected": "Gemini wrote অ্যাদ্রেনাল; the figure reads অ্যাডরেনাল",
   "tesseract_psm": 11,
   "tesseract_integrated": "কোন তন্ত্রের কাজ?\nদেহের ক্ষতিকর নাইট্রোজেনঘটিত বর্জ্য পদার্থ নিষ্কাশন করা চিত্রে প্রদর্শিত\nক. পরিপাকতন্ত্র\nখ.শ্বসনতন্ত্র\nগ. রেচনতন্ত্র\ni\ni\ni\ni\nঘ.ত্বকতন্ত্র\n||\ni\nI\n4\na\nt",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "reference includes মুখবিবর which is not printed anywhere in the figure (first printed label is খাদ্যনালি); all other 32 labels match"
  },
  {
   "id": "BIO_c1e3099f",
@@ -2299,7 +2303,10 @@
   "rapidocr_secs": 3.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "উপরের সূত্রটি কী নির্ণয় করতে ব্যবহৃত হয়?\nকোনো মৌলের আপেক্ষিক পারমাণবিক ভর হচ্ছে:\nক. আণবিক ভর\nখ. আপেক্ষিক পারমাণবিক ভর\nমৌলের একটি পরমাণুর ভর\nএকটি কার্বন 12 আইসোটোপের পারমাণবিক ভরের zy অংশ\nঘ. ভরসংখ্যা",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_14c46ff5",
@@ -2327,7 +2334,10 @@
   "rapidocr_secs": 2.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "একটি বিক্রিয়ায় OSS উৎপাদ 10 9 এবং প্রকৃত উৎপাদ 8 g হলে\nউৎপাদের শতকরা\na feu হওয়ার পরে প্রান্ত প্রকৃত উৎপাদের পরিমাণ1100\n' রাসায়নিক বিকয়ায় সমীকরণ থেকে হিসাবকৃত উৎপাদের পরিমাণ\nশতকরা উৎপাদ কত?\nক.06\n207\n10.8\n109",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_18b9ca9e",
@@ -2386,7 +2396,10 @@
   "rapidocr_secs": 0.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "এই সূত্রটি ব্যবহার করে কী নির্ণয় করা যায়?\nক. আয়তন\nখ. মোল সংখ্যা\nগ. ঘনমাত্রা\nTOTS",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_1c955992",
@@ -2466,7 +2479,10 @@
   "rapidocr_secs": 1.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "1L0.5 M NaOH দ্রবণ তৈরি করতে কত গ্রাম NaOH প্রয়োজন? (NaOH-\nSVM\nএর 11 = 40)\nw=\nক.109\n1000\n220g\n91.309\n840g",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_322f21ac",
@@ -2836,7 +2852,10 @@
   "rapidocr_secs": 2.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "একটি যৌগের সৃথুল সংকেত HO এবং আণবিক ভর 34 হলে n কত? (HO-\nএর ভর = 17)\nযৌগের আণবিক ভর\nক.1.0\n?\nখ.20\n- স্থূল সংকেতের ভর\nগ.3.0\nঘ.40",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_62cc9bc6",
@@ -2864,7 +2883,10 @@
   "rapidocr_secs": 2.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "144011-এ144-এর শতকরা সংযুক্তি কত? (Na=23, 0516, H=1)\nকোনো যৌগে একটি মৌলের শতকরা সংযুতি =\nলেন পলা\nচা]\n6 পরমার সংখ স 300\n%\nP04\n0.575\nগ.023\nঘ.06",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_6a5d6bb9",
@@ -3204,7 +3226,10 @@
   "rapidocr_secs": 1.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "pH = 2 হলে [0] কত?\nক.1071/7\nখ.10514\n1.10°M\n104M",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_ad691ad1",
