@@ -1,0 +1,16 @@
+{
+ "add": [
+  "BIO_5271d37e",
+  "BIO_728dadfd",
+  "BIO_14429271",
+  "CHEM_1c955992",
+  "CHEM_0305595f"
+ ],
+ "drop": [
+  "BGS_da052511",
+  "BGS_1c6d315c",
+  "BGS_fbcafaab",
+  "PHYS_19fa8e02",
+  "PHYS_2badde65"
+ ]
+}
