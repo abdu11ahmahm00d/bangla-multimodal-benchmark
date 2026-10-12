@@ -134,7 +134,11 @@
   "rapidocr_secs": 8.0,
   "tesseract_psm": 11,
   "tesseract_integrated": "উদ্দীপকটি কোন গ্রহের সাথে সাদৃশ্যপূর্ণ\nrH\n2 OR\nগ. পৃথিবী\nঘ. মঙ্গল",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "unreadable",
+  "verified_by": "eye",
+  "verify_note": "3-panel flow, text too blurred to read; reference cites solar-system data (ব্যাস 4850, 5.8 কোটি কি. মি., ক্ষুদ্রতম গ্রহ) that does not match this figure"
  },
  {
   "id": "BIO_0554c672",
@@ -225,7 +229,11 @@
   "rapidocr_secs": 8.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "ছক অনুযায়ী একজন গর্ভবতী বা স্তন্যদানকারী মায়ের সুষম খাদ্যতালিকা\nপূর্ণবয়স্ক পুরুষ\nপূর্ণবয়স্ক নারী\nতৈরির সময় কোন নীতিটি অনুসরণ করা আবশ্যক?\nখাগশসোর পরিশ্রমই | cba\nপরিশ্রম\nfen\nfeel\nনাম\n(erm)\nপরিতমী\n(en)\nry)\nara)\nক. সাধারণ নারীর চেয়ে অতিরিক্ত ক্যালরি ও আমিষ সমৃদ্ধ খাবারের পরিমাণ\nযশ)\nen)\nশিম/বরবটি\n2”\n25\n30\n20\n225\nFa\nবাড়ানো\nfa\ni\nনটি\nfd\ni\nfa\nখ. সকল প্রকার OATS খাবার বাদ দেওয়া\n0\n0\n0\nপে\n30\n0\ncd\n©\n0\n0\n100\n100\n50\nঘ. শুধুমাত্র তরল খাবার গ্রহণ করা\na\nঅন্যন্য\n@\n70\n60\nনন\n0\n00\nসবজি\nআলু\n30\na\n0\n0\n30\nPr\na\n50\n200\n50\n100\n150\n200\nconse\n48\n30\n70\nদ্র\n10\n48\nCord\n0\n38\n35\n20\n40",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "column headers wrong: ref says পরিমিত (গ্রাম), figure prints পরিমাণযোগ্যতার/পরিমাণযোগ্য (গ্রাম); data rows all match"
  },
  {
   "id": "BIO_09eaa46d",
@@ -270,14 +278,16 @@
   "visual_type": "table",
   "reference": "বিএমআই মান\nকরণীয়\n18.5-এর নিচে\nশরীরের ওজন কম। পরিমিত খাদ্যগ্রহণ করে ওজন বাড়াতে হবে।\n18.5-24.9\nসুস্বাস্থ্যের আদর্শ মান।\n25-29.9\nশরীরের ওজন অতিরিক্ত। ব্যায়াম করে অতিরিক্ত ওজন কমানো প্রয়োজন।\n30-34.9\nমোটা হওয়ার প্রথম স্তর। বেছে খাদ্যগ্রহণ ও ব্যায়াম করা প্রয়োজন।\n35-39.9\nমোটা হওয়ার দ্বিতীয় স্তর। পরিমিত খাদ্যগ্রহণ ও ব্যায়াম করা প্রয়োজন।\n40 এর উপরে\nঅতিরিক্ত মোটা। মৃত্যুঝুঁকির আশঙ্কা। ডাক্তারের পরামর্শের প্রয়োজন।",
   "ref_model": "gemini-2.5-flash",
-  "verified": false,
-  "verified_by": null,
+  "verified": true,
+  "verified_by": "eye",
   "errors": [],
   "tesseract": "'বিএমআই মান\nকরণীয়\n18.5-এর নিচে\nশরীরের ওজন Fa) পরিমিত খাদ্যগ্রহণ করে ওজন বাড়াতে হবে।\n18.5-24.9\nসুন্বাস্থ্যের আদর্শ মান।\n25-29.9\nশরীরের ওজন অতিরিন্ত। ব্যায়াম করে অতিরিন্ত ওজন কমানো প্রয়োজন।\n30-349\nমোটা হওয়ার প্রথম স্তর। বেছে খাদ্যগ্রহণ ও ব্যায়াম করা প্রয়োজন।\n35-39.9\nমোটা হওয়ার দ্বিতীয় স্তর। পরিমিত খাদ্যগ্রহণ ও ব্যায়াম করা প্রয়োজন।\n40 এর উপরে\nঅতিরিক্ত মোটাত্ব ৷ মৃত্যুঝুকির আশঙ্কা ৷ ডা্তারের পরামর্শের প্রয়োজন |",
   "tesseract_psm": 11,
   "tesseract_secs": 1.0,
   "tesseract_integrated": "ছক অনুযায়ী বিএমআই মান 40 এর অধিক হলে রোগীর ক্ষেত্রে সবচেয়ে\nবিএমআই মান\nকরণীয়\nমারাত্মক ঝুঁকি ও করণীয় কোনটি?\n185-এর নিচে\nশরীরের ওজন কম। পরিমিত ATES করে ওজন বাড়াতে হবে\n185-249\nসুন্যাস্থের আদর্শ মান।\nক. এটি সুস্বাস্থ্যের স্বাভাবিক মান নির্দেশ করে\n25.299\nশরীরের ওজন অভিরিন্ত। aa করে অতিরিস্ত ওজন কমানো প্রয়োজন।\nখ. চরম RTT ও উচ্চ মৃত্যুঝুঁকি থাকায় অবিলম্বে চিকিৎসকের পরামর্শ নেওয়া\n30349\nনোট হওয়ার প্রথম স্তর। বেছে TEA ও ব্যায়াম করা প্রয়োজন\n35399\nমোটা হওয়ার দ্বিতীয় স্তর। পরিমিত TES ও ঝ্যয়াম করা প্রয়োজন।\nআবশ্যক\n40 এর উপরে\nঘ. শারীরিক শ্রম সম্পূর্ণ বন্ধ করতে হবে",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verdict": "partial",
+  "verify_note": "reference truncated mid-sentence (ends মৃত্যুঝুঁকির); figure row reads মৃত্যুঝুঁকির আছে। অতিরিক্ত ওজন কমানো প্রয়োজন।"
  },
  {
   "id": "BIO_0dc9ed0b",
@@ -2033,7 +2043,10 @@
   "rapidocr_secs": 4.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "সারি: শর্করার শেবিবিভাগ\nপ্রদত্ত শর্করার শ্রেণিবিভাগ ছক বিশ্লেষণ করে বলো, মানব পরিপাকতন্ত্রে\nপর্করা শ্রেণি\nগঠন\nBer\nদ্বি শর্করা ও বহু-শর্করাকে শোষণযোগ্য করতে কোন সরল শর্করায়\nউদাহরণ\nএক শর্করা (Mono-\nএকটি মনোমার বিশিষ্ট | gree\nমধু, ফলের রস\nরূপান্তরিত হতে হয়?\nsaccharide)\nFea (Disaccha-\nচিনি ও দুধ\nক.ল্যাকটোজ\nide)\n(ভাইমার] শর্করা\nখ. সুক্রোজ\nবু শর্করা (Polysac\neon, গলাইকোজেন\ncharide)\nচুল, আট, আশু সহৃভ\n।\nগ. গ্লুকোজ (একশশর্করা)\nঘ. গ্লাইকোজেন",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_006caaed",
@@ -2174,7 +2187,10 @@
   "rapidocr_secs": 10.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "এই মৌলগুলোর যোজ্যতা ইলেকট্রন সাধারণত কয়টি?\nক.2\n23\n4\na5",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_0cc950df",
@@ -4467,7 +4483,10 @@
   "rapidocr_secs": 1.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে আপতন কোণ (19811) এবং প্রতিফলন কোণ ॥(01918_11)-এর\nমধ্যে সঠিক সম্পর্ক কোনটি?\n'অভিলম্ব\nক. 81761\nখ. 91561\nপ্রথম মাধ্যম\nগ.91-61\n907\n'ঘ. 6i+6r=900\ne\nদ্বিতীয় মাধ্যম",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_c588b606",
