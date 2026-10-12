@@ -3444,7 +3444,10 @@
   "rapidocr_secs": 0.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "সূত্রটি কোন দুটি রাশির মধ্যে সম্পর্ক স্থাপন করে?\nক. ভর ও শাক্ত\n=\nhe\nখ. কম্পাঙ্ক ও তরঙ্গদৈর্ঘ্য\n118\n=\nগ.বেগওত্বর\nঘ. চাপ ও আয়তন",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_df74a6c0",
@@ -4000,7 +4003,10 @@
   "rapidocr_secs": 0.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "প্রতিবিশ্বের বিবর্ধন নির্ণয়ের সঠিক সূত্র কোনটি?\nm=-\nfa\nক্যান\nখাতা”\noT mal\"\nঘা",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_578e2467",
@@ -4186,7 +4192,11 @@
   "rapidocr_secs": 3.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "একটি বস্তুর বেগ-সময় গ্রাফে 0-10 5 সময়ে বেগ 0 থেকে ROO mis পর্যন্ত\nসরলরেখায় বৃদ্ধি পেয়েছে। এই সময়ে বস্তু কত দূরত্ব অতিক্রম করবে?\n=\n20\nক. 5007\nE 100.\n10\nখ. 1000m\na\n‘51. 1500m\nPO)\n=\n”\n°\nH\nals)\n7»\nঘ. 2000m",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "figure prints সময় (S) with capital S; reference has সময় (s) lowercase - case transcription error, affects word-level matching"
  },
  {
   "id": "PHYS_770a6b25",
@@ -4214,7 +4224,10 @@
   "rapidocr_secs": 2.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "গ্রাফে অনুভূমিক অক্ষ কোন রাশিকে নির্দেশ করে?\nক.চাপ\nখ. গভীরতা\nগ. তাপমাত্র!\nead\nঘ. ঘনত্ব\n0\n100\npoof | | |\n0\n1\n5\n6\nগভীরতা (km)",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_7a000a89",
@@ -4242,7 +4255,10 @@
   "rapidocr_secs": 1.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "তরঙ্গের বেগ, কম্পান্ক ও তরঙ্গদৈর্ঘ্যের মধ্যে সঠিক সম্পর্ক কোনটি?\nv=fAa\n® v=th\nখল\nOT v=tA\nWiveitaA",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_8c0cc89b",
@@ -4270,7 +4286,10 @@
   "rapidocr_secs": 1.0,
   "tesseract_psm": 11,
   "tesseract_integrated": "চাপের সূত্র অনুযায়ী একই বল প্রয়োগ করলে কোন ক্ষেত্রে চাপ সবচেয়ে\nF\nP=-\nবেশি হবে?\nখ. ছোট ক্ষেত্রফলের উপর বল প্রয়োগ করলে\nগ. ক্ষেত্রফল অপরিবর্তিত থাকলে\n'ঘ. বল শূন্য হলে",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_914cc433",
@@ -4329,7 +4348,10 @@
   "rapidocr_secs": 0.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রের সূত্রটি কিসের সূত্র?\nক.স্থিতি ঘর্ষণ\n£ লতার\nখ. গতি ঘর্ষণ\nগ. আবর্ত ঘর্ষণ\nঘ প্রবাহী ঘর্ষণ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_9a270c10",
@@ -4357,7 +4379,10 @@
   "rapidocr_secs": 0.8,
   "tesseract_psm": 11,
   "tesseract_integrated": "যদি কোনো নির্দিষ্ট গ্যাসের ভর ও তাপমাত্রা স্থির থাকে, তবে PV এর মান\nকেমন হবে?\nক. HP\nখ-শূন্য\nগ. অসীম\n'ঘ. পরিবর্তনশীল",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_9c2e8b14",
