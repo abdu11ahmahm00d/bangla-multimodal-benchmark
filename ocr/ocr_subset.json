@@ -3060,7 +3060,10 @@
   "rapidocr_secs": 1.9,
   "tesseract_psm": 11,
   "tesseract_integrated": "0-এর এই পরিবর্তনটি কোন ধরণের?\nCl (1s*2s*2p*3s*3p*) + ও -----+ 00152520%35:30)\nক. জারণ\nখ. বিজারণ\nগ. প্রশমন\nঘ. দহন",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_8d0767e9",
@@ -3235,7 +3238,11 @@
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.7,
   "tesseract_integrated": "উপরের চিত্রে কোন অবস্থায় পদার্থটি পাত্রের আকার ধারণ করে?\nক.কঠিন\nখ. তরল\nগ.গ্যাসীয়\n88,\nx কঠিনও গ্যাসীয়",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "exclude",
+  "verified_by": "eye",
+  "verify_note": "three cube panels (solid/liquid/solution states) with leader arrows only, no printed labels; nothing to read, exclude from OCR scoring"
  },
  {
   "id": "CHEM_cc953d2c",
@@ -3263,7 +3270,10 @@
   "rapidocr_secs": 1.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "14901-এর জলীয় দ্রবণ বিদ্যুৎ পরিবহণ করে কেন?\nক. এটি সমযোজী যৌগ\nখ. এটি আয়নিক যৌগ ও আয়নে বিচ্ছিন্ন হয়\nগ. এটি পানিতে অদ্রবণীয়\nঘ. এটি ইলেকট্রন দিয়ে থাকে\n(0\nচিত্র 5.12: খাদ্য লবণ (430) এর\nজলীয় দ্রবণে বিদ্যুৎ পরিবহণ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_ce1f3d94",
@@ -3291,7 +3301,10 @@
   "rapidocr_secs": 4.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "CuS04-5H20-C5 5H20 কী নির্দেশ করে?\nCuSO, + SHO\n-\nCuS0,.5H,0\n(পেন্টা হাইড কপার সালফেট)\nক. 5টি হাইড্রোজেন পরমাণু\nখ. 5টি ulster পরমাণু\nগ. 5টি পানির অণু (কেলাস পানি)\nঘ. 5টি হাইড্রক্সাইড গ্রুপ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_d993e3c1",
@@ -3319,7 +3332,10 @@
   "rapidocr_secs": 1.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "উপরের বিক্রিয়াটি কোন ধরনের?\n3H + 3H -->\n$He + dn + প্রচুর শত্তি\nক. নিউক্লিয়ার ফিশন\nখ. নিউক্লিয়ার ফিউশন\nঘ. প্রশমন বিক্রিয়া",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_dab90c00",
@@ -3375,7 +3391,10 @@
   "rapidocr_secs": 2.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "Mg ও 02-28 বিক্রিয়ার সমতাকৃত সমীকরণ কোনটি?\nক.1/0+0:-1/90\nখ.20+0:-2400\n©8\n51. Mg + 20: + MgOz\nCn?\nQ, | >\nঘ. 210 + 20: - 2MgO\nOzer OOG™ OO were amt\nfom v.08: এখানে ম্যাগনেসিয়াম ery লিমিটিং বিক্রিয়ক",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_e9d808cc",
