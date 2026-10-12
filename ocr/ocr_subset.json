@@ -2401,7 +2401,10 @@
   "rapidocr_secs": 1.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "আ্যামোনিয়া গ্যাসের বর্ণ কী?\nক.সাদা\n‘NH.\nখ.বর্ণহীন\nগ.নীল\nঘ. সবুজ\nচিত্র 12.04: পরীক্ষাগারে আ্যামোনিয়া গ্যাসের প্রস্তুতি",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_2da066cd",
@@ -2485,7 +2488,10 @@
   "rapidocr_secs": 1.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "বোরের মডেল অনুযায়ী ইলেকট্রন কোন SSA কম শক্তি সম্পন্ন?\na=2\ntree\nn=2\nকণা\nঅর he হচ্ছ\nXL n=2\nSaeed\nOF n=3\nঘ. সব জ্বরে সমান\nপরি শোষিত হচ্ছে\nচিত্র 3.03: বোরের পরমাণু মডেল",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_356a178a",
@@ -2513,7 +2519,10 @@
   "rapidocr_secs": 2.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "উপরের চিত্রটি কোন পরীক্ষা নির্দেশ করছে?\n0-48 ee\nক. কঠিনের ব্যাপন\nখ. তরলের ব্যাপন\nগ. গ্যাসের ব্যাপন\nও এও রা বিজ come ফুল\nNi onew দিজ\nme\nঘ. নিঃসরণ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_45fccc0c",
@@ -2541,7 +2550,10 @@
   "rapidocr_secs": 0.6,
   "tesseract_psm": 11,
   "tesseract_integrated": "149-এর নিউট্রন সংখ্যা কত?\nF110\n212.0\n23\nগ.23.0\nঘ.34.0\nNa\n11",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_478e6ee5",
@@ -2569,7 +2581,10 @@
   "rapidocr_secs": 1.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "এই প্রক্রিয়ায় কী ব্যবহার করা হয়?\nক. তেল\nখ.চুম্বক\nCree ধর্ম fen চাক\nগ. আ্যাসিড\nTae\nYee oe\n™ ay\nচিত্র 10.06: চৌম্বকীয় পৃথকীকরণ",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_483a4d8c",
@@ -2651,7 +2666,11 @@
   "tesseract_secs": 0.7,
   "rapidocr_secs": 1.7,
   "tesseract_integrated": "বাত্যাচুল্লিতে কোকের ভূমিকা কী?\nক. জ্বালানি ও বিজারক\nখ. শুধু জ্বালানি\nগ. শুধু বিজারক\n'ঘ. গলনাঙ্ক কমানো\nগরম বায়ু\nগরম বায়ু\nআয়রন\nচিত্র 10.09:\nবাত্যা pace আয়রন নিষ্কাশন",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "missing-ref",
+  "verified_by": "eye",
+  "verify_note": "blast-furnace diagram with substantial text (ore/coke/limestone labels + caption); reference is [TRANSCRIPTION FAILED]; needs transcription before scoring"
  },
  {
   "id": "CHEM_51330e0a",
