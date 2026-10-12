@@ -50,6 +50,11 @@ todo = [q for q in sample if not run.get(q, {}).get('hyp')]
 # on a slow figure). Run this in bounded synchronous batches instead and let the
 # checkpoint file stitch them together. MARCH figures per invocation.
 MARCH = int(sys.argv[1]) if len(sys.argv) > 1 else 20
+# Internal wall-clock budget. The tool that drives this is capped at 300s per
+# call, so stop at 210s and finalise cleanly, leaving a checkpoint. Without this
+# the run is killed mid-figure and the in-memory work is discarded.
+BUDGET = float(os.environ.get('QWEN_BUDGET', '210'))
+T0 = time.time()
 if MARCH:
     todo = todo[:MARCH]
 print(f'{len(sample)} questions, {len(run)} done, {len(todo)} to go this batch\n')
@@ -96,8 +101,15 @@ for i, q in enumerate(todo, 1):
         run[q] = {'hyp': '', 'error': f'{type(e).__name__}: {e}'[:180],
                   'secs': round(time.time() - t, 1)}
         print(f'  {i:>3}/{len(todo)}  {q}  FAILED {run[q]["error"][:70]}', flush=True)
-    if i % 10 == 0 or i == len(todo):
-        json.dump(run, open(RUN, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # Checkpoint after EVERY figure. The earlier version saved every 10, so a
+    # run killed partway through the batch lost all of it - which is why 10/136
+    # stayed frozen while the server kept burning CPU on work that was never
+    # written to disk.
+    json.dump(run, open(RUN, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if time.time() - T0 > BUDGET:
+        print(f'\n-- time budget {BUDGET:.0f}s reached after {i} figures; '
+              f'checkpoint saved, re-run to continue --', flush=True)
+        break
 json.dump(run, open(RUN, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 # --------------------------------------------------------------------- score

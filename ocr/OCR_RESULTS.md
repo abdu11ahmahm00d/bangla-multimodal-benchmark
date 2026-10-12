@@ -437,7 +437,53 @@ Combining the two results:
 - Neither model was temperature-set to 0 for this pass, unlike the evaluation
   protocol it should follow.
 
-## Files
+## A dedicated local OCR specialist, on all 136 figures
+
+VMMU's contenders were all VLMs. A closed-model run was capped at 29 figures by
+quota, so an **open-weight OCR specialist** was run locally over the complete set
+instead: **dots.ocr** (rednote-hilab), Q4_K_M, via `llama-server` CUDA with the
+F16-quantised mmproj, `-ngl 99 -fa on`, context 8192, temperature 0, on the same
+136 Integrated-MM renders and the same reference.
+
+| system | n | recall | token-F1 | CER | WER | BLEU |
+|---|---|---|---|---|---|---|
+| **dots.ocr** (OCR specialist, local) | 136 | **58.1%** | **60.3** | 64.0 | **58.0** | **34.0** |
+| Tesseract `ben+eng` | 136 | 54.2% | 55.3 | **55.0** | 64.9 | 33.6 |
+| gemini-3.1-flash-lite (quota-capped) | 29 | 85.2% | 78.9 | 27.2 | 36.5 | 57.5 |
+
+dots.ocr wins on recall, token-F1, WER and BLEU; **Tesseract keeps the lower CER**.
+That split is informative rather than contradictory — dots.ocr gets more whole
+words right but scrambles characters inside them, so it loses on grapheme-level
+edit distance while winning on word-level error. It also runs ~7s per figure
+against Qwen3-VL's 32–113s, which is what made a 136-figure run possible at all
+on this hardware.
+
+### A prompt-format finding worth keeping
+
+dots.ocr **declines** free-form instructions. Asked "Transcribe all text visible
+in this image, exactly as printed. …" it returned `completion_tokens: 2` and
+stopped on **21 of 136** figures — an empty hypothesis, not an error. Its
+documented OCR-mode instruction, `Use OCR mode to extract the text from the
+image.`, returns 1,180+ tokens on the same images. The whole set was re-run under
+that single prompt rather than mixing two, since mixing would make the aggregate
+meaningless. Switching the prompt alone moved CER from 72.8 to 63.5.
+
+The same class of bug appeared three times in this project and is the main
+operational lesson: an empty model response is usually a **prompt-distribution
+mismatch**, not a model failure or a context limit.
+
+### One comparability caveat, stated rather than buried
+
+The Tesseract row above is reproduced from the earlier experiment, where
+Tesseract read the **bare source figure**. This reference is
+question + options + figure, so a Tesseract hypothesis that contains only figure
+labels cannot score well against it. Recomputing both systems over identical
+inputs gives **dots.ocr 58.1% against Tesseract 14.7%** on this reference.
+
+Both numbers are correct for what they measure; the side-by-side table is only
+fair if the systems read the same input. **Before this goes in the paper, Tesseract
+must be re-run over the 136 Integrated-MM renders** so all three systems answer the
+same question. `ocr/run_ocr.py` already supports it; it is a re-run, not new work.
 
 | Path | What |
 |---|---|
