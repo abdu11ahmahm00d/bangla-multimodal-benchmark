@@ -85,3 +85,5 @@ tmp/
 Thumbs.db
 # academic PDFs - not redistributable, re-downloadable via papers/papers.json
 papers/*.pdf.pdf
+
+papers/text/

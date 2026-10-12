@@ -48,7 +48,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উল্লিখিত ছবিটি কী নির্দেশ করে?\nক. জাতীয় স্মৃতিসৌধ\nখ. জলেকেন্দ্রীয় শহীদ মিনার\nগ. প্রথম শহীদ মিনার\n'ঘ. সোহরাওয়ার্দী উদ্যান\ny",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BGS_a7fe4f76",
@@ -74,7 +76,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "0' গ্রহের চেয়ে '4' গ্রহের মানুষ বসবাসের গুরুত্বপূর্ণ কারণ কোনটি?\nক. নাইট্রোজেন ও URSA শতকরা হার অন্যান্য গ্যাসের চেয়ে বেশি হওয়ায়\nখ. কার্বন ডাইঅস্রাইডের শতকরা হার অপরিবর্তিত\nগ. সূর্য থেকে নিঃসৃত তাপ মানুষের কাছে অসহনীয়\nঘ. ট্রোপোমণ্ডল walt সর্বোচ্চ স্তরে অবস্থিত\ny",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BGS_c809c00c",
@@ -125,7 +129,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 8.0,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উদ্দীপকটি কোন গ্রহের সাথে সাদৃশ্যপূর্ণ\nrH\n2 OR\nগ. পৃথিবী\nঘ. মঙ্গল",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_0554c672",
@@ -151,7 +157,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.7,
   "rapidocr_secs": 1.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "প্রশ্বাসকালে বক্ষগহ্থরের আয়তন বৃদ্ধি পেলে ফুসফুসের অভ্যন্তরীণ\nবায়ুচাপের কী পরিবর্তন ঘটে যার ফলে বাতাস ভেতরে প্রবেশ করে?\nre এ\nwon Son\na\ntag,\nfy\n2B\nome\nগ. ভেতরের চাপ অপরিবর্তিত থাকে\nLZ\nঘ. ফুসফুসে শূন্যস্থান তো রি হওয়া বন্ধ হয়ে যায়\nmeses\nrae\nBZ\nxe\n43\nG",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_063c0779",
@@ -177,7 +185,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "প্রদত্ত অবাত শ্বসন প্রক্রিয়াটি সাধারণত নিচের কোন অপুজীবের দেহে ঘটে\nএনজাইম\nজো\n20\nশ্ত (56 k Cal / Mole) )\nমুকোজ\nইথাইল আযালকোহল\nথাকে?\nক. BE (Yeast) ও কিছু অবাত ব্যাকটেরিয়ায়\nখ. উন্নত সবুজ উদ্ভিদে\nগ. মানবদেহের মায়ুকোষে\nঘ.্ঞন্যপায়ী প্রাণীর যকৃতে",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_066a2b17",
@@ -203,7 +213,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.7,
   "rapidocr_secs": 8.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "ছক অনুযায়ী একজন গর্ভবতী বা স্তন্যদানকারী মায়ের সুষম খাদ্যতালিকা\nপূর্ণবয়স্ক পুরুষ\nপূর্ণবয়স্ক নারী\nতৈরির সময় কোন নীতিটি অনুসরণ করা আবশ্যক?\nখাগশসোর পরিশ্রমই | cba\nপরিশ্রম\nfen\nfeel\nনাম\n(erm)\nপরিতমী\n(en)\nry)\nara)\nক. সাধারণ নারীর চেয়ে অতিরিক্ত ক্যালরি ও আমিষ সমৃদ্ধ খাবারের পরিমাণ\nযশ)\nen)\nশিম/বরবটি\n2”\n25\n30\n20\n225\nFa\nবাড়ানো\nfa\ni\nনটি\nfd\ni\nfa\nখ. সকল প্রকার OATS খাবার বাদ দেওয়া\n0\n0\n0\nপে\n30\n0\ncd\n©\n0\n0\n100\n100\n50\nঘ. শুধুমাত্র তরল খাবার গ্রহণ করা\na\nঅন্যন্য\n@\n70\n60\nনন\n0\n00\nসবজি\nআলু\n30\na\n0\n0\n30\nPr\na\n50\n200\n50\n100\n150\n200\nconse\n48\n30\n70\nদ্র\n10\n48\nCord\n0\n38\n35\n20\n40",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_09eaa46d",
@@ -229,7 +241,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.7,
   "rapidocr_secs": 5.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "ছকের তথ্য অনুযায়ী শাকসবজি (যেমন: কলমিশাক 28 kcal, পুঁইশাক 26\nca নাম\nশত\nনাম\n(000 ata)\n(কিলোক্যালরি)\n(000 ara)\nkcal, বাঁধাকপি 27 kcal) কম ক্যালরিযুক্ত হওয়া সত্তেও সুষম খাদ্যে\n10\nসে\nনে\nপ্রতিদিন বেশি রাখার কারণ কী?\nie মাহ\nগম জট)\nEa)\nক. এগুলো শরীরকে WS সৃথুলকায় করে তোলে\n360\nকাতলা ময়\nঢা\nখ. এগুলো স্বল্প ক্যালরিতে প্রচুর ভিটামিন, খনিজ লবণ এবং খাদ্য আঁশ সরবরাহ\nmn\nEa\noy\nকরে ওজন ও রক্তচাপ নিয়ন্ত্রণে রাখে\nগাজর\n8\nগরুর মাল\nটা\nগ. এগুলোতে কোনো পানি থাকে না বলে\nযয\nডিম\nre\n28\nমুরগির মাংস\n109\n'ঘ. এগুলো সরাসরি রক্তে চর্বির মাত্রা বাড়ায়\nere\n%\nঝাসির মাংস\n13\nFH (ছোট)\nএ\nগরুর দুধ\no\nore\nBy\nমায়ের দুধ Or)\nনে\nral\n1”\nগরুর দুধের দি\n300\nবাঁধাকপি\nনে\n‘a তেল\n900\nবরবটি",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_0dc9ed0b",
@@ -255,7 +269,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 0.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত যন্ত্রটিতে দ্রষ্টব্য বস্তুর ওপর আলো প্রতিফলিত করে ফোকাস\nকরার জন্য নিচের কোন অংশটি ব্যবহৃত হয়?\nee\n-\nক.ক্লিপ\nখ. আয়না (Mirror)\nগ. টানানল\nSS\n-----\nঘ. হাতল\n(|\n-\n=\n-",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_0ed3fe13",
@@ -281,7 +297,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 1.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত প্রবাহচিত্র অনুযায়ী একটি বাস্ততন্ত্রকে প্রধান কোন তিনটি\nউপাদানে বিভক্ত করা হয়েছে?\nক. কেবলমাত্র উৎপাদক ও খাদক\nwy err\n॥\nwre |\nখ. পানি, বাতাস এবং মাটি\nod\n=\nRenee\nগ. জড় উপাদান, ভোত উপাদান এবং জীব উপাদান\nSera] [সদন\n'ঘ. তৃণভোজী ও মাংসালী প্রাণী\npremiere এপক।\nwork 2য় প্যের খালক।\nতথ পত্র বাক\n|\natv or",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_0fe596e1",
@@ -307,7 +325,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 1.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "মানুষের অগ্রবাহুতে (Forearm) বুড়ো আঙুলের দিকে এবং কনিষ্ঠা\nআঙুলের দিকে অবস্থিত অস্থি দুটি যথাক্রমে কী কী?\nied ee “\noy\nক. টিবিয়া ও ফিবুলা\n|\nখ. রেডিয়াস (Radius) এবং আলনা (78)\nগ. কার্পাল ও মেটাকার্পাল\n© ফিমার ও প্যাটেলা\n4\nদানে ।\nজার\n| |\nআছ)",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_10ec300a",
@@ -350,7 +370,9 @@
   "errors": [],
   "tesseract": "খাদ্যদ্রব্যের নাম\nখাদ্যদ্রব্যের নাম\nশত্তি\n(100 গ্রাম)\n(কিলোক্যালরি)\n(100 গ্রাম)\n346\nশিম\n96\nগম (আটা)\n341\nইলিশ মাছ\n273\n360\nকাতলা মাছ\n111\n343\nচিংড়ি\n89\n48\nগরুর মাংস\n114\nগোল আলু\n97\n173\n28\nমুরগির মাংস\n109\n26\nখাসির মাংস\n194\nকুমড়া (ছোট)\n60\nগরুর দুধ\n67\n24\n65\nফুলকপি\n30\nগরুর দুধের ঘি\n900\nবাঁধাকপি\n27\nরান্নার তেল\n900\n26",
   "tesseract_psm": 11,
-  "tesseract_secs": 2.3
+  "tesseract_secs": 2.3,
+  "tesseract_integrated": "ত্ত 100 গ্রাম খাদ্য পুষ্টিমান ছক অনুযায়ী নিচের কোন খাদ্যদ্রব্যটি থেকে\nca নাম\nনাম\n(000 ata)\n(100 at)\nসর্বাধিক পরিমাণ শক্তি (কিলোক্যালরি) পাওয়া যায়?\n10\nসে\nনে\nক. গরুর মাংস (114 কিলোক্যালরি)\nগম জট)\nচে\nie মাহ\nEa)\nখ. মসুর ডাল (343 কিলোক্যালরি)\nom\n360\nকাতলা ময়\nঢা\nগ. সরিষার তেল বা ঘি (900 কিলোক্যালরি)\nমর\ney\noy\nঘ. গোল আলু (97 কিলোক্যালরি)\nগাজর\n8\nগরুর মাল\nটা\nপোপ আলু\nযয\nচপ\nre\nকদমিশাক\n28\nমুরগির মাংস\n109\nee\n26\nঝাসির মাংস\n13\n9 (ছোট)\nএ\nগরুর দুধ\no\nore\nBy\nমায়ের দুধ (মানুষ)\nনে\nral\n1”\nগরুর দুধের দি\n300\nবাঁধাকপি\nনে\n‘a তেল\n900\nবরবটি\n1",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_17867832",
@@ -376,7 +398,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "টিস্যু কালচারের টেস্টটিউব ও পুষ্টিমাধ্যমকে সম্পূর্ণ জীবাণুমুক্ত করার জন্য\nanh\nঅটোক্লেভ যন্ত্রে কোন আদর্শ তাপমাত্রা ও চাপে রাখা হয়?\noe,\nক. 100\" সেলসিয়াসে সাধারণ চাপে 10 মিনিট\nলা,\neee\nomen\ncoe\nখ. 121\" সেলসিয়াস তাপমাত্রা এবং 15 পাউন্ড/বর্সইঞ্চি চাপে 20 মিনিট\n-S-/\nwe\n9\n0)\nগ. 50\" সেলসিয়াসে ঠান্ডা বাতাসে\ngL\nGap\n'ঘ. 200\" সেলসিয়াসে 1 ঘণ্টা\nহত\nণৰ\n75\nGD\nee\nspe tee\npas)",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_1833589f",
@@ -427,7 +451,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 1.4,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "সেরিক্রামের বাইরের ধূসর বর্ণের স্তরকে এবং ভেতরের সাদা রঙের BAT\nযথাক্রমে কী বলা হয়?\nreer\ntees\nক. গ্রে ম্যাটার বা কর্টেক্স এবং হোয়াইট ম্যাটার বা CET\narbres\nes\ntpt\nখ. হোয়াইট ম্যাটার এবং গ্রে ম্যাটার\nরণ\nগ. রেনাল কর্টেক্স ও পেলভিস\n[> cevenem\n© কোষদেহ ও আ্যাক্সন\nanes |",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_19174d53",
@@ -478,7 +504,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.9,
   "rapidocr_secs": 2.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "মাতৃগর্ভে তরল আ্যামনিওটিক SIV সমৃদ্ধ যে পাতলা প্রতিরক্ষামূলক\nথলিটি ICH যেকোনো বাইরের ধাক্কা ও আঘাত থেকে রক্ষা করে তার নাম\nete seme\n- seen\n-\nকী?\nলও\nVa\nTST\na\nsetee ent\nখ. আ্যামনিওন বা দ্রাণবিল্লি (Amnion / Foetal membrane)\noe\nyourerece\nbay\nSecreto\nসপ পল\nসা\n'ঘ. মেনিনজেস",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_233153d0",
@@ -504,7 +532,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "সপুষ্পক উদ্ভিদে প্রায় একই সাথে দুটি পুংজননকোষের একটি ডিম্বাপুর\nসাথে এবং অপরটি গৌণ নিউক্লিয়াসের সাথে মিলিত হওয়াকে কী বলে?\nrere (0)\nক. একক নিষেক\nwe\nখ.স্ব-পরাগায়ন\nay টি\nteen\nfencer\nগ. অযোন জনন\nকী\nঘ. দ্বিনিষেক (Double fertilization)\n0.\n9 O-\na)\n+ em\nএও\n-\n-\n024\nঠ-",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_244d2b9f",
@@ -530,7 +560,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "করোটির পেছনে অবস্থিত কোন বৃহৎ ছিদ্রের 9/91791) মধ্য দিয়ে মস্তিষ্ক\nথেকে মেরুরজ্জু মেরুদণ্ডে প্রবেশ করে?\nক. সাইনোভিয়াল ক্যাভিটি\neA\nখ. ফোরামেন ম্যাগনাম (Foramen magnum)\n্ত\nগ. রেনাল সাইনাস\nKZ\n'ঘ. পালমোনারি খাঁজ\n|\nA\n“a\nti.\n|\n\\\\\n/))",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_25a5e8dc",
@@ -556,7 +588,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রের বাম অলিন্দে ফুসফুস থেকে অস্পিজেনসমৃদ্ধ বিশুদ্ধ রক্ত নিয়ে\nকোন রক্তবাহিকাটি প্রবেশ করতে দেখা যাচ্ছে?\nক. ফুসফুসীয় শিরা (Pulmonary veins)\nBrey\nখ. উর্ধ্ব মহাশিরার\nচস\ncoma\nগ. ফুসফুসীয় ধমনি\nঙ\nxine\n'ঘ. কৈশিক নালী\nশির\nvate",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_35c0a3be",
@@ -607,7 +641,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 2.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "শ্রেণিবিন্যাসের এই ধাপ পদ্ধতিকে (উপরের ধাপ একটি বড় সেট এবং\nরাজ্য (Kingdom)\nনিচের ধাপ তার উপসেট) কী বলা হয়?\nপর্ব (Phylum)/ বিভাগ (Division)\nক. নেস্টেড হায়ারার্কি 46960 Hierarchy)\ncaf (Class)\nখ. দ্বিপদ নামকরণ পদ্ধতি\nবর্গ (Order)\nগ. বাইনারি ক্লাসিফিকেশন\nগোত্র (Family)\nঘ.ট্যাক্সোনমিক কি (Key)\nগণ (Genus)\nপ্রজাতি (Species)",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_4ef4c086",
@@ -650,7 +686,9 @@
   "errors": [],
   "tesseract": "oe\n----\na. AAS\nya\n-&",
   "tesseract_psm": 11,
-  "tesseract_secs": 1.1
+  "tesseract_secs": 1.1,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত অণুবীক্ষণ যন্ত্রের যে মঞ্চের ওপর কাচের স্লাইড রেখে ক্লিপ\nদিয়ে আটকানো হয় তাকে কী বলা হয়?\nee\n-\nক. স্টেজ (Stage)\nখ. টিউব\nগ. এডজাস্টমেন্ট HE\nSS\n-----\n& পিলার\n(|\n-\n=\n-",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_55d67a7e",
@@ -676,7 +714,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "নিষেকের পর গর্ভাশয়ের অভ্যন্তরে থাকা ডিম্বকটি (Ovule) এবং সম্পূর্ণ\nwww\nগর্ভাশয়টি (Ovary) যথাক্রমে কিসে রূপান্তরিত হয়?\nual’\nSemcon\nক. ডিস্বক ফলে এবং গর্ভাশয় বীজে\nদেবের Re\nখ. উভয়ই পাতায় রূপান্তরিত হয়\nগ. ডিম্বকটি নষ্ট হয়ে যায়\nসম কেস\n'ঘ. ডিম্বকটি বীজে এবং গর্ভাশয়টি ফলে রূপান্তরিত হয়\newe",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_55f40927",
@@ -701,7 +741,9 @@
   "rapidocr": "L\n→\n→\n心\n6",
   "reference_model": "gemini-flash-latest",
   "tesseract_secs": 0.5,
-  "rapidocr_secs": 3.8
+  "rapidocr_secs": 3.8,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত প্রাকৃতিক নির্বাচনের ধারায় নতুন প্রজাতির উৎপত্তির জন্য\nপাঠ্যবই অনুযায়ী কোষ বিভাজনের সময় কোষে ক্রোমোজে ম সংখ্যা বৃদ্ধি\nপাওয়ার ঘটনাকে কী বলা হয়?\nক. আইসোলেশন বা বিচ্ছিন্নতা\nbf\nখ. পলিপ্লয়েডি (Polyploidy)\nগ. হাইব্রিডাইজেশন বা সং:\n'ঘ. মাইটোসিস বিভাজন",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_59001526",
@@ -727,7 +769,9 @@
   "reference_model": "gemini-flash-latest",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "খাদ্যজাল চিত্রে সবুজ উৎপাদক উপাদানটি সরাসরি কোন দুটি ভিন্ন জলজ\nপ্রাণীকে খাদ্য সরবরাহ করছে বলে Sia চিহ্নে দেখানো হয়েছে?\nDad\nক. জুপ্লাংকটন এবং ছোট মাছ\n-_\nখ. বড় মাছ ও বাজপাখি\no-'\nগ. কেবলমাত্র বাজপাখি\nam\nwe\nঘ. কেবলমাত্র বড় মাছ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_620bf839",
@@ -753,7 +797,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.4,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত 'ক' চিহ্নিত উদ্ভিদের শিকড়ে সৃষ্ট ক্ষুদ্র ক্ষুদ্র গুটি বা\nনডিউলের ভেতরে কোন উপকারী ব্যাকটেরিয়া বাস করে?\nভন\nক. ই কোলাই ব্যাকটেরিয়া\nখ. রাইজোবিয়াম ব্যাকটেরিয়া (Rhizobium)\nowen\nগ. ভিন্রিও কলেরা\nঘ. ল্যাকটোব্যাসিলাস\nক",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_658b9459",
@@ -779,7 +825,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত প্রক্রিয়াটি কোন ধরনের কোষ বিভাজন নির্দেশ করছে?\nক. আ্যামাইটোসিস\nখ. মাইটোসিস\nগ. মিয়োসিস\nঘ.দ্বিবিভাজন",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_67ea30a1",
@@ -805,7 +853,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উভয় বৃক্ধের উপরিভাগে অবস্থিত আ্যাড্রেনাল বা সুপ্রারেনাল গ্রন্থি থেকে\nনিঃসৃত কোন হরমোনটি জরুরি পরিস্থিতিতে মানসিক ও শারীরিক চাপ\nমোকাবিলায় সাহায্য করে?\nচপ\ntras\nmm)\nক. আ্যাড্রেনালিন (Adrenalin / Epinephrine)\nখ. থাইরক্সিন\nগ. গ্লুকাগন\n'ঘ. টেস্টোস্টেরন\n|",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_68353e0b",
@@ -831,7 +881,9 @@
   "reference_model": "gemini-flash-latest",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 1.4,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত পাকস্থলী প্রাচীরের গ্যাস্ট্রিক গ্রন্থি থেকে নিঃসৃত\nহাইড্রোক্লোরিক এসিডের (HCI) প্রধান কাজ কোনটি?\nক. খাদ্যকে সরাসরি HAT মাধ্যমে রূপান্তর করা\nমুখ গহরত\n9)\nখ. চর্বি জাতীয় খাদ্য শোষণ করা\nগ. অস্থির বৃদ্ধি ঘটানো\n'ঘ. খাদ্যের সাথে আসা ক্ষতিকর জীবাণু ধ্বংস করা এবং পেপসিনোজেন\nএনজাইমকে সক্রিয় করা\nrw}\n=\nA\n“কোলন",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_69fe7738",
@@ -857,7 +909,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে ঢা জনুর সংকর লম্বা (Tt) উদ্ভিদের স্বপরাগায়নের পর 72 জনুর\nঢল\nATE মোট কতটি ভিন্ন প্রকৃতির জিনোটাইপ দেখতে পাওয়া যায়?\nয\n= মাতা পিতা\nনয\n1টি মাত্র জিনোটাইপ\n= গ্যামেট\nখ. 2টি জিনোটাইপ\nট\nড়\nগ. 3টি ভিন্ন জিনোটাইপ (TT, Tt এবং tt)\nPs,\noe.\nঘ. 4টি সম্পূর্ণ ভিন্ন জিনোটাইপ\noe Fon\nসকলেই ল্য)\n@)\nq\nDan\n|\n>\na\nQt\nt\naM\n~\nSS\nt[nlr\nনে,\nRs i, one\nof\nFf\n(0 © enema,\noe\nনে\nGe\nনল\nএকভাগ খাটো।",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_728dadfd",
@@ -875,7 +929,9 @@
   "errors": [],
   "tesseract": "এ Soo\nroms mero\nSone oes\nA\nt (sr আাযাস্টেশ\nromnrcon |\nee\ntia\nerento",
   "tesseract_psm": 11,
-  "tesseract_secs": 1.3
+  "tesseract_secs": 1.3,
+  "tesseract_integrated": "চিত্রের 'গ' ধাপে নিলয় দুটির শক্তিশালী সংকোচনের (Ventricular Systole)\nচে\nসময় রক্ত কোন দুটি প্রধান ধমনির মাধ্যমে হৃৎপিণ্ড থেকে বের হয়ে যায়?\nee\nক. মহাধমনি (Aorta) এবং ফুসফুসীয় ধমনি (Pulmonary artery)\né\n” f\nat omen\n® )\nNY\nখ. উর্ধ্ব মহাশিরার ও নিম্ন মহাশিরার\nণ্ঞ্স্ম্্স্টু\nগ. ফুসফুসীয় শিরা ও মহাধমনি\ntT.\n'ঘ. কেবলমাত্র কৈশিক জালিকা\nহে. kg _",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_78111d99",
@@ -901,7 +957,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে নিউক্লিয়াসের ক্রোমাটিন জালিকার গভীরে কোন গোল প্রোটিন\nগুচছকে কেন্দ্র করে ডিএনএ অণু বিন্যস্ত থাকতে দেখা যাচ্ছে?\nক. কেরাটিন প্রোটিন\nখ. হিমোগ্লোবিন প্রোটিন\nগ. আ্যালবুমিন প্রোটিন\nAPD\n‘ONA কে\nঘ. হিস্টোন প্রোটিন (Histone protein)",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_7982898c",
@@ -927,7 +985,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 3.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত উপাদানগুলোর মধ্যে কোন কোষটির দুই প্রান্ত সরু ও\nক. ট্রাকিড (Tracheid)\nখ. ভেসেল\nগ. জাইলেম ফাইবার\n& সিভনল\n|\norm stem\nরা",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_7ad44080",
@@ -976,7 +1036,9 @@
   "tesseract": "আলো al\nরর wor’ “\\\nগ্রানামচকর ব থাইলাকয়েড eed “s N\noma SS\n।ভলম্ধকার fafa base = =\nrr\nOo, Sa",
   "rapidocr": "H.O\nCO.\nNADP\nADP\nP\nATP\nNADPH\nO,",
   "tesseract_secs": 0.6,
-  "rapidocr_secs": 2.8
+  "rapidocr_secs": 2.8,
+  "tesseract_integrated": "হ্যাচ ও ATP চক্রে\nচক্রে (04 গতিপথ) প্রথম স্থায়ী পদার্থাটির নাম ও এতে কার্বন\n॥\n0\nসংখ্যা কত?\nক\nক. 3-ফসফোগ্লিসারিক এসিড (3-কার্বন)\n(সালেক বিকার co\nss ধরলকরেছ\nখ. গ্লুকোজ (6-কার্বন)\nগ. অস্পালোআ্যাসিটিক এসিড (4-কার্বনবিশিষ্ট OAA)\nবল\nae.\nes\nঘ. ম্যালিক এসিড (5-কার্বন)",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_82a58281",
@@ -1002,7 +1064,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "একটি অস্থির সাথে আরেকটি অস্থিকে শক্তভাবে আটকে রেখে স্থানচ্যুতি\nরোধ করে কোন স্থিতিস্থাপক বন্ধনীটি?\nক. টেনডন\nরান\nখ. পেশিতন্তু\nগ. লিগামেন্ট বা অস্থিবন্ধনী (Ligament)\n'ঘ. বক্ষপিঞ্জর\nচিত্র 9.05: টেনডন ও লিগামেন্ট",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_8a5ebe56",
@@ -1028,7 +1092,9 @@
   "reference_model": "gemini-flash-latest",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 1.4,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "খাবার ও পানি গেলার সময় চিত্রে প্রদর্শিত কোন অঙ্গটি নাসাপথের\nপশ্চাৎপথ বন্ধ করে খাবারকে নাসারস্বে যেতে বাধা দেয়?\nক. ভোকাল কর্ড\nখ. আ্যালভিওলাস\nলগিকা গছৰ\nA TEP\n1 fer\n'ঘ. আলজিঁহ্মা বা কোমল তালু (Soft palate / Uvula)\n4ই\nচিত্র 7.03: নাসাপথ ও গলবিল",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_8c5beef0",
@@ -1054,7 +1120,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 2.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত মধ্যপর্দাটি প্রাথমিকভাবে কোন রাসায়নিক পদার্থ দিয়ে\nগঠিত?\nevs oe\nad\nক. সেলুলোজ ও হেমিসেলুলোজ\nলা\nখ. লিগনিন ও সুবেরিন\nad\na\nগ. পেকটিন\nwere | ভিনটজ্দ\n'ঘ. কাইটিন ও পেপটিডোগ্লাইকান\nso meee\ncome",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_8dba8036",
@@ -1080,7 +1148,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে সম্পূর্ণ লাল রঙের মানব অবয়ব দ্বারা চিহ্নিত WAPOA আক্রান্ত\nOr\noa\n=\n(্যালাসেমিয়া মেজর)' শিশুটির জিনোটাইপিক অবস্থা কী?\nক. দুটি ত্রুটিপূর্ণ প্রচ্ছন্ন আযালিলযুক্ত ir অবস্থা\n=\noo\nPod\n=.\nখ. বিশুদ্ধ সুস্থ 'থ2' অবস্থা\nit\nগ.সুপ্ত TR Rr অবস্থা\nme\nঘ. লিঙ্গ ক্রোমোজোমযুক্ত XY\" অবস্থা\n00\nae\net re দে লে 8\n$44\n=\n=.\n=",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_8f076a64",
@@ -1131,7 +1201,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.4,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত সাইনোভিয়াল অস্থিসন্ধির অস্থির প্রান্তভাগ দুটি কোন মসৃণ\nwate অসি\nকলা দ্বারা আবৃত থাকে?\nক. পেশিস্তর\nEN\nre\nখ. তরল রক্তরস\noe বিলি\nগ. তরুণাস্থি বা আর্টিকুলার কাটিলেজ (Cartilage)\nসাইলোজিয়ান fer\nঘ. শক্ত এনামেল\n2\nশইমেছ্িয়ল ae\nটে",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_976b749a",
@@ -1157,7 +1229,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.8,
   "rapidocr_secs": 2.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্লাজমিড এবং দাতা ডিএনএ-এর নির্দিষ্ট ক্ষারক অনুক্রমকে আণবিক\ncs sere)\nEe\nপাগল Seer\nকাঁচির মতো কেটে আলাদা করার জন্য কোন এনজাইমটি ব্যবহৃত হয়েছে?\nE.coli\nSev ona tees\nক. ডিএনএ লাইগেজ\nOe\n=e\n3)\nখ. ডিএনএ পলিমারেজ\ntes\nগ. রেস্ট্রিকশন এনজাইম (Restriction enzyme)\n'ঘ. হেলিকেজ\nO\n© Duss rem sates\nee ae ডল\nwer)\nron লি\nপে\nতল neers\nvarices\nJem\n-\nOw\nSew",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_9a404d86",
@@ -1183,7 +1257,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.0,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "ভাঁজ করা হাত বা কনুই পুনরায় সোজা করার সময় ট্রাইসেপস ও বাইসেপস\nপেশিতে কী পরিবর্তন ঘটে?\non\nবাইসেপস পেশি\nক. ট্রাইসেপস সংকুচিত হয় এবং বাইসেপস শিথিল হয়ে প্রসারিত হয়\nখ. বাইসেপস আরও বেশি সংকুচিত হয়\nগ. উভয় পেশিই একসাথে সংকুচিত হয়\nঘ. উভয় পেশিই নিষ্ক্রিয় হয়ে যায়\nঢাইসেপস পেশি\nDeo\naN",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_9d49a3cc",
@@ -1209,7 +1285,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 0.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "কাণ্ডে সরীসৃপের উপরিভাগের দুটি শাখা থেকে সরাসরি কোন দুটি উন্নত\nচিত্রে প্রদর্শিত ফাইলোজেনেটিক বিবর্তনীয় বৃক্ষে মেরুদণ্ড প্রাণীদের মূল\nশ্রেণির উৎপত্তি দেখানো হয়েছে?\nAES\noy\nকু.\nক. মাছ ও উভচর\nট্্ট\nখ. স্পঞ্জ ও নিডারিয়া\nগ. কীটপতঙ্গ ও মাকড়সা\nBr\nSwe\n| VA\nঘ. পাখি (Aves) এবং BATS (Mammalia)\nKA\nOpe\nKK",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_9f49d7c0",
@@ -1235,7 +1313,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.8,
   "rapidocr_secs": 2.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "নেফ্রনে তৈরি মূত্র সংগ্রাহী নালিকা থেকে চূড়ান্তভাবে কোন পথে দেহের\ncos arose\ntet\nবাইরে নির্গত হয়?\nroe\nse\node ©\n27]\nক. সংগ্রাহী নালিকা-* রেনাল পেলভিস > ইউরেটার > Tar > মূত্রনালি\nনে\nশে\n(Urethra)\noer\nখ. সংগ্রাহী নালিকা > APS > হৃৎপিণ্ড > ফুসফুস\nগ. সংগ্রাহী নালিকা > অনশ্ননালি > পাকস্থলী > পায়ু\ncoe\nঘ. সংগ্রাহী নালিকা > রক্তনালি > মস্তিষ্ক\n=\nsalen sie cares",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_a0a36f77",
@@ -1261,7 +1341,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত ভাইরাসটি দ্বারা সৃষ্ট এইডস (AIDS) রোগের পূর্ণ বৈজ্ঞানিক\nreve পাত\n0\nনাম কোনটি?\nob\nom\n® Acute Infection Disease System\nখ. Auto Immune Disorder Syndrome\nphot\n51. Acquired Immune Deficiency Syndrome\nen facta\n¥. Active Immune Development Stage",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_a59bdc05",
@@ -1287,7 +1369,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.0,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে ডিএনএ সিঁড়ির ডাবল হেলিক্স মডেলের রঙের সংকেত অনুযায়ী লাল\n(Red) রঙের IAS '9'-এর বিপরীতে নীল (Blue) রঙের কোন স্ষারকটি\nযুক্ত দেখানো হয়েছে?\nক. সাইটোসিন TI C (Cytosine)\nখ. থায়মিন 0)\nগ. আ্যাডেনিন (A)\n'ঘ. ইউরাসিল (0)\nভু\n) mc A\n-T\nmum 0\n>=",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_a894f0d3",
@@ -1313,7 +1397,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত 'ক' চিহ্নিত পরজীবী উদ্ভিদটি পোষক গাছের দেহে কোন\nবিশেষ চোষক অঙ্গ প্রবেশ করিয়ে খাদ্য শোষণ করে?\n1\nx\nক. হস্টোরিয়াম (Haustorium)\nখ. রাইজোয়েড\nSy\nx\nগ. মুলরোম\nঘ. টেস্ড্রিল",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_aab1970f",
@@ -1339,7 +1425,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "কর্তন দাঁত\nচিত্রে প্রদর্শিত মানব চোয়ালের প্রতিটি পার্টিতে (উপরের বা নিচের) স্থায়ী\nদাঁতের সঠিক সংখ্যা ও বিন্যাস কোনটি?\nছেদন লা\nক. প্রতি পাটিতে 16টি করে মোট 32টি দাঁত (4টি কর্তন, 2টি ছেদন, 4টি\n+ অগ্রপেষণ\nDn\nঅগ্রপেষণ ও 6টি পেষণ)\nss\n761\nti\nখ. প্রতি পাটিতে 10টি করে মোট 20টি দাঁত\nগ. প্রতি পাটিতে 20টি করে মোট 40টি দাঁত\nSh om\nঘ. প্রতি পার্টিতে 8টি করে মোট 16টি দাঁত\n=m -\nড়\nচক,",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_af0df358",
@@ -1365,7 +1453,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 1.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "পিরামিডে শর্করা স্তরের ঠিক ওপরে শাকসবজি ও ফল মূলের স্তর থাকার\nমূল স্বাস্থ্যগত তাৎপর্য কোনটি?\nক. প্রচুর চর্বি সরবরাহ করা\n. 2N>\nখ. দেহের বিপাক ও রোগ প্রতিরোধের জন্য পর্যাপ্ত ভিটামিন, খনিজ লবণ ও খাদ্য-\n- &~\n'ঘ. রক্ত জমাট বাঁধতে বাধা দেওয়া\nBac-",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_b1df99ec",
@@ -1391,7 +1481,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 3.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত প্রো-মেটাফেজ পর্যায়ে নিউক্লিয়ার মেমত্রেন ও\nPACER SATA অবস্থা কেমন থাকে?\nees\n1 acer\nj- কল্ঞলন\nwe ef অক্ষত ও সুস্পষ্ট থাকে\nfm\nখ. পুনরায় নতুন করে গঠিত হয়\n+ ere pe\nগ. বিলুপ্তি ঘটতে থাকে (লুপ্তপ্রায় অবস্থায় থাকে)\nsome\nঘ. আকারে দ্বিগুণ বৃদ্ধি পায়\nSear",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_b5618117",
@@ -1417,7 +1509,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 2.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রটির পাশে প্রদর্শিত ক্রোমোজোমগুলোর মধ্যে সেন্স্রোমিয়ার ঠিক\n-\nমাঝখানে অবস্থান করলে ক্রোমোজোমটি কোন ইংরেজি অক্ষরের মতো\nভাত কোলে\nAver\nদেখায়?\nP sare\nBeet\nক. । আকৃতি (সাবেটাসেনট্রিক)\n| ethene\neng\n8 JOISTS (আযাক্রোসেন্ট্রিক)\nee\norca\nপ্রশিকোষ\nগ.আকৃতি (মেটাসেন্ট্রিক)\nঘ.। আকৃতি (টেলোসেন্ট্রিক)",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_be22f59f",
@@ -1443,7 +1537,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 0.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত পত্ররসন্কের চারপাশের রক্ষীকোষগুলোতে কোন অঙ্গাপুটির\nউপস্থিতির কারণে এরা খাদ্য তৈরি করতে পারে?\nba ois\nRe.\nKo\nTAS\nক. মাইটোকন্ররিয়া\n141\nখ. সেন্ট্রিওল\nগার্ড সেল\nগ. লাইসোজোম\nSs",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_bf76d95b",
@@ -1470,7 +1566,9 @@
   "tesseract_secs": 0.7,
   "rapidocr_secs": 4.1,
   "reference_corrected": "Gemini wrote অ্যাদ্রেনাল; the figure reads অ্যাডরেনাল",
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "কোন তন্ত্রের কাজ?\nদেহের ক্ষতিকর নাইট্রোজেনঘটিত বর্জ্য পদার্থ নিষ্কাশন করা চিত্রে প্রদর্শিত\nক. পরিপাকতন্ত্র\nখ.শ্বসনতন্ত্র\nগ. রেচনতন্ত্র\ni\ni\ni\ni\nঘ.ত্বকতন্ত্র\n||\ni\nI\n4\na\nt",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_c1e3099f",
@@ -1521,7 +1619,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে প্রদর্শিত পরিণত স্রাপথলির (Embryo sac) অভ্যন্তরে মোট কতটি\noon\nma new\nনিউক্লিয়াস সভ্জিত থাকে?\nSee\nmee\nক. 2টি নিউক্লিয়াস\nA094\nখ. 4টি নিউক্লিয়াস\nগ. 8টি নিউক্লিয়াস (উভয় মেরুর 4টি করে মোট 8টি)\nঘ. 16টি নিউক্লিয়াস\nonce\nHO Goo",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_c723e65c",
@@ -1572,7 +1672,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 1.0,
   "rapidocr_secs": 2.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "মানবদেহের ডান ফুসফুস এবং বাম ফুসফুস যথা ক্রমে কয়টি করে খণ্ডে\nech থেকে ফুসফুসে\nকার্বন ডাই-অস্সাইভ মুক্ত রক্তের প্রবেশ\n(Lobes) বিভক্ত?\neh mE\nae প্রবেশ\nপপালমোনারি ধমনি\nক. ডান ফুসফুস 3টি এবং বাম ফুসফুস 2টি খণ্ডে বিভক্ত\nN\nখ. ডান ফুসফুস 2টি এবং বাম ফুসফুস 3টি খণ্ডে বিভক্ত\nপালমোলারি শিয়া\nগ. উভয় ফুসফুস 4টি করে খণ্ডে বিভক্ত\nঘ. উভয় ফুসফুস 1টি অবিভাজ্য খণ্ড\ni\nসাক ব্র্ালিক থা",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_d69a8edd",
@@ -1648,7 +1750,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "প্রদর্শিত মানবদেহের বিএমআই শারীরিক রূপরেখাগুলোর মধ্যে\nদীর্ঘমেয়াদে রোগমুক্ত জীবনের আদর্শ\nক. কম ওজন স্তর (2 18.5)\nখ. সঠিক ওজন স্তর (18.5 - 24.9)\nগ. অতিরিক্ত ওজন স্তর (25 - 29.9)\n1114\nস্থূলতা BA (> 30)\n===\ncat ees ae\n=",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_e59d9a4d",
@@ -1674,7 +1778,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 1.2,
   "rapidocr_secs": 9.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্র 2.02-এ কোষটির আকারটি অনিয়মিত/গোলাকার, কিন্তু প্রাণিকোষের\nমসৃণ এডো্লাজমিক জালিকা\nee মেমরেন\nপাশাপাশি চিত্র 2.01-এ কোষটির আকারটি আয়তাকার ও নির্দিষ্ট। কোষটির\nসাইটোতা্জহীয় ধার\nএই আকারগত পার্থক্যের কারণ কী?\nwep এডোসটাজমিক জালিকা\nক. প্রাণিকোষে কোষপ্রাচীর নেই, তাই আকার অনিয়মিত; উদ্ভিদকোষে শক্ত\nচারবার re\nবিউটি eet\n©)\n'কোমাটিন oy\n4\nখ. উদ্ভিদকোষে সেন্ট্রিওল নেই, তাই আকার নির্দিষ্ট\nwarty ফাঁক\nগতি বধু\n'ঘ. উদ্ভিদকোষে রাইবোসোম বেশি, তাই আকার নির্দিষ্ট\n- wre\nচিত্র 2.01: উদ্ভিদকোষের প্রধান অগাগুসমূহ\na\npe O\\ woe\nগলঙ্ি বন\n7)\nনিউকলিও পা\n-- নিচরিগপ্লাজম\n'রেটিকুলাম roo\nচিত্র 202: প্রাণিকোষের প্রধান অ্গাগুসমূহ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_e759fbeb",
@@ -1725,7 +1831,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে সবুজ উদ্ভিদ > শামুক -> ব্যাঙ 1 সাপ -> ময়ুর' খাদ্যশিকলে\nসরীসৃপ প্রাণীটি (সাপ) কোন ট্রফিক স্তরের খাদক?\n]\nক. প্রথম স্তরের খাদক\n7\nখ. দ্বিতীয় স্তরের খাদক\nগ. তৃতীয় স্তরের খাদক (Tertiary consumer)\nSe,\nZi\n'ঘ. উৎপাদক\nএ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "BIO_f01141f6",
@@ -1776,7 +1884,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.9,
   "rapidocr_secs": 4.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "সারি: শর্করার শেবিবিভাগ\nপ্রদত্ত শর্করার শ্রেণিবিভাগ ছক বিশ্লেষণ করে বলো, মানব পরিপাকতন্ত্রে\nপর্করা শ্রেণি\nগঠন\nBer\nদ্বি শর্করা ও বহু-শর্করাকে শোষণযোগ্য করতে কোন সরল শর্করায়\nউদাহরণ\nএক শর্করা (Mono-\nএকটি মনোমার বিশিষ্ট | gree\nমধু, ফলের রস\nরূপান্তরিত হতে হয়?\nsaccharide)\nFea (Disaccha-\nচিনি ও দুধ\nক.ল্যাকটোজ\nide)\n(ভাইমার] শর্করা\nখ. সুক্রোজ\nবু শর্করা (Polysac\neon, গলাইকোজেন\ncharide)\nচুল, আট, আশু সহৃভ\n।\nগ. গ্লুকোজ (একশশর্করা)\nঘ. গ্লাইকোজেন",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_006caaed",
@@ -1802,7 +1912,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "এই প্রক্রিয়ায় তেলের ভূমিকা কী?\nক. আকরিক গলাতে\nখ. আকরিকের কণা ভাসিয়ে তুলতে\nগ. গ্যাং দ্রবীভূত করতে\nস্পেল\nঘ. পানি পরিশোধন করতে\nচিত্র 10.05: তেল ফেনা ভাসমান প্রণালি",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_0305595f",
@@ -1820,7 +1932,9 @@
   "errors": [],
   "tesseract": "",
   "tesseract_psm": 11,
-  "tesseract_secs": 0.9
+  "tesseract_secs": 0.9,
+  "tesseract_integrated": "নিচের চিহ্নটি কোন ধরনের পদার্থের বিপদ নির্দেশ করে?\nক. বিষাক্ত পদার্থ\n/ 9\noe >\nখ. উত্তেজক পদার্থ\nগস্বাস্থ্য ঝুঁকিপূর্ণ পদার্থ\nLy\n'ঘ. বিস্ফোরক পদার্থ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_06da92e5",
@@ -1846,7 +1960,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 2.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "2¢0 mL 0.9 M দ্রবণ তৈরি করতে w = SVM/1000 সূত্রে এর মান কত?\nবরফ\n008\n+o\nপানি\n+্তাপ\nক.100.0\n(কঠিন) _ ঠান্ডা (তরল) * ঠান্ডা\nখ.150.0\n(তাপ)\nতাপ)\nগ.200.0\nঘ.250.0",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_09f79e26",
@@ -1872,7 +1988,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 3.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "1701(80)-এর সাথে NaOH(aq) মিশালে কী ঘটে?\nHCl(aq)\n--->_ H*(aq) + Cl(aq)\nক. প্রশমন বিক্রিয়া\nখ. Gat বিক্রিয়া\nগ. বিয়োজন বিক্রিয়া\nঘ. সংযোজন বিক্রিয়া",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_0bda6403",
@@ -1898,7 +2016,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.7,
   "rapidocr_secs": 10.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "এই মৌলগুলোর যোজ্যতা ইলেকট্রন সাধারণত কয়টি?\nক.2\n23\n4\na5",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_0cc950df",
@@ -1924,7 +2044,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 2.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "পরীক্ষাটির ভিত্তিতে যে সিদ্ধান্তসমূহ গ্রহণ করা যায়-_ () মরিচা ধরার জন্য\nঅক্সিজেন আবশ্যক (ii) লবণ প্রবাহক হিসেবে কাজ করছে (iii) কেবল\nঅস্রিজেন উপস্থিত থাকলেই মরিচা ধরে না নিচের কোনটি সঠিক?\nBisii\n= om\nii Sil\nWi Sil\nWi, ii Sill",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_11e9ec41",
@@ -1950,7 +2072,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 1.0,
   "rapidocr_secs": 3.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "SO: থেকে SOs তৈরির বিক্রিয়ায় তাপমাত্রা কত?\n4\nrene\nSnr\n®. 100°C\nপা\n-\nTar\n200°C\n7\na ss\npred\n‘51. 450°\n“1\ntt oe\n© 1000°C\nদিব 1013, পাশ পনধতিতে সালফিউরিক এসিড (0:50) ARE",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_14335d5a",
@@ -1976,7 +2100,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 3.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উপরের সূত্রটি কী নির্ণয় করতে ব্যবহৃত হয়?\nকোনো মৌলের আপেক্ষিক পারমাণবিক ভর হচ্ছে:\nক. আণবিক ভর\nখ. আপেক্ষিক পারমাণবিক ভর\nমৌলের একটি পরমাণুর ভর\nএকটি কার্বন 12 আইসোটোপের পারমাণবিক ভরের zy অংশ\nঘ. ভরসংখ্যা",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_14c46ff5",
@@ -2002,7 +2128,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 2.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "একটি বিক্রিয়ায় OSS উৎপাদ 10 9 এবং প্রকৃত উৎপাদ 8 g হলে\nউৎপাদের শতকরা\na feu হওয়ার পরে প্রান্ত প্রকৃত উৎপাদের পরিমাণ1100\n' রাসায়নিক বিকয়ায় সমীকরণ থেকে হিসাবকৃত উৎপাদের পরিমাণ\nশতকরা উৎপাদ কত?\nক.06\n207\n10.8\n109",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_18b9ca9e",
@@ -2028,7 +2156,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.8,
   "rapidocr_secs": 2.0,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে ক্যাথোড কোনটি?\nvtec\nBAAS\neres\nrenee ets\nখ. কার্বন পাত্রের আস্তরণ\nএক কলেরা গে fet\nগ. তামার তার\neter wer\nwe\na\nঘ.প্লাসপাত্র\nঅত wii\nচিত্র 10,07 তড়িৎ বিশ্লেষণের পদ্ধতিতে আলুমিনিয়াম ধাতু নিষ্কাশন",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_19627669",
@@ -2054,7 +2184,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "এই সূত্রটি ব্যবহার করে কী নির্ণয় করা যায়?\nক. আয়তন\nখ. মোল সংখ্যা\nগ. ঘনমাত্রা\nTOTS",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_1c955992",
@@ -2072,7 +2204,9 @@
   "errors": [],
   "tesseract": "তাপ\nNH,CNO - 8\nH,N-CO-NH,",
   "tesseract_psm": 11,
-  "tesseract_secs": 1.0
+  "tesseract_secs": 1.0,
+  "tesseract_integrated": "এই বিক্রিয়ার এতিহাসিক গুরুত্ব কী?\nতাপ\nক. প্রথম অজৈব থেকে জৈব যৌগ সংশ্লেষণ\nNH,CNO |= 0\nH,N-CO-NH,\nখ. প্রথম জেব থেকে অজৈব যৌগ সংশ্লেষণ\nঘ. প্রথম প্রশমন বিক্রিয়া",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_217df875",
@@ -2098,7 +2232,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "আ্যামোনিয়া গ্যাসের বর্ণ কী?\nক.সাদা\n‘NH.\nখ.বর্ণহীন\nগ.নীল\nঘ. সবুজ\nচিত্র 12.04: পরীক্ষাগারে আ্যামোনিয়া গ্যাসের প্রস্তুতি",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_2da066cd",
@@ -2124,7 +2260,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "1L0.5 M NaOH দ্রবণ তৈরি করতে কত গ্রাম NaOH প্রয়োজন? (NaOH-\nSVM\nএর 11 = 40)\nw=\nক.109\n1000\n220g\n91.309\n840g",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_322f21ac",
@@ -2150,7 +2288,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 12.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "এই গ্রুপের মৌলগুলোর যোজ্যতা ইলেকট্রন সংখ্যা কত?\nক.7\n26\nগ.5\nঘ.4\n52\n128\nTe\nTellurium\nটেলুরিয়াম\n84\n209\nPo\nPolonium\nপোলোনিয়াম\n116\n293\nLv\nLivermorium\nel",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_33f182f5",
@@ -2176,7 +2316,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "বোরের মডেল অনুযায়ী ইলেকট্রন কোন SSA কম শক্তি সম্পন্ন?\na=2\ntree\nn=2\nকণা\nঅর he হচ্ছ\nXL n=2\nSaeed\nOF n=3\nঘ. সব জ্বরে সমান\nপরি শোষিত হচ্ছে\nচিত্র 3.03: বোরের পরমাণু মডেল",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_356a178a",
@@ -2202,7 +2344,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 2.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উপরের চিত্রটি কোন পরীক্ষা নির্দেশ করছে?\n0-48 ee\nক. কঠিনের ব্যাপন\nখ. তরলের ব্যাপন\nগ. গ্যাসের ব্যাপন\nও এও রা বিজ come ফুল\nNi onew দিজ\nme\nঘ. নিঃসরণ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_45fccc0c",
@@ -2228,7 +2372,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "149-এর নিউট্রন সংখ্যা কত?\nF110\n212.0\n23\nগ.23.0\nঘ.34.0\nNa\n11",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_478e6ee5",
@@ -2254,7 +2400,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.9,
   "rapidocr_secs": 1.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "এই প্রক্রিয়ায় কী ব্যবহার করা হয়?\nক. তেল\nখ.চুম্বক\nCree ধর্ম fen চাক\nগ. আ্যাসিড\nTae\nYee oe\n™ ay\nচিত্র 10.06: চৌম্বকীয় পৃথকীকরণ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_483a4d8c",
@@ -2280,7 +2428,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 2.8,
   "rapidocr_secs": 21.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "010524)-এর ইলেকট্রন বিন্যাসে ব্যতিক্রম কী?\nপারমাণবিক | মৌল\nচ\nদাম\nপারমাণবিক | মৌল [8\nসংখ্য\nসংখ্যা\nBM শেলে 13টি ইলেকট্রন, N শেলে 1টি\n16\nHe\n7\na\n2M শেলে 12টি, N শেলে 216\no\n18\nar\n91. M শেলে 14টি, N শেলে 2টি\nBe\n19\nLM শেলে 13টি, N শেলে 2টি\nEJ\nta\na\nSe\n22\n10\n23\niT\n24\ncr\nA\n10\nNe\n25\nMn\n3\ni\nNa\n26\nFe\n14\n2\nMg.\na\nco\n5\nও\nal\nEJ\nNi\n16\n4\nSi\n23\ncu\n18\n15\n30\nZa\nis",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_48e13b39",
@@ -2306,7 +2456,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 5.4,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "প্রাচীনকালে এই গ্রুপের কোন মৌলগুলো মুদ্রা তৈরিতে ব্যবহৃত হতো?\n®.Ccusag\nXLAg 8 Au\n51. Cu, Ag 8 Au\n© SgAu",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_50fff27c",
@@ -2330,7 +2482,9 @@
   "tesseract": "পের\n\" we\nlad ot X (গরম বায়ু\n“so - ST re\nগলিত -Y my\nআয়রন 2a a ধাতুমণ",
   "rapidocr": "ifoTo\n .: 可N",
   "tesseract_secs": 0.7,
-  "rapidocr_secs": 1.7
+  "rapidocr_secs": 1.7,
+  "tesseract_integrated": "বাত্যাচুল্লিতে কোকের ভূমিকা কী?\nক. জ্বালানি ও বিজারক\nখ. শুধু জ্বালানি\nগ. শুধু বিজারক\n'ঘ. গলনাঙ্ক কমানো\nগরম বায়ু\nগরম বায়ু\nআয়রন\nচিত্র 10.09:\nবাত্যা pace আয়রন নিষ্কাশন",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_51330e0a",
@@ -2356,7 +2510,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 5.0,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "C-C এবং 050-এর বন্ধন শক্তির পার্থক্য কত?\nটেবিল 8.01: বন্ধন এবং বন্ধন শত্তি\n®. 271 kJ/mol\nবন্ধন শন্তি\nবন্ধন শ্তি\nবন্ধন\n344 kJ/mol\n(কিলোজুল/মোল)\n(কিলোজুল/মোল)\n1.615 kJ/mol\nCH\n414\nN-H\n391\nনে\n326\n0-H\n464\nঘ. 96 kJ/mol\ncc\n344\n498\nC=C\n615\ncc\n812\n=N\n946\n044\n244\nBr-Br\n193\n14\n151\n0-0\n143\nH-H\n436\nH-Cl\n431\nH-Br\n366\nHl\n299\nHF\n563\nc-0\n724\nco\n350",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_52ea37c7",
@@ -2382,7 +2538,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.7,
   "rapidocr_secs": 1.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উপরের চিত্রে আ্যানোডে কোন গ্যাস উৎপন্ন হয়?\nক্লোরিন গ্যাস হাইড্রোজেন গ্যাস\nক. হাইড্রোজেন\nখ. ক্লোরিন\nNaCl\nগ. BSCE\n'ঘ. নাইট্রোজেন\nNaOH\n‘--[p\n1 BR\nচিত্র 8.05: সোডিয়াম ক্লোরাইড দ্রবণের তড়িৎ বিশ্লেষণ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_5809d80d",
@@ -2408,7 +2566,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "এই সূত্রটি কোন অবস্থায় প্রযোজ্য?\nক. সাধারণ তাপমাত্রা ও চাপে\n-224\nখ. STP-CS (010 3 1 atm)\nগ. উচ্চ চাপে\nঘ. নিম্ন তাপমাত্রায়",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_5a8f13a3",
@@ -2434,7 +2594,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 2.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "একটি যৌগের সৃথুল সংকেত HO এবং আণবিক ভর 34 হলে n কত? (HO-\nএর ভর = 17)\nযৌগের আণবিক ভর\nক.1.0\n?\nখ.20\n- স্থূল সংকেতের ভর\nগ.3.0\nঘ.40",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_62cc9bc6",
@@ -2460,7 +2622,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 2.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "144011-এ144-এর শতকরা সংযুক্তি কত? (Na=23, 0516, H=1)\nকোনো যৌগে একটি মৌলের শতকরা সংযুতি =\nলেন পলা\nচা]\n6 পরমার সংখ স 300\n%\nP04\n0.575\nগ.023\nঘ.06",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_6a5d6bb9",
@@ -2486,7 +2650,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 2.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উৎপাদগুলোর মোট বন্ধন শক্তি (42) কত?\nCH, + Cl > CHCl + HCI বিক্রিয়ার বিক্রিয়া তাপের পরিবর্তন (AH) হিসাব করো।\nক. 1900 kJ/mol\nখ. 1999 kJ/mol\n51. 1568 kJ/mol\n© 431 kJ/mol",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_6ccf5827",
@@ -2512,7 +2678,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 2.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "এই afar কোনটি বিজারিত হয়?\nMg + H,SO,\n---> _gs0, + Hot\nMg\n2H\naS\nXo",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_7424d0b1",
@@ -2538,7 +2706,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "ঘন দ্রবণ তৈরি করতে কী করতে হবে?\nক. বেশি দ্রাবক যোগ করতে হবে\nখ. বেশি দ্রব যোগ করতে হবে\nগ. কম দ্রব যোগ করতে হবে\nঘ.তাপদিতে হবে\nচিত্র 6.01: লঘু দ্রবণ এবং গাঢ় দ্রবণ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_7f46d08f",
@@ -2564,7 +2734,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 2.0,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "0 মৌলটির আপেক্ষিক পারমাণবিক ভর কত?\nক.148.0\nআইসোটোপ | পর্যাপ্ততার শতকরা\nখ.150.0\nপরিমাণ\nগ.152.0\nঘ.153.0\nছে\n25\n1540\n75\nএখানে X প্রতীকী অর্থে, প্রচলিত\nকোনো মৌলের প্রতীক নয়",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_846c9fec",
@@ -2590,7 +2762,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উপরের চিত্রটি কোন পরীক্ষা নির্দেশ করছে?\nক. তরলের সৃফুটনাসঙ্ক নির্ণয়\nখ. কঠিনের গলনাঙ্ক নির্ণয়\nগ. গ্যাসের ব্যাপন\nঘ. তরলের ব্যাপন\nচিত্র2.06: ইউরিয়ার গলনাঙ্ক নির্ণয়",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_86e0e8cb",
@@ -2616,7 +2790,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 2.8,
   "rapidocr_secs": 11.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "H202-CS 0-এর জারণ সংখ্যা কত?\nবিল 701: বিভিন্ন যৌগে পরমাণুর জারণ সংখ্য\naoa\nawe\nজারণ সংখ্যার নিয়ম\nক.-2\nসংকেত\nজারণ সংখ্যা\n'ধাড়সমূহের জারণ সংখ্য TNS এবং অধাতুসমূহের জারণ\nacl\nNa=-1\naA\nসংখ্য SEE হয়।\ndet\n10\nacre পরমাণু ৰা মুস্ত মৌলের জারণ সংখ্যা শুন্য হয়।\nFell\nTe=0\nH+o\nঘা\nTeac মৌল eR মে জান সন্ধা শুন RTT\nHO\nWed\nআধানবিদিষ্ট আয়নে পরমাণুসমূহের মোট জানণ সংখ্য আধান\nলন\nসংখ্যর সমান হয়।\nলা\nগে ক্ষার ধাতুসমূহের জরন MEAT v1 হয়।\nKCI, KO,\n'যৌগে মুৎস্ষর RT জারণ সংস্যা 2 হয়।\n00, MgSO,\n@\nry\nMg=-2\nee হ্যালাইডে হ্যালোজেনের জারণ সংখ্যা 1 হয়।\nMgCl Lich\n=a\nঅধিকাংশ যৌগে SRR জারণ সংখ্যা o1 PE MST\nTNH, LiAIH,\nress\nRegs হাইড্রোজেনের জারণ সংখ্যা -৷ হয়।\nঅধিকাংশ যৌগে পক্সইতে) অক্সিজেনের জারণ সংখ্য -:\nKO, 0\nকিন্ছু racers অক্সিজেনের জারণ সংখ্যা «1 হয় এবং\n100, 0,\n সুপার-অস্সাইতে অক্সিজেনের জারণ সংখ্যা -2।\n160: 00,",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_8859235d",
@@ -2642,7 +2818,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উদ্দীপকের x’ ote (i) সংযোজন বিক্রিয়া দেয় (ii) প্লাস্টিক তৈরিতে\nবিক্রিয়া:\nCHy-CSCH\n- + x\nBr.\nY\nব্যবহৃত হয় (iii) Y অপেক্ষা কম সক্রিয় নিচের কোনটি সঠিক?\nBisii\nii Sil\nWi Sil\nBi ii Sil",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_8afa4e56",
@@ -2668,7 +2846,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "0-এর এই পরিবর্তনটি কোন ধরণের?\nCl (1s*2s*2p*3s*3p*) + ও -----+ 00152520%35:30)\nক. জারণ\nখ. বিজারণ\nগ. প্রশমন\nঘ. দহন",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_8d0767e9",
@@ -2694,7 +2874,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 7.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "এই গ্রুপের মৌলগুলোর সাধারণ নাম কী?\nক. ক্ষার ধাতু\nখ. মৃতক্ষার ধাতু\nগ. হ্যালোজেন\n'ঘ. অবস্থান্তর ধাতু",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_94332ba2",
@@ -2720,7 +2902,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 2.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "17: অপুতে প্রতিটি H পরমাণু কয়টি ইলেকট্রন লাভ করে?\n= oft\nH:+-H পম\nখাটি\nগ.2টি\nঘ.3টি",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_a20c4414",
@@ -2746,7 +2930,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "pH = 2 হলে [0] কত?\nক.1071/7\nখ.10514\n1.10°M\n104M",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_ad691ad1",
@@ -2772,7 +2958,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 1.8,
   "rapidocr_secs": 11.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "1-3 শত্তিত্তরে মোট কয়টি ইলেকট্রন থাকতে পারে?\nটেবিল 3.08 শন্তিদ্তরে ইলেকট্রন বিন্যাস (n= 1 থেকে 4 পর্যন্ত)\nক.4.0\nচুল চক আমেনা Ow ee\n ডপশরিদ্তর [-এর | অরবিটালের | sie\nইলেকট্রন সংখ্যা ইলেকট্রন সংখ্যা\nan!\nখ.18.0\nমল\nনাম\nট্রি]\nT\n7\nz\nz\n1.32.0\n2\ni\nz\n22004\nEy\n120\n3\nz\n2:61\n3\n€\nor\nEy\n0\ncy\n®\n21608\nটে\n©\nMest\n=\na",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_bfec3331",
@@ -2798,7 +2986,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 1.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "nt = উৎপাদসমূহের মোট অভান্তরীণ শত (7) - বিক্রিয়কসমূহের মোট অভ্যন্তরীণ MG (7) |\nক. তাপহারী\nখ. তাপ উৎপাদী\nগ. উভয়ই\n'ঘ. কোনোটিই নয়",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_ca10df22",
@@ -2823,7 +3013,9 @@
   "rapidocr": "",
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
-  "rapidocr_secs": 1.7
+  "rapidocr_secs": 1.7,
+  "tesseract_integrated": "উপরের চিত্রে কোন অবস্থায় পদার্থটি পাত্রের আকার ধারণ করে?\nক.কঠিন\nখ. তরল\nগ.গ্যাসীয়\n88,\nx কঠিনও গ্যাসীয়",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_cc953d2c",
@@ -2849,7 +3041,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "14901-এর জলীয় দ্রবণ বিদ্যুৎ পরিবহণ করে কেন?\nক. এটি সমযোজী যৌগ\nখ. এটি আয়নিক যৌগ ও আয়নে বিচ্ছিন্ন হয়\nগ. এটি পানিতে অদ্রবণীয়\nঘ. এটি ইলেকট্রন দিয়ে থাকে\n(0\nচিত্র 5.12: খাদ্য লবণ (430) এর\nজলীয় দ্রবণে বিদ্যুৎ পরিবহণ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_ce1f3d94",
@@ -2875,7 +3069,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 4.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "CuS04-5H20-C5 5H20 কী নির্দেশ করে?\nCuSO, + SHO\n-\nCuS0,.5H,0\n(পেন্টা হাইড কপার সালফেট)\nক. 5টি হাইড্রোজেন পরমাণু\nখ. 5টি ulster পরমাণু\nগ. 5টি পানির অণু (কেলাস পানি)\nঘ. 5টি হাইড্রক্সাইড গ্রুপ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_d993e3c1",
@@ -2901,7 +3097,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উপরের বিক্রিয়াটি কোন ধরনের?\n3H + 3H -->\n$He + dn + প্রচুর শত্তি\nক. নিউক্লিয়ার ফিশন\nখ. নিউক্লিয়ার ফিউশন\nঘ. প্রশমন বিক্রিয়া",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_dab90c00",
@@ -2927,7 +3125,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "সূত্রটি কোন দুটি রাশির মধ্যে সম্পর্ক স্থাপন করে?\nক. ভর ও শাক্ত\n=\nhe\nখ. কম্পাঙ্ক ও তরঙ্গদৈর্ঘ্য\n118\n=\nগ.বেগওত্বর\nঘ. চাপ ও আয়তন",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_df74a6c0",
@@ -2953,7 +3153,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.8,
   "rapidocr_secs": 2.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "Mg ও 02-28 বিক্রিয়ার সমতাকৃত সমীকরণ কোনটি?\nক.1/0+0:-1/90\nখ.20+0:-2400\n©8\n51. Mg + 20: + MgOz\nCn?\nQ, | >\nঘ. 210 + 20: - 2MgO\nOzer OOG™ OO were amt\nfom v.08: এখানে ম্যাগনেসিয়াম ery লিমিটিং বিক্রিয়ক",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_e9d808cc",
@@ -2979,7 +3181,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 1.1,
   "rapidocr_secs": 2.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "এই প্রক্রিয়ায় কোন পাত্রে অপরিশোধিত পেট্রোলিয়াম গরম করা হয়?\n10°C\nক. চুল্লি (07906)\nপেট্রোলিয়াম গ্যাস\nখ. আংশিক পাতন টাওয়ার\nগ. কোল্ড কনডেন্সার\nগ্যাসোলিন (পেট্রোল)\nঘ.রি্লাক্স কলাম\n120°C\nal\n। 170°C\n'অপরিশেধিত\nপেঞ্টরোলিয়াম\n|\n270°C\nfort তেল\n-\nলুব্রিকেটিং তেল,\nপ্যারাফিন মোম\n340°C\narnt com\n(2.\n(furnace)\nবিটুমিন (পিচ)\n40°C\nচিত্র 11.01: পেট্রোলিয়ামের আংশিক পাতন",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_ea3a9b72",
@@ -3005,7 +3209,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 1.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "বিক্রিয়াটিতে কত তাপমাত্রা প্রয়োজন?\nu@\n+\n3H @)\n9\n2NH, @)\n+\n92k\nক. 100°C-200°C\nতাপ\nনাইট্রোজেন হাইড্রোজেন 200-250 atm\nখ. 300°C-400°C\n450°C-550°C\n51. 450°C-550°C_\nঘ. 600°C-700°",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_f05f40b6",
@@ -3031,7 +3237,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 2.4,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "পলিমারকরণ বিক্রিয়ায় সাধারণত কী ঘটে?\nপপ\n7\nক. অসংখ্য মনোমার যুক্ত হয়ে পলিমার তৈরি করে\n1(00:5002)\n(002-0727»\nইথিলিন\n200°C, 1000 atm\nখ. পলিমার ভেঙে মনোমারে পরিণত হয়\nঘ. পলিমার দ্রাবক হিসেবে কাজ করে",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_f555ebe2",
@@ -3057,7 +3265,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "ক্রোমিয়ামের ভরসংখ্যা কত?\nক.24\n24\n52\nখ.52\nগ.28\nঘ.76\nCr\nChromium\nক্রোমিয়াম",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "CHEM_fc711770",
@@ -3083,7 +3293,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 9.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "উপরের চিত্রের মৌলগুলো কোন গ্রুপের অন্তর্গত?\nPP\nখ.গ্রুপ-2\nA. AAT\nঘ.গ্রুপ-8",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_0053e4ac",
@@ -3109,7 +3321,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 2.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "বিভিন্ন বিন্যাসে কোষ যুক্ত করে ভিন্ন ভিন্ন ভোল্টেজ পাওয়ার এই ধারণাটি\nপদার্থবিজ্ঞানের কোন অধ্যায়ের অংশ?\nay\nw\nase\nay\nক. চল তড়িৎ (Current Electricity)\nhe: cobs\nখ. স্থির তড়িৎ\nগ. আধুনিক পদার্থবিজ্ঞান\n1sv\nঘ. তরঙ্গ ও শব্দ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_0435aeeb",
@@ -3160,7 +3374,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "বয়ামের ভেতরের সম্পূর্ণ বাতাস বের করে নিলে বৈদ্যুতিক ঘণ্টার শব্দ কেন\nশোনা যায় না?\nক. শব্দ সঞধ্চালনের জন্য মাধ্যম (যেমন বায়ু) না থাকায়\nখ. ঘণ্টাটি নষ্ট হয়ে যাওয়ায়\nগ. বিদ্যুৎ চলে যাওয়ায়\nছাঁাা\nযা\n'ঘ. তাপমাত্রা অতিরিক্ত কমে যাওয়ায়\n|",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_04eb32aa",
@@ -3186,7 +3402,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "প্রদত্ত সূত্র হতে ক্ষমতার মাত্রা কোনটি?\n[MT]\n& [MLT4]\n51. [ML?T=]\nঘা]",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_0f23091b",
@@ -3212,7 +3430,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.4,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রের বর্তনীতে সমান্তরালভাবে যুক্ত WS রোধ R_1 এবং R_2 এর মান\nকত?\n-\n॥\n8\nক. 1-30 এবং দ_2-60\nWR1=204eR2=40\n28\nR30\nR= 60\n|\nALR1=50R2=100\n-_-!\nঘ. সবগুলো রোধ সমান",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_1e580e68",
@@ -3238,7 +3458,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.6,
   "rapidocr_secs": 1.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "প্রদত্ত চিত্রে শব্দের উৎস (3) থেকে দেয়ালের দুরত্ব কত মিটার দেওয়া\nহয়েছে?\nশঙ্দের কম্পাঞ্ক- 1200 Hz\nFB 18m\nবায়ুর তাপমাত্রা 30°C\n230m\n51.1200 m\n5 শব্দের উৎস\nঘ. 3321\n18m",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_22b920d8",
@@ -3264,7 +3486,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.0,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "AICPA 6 অংশে বস্তুর ত্বরণ কত?\nক. ধনাত্মক\nখ. খণাত্মক\nগশ্ন্য\nঘ. অসীম",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_22f115e0",
@@ -3290,7 +3514,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 3.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "টেবিল অনুযায়ী পানির ঘনত্ব কত?\nটেবিল5.01: বিভিন্ন পদার্থের ঘনত্ব\n®.0.25 glom?\nঘনত্ব\nপদার্থ\n0.995 glom®\n(gm/cc)\n41. 1.00 glcm?\nবাতাস\n0.00127\n¥. 2.60 glom®\nFF\n4\n0.25\n0.4 - 0.5\n0.995\n1.00\n2.60\n7.80\n13.6\n19.30",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_36bd03d5",
@@ -3316,7 +3542,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "সমীকরণে '0' (রো) প্রতীকটি কী নির্দেশ করে?\nক. আপেক্ষিক রোধ বা রেজিস্টিভিটি (Resistivity)\nখ. ঘনত্ব\nR=py\nগ. পরিবাহিতা\n'ঘ. বিভব পার্থক্য",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_389293c6",
@@ -3342,7 +3570,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "স্থির তাপমাত্রায় গ্যাসের চাপ (2) এবং আয়তন (V) এর সম্পর্ক কেমন?\nক. সমানুপাতিক\nখ.ব্যস্তানুপাতিক\nগ. সমান\nঘ. বর্গের সমানুপাতিক\nee\nচিত্র5.12: আবদ্ধ বাতাসে চাপ প্রয়োগ করলে বাতাস সংকুচিত হয়।",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_3fb79454",
@@ -3368,7 +3598,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.7,
   "rapidocr_secs": 2.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "প্রদত্ত গ্রাফে y-BF (Vertical axis) কোন রাশিকে নির্দেশ করে?\nক. সময়\n100)\nখ. তাপমাত্রা\nপ্র রা রর\nগ.তাপ\nঘ.চাপ\niS\nZI\nসময়",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_440399d2",
@@ -3394,7 +3626,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "প্রতিবিশ্বের বিবর্ধন নির্ণয়ের সঠিক সূত্র কোনটি?\nm=-\nfa\nক্যান\nখাতা”\noT mal\"\nঘা",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_578e2467",
@@ -3420,7 +3654,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.8,
   "rapidocr_secs": 4.5,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "গ্রাফ থেকে কোন সিদ্ধান্তটি সঠিক?\nক. উচ্চতা বাড়লে বাযুমণ্ডলীয় চাপ বাড়ে\n10\nখ. উচ্চতা বাড়লে বায়ুমণ্ডলীয় চাপ কমে\nগ. উচ্চতা ও চাপের মধ্যে কোনো সম্পর্ক নেই\n06\nরর |\n06\nঘ. উচ্চতা বাড়লে চাপ অপরিবর্তিত থাকে\n04\n02\n0\n5\n10\n18\n20\nEs\nউচ্চতা (km)\nচিত্র5.09: উচ্চতার সাথে বাতাসের চাপ কমে যায়",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_5e45d5ad",
@@ -3446,7 +3682,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 2.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রের বিভিন্ন দশা (0 থেকে 9) ক্রমানুসারে কী প্রকাশ করছে?\nক. একটি পূর্ণ স্পন্দনের বিভিন্ন মুহূর্তের অবস্থা\nখ. তাপমাত্রার পরিবর্তন\nঘ. বিদ্যুৎ প্রবাহ\n0\n;\nv\n6\neee\nq\nved\n(}\niO)\nQ\n8\n4\n(5\n@\nঢা\n1\n6)",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_610cd018",
@@ -3472,7 +3710,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 2.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "অনুসারে গ্রাফাইটের আপেক্ষিক রোধ কত?\nপদার্থ | আপেক্ষিক রোধ (ঠ m)\nক.2.50 x 10°-6 Om\nরুপা\n1.59 x 10-8\nখ.1.59 * 10*8Om\nগ.1.00 1012 07\nতামা\n1.68 x 1078\nঘ.130 x 10°(16} Om\nসোনা\n2.44 x 10-8\nগ্রাফাইট\n2.50 x 107°\nহীরা\n1.00 1012\nবাতাস\n1.30 1016",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_64eb1d83",
@@ -3498,7 +3738,9 @@
   "reference_model": "gemini-2.5-flash",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.3,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্র (4) এ টার্মিনালের বৈদ্যুতিক বিভব কত নির্দেশ করা হয়েছে?\nক.+15%\nখ.-15\nশা\nTOV\nT30V\nte)\n{b)",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_713969ca",
@@ -3524,7 +3766,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 3.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "এই তরঙ্গের SOME (Frequency, f) কত হবে?\nক.0.517\n0.1\nখ.10177\n1.2.0 Hz\n1 5.0Hz\n$°\n0.1\nতা\n1\n2\n3\nদূরত্ব (0)",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_758565d3",
@@ -3550,7 +3794,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.5,
   "rapidocr_secs": 3.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "একটি বস্তুর বেগ-সময় গ্রাফে 0-10 5 সময়ে বেগ 0 থেকে ROO mis পর্যন্ত\nসরলরেখায় বৃদ্ধি পেয়েছে। এই সময়ে বস্তু কত দূরত্ব অতিক্রম করবে?\n=\n20\nক. 5007\nE 100.\n10\nখ. 1000m\na\n‘51. 1500m\nPO)\n=\n”\n°\nH\nals)\n7»\nঘ. 2000m",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_770a6b25",
@@ -3576,7 +3822,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 1.1,
   "rapidocr_secs": 2.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "গ্রাফে অনুভূমিক অক্ষ কোন রাশিকে নির্দেশ করে?\nক.চাপ\nখ. গভীরতা\nগ. তাপমাত্র!\nead\nঘ. ঘনত্ব\n0\n100\npoof | | |\n0\n1\n5\n6\nগভীরতা (km)",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_7a000a89",
@@ -3602,7 +3850,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.2,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "তরঙ্গের বেগ, কম্পান্ক ও তরঙ্গদৈর্ঘ্যের মধ্যে সঠিক সম্পর্ক কোনটি?\nv=fAa\n® v=th\nখল\nOT v=tA\nWiveitaA",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_8c0cc89b",
@@ -3628,7 +3878,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 1.0,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চাপের সূত্র অনুযায়ী একই বল প্রয়োগ করলে কোন ক্ষেত্রে চাপ সবচেয়ে\nF\nP=-\nবেশি হবে?\nখ. ছোট ক্ষেত্রফলের উপর বল প্রয়োগ করলে\nগ. ক্ষেত্রফল অপরিবর্তিত থাকলে\n'ঘ. বল শূন্য হলে",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_914cc433",
@@ -3654,7 +3906,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.8,
   "rapidocr_secs": 2.6,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "দুটি আয়নার মধ্যে মোমবাতি রাখলে একাধিক প্রতিবিম্ব সৃষ্টি হওয়ার\nআয়না (স.) আয়না 1)\nমূল কারণ কী?\nae\nDif\nক. আলোর শোষণ\nATE\n{fh\na\ni\n|)\n1\nখ. আলোর বারবার প্রতিফলন\nmx\nkeg\nগ. আলোর প্রতিসরণ\n'ঘ আলোর বিচ্ঞুরণ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_968bda3d",
@@ -3680,7 +3934,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 0.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রের সূত্রটি কিসের সূত্র?\nক.স্থিতি ঘর্ষণ\n£ লতার\nখ. গতি ঘর্ষণ\nগ. আবর্ত ঘর্ষণ\nঘ প্রবাহী ঘর্ষণ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_9a270c10",
@@ -3706,7 +3962,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 0.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "যদি কোনো নির্দিষ্ট গ্যাসের ভর ও তাপমাত্রা স্থির থাকে, তবে PV এর মান\nকেমন হবে?\nক. HP\nখ-শূন্য\nগ. অসীম\n'ঘ. পরিবর্তনশীল",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_9c2e8b14",
@@ -3757,7 +4015,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 0.9,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "প্রদত্ত চিত্রে শব্দ তরঙ্গের সঞ্চালনের সাথে কোন প্রতীকটি ব্যবহার করে\nতরঙ্গদৈর্ঘ্য নির্দেশ করা হয়েছে?\nAe\nক.) (Lambda)\nLy (Mu)\n%\n91. v (Nu)\nঘ্যা(স)\nsae",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_a8e3ee11",
@@ -3781,7 +4041,9 @@
   "tesseract": "1\nT=- 2\ngm",
   "rapidocr": "L\nT\n=\n-2\nmv?",
   "tesseract_secs": 0.5,
-  "rapidocr_secs": 2.2
+  "rapidocr_secs": 2.2,
+  "tesseract_integrated": "1018 ভরের একটা স্থির বস্তুর উপর 105 ব্যাপী 1014 বল প্রয়োগ করা\nহয়েছে। 205 পর বস্তুটির গতিশক্তি কত?\nT=zmv\n® 250d\nখ. 5004\nগ. 17504\nঘ.10004",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_b19380b6",
@@ -3807,7 +4069,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.4,
   "rapidocr_secs": 0.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে নিমভ্ভিত বস্তুর নিচের পৃষ্ঠে 02 এবং উপরের পৃষ্ঠে 01 চাপের ক্ষেত্রে\nকোনটি সঠিক?\nক.ঢাস22\n_-\nXL P1=P2\nOT. P2>P1\nঘ. উভয় চাপই শূন্য\naman\nhi\nh\nli",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_b60111de",
@@ -3858,7 +4122,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 0.7,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে 4 বিন্দুটি কী নির্দেশ করে?\nক. প্রকৃত প্রসারণ\nখ. পাত্রের প্রসারণের কারণে তরলের তল নেমে যাওয়া\nগ. বাষ্পীভবন বিন্দু\nঘ. স্থির তাপমাত্রা বিন্দু\n- qe\nএ পারদ",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_c54908b6",
@@ -3884,7 +4150,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.1,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "চিত্রে আপতন কোণ (19811) এবং প্রতিফলন কোণ ॥(01918_11)-এর\nমধ্যে সঠিক সম্পর্ক কোনটি?\n'অভিলম্ব\nক. 81761\nখ. 91561\nপ্রথম মাধ্যম\nগ.91-61\n907\n'ঘ. 6i+6r=900\ne\nদ্বিতীয় মাধ্যম",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_c588b606",
@@ -3910,7 +4178,9 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.0,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "খাঁটি পরিবাহী পদার্থের (যেমন রূপা বা তামা) পরিবাহিতা সাধারণ\nকুপরিবাহী পদার্থের তুলনায় কেমন হয়?\nঢেনল্_\nক. অনেক বেশি হয়\nখ. অনেক কম হয়\nগ শূন্য হয়\nঘ. সমান থাকে",
+  "tesseract_integrated_psm": 11
  },
  {
   "id": "PHYS_c7cbc3d8",
@@ -3961,6 +4231,8 @@
   "reference_model": "gemini-3.1-flash-lite-preview",
   "tesseract_secs": 0.3,
   "rapidocr_secs": 1.8,
-  "tesseract_psm": 11
+  "tesseract_psm": 11,
+  "tesseract_integrated": "আয়তন প্রসারণ GE (y) এবং দৈর্ঘ্য প্রসারণ GE (a) এর মধ্যে সঠিক\nসম্পর্ক কোনটি?\nক.-0\nLy=20\na. y=3a\nWy=als",
+  "tesseract_integrated_psm": 11
  }
 ]

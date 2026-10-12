@@ -1,0 +1,161 @@
+# SPEC — OCR section completion and positioning
+
+**Date:** 2026-10-12
+**Status:** approved in principle; execution not started
+**Goal:** reproduce VMMU in Bangla. Other papers **anchor and enhance** the work — they do
+not redefine it. VMMU remains the spine: same four question representations, same diagnostic
+logic, Bangla instead of Vietnamese.
+
+---
+
+## 0. Non-negotiable framing
+
+- **Primary claim (B):** first Bangla benchmark to run VMMU's four-format ablation.
+- **Supporting claim (C):** OCR on Bangla exam figures — anchored to IndicVisionBench, not
+  to VMMU's Vietnamese numbers.
+- **Dataset claim (A):** 4-option MCQ from national-curriculum sources, Bangla-native,
+  not translated from English. Evidenced by ChitroJera Table 1 and BanglaVerse Table 1.
+- We are **not** building a general Bangla VQA benchmark. We are building VMMU.
+
+Every change below must serve one of those three claims. Anything that does not is out of scope.
+
+---
+
+## 1. Metric additions (`ocr/metrics.py`)
+
+### 1.1 ANLS-W and ANLS-C
+IndicVisionBench's OCR track reports ANLS (word and character) with WER and CER, following
+OCRBench v2. We currently emit BLEU, token-F1, CER, WER.
+
+- [ ] `anls(reference, hypothesis, level='word'|'char')`
+  - Normalised similarity = `1 - dist/max(len(ref),len(hyp))`, threshold 0.5, mean over items.
+  - Distance on the same grapheme clusters already produced by the existing `words()` /
+    grapheme splitter. Word level reuses `words()`; char level reuses the grapheme list.
+- [ ] Emit `anls_w`, `anls_c` from `score.py`, `dots_ocr.py`, `qwen3vl_ocr.py`.
+- [ ] Do **not** remove existing metrics. VMMU reports BLEU/F1/CER/WER and we must stay
+  comparable with it.
+
+### 1.2 Output-degeneracy accounting
+Motivated by IndicVisionBench's LLaMA-4 finding (repetition to max length "can over-penalize
+models") and by dots.ocr returning `completion_tokens: 2` on 21/136 figures.
+
+- [ ] Per item, classify the hypothesis before scoring:
+  - `ok` — non-empty, no runaway repetition
+  - `empty` — completion_tokens <= 2, or whitespace-only output
+  - `runaway` — repetition detected (a token n-gram repeats > K times, or output length hits the cap)
+- [ ] Report, per system: `n_ok`, `n_empty`, `n_runaway`, and the degeneracy rate as a
+  percentage. Report headline metrics **both** including and excluding degenerate items.
+- [ ] A model that emits nothing must not be silently averaged into a CER alongside one that
+  reads badly.
+
+---
+
+## 2. Input matching (BLOCKING)
+
+**Current state:** the Tesseract row in `ocr/OCR_RESULTS.md` is not input-matched. Tesseract read
+the bare source figure; the reference is question + options + figure. Recomputed over identical
+inputs, dots.ocr scores 58.1% recall against Tesseract's 14.7% — not the 54.2% currently printed.
+
+- [x] Re-ran Tesseract (`ben+eng`, PSM 11, `ocr/_tess_integrated.py`); 136/136 read, 0.8s mean.
+      `formats/integrated_mm/{id}.png` renders.
+- [x] Re-scored with the identical reference builder (`ocr/_power4.py`).
+- [x] Replaced the side-by-side table in `OCR_RESULTS.md` and Section 4 of `SAMPLE_DEFENSE.md`; the flipped CER ranking is documented as the correction.
+- [x] Section 2 complete. Tables in `OCR_RESULTS.md` and `SAMPLE_DEFENSE.md` are the quotable numbers.
+
+---
+
+## 3. Re-anchoring the OCR discussion
+
+- [ ] Rewrite the OCR narrative to lead with IndicVisionBench's Bengali column, not VMMU's
+      Vietnamese 6.59 CER:
+      LLaMA-4 31.52/13.21, Gemma-3 42.15/24.41, GPT-4o 55.51/32.68 (WER/CER), 876 images.
+- [ ] State the content-difficulty caveat explicitly and in the abstract-level summary:
+      their images are clean document scans; ours are figures with labels scattered around a
+      drawing. Cross-study CER comparison is therefore invalid, and the gap is part script,
+      part content. We have **no Vietnamese figure control**, so we cannot apportion the two.
+- [ ] Keep VMMU's Vietnamese number in the table for comparability, but mark it as
+      not-comparable-in-kind.
+- [ ] Cite BanglaVerse's finding that Gemma-3 is weak in Bengali as independent corroboration
+      of cross-script degradation.
+
+---
+
+## 4. RIBES (conditional)
+
+- [ ] Only if a translation experiment is actually run: add RIBES alongside BLEU, because
+      BLEU under-serves Indic morpho-conjuncts (IndicVisionBench uses both).
+- [ ] We already normalise conjuncts for CER; reuse that for the RIBES tokenizer path.
+- [ ] **Do not start this speculatively.** No translation experiment is currently scheduled.
+
+---
+
+## 5. Restate the subset as a question-level sample
+
+Current position: 136 figures carrying 8.8% of 1,551 questions, against VMMU's 210/2,548 = 8.2%,
+and IndicVisionBench's ~88 per language. 136 is defensible on both axes but was reached by
+arithmetic rather than design.
+
+- [ ] State in `OCR_RESULTS.md` and the eventual paper: sampling was **question-level** at
+      VMMU's proportion; the unit of OCR is the **figure**; figures-per-question averages 1.0
+      after subsetting (136 questions, 136 distinct figures — verify this is still true).
+- [ ] Report the figure-sharing rate in the full dataset (1,551 questions over ~371 distinct
+      figures) as the reason questions and figures diverge at dataset scale.
+- [ ] Document the stratification: by `visual_type` with a floor of 8, because diagrams are the
+      majority class and text density varies sharply between types. Note that **VMMU did not
+      stratify** — this is a deliberate deviation and must be declared as one.
+- [ ] Keep the seed (`20261005`) and state it, so the sample is reproducible.
+
+---
+
+## 6. Reference verification
+
+26 of 136 verified by eye; ~23% carry defects (omissions, substitutions, transcription slips,
+unresolvable), concentrated in dense diagrams — precisely where OCR is hardest. Direction of
+bias: omissions **understate** every system's recall, so all reported error is an upper bound.
+
+- [ ] Finish verifying the remaining 110, stratified by `visual_type`, deepest-first on the
+      dense-diagram figures where defects cluster.
+- [ ] Record a verdict per figure in the resumable state file; never re-verify a done item.
+- [ ] Correct the reference text where a figure shows a defect, and keep Gemini's original
+      beside the correction so the change is auditable.
+- [ ] Re-score after corrections and report the delta.
+- [ ] If verification is curtailed for time, **restrict all reported scores to the verified
+      subset** and say so in the same sentence as the number. Do not report a mixed set.
+
+---
+
+## 7. Ethics and positioning
+
+- [ ] Follow ChitroJera's Ethical Statement structure: disclose that an LLM (Gemini) was used
+      for reference transcription and question drafting, name the ACL AI Assistance policy, and
+      record human verification counts.
+- [ ] State the standard-Bangla-only scope as a limitation, citing BanglaVerse's finding that
+      standard-Bangla-only evaluation **overestimates** capability relative to dialects.
+- [ ] Use ChitroJera Table 1 and BanglaVerse Table 1 to evidence the translation-critique:
+      prior Bangla VQA is translated from English, so it measures translation quality rather
+      than Bangla capability. Connect to VMMU's own -2.3pp translation result.
+
+---
+
+## 8. Explicitly out of scope
+
+- New models beyond the current roster. dots.ocr vs Tesseract is sufficient for the OCR section;
+  Gemini quota caps cloud models anyway.
+- Dialect expansion (BanglaVerse covers it; we cite, we do not replicate).
+- General open-ended VQA (LinguaMark territory).
+- Changing the four formats. They are built, verified, and committed.
+
+---
+
+## 9. Definition of done
+
+The OCR section is complete when:
+1. ANLS-W/C and degeneracy accounting are reported;
+2. all systems are scored over identical inputs (Section 2 done);
+3. the discussion is anchored to IndicVisionBench with the content-difficulty caveat;
+4. the subset is stated as question-level with its stratification deviation declared;
+5. references are verified, or scores are explicitly restricted to the verified subset;
+6. ethics, scope, and the translation critique are written up.
+
+Items 1-3 are mechanical and cheap. Item 5 is the only expensive one and the only one where
+doing less changes what may be claimed.

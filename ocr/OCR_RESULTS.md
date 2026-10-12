@@ -447,8 +447,12 @@ F16-quantised mmproj, `-ngl 99 -fa on`, context 8192, temperature 0, on the same
 
 | system | n | recall | token-F1 | CER | WER | BLEU |
 |---|---|---|---|---|---|---|
-| **dots.ocr** (OCR specialist, local) | 136 | **58.1%** | **60.3** | 64.0 | **58.0** | **34.0** |
-| Tesseract `ben+eng` | 136 | 54.2% | 55.3 | **55.0** | 64.9 | 33.6 |
+| dots.ocr (OCR specialist, local) | 136 | **62.1%** | **64.4** | 60.1 | **54.1** | **34.0** |
+| Tesseract `ben+eng` | 136 | 58.5% | 59.4 | **49.7** | 61.2 | **34.2** |
+
+*Both systems read the same Integrated-MM renders (PSM 11 for Tesseract). Input-matched
+as of the Section-2 re-run; the earlier table, in which Tesseract read the bare source
+figure, is superseded.*
 | gemini-3.1-flash-lite (quota-capped) | 29 | 85.2% | 78.9 | 27.2 | 36.5 | 57.5 |
 
 dots.ocr wins on recall, token-F1, WER and BLEU; **Tesseract keeps the lower CER**.
@@ -457,6 +461,20 @@ words right but scrambles characters inside them, so it loses on grapheme-level
 edit distance while winning on word-level error. It also runs ~7s per figure
 against Qwen3-VL's 32–113s, which is what made a 136-figure run possible at all
 on this hardware.
+
+### The input-matching correction, and why it flipped CER
+
+The table above supersedes the earlier one. In the first version Tesseract read the bare
+source figure while dots.ocr read the Integrated-MM render, so Tesseract was handicapped by
+resolution. Re-running Tesseract over the same 136 renders flips CER: **Tesseract 49.7
+against dots.ocr 60.1** (paired difference -10.4, 95% CI [-20.4, -1.8], excludes zero).
+Recall, token-F1 and WER still favour dots.ocr; BLEU is tied.
+
+This is not a contradiction, it is a clean dissociation: dots.ocr gets more whole words right
+(recall 62.1 vs 58.5, WER 54.1 vs 61.2) but scrambles characters inside them, losing on
+grapheme edit distance. Figures where the two differ by >20 CER points fell from 117 (86%)
+under mismatched inputs to **39 (29%)** under matched ones — matching inputs makes the
+systems look similar, which is exactly what a confound removal should do.
 
 ### A prompt-format finding worth keeping
 

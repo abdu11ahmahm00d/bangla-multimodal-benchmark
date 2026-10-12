@@ -72,12 +72,17 @@ are boosted to guarantee a measurement.
 
 All systems are scored on identical references from identical renders. On the 136 items:
 
-- Classical and learned OCR differ by **more than 20 CER points on 117 of 136 figures
-  (86%)**, mean absolute difference 53.4.
-- Paired difference (classical − learned): **+22.7 CER points**, figure-level cluster
-  bootstrap 95% CI **[+11.6, +33.1]**, excluding zero.
-- Point estimate is stable to sample size: n=90 gives +22.4 with a wider CI. Subsample
-  resampling shows the comparison resolves reliably at n≈90 and is saturated beyond it.
+- Classical and learned OCR differ by **more than 20 CER points on 39 of 136 figures
+  (29%)**. Matching inputs makes the systems look similar, which is what a confound
+  removal should do.
+- Paired difference (classical − learned): **−10.4 CER points**, 95% CI
+  **[−20.4, −1.8]**, excluding zero. Tesseract wins on characters (CER 49.7 vs 60.1);
+  dots.ocr wins on words (recall 62.1 vs 58.5, WER 54.1 vs 61.2).
+- An earlier mismatched run (Tesseract reading the smaller source figure) gave the opposite
+  CER ranking. It is kept in project history as the reason input matching gates every
+  comparison, not quoted as a result.
+- Point estimate is stable to sample size: n=90 separates the systems in 100% of resamples.
+  The comparison saturates at n≈90.
 
 The interval answers "is the difference real". It does not answer "how well does any system
 read Bangla" — that claim needs verified references (26 of 136 checked to date) and is not
