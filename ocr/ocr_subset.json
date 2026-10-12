@@ -2476,7 +2476,10 @@
   "rapidocr_secs": 12.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "এই গ্রুপের মৌলগুলোর যোজ্যতা ইলেকট্রন সংখ্যা কত?\nক.7\n26\nগ.5\nঘ.4\n52\n128\nTe\nTellurium\nটেলুরিয়াম\n84\n209\nPo\nPolonium\nপোলোনিয়াম\n116\n293\nLv\nLivermorium\nel",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_33f182f5",
@@ -2628,7 +2631,11 @@
   "rapidocr_secs": 21.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "010524)-এর ইলেকট্রন বিন্যাসে ব্যতিক্রম কী?\nপারমাণবিক | মৌল\nচ\nদাম\nপারমাণবিক | মৌল [8\nসংখ্য\nসংখ্যা\nBM শেলে 13টি ইলেকট্রন, N শেলে 1টি\n16\nHe\n7\na\n2M শেলে 12টি, N শেলে 216\no\n18\nar\n91. M শেলে 14টি, N শেলে 2টি\nBe\n19\nLM শেলে 13টি, N শেলে 2টি\nEJ\nta\na\nSe\n22\n10\n23\niT\n24\ncr\nA\n10\nNe\n25\nMn\n3\ni\nNa\n26\nFe\n14\n2\nMg.\na\nco\n5\nও\nal\nEJ\nNi\n16\n4\nSi\n23\ncu\n18\n15\n30\nZa\nis",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "reference truncated at element 23 (V); figure continues to 30 (Zn) with Cr, Mn, Fe, Co, Ni, Cu, Zn missing"
  },
  {
   "id": "CHEM_48e13b39",
@@ -2656,7 +2663,10 @@
   "rapidocr_secs": 5.4,
   "tesseract_psm": 11,
   "tesseract_integrated": "প্রাচীনকালে এই গ্রুপের কোন মৌলগুলো মুদ্রা তৈরিতে ব্যবহৃত হতো?\n®.Ccusag\nXLAg 8 Au\n51. Cu, Ag 8 Au\n© SgAu",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_50fff27c",
@@ -2714,7 +2724,10 @@
   "rapidocr_secs": 5.0,
   "tesseract_psm": 11,
   "tesseract_integrated": "C-C এবং 050-এর বন্ধন শক্তির পার্থক্য কত?\nটেবিল 8.01: বন্ধন এবং বন্ধন শত্তি\n®. 271 kJ/mol\nবন্ধন শন্তি\nবন্ধন শ্তি\nবন্ধন\n344 kJ/mol\n(কিলোজুল/মোল)\n(কিলোজুল/মোল)\n1.615 kJ/mol\nCH\n414\nN-H\n391\nনে\n326\n0-H\n464\nঘ. 96 kJ/mol\ncc\n344\n498\nC=C\n615\ncc\n812\n=N\n946\n044\n244\nBr-Br\n193\n14\n151\n0-0\n143\nH-H\n436\nH-Cl\n431\nH-Br\n366\nHl\n299\nHF\n563\nc-0\n724\nco\n350",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_52ea37c7",
@@ -3017,7 +3030,10 @@
   "rapidocr_secs": 11.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "H202-CS 0-এর জারণ সংখ্যা কত?\nবিল 701: বিভিন্ন যৌগে পরমাণুর জারণ সংখ্য\naoa\nawe\nজারণ সংখ্যার নিয়ম\nক.-2\nসংকেত\nজারণ সংখ্যা\n'ধাড়সমূহের জারণ সংখ্য TNS এবং অধাতুসমূহের জারণ\nacl\nNa=-1\naA\nসংখ্য SEE হয়।\ndet\n10\nacre পরমাণু ৰা মুস্ত মৌলের জারণ সংখ্যা শুন্য হয়।\nFell\nTe=0\nH+o\nঘা\nTeac মৌল eR মে জান সন্ধা শুন RTT\nHO\nWed\nআধানবিদিষ্ট আয়নে পরমাণুসমূহের মোট জানণ সংখ্য আধান\nলন\nসংখ্যর সমান হয়।\nলা\nগে ক্ষার ধাতুসমূহের জরন MEAT v1 হয়।\nKCI, KO,\n'যৌগে মুৎস্ষর RT জারণ সংস্যা 2 হয়।\n00, MgSO,\n@\nry\nMg=-2\nee হ্যালাইডে হ্যালোজেনের জারণ সংখ্যা 1 হয়।\nMgCl Lich\n=a\nঅধিকাংশ যৌগে SRR জারণ সংখ্যা o1 PE MST\nTNH, LiAIH,\nress\nRegs হাইড্রোজেনের জারণ সংখ্যা -৷ হয়।\nঅধিকাংশ যৌগে পক্সইতে) অক্সিজেনের জারণ সংখ্য -:\nKO, 0\nকিন্ছু racers অক্সিজেনের জারণ সংখ্যা «1 হয় এবং\n100, 0,\n সুপার-অস্সাইতে অক্সিজেনের জারণ সংখ্যা -2।\n160: 00,",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_8859235d",
@@ -3107,7 +3123,10 @@
   "rapidocr_secs": 7.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "এই গ্রুপের মৌলগুলোর সাধারণ নাম কী?\nক. ক্ষার ধাতু\nখ. মৃতক্ষার ধাতু\nগ. হ্যালোজেন\n'ঘ. অবস্থান্তর ধাতু",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_94332ba2",
@@ -3195,7 +3214,10 @@
   "rapidocr_secs": 11.2,
   "tesseract_psm": 11,
   "tesseract_integrated": "1-3 শত্তিত্তরে মোট কয়টি ইলেকট্রন থাকতে পারে?\nটেবিল 3.08 শন্তিদ্তরে ইলেকট্রন বিন্যাস (n= 1 থেকে 4 পর্যন্ত)\nক.4.0\nচুল চক আমেনা Ow ee\n ডপশরিদ্তর [-এর | অরবিটালের | sie\nইলেকট্রন সংখ্যা ইলেকট্রন সংখ্যা\nan!\nখ.18.0\nমল\nনাম\nট্রি]\nT\n7\nz\nz\n1.32.0\n2\ni\nz\n22004\nEy\n120\n3\nz\n2:61\n3\n€\nor\nEy\n0\ncy\n®\n21608\nটে\n©\nMest\n=\na",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_bfec3331",
@@ -3809,7 +3831,10 @@
   "rapidocr_secs": 3.5,
   "tesseract_psm": 11,
   "tesseract_integrated": "টেবিল অনুযায়ী পানির ঘনত্ব কত?\nটেবিল5.01: বিভিন্ন পদার্থের ঘনত্ব\n®.0.25 glom?\nঘনত্ব\nপদার্থ\n0.995 glom®\n(gm/cc)\n41. 1.00 glcm?\nবাতাস\n0.00127\n¥. 2.60 glom®\nFF\n4\n0.25\n0.4 - 0.5\n0.995\n1.00\n2.60\n7.80\n13.6\n19.30",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "PHYS_36bd03d5",
