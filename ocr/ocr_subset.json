@@ -2112,7 +2112,10 @@
   "rapidocr_secs": 2.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "2¢0 mL 0.9 M দ্রবণ তৈরি করতে w = SVM/1000 সূত্রে এর মান কত?\nবরফ\n008\n+o\nপানি\n+্তাপ\nক.100.0\n(কঠিন) _ ঠান্ডা (তরল) * ঠান্ডা\nখ.150.0\n(তাপ)\nতাপ)\nগ.200.0\nঘ.250.0",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_09f79e26",
@@ -2140,7 +2143,10 @@
   "rapidocr_secs": 3.7,
   "tesseract_psm": 11,
   "tesseract_integrated": "1701(80)-এর সাথে NaOH(aq) মিশালে কী ঘটে?\nHCl(aq)\n--->_ H*(aq) + Cl(aq)\nক. প্রশমন বিক্রিয়া\nখ. Gat বিক্রিয়া\nগ. বিয়োজন বিক্রিয়া\nঘ. সংযোজন বিক্রিয়া",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_0bda6403",
@@ -2196,7 +2202,11 @@
   "rapidocr_secs": 2.1,
   "tesseract_psm": 11,
   "tesseract_integrated": "পরীক্ষাটির ভিত্তিতে যে সিদ্ধান্তসমূহ গ্রহণ করা যায়-_ () মরিচা ধরার জন্য\nঅক্সিজেন আবশ্যক (ii) লবণ প্রবাহক হিসেবে কাজ করছে (iii) কেবল\nঅস্রিজেন উপস্থিত থাকলেই মরিচা ধরে না নিচের কোনটি সঠিক?\nBisii\n= om\nii Sil\nWi Sil\nWi, ii Sill",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "partial",
+  "verified_by": "eye",
+  "verify_note": "ref says অনর্দ্র, figure prints অনার্দ্র (anhydrous)"
  },
  {
   "id": "CHEM_11e9ec41",
@@ -2224,7 +2234,10 @@
   "rapidocr_secs": 3.3,
   "tesseract_psm": 11,
   "tesseract_integrated": "SO: থেকে SOs তৈরির বিক্রিয়ায় তাপমাত্রা কত?\n4\nrene\nSnr\n®. 100°C\nপা\n-\nTar\n200°C\n7\na ss\npred\n‘51. 450°\n“1\ntt oe\n© 1000°C\nদিব 1013, পাশ পনধতিতে সালফিউরিক এসিড (0:50) ARE",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_14335d5a",
@@ -2308,7 +2321,10 @@
   "rapidocr_secs": 2.0,
   "tesseract_psm": 11,
   "tesseract_integrated": "চিত্রে ক্যাথোড কোনটি?\nvtec\nBAAS\neres\nrenee ets\nখ. কার্বন পাত্রের আস্তরণ\nএক কলেরা গে fet\nগ. তামার তার\neter wer\nwe\na\nঘ.প্লাসপাত্র\nঅত wii\nচিত্র 10,07 তড়িৎ বিশ্লেষণের পদ্ধতিতে আলুমিনিয়াম ধাতু নিষ্কাশন",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verified": true,
+  "verdict": "ok",
+  "verified_by": "eye"
  },
  {
   "id": "CHEM_19627669",
@@ -2349,14 +2365,15 @@
   "visual_type": "diagram",
   "reference": "NH₄CNO\nতাপ\nH₂N-CO-NH₂",
   "ref_model": "gemini-2.5-flash",
-  "verified": false,
-  "verified_by": null,
+  "verified": true,
+  "verified_by": "eye",
   "errors": [],
   "tesseract": "তাপ\nNH,CNO - 8\nH,N-CO-NH,",
   "tesseract_psm": 11,
   "tesseract_secs": 1.0,
   "tesseract_integrated": "এই বিক্রিয়ার এতিহাসিক গুরুত্ব কী?\nতাপ\nক. প্রথম অজৈব থেকে জৈব যৌগ সংশ্লেষণ\nNH,CNO |= 0\nH,N-CO-NH,\nখ. প্রথম জেব থেকে অজৈব যৌগ সংশ্লেষণ\nঘ. প্রথম প্রশমন বিক্রিয়া",
-  "tesseract_integrated_psm": 11
+  "tesseract_integrated_psm": 11,
+  "verdict": "ok"
  },
  {
   "id": "CHEM_217df875",
