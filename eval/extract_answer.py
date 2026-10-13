@@ -45,6 +45,9 @@ _PATTERNS = [
     # leading answer then explanation: "D, কারণ ..." / "B - because ..."
     (r'^\s*[\(\[\{<?]?\s*([\u0995-\u09ea১-৪ABCD1-4])\s*[\)\]\}>]?'
      r'(?:\s*[,،\-–—:]\s+|\s+(?:কারণ|কারন|কেন|বলে|যেহেতু|because|since|as)\s)\S', 75),
+    # an answer declared mid-explanation: "উত্তর হল\u09cb (C)", "answer is C"
+    (r'(?:\u0989\u09a4\u09cd\u09a4\u09b0\s*(?:\u09b9\u09b2\u09cb|\u09b9\u09af\u09bc\u09c7|\u09b0\u09c7|\u09ac\u09c2\u09a4\u09cd\u09a4\u09bf\u09a4\u09be\u0981)|'
+     r'answer\s*(?:is|would\s+be|:))\s*[\*\s]*[\(\[]?\s*([\u0995-\u09ea\u09f1-\u09f4ABCD1-4])', 80),
     # a line that is only the answer
     (r'^\s*[\(\[\{{<]?\s*([ক-হ1-4ABCD১-৪])\s*[\)\]\}}>]?\s*[\.\,\:\*।…]*\s*$', 80),
     # bracketed anywhere near the end

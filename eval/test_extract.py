@@ -30,6 +30,10 @@ CASES = [
     ('D, কারণ বক্ষপিঞ্জর সংকুচিত হয়।', 'D'),
     ('B - because the ribcage expands', 'B'),
     ('গ কারণ ফুসফুসে প্রসারণ হয়', 'C'),
+    # --- answer declared mid-explanation (model rambles before answering)
+    ('\u0989\u09a4\u09cd\u09a4\u09b0 \u09b9\u09b2\u09cb **(C) i, ii \u0993 iii**', 'C'),
+    ('\u0986\u09a8\u09c7\u0995 \u0995\u09cd\u09b7\u09c7\u09a4\u09c7\u09b0 \u0989\u09a4\u09cd\u09a4\u09b0 \u09b9\u09b2\u09cb **(C)**', 'C'),
+    ('The answer would be D', 'D'),
     # --- MUST NOT extract: prose, quantities, empty
     ('চিত্রটিতে বক্ষপিঞ্জরের সংকোচন দেখানো হয়েছে।', None),
     ('আমি মনে করি উত্তর হবে।', None),
