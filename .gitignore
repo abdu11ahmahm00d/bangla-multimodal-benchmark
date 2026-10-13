@@ -87,3 +87,5 @@ Thumbs.db
 papers/*.pdf.pdf
 
 papers/text/
+
+eval/__pycache__/
