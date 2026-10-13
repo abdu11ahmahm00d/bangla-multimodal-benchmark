@@ -8,6 +8,32 @@ Rubric version: 1. Status as of 2026-10-13.
 
 ---
 
+## Section 0 — Sanity gates (MUST pass before any number is quoted)
+
+Executable, not prose: `eval/sanity_gates.py <run.json> --model <name>`.
+Exits with `VERDICT: ADMISSIBLE` or `VERDICT: QUARANTINED`. A quarantined run
+may not appear in any comparative table, chart, or sentence.
+
+A checklist that is only prose does not catch anything. Every threshold below is a
+constant in the script, and every gate has been negative-tested: each one has been
+observed to FAIL on data with that fault injected.
+
+| # | Gate | Threshold | Catches |
+|---|---|---|---|
+| 0.0 | Sample non-empty | ≥1 question | empty or mis-pointed run file |
+| 0.1 | **Bangla language floor** | ≥10% on Bangla prose | a model that cannot read the language at all. Its format differences are noise, and without this gate a weak model fills a run card indistinguishable from a strong one |
+| 0.2 | **Extraction rate** | ≥90% in **every** format | a model scoring 4% because it would not answer in a readable form, not because it cannot reason |
+| 0.3 | **Degeneracy rate** | <5% runaway outputs | a loop (`##1` repeated to the token cap) reads as a weak model rather than a broken path. OvisOCR2 is exactly this case — 62% runaway |
+| 0.4 | **Key independence** | TVD ≤0.25 between prediction and ground-truth distributions | a model that always answers A is measuring the key skew, not the format |
+| 0.5 | **Self-consistency** | ≥95% agreement on a repeat of the same items | temp 0 does **not** guarantee stable image preprocessing |
+| 0.6 | **Format sensitivity** | predictions must differ between formats | a model ignoring the image entirely. Identical across all four is a *finding*, but it must be caught as one, not read as four confirmations |
+
+### 0.5 is measured, not assumed
+Temperature 0 makes decoding deterministic given identical input. It does not
+guarantee the vision preprocessing is stable across separate requests. Until a
+repeat run supplies the number, G5 FAILS and the run is quarantined. Current state
+for qwen3.5-4b: **not yet measured**.
+
 ## Section 1 — Infrastructure
 
 | # | Item | Status | Evidence |
@@ -145,6 +171,16 @@ second, and both were produced by the harness. They are kept separate on purpose
 | 6.6 | No Bangla-native human baseline | VMMU compares against exam statistics; we have none |
 
 ---
+
+### 4.9 Every reported accuracy carries its CI and the majority baseline inline
+Never in a footnote, never "elsewhere in the paper". On the unbalanced n=40 pilot
+integrated-MM scored 32.5% against a 37.5% majority baseline — quoting 32.5%
+without that number would have been actively misleading.
+
+### 5.7 No number from a quarantined run may appear in a comparative table
+If any Section 0 gate fails, the run is excluded from comparisons and the reason is
+recorded. A quarantined run may still be discussed qualitatively, as OvisOCR2 is in
+Section 6, provided it is never placed in a table alongside admissible runs.
 
 ## Per-model run card
 
