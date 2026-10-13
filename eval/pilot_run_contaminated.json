@@ -1,0 +1,1874 @@
+{
+ "BGS_3bd7b634": {
+  "gt": "C",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 0.8
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2.7
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 3.7
+   }
+  }
+ },
+ "BGS_5e55af63": {
+  "gt": "B",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 4.3
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 5.9
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 6.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 7.9
+   }
+  }
+ },
+ "BGS_69b47399": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 8.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 9.7
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 10.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 11.3
+   }
+  }
+ },
+ "BGS_a2e36734": {
+  "gt": "D",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 11.9
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 13.1
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 13.9
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 14.8
+   }
+  }
+ },
+ "BGS_c809c00c": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 15.4
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 16.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 17.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 18.8
+   }
+  }
+ },
+ "BGS_de095fb7": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 19.2
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 20.4
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 20.9
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 21.8
+   }
+  }
+ },
+ "BIO_09eaa46d": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 22.5
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 25.9
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 28.4
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 30.0
+   }
+  }
+ },
+ "BIO_0a23e1ba": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 30.7
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 32.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 33.2
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 34.3
+   }
+  }
+ },
+ "BIO_0ca4c6ba": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 34.9
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 35.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 36.0
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 36.3
+   }
+  }
+ },
+ "BIO_0ed3fe13": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 36.8
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 37.5
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 38.4
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 38.8
+   }
+  }
+ },
+ "BIO_0ed7a63f": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 39.4
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 39.9
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 40.8
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 41.3
+   }
+  }
+ },
+ "BIO_17867832": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2.5
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 3.3
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 5.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 6.6
+   }
+  }
+ },
+ "BIO_184b05bb": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 8.2
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 9.0
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 11.7
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 13.1
+   }
+  }
+ },
+ "BIO_19174d53": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 15.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 16.0
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 18.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 20.1
+   }
+  }
+ },
+ "BIO_2052e86f": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 22.3
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 22.7
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 23.8
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 24.2
+   }
+  }
+ },
+ "BIO_242b2c27": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 25.0
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 27.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 29.9
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 31.5
+   }
+  }
+ },
+ "BIO_2788dee2": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 32.4
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 35.1
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 36.5
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 38.8
+   }
+  }
+ },
+ "BIO_2b141aa2": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 4.1
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 6.8
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 8.0
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 11.5
+   }
+  }
+ },
+ "BIO_2d0fe897": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 12.8
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 14.8
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 16.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 19.2
+   }
+  }
+ },
+ "BIO_2dd333ea": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 21.5
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 23.8
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 25.1
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 25.9
+   }
+  }
+ },
+ "BIO_35c0a3be": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 27.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 29.3
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 30.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 32.2
+   }
+  }
+ },
+ "BIO_38757545": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 33.1
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 35.4
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 37.1
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 38.9
+   }
+  }
+ },
+ "BIO_3a93cdec": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 39.7
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 42.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 43.5
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 45.2
+   }
+  }
+ },
+ "BIO_3dbaf513": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 4.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 6.4
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 9.1
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 10.9
+   }
+  }
+ },
+ "BIO_3ef05f2b": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 14.6
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 16.7
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 19.5
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 20.2
+   }
+  }
+ },
+ "BIO_4567f577": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 21.5
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 23.2
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 25.1
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 26.7
+   }
+  }
+ },
+ "BIO_478acc7d": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 27.6
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 31.6
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 33.8
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 36.8
+   }
+  }
+ },
+ "BIO_4cb57e90": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 37.7
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 41.3
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 42.6
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 44.5
+   }
+  }
+ },
+ "BIO_524f49ce": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 4.5
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 6.2
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 9.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 11.4
+   }
+  }
+ },
+ "BIO_5271d37e": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 15.9
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 18.5
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 21.3
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 22.5
+   }
+  }
+ },
+ "BIO_55d67a7e": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 23.4
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 25.8
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 27.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 29.8
+   }
+  }
+ },
+ "BIO_5787a7e8": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 30.6
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 33.1
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 34.5
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 36.8
+   }
+  }
+ },
+ "BIO_601a6b49": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 38.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 42.5
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 44.4
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 46.5
+   }
+  }
+ },
+ "BIO_60d93d86": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 3.2
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 6.7
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 8.7
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 11.1
+   }
+  }
+ },
+ "BIO_68ee48f3": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 12.7
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 16.6
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 18.2
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 20.3
+   }
+  }
+ },
+ "BIO_6b1f95c0": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 21.8
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 25.3
+   },
+   "C": {
+    "raw": "{ড}",
+    "pred": null,
+    "method": null,
+    "ct": 4,
+    "finish": "stop",
+    "secs": 26.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 28.2
+   }
+  }
+ },
+ "BIO_6c4c6016": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 29.1
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 33.3
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 34.6
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 38.1
+   }
+  }
+ },
+ "BIO_710b4d4d": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 39.1
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 42.0
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 43.8
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 46.1
+   }
+  }
+ },
+ "BIO_7232b8da": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2.4
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 5.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 8.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 11.6
+   }
+  }
+ },
+ "BIO_75deb81b": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 14.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 18.1
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 20.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 22.9
+   }
+  }
+ },
+ "BIO_7ad44080": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 24.6
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 27.8
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 30.7
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 33.6
+   }
+  }
+ },
+ "BIO_7ce7e2da": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 34.9
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 39.6
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 41.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 45.9
+   }
+  }
+ },
+ "BIO_7d4cbc7b": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 5.9
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 8.0
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 10.5
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 12.5
+   }
+  }
+ },
+ "BIO_7e627a70": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 17.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 19.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 22.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 23.5
+   }
+  }
+ },
+ "BIO_7ead6c79": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 25.1
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 29.8
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 33.7
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 36.7
+   }
+  }
+ },
+ "BIO_823ed736": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 38.4
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 41.7
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 44.0
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 46.7
+   }
+  }
+ },
+ "BIO_8caecc66": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 5.7
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 11.2
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 15.5
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 18.6
+   }
+  }
+ },
+ "PHYS_64eb1d83": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 0.7
+   },
+   "B": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 0.7
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 0.7
+   },
+   "D": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 0.7
+   }
+  }
+ }
+}

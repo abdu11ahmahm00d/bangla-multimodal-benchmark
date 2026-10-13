@@ -107,15 +107,13 @@ def main():
     for qid in pool:
         r = rec[qid]
         cells.setdefault((r['ground_truth'], r['visual_type']), []).append(qid)
+    # Shuffle within each cell under the fixed seed. SORTING was the bug:
+    # ids sort alphabetically, so the round-robin drained BGS, then Biology,
+    # then Chemistry, and an interrupted run held zero Physics.
+    _rng = random.Random(SEED)
     for key in cells:
-        # Shuffle within each cell using the fixed seed. Sorting by id made
-        # the round-robin drain subjects alphabetically -- a partial run was
-        # all BGS and Biology, so interim numbers were biased by subject
-        # difficulty rather than format.
-        _rng = random.Random(SEED)
-        for key in cells:
-            cells[key].sort()
-            _rng.shuffle(cells[key])
+        cells[key].sort()
+        _rng.shuffle(cells[key])
     order = sorted(cells)
     cursor = dict.fromkeys(order, 0)
     sample = []
@@ -131,7 +129,8 @@ def main():
                 progressed = True
         if not progressed:
             break
-    sample.sort()
+    # NO sort() here. The round-robin order is the balanced order; sorting
+    # it alphabetically is what made an interrupted run BGS+Biology only.
     from collections import Counter as _C
     _gtd = _C(rec[q]['ground_truth'] for q in sample)
     _vtd = _C(rec[q]['visual_type'] for q in sample)
