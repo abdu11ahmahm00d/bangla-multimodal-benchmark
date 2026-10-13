@@ -1,0 +1,1562 @@
+{
+ "BGS_068057d5": {
+  "gt": "D",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 3.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 4.3
+   }
+  }
+ },
+ "BGS_0ee4ffb1": {
+  "gt": "C",
+  "subject": "BGS",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 4.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 6.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 6.9
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 7.8
+   }
+  }
+ },
+ "BGS_10428a18": {
+  "gt": "B",
+  "subject": "BGS",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 8.3
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 10.2
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 11.1
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 12.4
+   }
+  }
+ },
+ "BGS_1c6d315c": {
+  "gt": "C",
+  "subject": "BGS",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 12.9
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 14.8
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 15.8
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 17.2
+   }
+  }
+ },
+ "BGS_23fcb3fa": {
+  "gt": "D",
+  "subject": "BGS",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 17.8
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 19.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 20.9
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 22.5
+   }
+  }
+ },
+ "BGS_2cd2eb15": {
+  "gt": "C",
+  "subject": "BGS",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 23.1
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 25.2
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 26.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 27.9
+   }
+  }
+ },
+ "BGS_2e7270b6": {
+  "gt": "D",
+  "subject": "BGS",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 28.6
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 31.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 32.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 34.2
+   }
+  }
+ },
+ "BGS_31180c8b": {
+  "gt": "B",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 35.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 36.8
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 37.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 39.3
+   }
+  }
+ },
+ "BGS_318c9a1a": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 40.1
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 41.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 43.2
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 44.5
+   }
+  }
+ },
+ "BGS_350b6fd1": {
+  "gt": "C",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 45.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 47.6
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 48.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 51.0
+   }
+  }
+ },
+ "BGS_3a2c23dc": {
+  "gt": "C",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 51.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 53.4
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 54.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 56.0
+   }
+  }
+ },
+ "BGS_3bd7b634": {
+  "gt": "C",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 56.9
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 58.7
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 60.1
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 61.7
+   }
+  }
+ },
+ "BGS_52dc8c0e": {
+  "gt": "C",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 63.0
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 65.4
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 66.9
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 68.7
+   }
+  }
+ },
+ "BGS_5e55af63": {
+  "gt": "B",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 69.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 72.5
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 74.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 76.5
+   }
+  }
+ },
+ "BGS_64234b65": {
+  "gt": "D",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 77.6
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 80.2
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 81.9
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 83.8
+   }
+  }
+ },
+ "BGS_69b47399": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 84.9
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 88.4
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 89.4
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 90.9
+   }
+  }
+ },
+ "BGS_9ef3e69b": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 92.0
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 94.3
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 95.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 98.6
+   }
+  }
+ },
+ "BIO_063c0779": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 99.5
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 101.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 103.2
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 104.9
+   }
+  }
+ },
+ "BIO_0ed3fe13": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 106.2
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 109.2
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 111.0
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 113.4
+   }
+  }
+ },
+ "BIO_0ed7a63f": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 114.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 117.5
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 119.1
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 121.8
+   }
+  }
+ },
+ "BIO_184b05bb": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 123.1
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 125.0
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 126.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 128.2
+   }
+  }
+ },
+ "BIO_18f61701": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 129.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 131.3
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 132.4
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 134.2
+   }
+  }
+ },
+ "BIO_2b2bb33b": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 135.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 137.5
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 139.1
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 142.5
+   }
+  }
+ },
+ "BIO_2fe160bf": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 143.4
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 145.3
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 146.7
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 148.5
+   }
+  }
+ },
+ "BIO_3dbaf513": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 149.5
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 153.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 155.1
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 158.0
+   }
+  }
+ },
+ "BIO_823ed736": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 159.3
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 162.6
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 164.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 168.0
+   }
+  }
+ },
+ "BIO_ab0d5e7f": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 169.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 172.3
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 174.2
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 176.7
+   }
+  }
+ },
+ "BIO_ab17bd9d": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 178.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 181.6
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 183.4
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 185.8
+   }
+  }
+ },
+ "PHYS_0053e4ac": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 187.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 190.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 191.7
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 193.6
+   }
+  }
+ },
+ "PHYS_025d29f3": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 195.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 197.7
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 199.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 201.6
+   }
+  }
+ },
+ "PHYS_09de93e9": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 203.1
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 208.0
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 211.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 213.7
+   }
+  }
+ },
+ "PHYS_0f23091b": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 216.5
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 221.3
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 224.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 227.0
+   }
+  }
+ },
+ "PHYS_15547abf": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 228.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 232.7
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 235.1
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 237.3
+   }
+  }
+ },
+ "PHYS_16b2fcf0": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 238.7
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 244.1
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 247.8
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 251.1
+   }
+  }
+ },
+ "PHYS_19fa8e02": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 253.0
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 257.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 261.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 263.8
+   }
+  }
+ },
+ "PHYS_21f2e967": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 265.6
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 270.4
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 272.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 275.0
+   }
+  }
+ },
+ "PHYS_22b920d8": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 276.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 281.3
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 283.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 287.7
+   }
+  }
+ },
+ "PHYS_23ce3241": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 289.7
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 295.1
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 297.7
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 300.9
+   }
+  }
+ },
+ "PHYS_2c6cb59d": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 302.9
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 306.3
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 308.4
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 310.8
+   }
+  }
+ },
+ "PHYS_49668f35": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 312.4
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 317.4
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 319.7
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 323.2
+   }
+  }
+ }
+}

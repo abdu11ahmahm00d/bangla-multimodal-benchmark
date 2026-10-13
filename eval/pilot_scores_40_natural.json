@@ -1,0 +1,50 @@
+{
+ "A": {
+  "n": 40,
+  "accuracy_all": 62.5,
+  "extraction_rate": 100.0,
+  "accuracy_of_extracted": 62.5,
+  "n_extracted": 40,
+  "n_correct": 25,
+  "n_wrong_but_extracted": 15,
+  "methods": {
+   "pattern(80)": 40
+  }
+ },
+ "B": {
+  "n": 40,
+  "accuracy_all": 40.0,
+  "extraction_rate": 100.0,
+  "accuracy_of_extracted": 40.0,
+  "n_extracted": 40,
+  "n_correct": 16,
+  "n_wrong_but_extracted": 24,
+  "methods": {
+   "pattern(80)": 40
+  }
+ },
+ "C": {
+  "n": 40,
+  "accuracy_all": 65.0,
+  "extraction_rate": 100.0,
+  "accuracy_of_extracted": 65.0,
+  "n_extracted": 40,
+  "n_correct": 26,
+  "n_wrong_but_extracted": 14,
+  "methods": {
+   "pattern(80)": 40
+  }
+ },
+ "D": {
+  "n": 40,
+  "accuracy_all": 32.5,
+  "extraction_rate": 100.0,
+  "accuracy_of_extracted": 32.5,
+  "n_extracted": 40,
+  "n_correct": 13,
+  "n_wrong_but_extracted": 27,
+  "methods": {
+   "pattern(80)": 40
+  }
+ }
+}

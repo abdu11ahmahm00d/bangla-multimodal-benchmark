@@ -30,6 +30,8 @@ OUT = os.path.join(ROOT, 'eval')
 URL = 'http://127.0.0.1:8085/v1/chat/completions'
 MODEL = 'qwen3.5-4b-hauhaucs'
 FORMATS = ('A', 'B', 'C', 'D')
+SEED = 20261005
+
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 40
 # Not a token budget in the API-quota sense -- this runs offline. The cap exists
 # because generation, not vision encoding, dominates wall clock here: prompt eval
@@ -94,16 +96,48 @@ def main():
             and r.get('img') and os.path.exists(r['img'])}
     pool = sorted(have)
     rng = random.Random(20261005)
-    # stratify by visual type so the pilot is not dominated by diagrams
-    byt = {}
+    # Balanced sampling. The collection's answer key is skewed (B 36.4% /
+    # D 10.8%), so an unstratified draw lets key frequency masquerade as a
+    # format effect -- a model that avoids D scores well without reading
+    # anything at all. Round-robin over (answer key x visual type) cells makes
+    # both dimensions even: a quarter of the sample carries each key, and rare
+    # visual types stay represented rather than being rounded off.
+    rec = {r['id']: r for r in master}
+    cells = {}
     for qid in pool:
-        byt.setdefault(next(r['visual_type'] for r in master if r['id'] == qid), []).append(qid)
-    sample, t = [], max(len(v) for v in byt.values())
-    for k in range(t):
-        for vt in sorted(byt):
-            if len(byt[vt]) > k and len(sample) < N:
-                sample.append(byt[vt][k])
+        r = rec[qid]
+        cells.setdefault((r['ground_truth'], r['visual_type']), []).append(qid)
+    for key in cells:
+        # Shuffle within each cell using the fixed seed. Sorting by id made
+        # the round-robin drain subjects alphabetically -- a partial run was
+        # all BGS and Biology, so interim numbers were biased by subject
+        # difficulty rather than format.
+        _rng = random.Random(SEED)
+        for key in cells:
+            cells[key].sort()
+            _rng.shuffle(cells[key])
+    order = sorted(cells)
+    cursor = dict.fromkeys(order, 0)
+    sample = []
+    while len(sample) < N:
+        progressed = False
+        for key in order:
+            if len(sample) >= N:
+                break
+            lst = cells[key]
+            if cursor[key] < len(lst):
+                sample.append(lst[cursor[key]])
+                cursor[key] += 1
+                progressed = True
+        if not progressed:
+            break
     sample.sort()
+    from collections import Counter as _C
+    _gtd = _C(rec[q]['ground_truth'] for q in sample)
+    _vtd = _C(rec[q]['visual_type'] for q in sample)
+    print('sampled %d: answer key %s' % (len(sample),
+          dict((k, _gtd[k]) for k in 'ABCD')), flush=True)
+    print('          visual types %s' % dict(_vtd), flush=True)
     rec = {r['id']: r for r in master}
     print('%d questions with all 4 formats; %d sampled, stratified by visual type'
           % (len(pool), len(sample)), flush=True)
