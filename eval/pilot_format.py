@@ -27,10 +27,15 @@ from extract_answer import extract, score
 
 ROOT = r'C:\Users\YourName\Documents\3rd_paper'
 OUT = os.path.join(ROOT, 'eval')
-URL = 'http://127.0.0.1:8085/v1/chat/completions'
-MODEL = 'qwen3.5-4b-hauhaucs'
+PORT = os.environ.get('VLM_PORT', '8085')
+URL = 'http://127.0.0.1:%s/v1/chat/completions' % PORT
+MODEL = os.environ.get('VLM_MODEL', 'qwen3.5-4b-hauhaucs')
+RUN_NAME = os.environ.get('VLM_RUN_NAME', MODEL)
+# thinking off is the default for every model served here. It is set per
+# model below where a template needs it explicitly.
+THINKING = os.environ.get('VLM_THINKING', 'off') == 'on'
 FORMATS = ('A', 'B', 'C', 'D')
-SEED = 20261005
+SEED = int(os.environ.get('VLM_SEED', '20261005'))
 
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 40
 # Not a token budget in the API-quota sense -- this runs offline. The cap exists
@@ -71,7 +76,7 @@ def ask(prompt_text, image_path=None, max_tokens=None):
         # qwen3.5 has thinking on by default. Left enabled it spends the whole
         # budget on reasoning_content and returns an EMPTY content field, so the
         # extractor sees nothing. Answer extraction must disable it.
-        'chat_template_kwargs': {'enable_thinking': False},
+        'chat_template_kwargs': {'enable_thinking': THINKING},
     }).encode('utf-8')
     req = urllib.request.Request(URL, data=body,
                                  headers={'Content-Type': 'application/json'})
@@ -142,7 +147,7 @@ def main():
           % (len(pool), len(sample)), flush=True)
     print('max_tokens=%d  budget=%.0fs  temp=0\n' % (MAXTOK, BUDGET), flush=True)
 
-    RUN = os.path.join(OUT, 'pilot_run.json')
+    RUN = os.path.join(OUT, RUN_NAME + '.json')
     run = json.load(open(RUN, encoding='utf-8')) if os.path.exists(RUN) else {}
 
     for qid in sample:
@@ -179,7 +184,7 @@ def main():
             break
 
     print('\n' + '=' * 74)
-    print('PILOT  n=%d  qwen3.5-4b  temp=0  max_tokens=%d' % (len(run), MAXTOK))
+    print('PILOT  n=%d  %s  temp=0  thinking=%s  max_tokens=%d' % (len(run), RUN_NAME, THINKING, MAXTOK))
     print('=' * 74)
     print('%-8s %8s %10s %12s %10s' % ('format', 'accuracy', 'extraction', 'acc|parsed', 'mean ct'))
     print('-' * 74)
@@ -207,7 +212,7 @@ def main():
                 caps[f] += 1
     if caps:
         print('\nhit the token cap (thinking mode): %s' % caps)
-    json.dump(table, open(os.path.join(OUT, 'pilot_scores.json'), 'w',
+    json.dump(table, open(os.path.join(OUT, RUN_NAME + '_scores.json'), 'w',
                           encoding='utf-8'), indent=1)
 
 if __name__ == '__main__':
