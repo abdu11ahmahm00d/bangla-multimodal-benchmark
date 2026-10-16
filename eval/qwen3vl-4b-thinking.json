@@ -1,0 +1,41 @@
+{
+ "PHYS_64eb1d83": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 2998,
+    "finish": "stop",
+    "secs": 82.6
+   },
+   "B": {
+    "raw": "",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": "error:TimeoutError",
+    "secs": 262.6
+   },
+   "C": {
+    "raw": "",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": "error:TimeoutError",
+    "secs": 442.6
+   },
+   "D": {
+    "raw": "",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": "error:TimeoutError",
+    "secs": 622.6
+   }
+  }
+ }
+}

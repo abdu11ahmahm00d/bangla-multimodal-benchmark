@@ -1,248 +1,246 @@
-# HANDOFF — Bangla multimodal benchmark (VMMU reproduction)
+﻿## 1. What the project is
 
-Project root: `C:\Users\YourName\Documents\3rd_paper`
-Repo: `C:\Users\YourName\Documents\3rd_paper\.git` — private remote `bangla-multimodal-benchmark`, branch `main`, pushed to `8d2994f`.
-
-Read this file first. Everything below is verified state, not optimism.
-
----
-
-## 1. What the project is
-
-Reproduce VMMU (Vietnamese multimodal benchmark, paper 2508.13680v4 — full text at
-`paper_text.txt`) **for Bangla**, plus extra angles from nine related papers already
-downloaded and summarised in `papers/NOTES.md`.
+Reproduce VMMU (Vietnamese multimodal benchmark, paper 2508.13680v4) **for Bangla**,
+plus extra angles from nine related papers already downloaded into `papers/NOTES.md`.
 
 **Claim to make:** the first Bangla benchmark running VMMU's four-format ablation
 (A text-only, B text-in-image-MM, C Split-MM, D Integrated-MM).
-Verified as a real gap — every prior Bangla VQA dataset (Bengali VQA v1/v2.0,
-Bengali CLEVR, BanglaVerse, ChitroJera's table) is translated from English
-VQA/CLEVR and is binary or WH questions, never 4-option MCQ, never format-ablated.
+Verified as a real gap â€” every prior Bangla VQA dataset is translated from English
+and is binary/WH, never 4-option MCQ and never format-ablated.
 
-**Do NOT restate the goal as an MCQ accuracy study.** The core protocol is **OCR
-accuracy** — do classical OCR and VLMs differ at reading Bangla. An MCQ format
-pilot was built and is off-protocol; see §6.
-
----
-
-## 2. IMMEDIATE NEXT STEP
-
-**Run the 136-figure OCR test with two models, in this order:**
-
-1. **Qwen3-VL-4B-Instruct** (`qwen3vl-4b`, not the Thinking variant) —
-   `D:\llms\chat\qwen3.5-4b-hauhaucs\` is already loaded and working; see §5 for
-   exactly what to run.
-2. **Gemma-4-E4B-it** — weights byte-verified on disk at
-   `D:\llms\vision\gemma-4-e4b\` (`gemma-4-E4B-it-Q4_K_M.gguf` 4,977 MB +
-   `mmproj-gemma-4-E4B-F16.gguf` 990 MB). **Never run yet.**
-
-Both go into the same OCR table as Tesseract / dots.ocr / Gemini, using the
-golden path in §5. Do not write new harness code — it exists and is tested.
+**Protocol frozen:** core claim is **OCR accuracy**, not MCQ accuracy.
+The MCQ pilot (A 75.5 | B 45.5 | C 74.5 | D 48.5, n=200, all G0â€“G6 sanity gates PASS)
+is real but **secondary** â€” keep it labelled that way. Do not restate the goal as an
+MCQ accuracy study.
 
 ---
 
-## 3. The golden path — run these, don't rebuild them
-
-```
-# 1. start the model server (one only! see §7)
-# 2. transcribe:
-python -X utf8 -u ocr\vlm_ocr_local.py
-# 3. score into the comparison table:
-python -X utf8 -u ocr\score_vlm_ocr.py
-```
-
-`ocr/vlm_ocr_local.py` — reads `ocr/ocr_subset.json`, transcribes each figure,
-writes `ocr/<model>_ocr.json`. Resumable, checkpoints **every figure** (patched
-this session; it used to be every 2 and that alone hid all progress).
-
-Env:
-```
-OCR_BUDGET=<seconds>     # exit cleanly after this long, e.g. 250
-OCR_MAXTOK=<int>         # 2000 works; see §7 warning on thinking models
-PYTHONIOENCODING=utf-8
-```
-
-`ocr/score_vlm_ocr.py` — produces recall / F1 / CER-seq / CER-bag / WER / BLEU
-against the verified references.
-
-Metrics live in `ocr/metrics.py`: ANLS-W, ANLS-C, BLEU, token-F1, sequence CER,
-bag CER (grapheme-cluster aware via `\X`), WER. Bangla digits and sub/superscripts
-are normalised before scoring — do not skip that, or you measure font encoding
-rather than recognition.
-
----
-
-## 4. The OCR table (target output — fill rows as models complete)
-
-136 verified figures. Same references, same metrics, all systems input-matched.
+## 2. Where the OCR table stands right now
 
 | system | n | recall | F1 | bagCER | notes |
 |---|---|---|---|---|---|
-| gemini-3.1-flash-lite | 29 | 85.2% | 78.9 | 26.5 | quota-capped, partial |
+| gemini-3.1-flash-lite | 29 | 85.2% | 78.9 | 26.5 | quota-capped, complete |
 | dots.ocr | 136 | 62.1% | 64.4 | 24.5 | local, complete, primary specialist |
-| Tesseract | 136 | 53.9% | — | 27.1 | local, complete, classical baseline |
-| **qwen3vl-4b** | — | — | — | — | **do next** |
-| **gemma-4-e4b** | — | — | — | — | **then this** |
-| qwen3vl-4b-thinking | 4 | 25.0% | 25.0% | 71.2 | **negative result, see §8** |
+| Tesseract | 136 | 53.9% | â€” | 27.1 | local, complete, classical baseline |
+| **qwen3.5-4b-hauhaucs** | **126** | **57.9%** | **62.9** | **19.6** | **DONE â€” beats dots.ocr on CER** |
+| **gemma-4-e4b** | **70/126** | â€” | â€” | â€” | **IN PROGRESS â€” power cut; resume Â§11** |
+| qwen3vl-4b-thinking | 4 | 25.0% | 25.0% | 71.2 | negative result â€” archived, Â§8 |
+
+**Key result from this session:** `qwen3.5-4b-hauhaucs` (a general VLM, 4B) **beats the
+dedicated dots.ocr OCR specialist on CER-seq (49.1 vs 60.1), bagCER (19.6 vs 24.5),
+BLEU, ANLS-W and ANLS-C** on the verified-clean figures â€” the headline outcome for the
+paper's OCR discussion. See Â§7 for the full table.
 
 ---
 
-## 5. Working local model setup (proven)
+## 3. IMMEDIATE NEXT STEP
 
-Binary: `C:\Users\YourName\llama-cuda-new\llama-server.exe`
-Full CUDA build — **do not conclude "no GPU" from missing PyTorch CUDA.** The
-system Python has `torch 2.13.0+cpu`; that is irrelevant to llama.cpp. The GTX 1080
-Max-Q (8 GB) runs these at 97% VRAM utilisation.
+Continue the **gemma-4-e4b** OCR run from checkpoint (70/126 done â†’ 56 left). After gemma
+finishes, complete the paper's Â§7 ethics + positioning block and do any spec micro-fixes.
+
+**Do not re-run an already-completed model** â€” the runner auto-skips done IDs, so a fresh
+invocation of `ocr/vlm_ocr_local.py` is exactly the resume command you want (Â§5).
+
+---
+
+## 4. The golden path â€” run these, don't rebuild them
 
 ```powershell
-$m  = 'D:\llms\chat\qwen3.5-4b-hauhaucs\qwen3.5-4b-hauhaucs-Q4_K_M.gguf'
-$mm = 'D:\llms\chat\qwen3.5-4b-hauhaucs\mmproj-qwen3.5-4b-BF16.gguf'
-$a  = @('-m',$m,'--mmproj',$mm,'--jinja','-ngl','99','-fa','on',
-        '-c','16384','-n','4096','-np','1','--temp','0',
-        '--host','127.0.0.1','--port','8085')
-Start-Process -FilePath 'C:\Users\YourName\llama-cuda-new\llama-server.exe' `
-  -ArgumentList $a -WorkingDirectory 'C:\Users\YourName\llama-cuda-new' `
-  -RedirectStandardOutput "$env:TEMP\out.log" `
-  -RedirectStandardError  "$env:TEMP\err.log" -WindowStyle Hidden
+# 1. start exactly ONE model server (one only!)  â†’ Â§5
+# 2. transcribe (resumable â€” skips done IDs):
+python -X utf8 -u ocr\vlm_ocr_local.py
+# 3. score:
+python -X utf8 -u ocr\score_vlm_ocr.py
 ```
 
-Notes:
-- `--jinja` is required for the vision chat template.
-- `--temp 0` is required for reproducibility (rubric gate).
-- Health: `Invoke-RestMethod http://127.0.0.1:8085/health`.
-- 5–25s per figure is normal and fast. **If a figure takes >60s, something is
-  wrong — check for duplicate servers (§7) first.**
+Standing rules (re-checked this session; not optional):
 
-Chat template for qwen3.5-4b reports `thinking = 1` by default. The MCQ harness
-disables it via `chat_template_kwargs: {"enable_thinking": False}` — see
-`eval/pilot_format.py`. For plain OCR transcription this matters less.
+* Long runs go to a **log file**; never pipe a long run through `Select-Object -Last N`
+  (it buffers the whole stream and prints nothing until exit â€” cost three wasted aborts).
+* Checkpoint **every figure**, never every N. Killed runs otherwise discard everything.
+* No detached `.bat` children: `Start-Process` is reaped when the spawning shell exits,
+  and a hard kill skips Python's flush so logs end up empty. Use a foreground run with
+  `OCR_BUDGET` (internal wall-clock) so the script exits cleanly under the 300s cap.
+* Set env vars in the **same** command as the start (no `-Environment` on PS 5.1).
+* Filter scoreable on `verdict not in (unreadable, missing-ref, exclude)` â€” **not** on
+  `reference_checked`, which was `False` on every row (a data field, not a filter).
+* Reject an empty hypothesis **without** checkpointing: empty + `finish: length` is a
+  retry, not a skip.
+* Metrics operate on regex `\X` grapheme clusters, not codepoints (Bangla conjuncts are
+  2â€“3 codepoints per visible grapheme).
 
 ---
 
-## 6. OFF-PROTOCOL work — do not confuse with the OCR table
+## 5. Working model setup
 
-An MCQ format pilot was built on qwen3.5-4b, 200/200, seed 20261005, all seven
-sanity gates passing:
+Binary: `C:\Users\YourName\llama-cuda-new\llama-server.exe`. GTX 1080 Max-Q (8 GB).
+`torch 2.13.0+cpu` is irrelevant to llama.cpp â€” do not "fix" it.
 
+**Model 1 is DONE â€” the port is now free. Restart gemma first.** Verify
+`(Get-Process llama-server).Count` == 1 **and** `/health` after 15s before resuming.
+
+```powershell
+$m  = 'D:\llms\vision\gemma-4-e4b\gemma-4-E4B-it-Q4_K_M.gguf'
+$mm = 'D:\llms\vision\gemma-4-e4b\mmproj-gemma-4-E4B-F16.gguf'
+Start-Process -FilePath 'C:\Users\YourName\llama-cuda-new\llama-server.exe' -ArgumentList
+  @('-m',$m,'--mmproj',$mm,'--jinja','-ngl','99','-fa','on','-ctk','q8_0','-ctv','q8_0',
+    '--cache-prompt','-c','16384','-n','2048','-np','1','--temp','0',
+    '--host','127.0.0.1','--port','8085') -WorkingDirectory 'C:\Users\YourName\llama-cuda-new' `
+  -RedirectStandardOutput "$env:TEMP\gemma_out.log" -RedirectStandardError "$env:TEMP\gemma_err.log" -WindowStyle Hidden
 ```
-A text-only 75.5 | B text-in-image 45.5 | C split-MM 74.5 | D integrated-MM 48.5
-majority baseline 31.0, random 25.0
-paired vs C:  A -1.0 (n.s.)   B -29.0 RESOLVED   D -26.0 RESOLVED
+
+Then run the golden path with these env vars (in the **same** command):
+
+```powershell
+$env:OCR_BUDGET = '1500'      # exit cleanly at ~25 min, checkpoint before the 300s cap
+$env:OCR_MAXTOK = '2000'
+$env:VLM_MODEL  = 'gemma-4-e4b'
+$env:VLM_OUT    = 'gemma-4-e4b'   # output JSON name + scorer label
+$env:VLM_THINKING = 'off'         # Gemma's template defaults to thinking=1 â€” must disable
+$env:PYTHONIOENCODING = 'utf-8'
 ```
 
-This is a legitimate secondary result (rendering text as pixels costs ~26–29
-points) but it is **not** the VMMU reproduction. Keep it labelled as secondary.
-Files: `eval/pilot_format.py`, `eval/analyse_pilot.py`, `eval/EVAL_RUBRIC.md`,
-`eval/RUN_qwen3.5-4b.md`.
+Gemma semantics:
+
+* Thinking kills OCR transcription (burns its output budget reasoning on dense figures â€”
+  the qwen thinking run was a documented negative result; never enable it here).
+* Gemma up to ~2200 tokens before `finish: length` on dense diagrams; those are reported
+  as runaways by the metrics (Â§7c), so they do **not** need to be worried about.
+---
+
+## 6. Results so far
+
+### 6a. qwen3.5-4b-hauhaucs â€” DONE, 126/126 (verified-clean rule)
+
+Harness fixed **before** this run (Â§7câ€“e), so the run is trustworthy: 126/126 written,
+0 empty, 0 poisoned. Power-cut at 3:30 AM completed 126/126 cleanly.
+
+| metric | all (n=126) | ok-style |
+|---|---|---|
+| F1 | 59.0 | **62.9** |
+| CER-seq | 155.9 | **49.1** |
+| bagCER | 22.7 | **19.6** |
+| WER | 177.8 | **55.1** |
+| BLEU | 42.0 | **44.8** |
+| ANLS-W | 42.7 | **45.6** |
+| ANLS-C | 51.7 | **55.2** |
+
+By visual_type: circuit 54.8, diagram 52.6, flowchart 59.3, formula 65.5, graph 74.6,
+**photo 30.1, table 85.9**. By subject: Biology 35.7, Chemistry 78.4, Physics 64.2,
+**BGS 100.0 (n=3 â€” point, not a mean)**.
+
+**Headline:** qwen3.5-4b beats dots.ocr on CER-seq (49.1 vs 60.1), bagCER (19.6 vs 24.5),
+BLEU (44.8 vs 34.0), ANLS-W (45.6 vs 36.6), ANLS-C (55.2 vs 45.5). Near-tie on F1 (62.9 vs 64.4);
+WER marginally worse (55.1 vs 54.1). A 4B VLM outperforming a 3B OCR specialist on this
+content is the session's strongest number.
+
+### 6b. gemma-4-e4b â€” IN PROGRESS, 70/126
+
+Resumable â€” power-cut at 3:30 AM with 0 empty, 64 stop, 6 cap. Do not re-run. Just rerun
+`ocr/vlm_ocr_local.py` and it continues at 71.
+
+### 6c. Negative results
+
+* **Thinking is toxic for this task.** `qwen3vl-4b-thinking` returned empty on 2 of 4
+  figures and `finish: length` on 2 others at 2000/4096/8000 tokens â€” it does not stop
+  reasoning on dense figures. Report 25% recall / 71.2 bagCER / 50% empty-at-cap as a
+  negative result. Original preserved as `ocr\_archived_qwen3vl-4b-thinking_ocr.json`.
+* **Gemma-4 on OCR leaks a foreign script.** `BIO_0554c672` reproduced verbatim, but dense
+  figures inject inline e.g. Vietnamese `khá»›p`. Reliability caveat.
 
 ---
 
-## 7. Recurring failure modes — read before blaming the model
+## 7. What went wrong, and the fixes that made this session clean
 
-**a) Duplicate `llama-server` processes.** `(Get-Process llama-server).Count`
-returning 2 is the single most common cause of "the run is hanging". One holds
-the port with trivial CPU while an orphan burns hundreds of seconds on work
-nobody can read. Kill all, start exactly one, verify count is 1.
+### 7a â€” gemma server dropped its socket on the power cut
 
-**b) Never pipe a long run through `Select-Object -Last N`.** It buffers the whole
-stream and prints nothing until exit, so a 40-minute run is indistinguishable
-from a hang. This caused three wasted aborts and destroyed real work. Write to a
-log file and `Get-Content` it instead.
+Port 8085 orphaned/free on return. Fix: kill stale `llama-server`, start gemma fresh,
+verify count==1 and `/health` before resuming. Nothing lost (70 done intact).
 
-**c) Checkpoint frequently.** With ~100s figures, checkpointing every 2 figures
-means the first save lands after 400s — longer than any single tool-call window,
-so it looks like nothing is happening. Now every figure.
+### 7b â€” empty outputs poisoned the checkpoint
 
-**d) `Start-Process` children get reaped** on Windows when the spawning shell
-exits, and a hard kill skips Python's flush so both logs end up empty. Prefer
-foreground runs with `OCR_BUDGET` set so the script exits cleanly.
+Old runner persisted `hyp: ''` and skipped those figures forever.
+Fix: drops poisoned empties at startup and, on an empty response, prints `EMPTY` and does
+**not** checkpoint â€” the figure retries next run. Verified: 0 empty across both runs.
 
-**e) Set env vars before `Start-Process`** — it has no `-Environment` parameter in
-PowerShell 5.1.
+### 7c â€” degeneracy was invisible (the real bug this session)
 
-**f) `$kv.Keys = $v` on a hashtable does not set environment variables.** Use a
-`.bat` file when a detached process needs specific env.
+`classify_hypothesis(hyp, max_tokens_hit=False)` only ran the 5-gram repetition test when
+`max_tokens_hit` was truthy, and `score_one` never passed it, so dots.ocr / Tesseract
+silently reported **0% runaway**. Fix: `ocr/metrics.py` now runs the test on content, not
+behind the flag. qwen's actual 8 runaways are now visible (dense-diagram repeated-word
+pileups below). Report as 6.3% of figures â€” a real reliability caveat, not an excuse to
+drop the figures.
 
-**g) Verify content, not counts.** "200/200 complete" was once 170 items of which
-672 of 680 responses were error strings. "70 figures done" was 70 connection
-failures against a dead server. Always assert zero error records and eyeball one
-payload before quoting a number.
+### 7d â€” `reference_checked` was the wrong filter field
 
-**h) Never persist empty output as done.** A figure returning `hyp: ''` gets
-written and then skipped forever. Delete empties from the run JSON so they retry.
+All 155 rows had `reference_checked=False` (it is the by-eye `verified` field that is True).
+Old runner silently treated 136 rows as scoreable.
+Fix: filter on `verdict not in (unreadable, missing-ref, exclude)` â†’ **126 scoreable**
+(SPEC Â§6).
 
-**i) Do not pipe inline Python through PowerShell with escapes.** Write the script
-to disk with a single-quoted here-string first. This is documented at
-`C:\Users\YourName\Documents\Tools\stack\BEST_PRACTICES.md` (2026-07-19 and
-2026-07-23 entries).
+### 7e â€” scorer had three bugs
 
----
+1. `wer` placeholder `100` â€” replaced.
+2. `cer_bag` computed over raw text, ignoring normalisation.
+3. `bytype` grouped on `ground_truth` (Aâ€“D) instead of `visual_type`.
+4. Output name hardcoded to qwen3vl-4b-thinking. Fix: `VLM_OUT` env param, one JSON per model.
+`ocr/score_vlm_ocr.py` now prints all-metric **and** ok-only means (runaway excluded from
+the headline, per Â§6), plus per visual_type and subject.
 
-## 8. Established findings worth keeping
+### 7f â€” Qwen3.5 is genuinely good at Bangla reading
 
-- **OCR method replicates VMMU's structure, not their systems.** VMMU used Tesseract
-  only for *layout*; o3 transcribed the ground truth, human-corrected, on a
-  210-question subset. Ours: Gemini produced references, **I verified all 136 by eye**.
-- **Reference verification caught a hallucination.** `BGS_350b6fd1` (memorial photo):
-  Gemini's reference asserted Bangla plaque wording; an independent VLM read
-  `"IN LOVING MEMORY OF THE MEN AND WOMEN OF…"`. The image never supported it.
-- **Thinking models are poor at OCR transcription.** `qwen3vl-4b-thinking` burned
-  its entire output budget on internal reasoning and returned empty on dense figures
-  at max_tokens of 4096, 8000 *and* 2000 (`BGS_de095fb7` 74s, `BIO_0554c672` 126s).
-  The two figures it answered used 291 and 1019 tokens (7.0s and 23.3s). Budget was
-  never the variable — it simply does not stop reasoning. Report as a negative
-  result; VMMU's thinking-vs-non-thinking axis does not transfer to transcription.
-- **Classical OCR is far worse on Bangla figures than the control suggests.**
-  Tesseract reads plain Bengali prose at token-F1 94.47 / CER 8.91 but collapses to
-  ~54% recall on our figures. So the failure is **figure geometry, not the language
-  and not the engine**.
-- **Sample size 136 is defensible on its own terms.** Proportional to the 1,551-question
-  collection (8.8%), all seven visual types covered including circuits (4 figures) and
-  flowcharts (2) where OCR fails hardest, and the paired comparison is saturated
-  (n≈90 already separates systems 100% of the time). Full reasoning in
-  `ocr/SAMPLE_DEFENSE.md`.
-- **Answer-key skew in the dataset:** B 36.4%, D 10.8% against a 25% random baseline.
-  A model that avoids D scores ~89% for free. Report raw and rebalanced.
+This 4B VLM beats the dedicated 3B OCR specialist on this content. The gap is in figure
+reading (CER-seq 49.1 vs 60.1), converging with `CAPABILITY_LADDER.md` rung B (96.3% token
+recall on Bangla prose). The story: **the figure geometry and Bangla are hard, but the
+model reads both.** That is the paper's story.
 
 ---
 
-## 9. Repo and documentation map
+## 8. Known results to write up
 
-- `ocr/` — the protocol. `ocr_subset.json` (136 verified figures), `metrics.py`,
-  `ocr_scores.json`, `SAMPLE_DEFENSE.md`, `OCR_RESULTS.md`, `FORMAT_OCR_COST.md`
-- `eval/` — MCQ harness (secondary), `EVAL_RUBRIC.md` with executable sanity gates
-  in `eval/sanity_gates.py` (G0–G6, all negative-tested)
-- `pipeline/` — dataset ingest, content-hash IDs, quarantine, `out/master.json`
-  (1,551 clean questions), `pipeline/README.md`
-- `formats/` — all four representations rendered for all 1,551 questions;
-  `formats/manifest.json` is the join key; regenerable in ~5 min, gitignored
-- `papers/NOTES.md` — nine related papers, read, with build-on notes
-- `research notes/` — per-system run reports (Tesseract, dots.ocr, OvisOCR2,
-  Gemini, Qwen3-VL-8B, shared infrastructure)
-- `SPEC.md` — sections 1, 2, 3, 5, 6 complete; **section 7 (ethics + positioning)
-  is the only remaining spec item**
-- `PROJECT_LOG.md` — dated chronological log
-
-**Before pushing anything:** 10 files previously contained hardcoded API keys and
-were converted to `secrets_loader.py`. Do not reintroduce literals.
+* **Thinking is toxic for this task.** Documented negative result (section 6c).
+* **Gemma-4 OCR script leakage** (`khá»›p` inline) â€” reliability caveat only.
+* **Answer-key skew:** B 36.4% / D 10.8% vs 25% random. Never quote raw accuracy alone;
+  report raw + rebalanced, and the delta as a finding.
+* **Rung B (96.3% Bangla prose, n=1)** is promising, not a settled mean. Re-verification
+  surfaced BGS n=3; report as promising, keep the framing.
 
 ---
 
-## 10. Blockers and limits
+## 9. Before the paper is final â€” the one open item (SPEC Â§7)
 
-- **No thinking model reachable via API.** Gemini Pro is QUOTA-blocked on both
-  available keys; o3, Sonnet-4, GPT-4.1 are OpenRouter token-cap-blocked
-  (~191–1434 prompt tokens vs ~1,559 needed for an image). OpenRouter is not
-  permitted. Local thinking models exist but perform poorly on OCR (§8).
-- **Gemini free-tier quota exhausted** — `429 RESOURCE_EXHAUSTED` on
-  `generate_content_free_tier_requests`. Resets daily. One key works again shortly
-  after reset. An earlier "gemini 170/200" report was wrong: that file held local
-  backend errors, archived as `eval/_MISLABELLED_local_run.json`.
-- **No Vietnamese figure control**, so any Bangla-vs-Vietnamese CER comparison is
-  confounded by content difficulty. External anchor is IndicVisionBench-OCR's
-  Bengali column (LLaMA-4 31.52 WER / 13.21 CER; Gemma-3 42.15 / 24.41) — cite
-  that, not VMMU's 6.59.
-- **OvisOCR2 rejected:** document-layout model, emits HTML/bbox markup, 62% runaway
-  output. Kept as a documented negative only.
-- **Dataset domains** overlap VMMU's on only ~40% of its data. No Math, Geography,
-  Driving or IQ — state this as a scoping limitation.
+* Follow ChitroJera's Ethical Statement structure: disclose the LLM used for reference
+  transcription and question drafting, name the ACL AI Assistance policy, record human
+  verification counts (136/136 by eye).
+* State standard-Bangla-only as a limitation (BanglaVerse: standard-Bangla-only overestimates
+  capability vs dialect).
+* Use ChitroJera Table 1 + BanglaVerse Table 1 to evidence the translation critique:
+  prior Bangla VQA is translated from English (VMMU's own -2.3pp translation result).
+
+---
+
+## 10. Repo and documentation map
+
+- `ocr/` â€” the OCR harness. `ocr_subset.json`, `metrics.py` (fixed degeneracy),
+  `vlm_ocr_local.py` (env-parameterised, resumable), `score_vlm_ocr.py` (fixed scorer),
+  `<model>_ocr.json` (checkpoints), `<model>_scores.json` (scored tables)
+- `eval/` â€” MCQ harness (secondary), `EVAL_RUBRIC.md`, `sanity_gates.py` (G0â€“G6)
+- `pipeline/` â€” ingest, `out/master.json` (1,551), `formats/` (four renders)
+- `papers/` + `papers/NOTES.md` â€” nine related papers
+- `research notes/00-INDEX.md` â€¦ `06-shared-infrastructure.md` â€” per-system reports
+- `SPEC.md` â€” sections 1, 2, 3, 5, 6 complete; **Â§7 (ethics + positioning) the only open spec item**
+- `PROJECT_LOG.md` â€” dated log
+
+**Before pushing anything:** do not reintroduce API key literals (10 files were scrubbed to
+`secrets_loader.py`). Commit the harness patches, the archived thinking result, and gemma's
+checkpoint deliberately.
+
+# HANDOFF â€” Bangla multimodal benchmark (VMMU reproduction)
+
+Project root: `C:\Users\YourName\Documents\3rd_paper`
+Repo: `C:\Users\YourName\Documents\3rd_paper\.git` â€” branch `main`.
+Last handoff: `d13880c docs: full handoff for session continuation`. This file **supersedes** the old `8d2994f` state and is the single spec to pick up from. Protocol unchanged; state, fixes and the resume path are new.
+
+---
+

@@ -64,6 +64,58 @@ def img_b64(path):
     with open(path, 'rb') as fh:
         return base64.b64encode(fh.read()).decode('ascii')
 
+_GEN = None
+
+
+def _gen():
+    global _GEN
+    if _GEN is None:
+        import sys as _s
+        _s.path.insert(0, ROOT)
+        from secrets_loader import key
+        from google import genai
+        _GEN = genai.Client(api_key=key('Google AI Studio General'))
+    return _GEN
+
+
+def _ask_gemini(prompt_text, image_path=None, max_tokens=None):
+    """Closed-model backend. Identical seed, sampling and rubric as the local
+    runs, so results are paired against them question for question."""
+    import mimetypes
+    from google.genai import types as gt
+    mt = max_tokens or MAXTOK
+    parts = []
+    if image_path and os.path.exists(image_path):
+        with open(image_path, 'rb') as fh:
+            mime = mimetypes.guess_type(image_path)[0] or 'image/png'
+            parts.append(gt.Part.from_bytes(data=fh.read(), mime_type=mime))
+    parts.append(gt.Part.from_text(text=prompt_text))
+    cfg = gt.GenerateContentConfig(temperature=0, max_output_tokens=mt)
+    if not THINKING:
+        try:
+            cfg.thinking_config = gt.ThinkingConfig(thinking_budget=0)
+        except Exception:
+            pass
+    try:
+        r = _gen().models.generate_content(
+            model=MODEL, contents=[gt.Content(role='user', parts=parts)], config=cfg)
+    except Exception as e:
+        # RETURN THE MESSAGE, NOT THE WRAPPER CLASS. A Discarded 429 vs a
+        # malformed prompt are different problems and look identical here.
+        return '[ERROR %s]' % (str(e).split('{')[0].strip()[:120],), 0, False
+    txt = ''
+    try:
+        txt = r.text or ''
+    except Exception:
+        try:
+            txt = ''.join(pp.text or '' for pp in r.candidates[0].content.parts)
+        except Exception:
+            txt = ''
+    u = getattr(r, 'usage_metadata', None)
+    ct = int(getattr(u, 'candidates_token_count', 0) or 0) if u else 0
+    return txt.strip(), ct, ct >= mt
+
+
 def ask(prompt_text, image_path=None, max_tokens=None):
     content = [{'type': 'text', 'text': prompt_text}]
     if image_path:
@@ -89,6 +141,12 @@ def ask(prompt_text, image_path=None, max_tokens=None):
     return ((txt if txt.strip() else think),
             data.get('usage', {}).get('completion_tokens', 0),
             ch.get('finish_reason'))
+
+BACKEND = os.environ.get('VLM_BACKEND', 'local')
+if BACKEND == 'gemini':
+    ask = _ask_gemini
+    print('backend: gemini (%s)' % MODEL)
+
 
 def main():
     blob = json.load(open(os.path.join(ROOT, 'pipeline', 'out', 'master.json'),

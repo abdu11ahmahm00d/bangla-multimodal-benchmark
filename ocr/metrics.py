@@ -183,7 +183,7 @@ def anls(reference, hypothesis, level='word'):
 
 # ---------------------------------------------------------------- degeneracy
 
-def classify_hypothesis(hypothesis, max_tokens_hit=False):
+def classify_hypothesis(hypothesis, max_tokens_hit=None):
     """ok / empty / runaway. A degenerate output is a different outcome from a
     poor reading and must be counted, not averaged in silently.
 
@@ -191,12 +191,18 @@ def classify_hypothesis(hypothesis, max_tokens_hit=False):
     a free-form prompt -- a decline, not a failure).
     runaway: repetition to the length cap (IndicVisionBench reports this for
     LLaMA-4; it inflates means if left inside).
+
+    The repetition test runs on content, NOT gated behind max_tokens_hit.
+    Gating it there silently reported 0% degeneracy for dots.ocr and Tesseract
+    until OvisOCR2 forced the issue (03-ovisocr2.md, 06-shared-infrastructure.md):
+    a flag nobody passes defaults to reporting zero, and zero looks like success.
+    max_tokens_hit is accepted for backward compatibility and ignored.
     """
     h = (hypothesis or '').strip()
     if not h:
         return 'empty'
     w = h.split()
-    if max_tokens_hit and len(w) > 50:
+    if len(w) > 50:
         # cheap repetition test: any 5-gram occurring 6+ times
         seen = {}
         for i in range(len(w) - 4):

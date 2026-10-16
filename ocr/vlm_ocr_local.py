@@ -4,21 +4,31 @@ ROOT = r'C:\Users\YourName\Documents\3rd_paper'
 sys.path.insert(0, os.path.join(ROOT, 'ocr'))
 from metrics import cer as cer_seq, cer_bag, token_f1, bleu, words as W
 
-OUT = os.path.join(ROOT, 'ocr', 'qwen3vl-4b-thinking_ocr.json')
+MODEL = os.environ.get('VLM_MODEL', 'qwen3.5-4b-hauhaucs')
+OUT_NAME = os.environ.get('VLM_OUT', MODEL)
+OUT = os.path.join(ROOT, 'ocr', '%s_ocr.json' % OUT_NAME)
 SUB = os.path.join(ROOT, 'ocr', 'ocr_subset.json')
-URL = 'http://127.0.0.1:8085/v1/chat/completions'
-MODEL = 'qwen3vl-4b-thinking'
+URL = 'http://127.0.0.1:%s/v1/chat/completions' % os.environ.get('VLM_PORT', '8085')
+THINKING = os.environ.get('VLM_THINKING', 'off') == 'on'
 PROMPT = ('Transcribe all text visible in this image. '
           'Output only the transcribed text, nothing else.')
-BUDGET = float(os.environ.get('OCR_BUDGET', '300'))
-MAXTOK = int(os.environ.get('OCR_MAXTOK', '4096'))
+BUDGET = float(os.environ.get('OCR_BUDGET', '1500'))
+MAXTOK = int(os.environ.get('OCR_MAXTOK', '2000'))
 TIMEOUT = 400
 
 rows = [r for r in json.load(open(SUB, encoding='utf-8'))
-        if r.get('reference') and r.get('reference_checked') not in ('unreadable', 'missing-ref')]
-print('%d scoreable figures' % len(rows), flush=True)
+        if r.get('reference') and r.get('verdict') not in ('unreadable', 'missing-ref', 'exclude')]
+print('%d scoreable figures (verified-clean rule)' % len(rows), flush=True)
+print('model=%s out=%s thinking=%s maxtok=%d budget=%.0f' % (MODEL, OUT, THINKING, MAXTOK, BUDGET), flush=True)
 
 run = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {}
+# drop poisoned entries: empty hyp from a length-stop must retry, never skip
+poisoned = [k for k, v in run.items() if not str(v.get('hyp') or '').strip()]
+for k in poisoned:
+    del run[k]
+if poisoned:
+    print('dropped %d poisoned empty entries (will retry): %s' % (len(poisoned), poisoned[:5]), flush=True)
+    json.dump(run, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 todo = [r for r in rows if r['id'] not in run]
 print('%d already done, %d to go' % (len(run), len(todo)), flush=True)
 T0 = time.time()
@@ -35,7 +45,7 @@ for i, r in enumerate(todo, 1):
         'messages': [{'role': 'user', 'content': [
             {'type': 'image_url', 'image_url': {'url': 'data:%s;base64,%s' % (mime, b64)}},
             {'type': 'text', 'text': PROMPT}]}],
-        'chat_template_kwargs': {'enable_thinking': True}}).encode()
+        'chat_template_kwargs': {'enable_thinking': THINKING}}).encode()
     t = time.time()
     try:
         req = urllib.request.Request(URL, data=body, headers={'Content-Type': 'application/json'})
@@ -44,8 +54,13 @@ for i, r in enumerate(todo, 1):
         m = j['choices'][0]['message']
         hyp = (m.get('content') or '').strip()
         u = j.get('usage') or {}
+        fin = j['choices'][0].get('finish_reason')
+        if not hyp:
+            print('  EMPTY %s: ct=%s finish=%s %.1fs -- not checkpointing, will retry'
+                  % (r['id'], u.get('completion_tokens'), fin, time.time() - t), flush=True)
+            continue
         run[r['id']] = {'hyp': hyp, 'ct': u.get('completion_tokens') or 0,
-                        'finish': j['choices'][0].get('finish_reason'),
+                        'finish': fin,
                         'secs': round(time.time() - t, 1)}
     except Exception as e:
         # Never persist a failure: a dead server would otherwise poison every

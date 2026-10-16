@@ -89,3 +89,5 @@ papers/*.pdf.pdf
 papers/text/
 
 eval/__pycache__/
+
+ocr/*_ocr.json

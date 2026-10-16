@@ -1,0 +1,6632 @@
+{
+ "PHYS_64eb1d83": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 3,
+    "finish": false,
+    "secs": 6.5
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 3,
+    "finish": false,
+    "secs": 9.2
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 3,
+    "finish": false,
+    "secs": 11.3
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 3,
+    "finish": false,
+    "secs": 13.7
+   }
+  }
+ },
+ "CHEM_c55a2eea": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 3,
+    "finish": false,
+    "secs": 14.6
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 3,
+    "finish": false,
+    "secs": 17.8
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.9
+   }
+  }
+ },
+ "BIO_3dbaf513": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.7
+   }
+  }
+ },
+ "PHYS_e04af0a9": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.3
+   }
+  }
+ },
+ "PHYS_7320701d": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.1
+   }
+  }
+ },
+ "BIO_ad6acbd9": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.9
+   }
+  }
+ },
+ "PHYS_b2f7aa8d": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.6
+   }
+  }
+ },
+ "CHEM_e00e8a8c": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.1
+   }
+  }
+ },
+ "BIO_823ed736": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.2
+   }
+  }
+ },
+ "CHEM_1b59fd25": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.8
+   }
+  }
+ },
+ "PHYS_3cc51c1b": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.8
+   }
+  }
+ },
+ "BIO_a000078f": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.5
+   }
+  }
+ },
+ "CHEM_25d8f33c": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.3
+   }
+  }
+ },
+ "CHEM_d413e0b0": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.3
+   }
+  }
+ },
+ "BIO_0ed3fe13": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.4
+   }
+  }
+ },
+ "CHEM_6ca2ccf8": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 44.1
+   }
+  }
+ },
+ "PHYS_3f821da6": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 3,
+    "finish": false,
+    "secs": 6.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 3,
+    "finish": false,
+    "secs": 17.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.5
+   }
+  }
+ },
+ "BIO_bbece589": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.5
+   }
+  }
+ },
+ "CHEM_7f46d08f": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.3
+   }
+  }
+ },
+ "BIO_abb80858": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.6
+   }
+  }
+ },
+ "BIO_ab0d5e7f": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.6
+   }
+  }
+ },
+ "BIO_fee5dfb9": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.4
+   }
+  }
+ },
+ "PHYS_87dc03e3": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.3
+   }
+  }
+ },
+ "BIO_68ee48f3": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.0
+   }
+  }
+ },
+ "CHEM_434a8572": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.9
+   }
+  }
+ },
+ "PHYS_4a471c21": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.7
+   }
+  }
+ },
+ "BIO_9ac3d836": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.6
+   }
+  }
+ },
+ "BIO_ab17bd9d": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.4
+   }
+  }
+ },
+ "PHYS_7bd314a4": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.0
+   }
+  }
+ },
+ "PHYS_8c27284e": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.9
+   }
+  }
+ },
+ "BIO_5787a7e8": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.8
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 44.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 44.8
+   }
+  }
+ },
+ "CHEM_076aaefe": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 6.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.2
+   }
+  }
+ },
+ "PHYS_2e65764d": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.1
+   }
+  }
+ },
+ "CHEM_a20c4414": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.6
+   }
+  }
+ },
+ "PHYS_d867e4b0": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.4
+   }
+  }
+ },
+ "BIO_7ce7e2da": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.4
+   }
+  }
+ },
+ "CHEM_eb3fd60a": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.3
+   }
+  }
+ },
+ "PHYS_e237608e": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.1
+   }
+  }
+ },
+ "PHYS_d30e2189": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.7
+   }
+  }
+ },
+ "PHYS_22b920d8": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.5
+   }
+  }
+ },
+ "BIO_f7d59a66": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.5
+   }
+  }
+ },
+ "CHEM_db483839": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.2
+   }
+  }
+ },
+ "BIO_710b4d4d": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.2
+   }
+  }
+ },
+ "BIO_184b05bb": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.8
+   }
+  }
+ },
+ "PHYS_3a2c0371": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.7
+   }
+  }
+ },
+ "BIO_99f29bf7": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.7
+   }
+  }
+ },
+ "CHEM_5fd17b70": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.8
+   }
+  }
+ },
+ "PHYS_ddf9e301": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.5
+   }
+  }
+ },
+ "PHYS_23bf668b": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.3
+   }
+  }
+ },
+ "PHYS_968bda3d": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.9
+   }
+  }
+ },
+ "PHYS_21f2e967": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.6
+   }
+  }
+ },
+ "BIO_5271d37e": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 44.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 44.8
+   }
+  }
+ },
+ "PHYS_cac7efd0": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.7
+   }
+  }
+ },
+ "BIO_ebe21593": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.6
+   }
+  }
+ },
+ "PHYS_59ef7dd4": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.1
+   }
+  }
+ },
+ "PHYS_3fb79454": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.9
+   }
+  }
+ },
+ "BIO_2052e86f": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.6
+   }
+  }
+ },
+ "CHEM_322f21ac": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.3
+   }
+  }
+ },
+ "CHEM_356a178a": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.1
+   }
+  }
+ },
+ "CHEM_f131ae39": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.6
+   }
+  }
+ },
+ "PHYS_d1840bfc": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.2
+   }
+  }
+ },
+ "BIO_bf76d95b": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.3
+   }
+  }
+ },
+ "PHYS_41788bf0": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.9
+   }
+  }
+ },
+ "BIO_478acc7d": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.8
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.9
+   }
+  }
+ },
+ "BIO_0ed7a63f": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.5
+   }
+  }
+ },
+ "BIO_f0320be8": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.3
+   }
+  }
+ },
+ "BIO_3ef05f2b": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.0
+   }
+  }
+ },
+ "PHYS_d35a969a": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.8
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.6
+   }
+  }
+ },
+ "PHYS_b92a40d9": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.4
+   }
+  }
+ },
+ "PHYS_6cc8f55a": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.9
+   }
+  }
+ },
+ "PHYS_b5f3346a": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.6
+   }
+  }
+ },
+ "BGS_c809c00c": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.5
+   }
+  }
+ },
+ "BGS_69b47399": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 44.1
+   }
+  }
+ },
+ "CHEM_8a796a90": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 6.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.3
+   }
+  }
+ },
+ "PHYS_08fa40f4": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.9
+   }
+  }
+ },
+ "PHYS_758565d3": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.7
+   }
+  }
+ },
+ "BIO_7d4cbc7b": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.6
+   }
+  }
+ },
+ "BIO_09eaa46d": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.4
+   }
+  }
+ },
+ "BIO_3a93cdec": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.2
+   }
+  }
+ },
+ "PHYS_bbe87d2d": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.0
+   }
+  }
+ },
+ "PHYS_cc99641c": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.8
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.8
+   }
+  }
+ },
+ "BIO_8caecc66": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.9
+   }
+  }
+ },
+ "BIO_f75f8be1": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.6
+   }
+  }
+ },
+ "BIO_601a6b49": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.6
+   }
+  }
+ },
+ "CHEM_99341cb9": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.2
+   }
+  }
+ },
+ "BIO_7ad44080": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.1
+   }
+  }
+ },
+ "BIO_a63dca3e": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.0
+   }
+  }
+ },
+ "PHYS_680ed774": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.8
+   }
+  }
+ },
+ "BIO_2788dee2": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.9
+   }
+  }
+ },
+ "CHEM_2946817f": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.5
+   }
+  }
+ },
+ "PHYS_97d0afd4": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.2
+   }
+  }
+ },
+ "BIO_4cb57e90": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.1
+   }
+  }
+ },
+ "CHEM_285c25d8": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.0
+   }
+  }
+ },
+ "BIO_17867832": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 44.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 45.0
+   }
+  }
+ },
+ "CHEM_097a3a0d": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 6.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 6.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 6.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.3
+   }
+  }
+ },
+ "PHYS_c7802a80": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.4
+   }
+  }
+ },
+ "BGS_5e55af63": {
+  "gt": "B",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.2
+   }
+  }
+ },
+ "CHEM_d1cba6db": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.0
+   }
+  }
+ },
+ "CHEM_5688e2d0": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.8
+   }
+  }
+ },
+ "CHEM_ccc430fc": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.5
+   }
+  }
+ },
+ "PHYS_86aa5445": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.4
+   }
+  }
+ },
+ "CHEM_25e7b133": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.2
+   }
+  }
+ },
+ "BIO_242b2c27": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.1
+   }
+  }
+ },
+ "BIO_55d67a7e": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.8
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.8
+   }
+  }
+ },
+ "PHYS_25fc0cba": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.2
+   }
+  }
+ },
+ "CHEM_0374bb61": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.9
+   }
+  }
+ },
+ "BGS_a2e36734": {
+  "gt": "D",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.8
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.6
+   }
+  }
+ },
+ "PHYS_69485c27": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.2
+   }
+  }
+ },
+ "CHEM_dbb12512": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.8
+   }
+  }
+ },
+ "CHEM_630e8893": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.4
+   }
+  }
+ },
+ "PHYS_2984caea": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.2
+   }
+  }
+ },
+ "BIO_ded16c20": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.9
+   }
+  }
+ },
+ "PHYS_e8238502": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.7
+   }
+  }
+ },
+ "BIO_a839e90f": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.5
+   }
+  }
+ },
+ "CHEM_89a48510": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.0
+   }
+  }
+ },
+ "PHYS_770a6b25": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.9
+   }
+  }
+ },
+ "BIO_38757545": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 5.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 6.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 6.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.1
+   }
+  }
+ },
+ "BIO_0ca4c6ba": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.6
+   }
+  }
+ },
+ "CHEM_0d3bb50b": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.1
+   }
+  }
+ },
+ "CHEM_f9becdde": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.6
+   }
+  }
+ },
+ "PHYS_a35c067e": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.3
+   }
+  }
+ },
+ "CHEM_6f440851": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.1
+   }
+  }
+ },
+ "CHEM_48e13b39": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.7
+   }
+  }
+ },
+ "BIO_ee478474": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.4
+   }
+  }
+ },
+ "BIO_947f0224": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.1
+   }
+  }
+ },
+ "BIO_6b1f95c0": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.8
+   }
+  }
+ },
+ "PHYS_4c4a83b5": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.6
+   }
+  }
+ },
+ "PHYS_f32286b8": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.5
+   }
+  }
+ },
+ "BIO_a76fd664": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.3
+   }
+  }
+ },
+ "PHYS_589fdeb7": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.9
+   }
+  }
+ },
+ "PHYS_713969ca": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.5
+   }
+  }
+ },
+ "BIO_7232b8da": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.9
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.3
+   }
+  }
+ },
+ "CHEM_51330e0a": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.1
+   }
+  }
+ },
+ "PHYS_5d0ef227": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.9
+   }
+  }
+ },
+ "CHEM_db7e6d34": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.5
+   }
+  }
+ },
+ "PHYS_f64f5089": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.2
+   }
+  }
+ },
+ "BIO_19174d53": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.8
+   }
+  }
+ },
+ "BIO_0a23e1ba": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.6
+   }
+  }
+ },
+ "BIO_2dd333ea": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 44.1
+   }
+  }
+ },
+ "CHEM_76c5ce91": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.1
+   }
+  }
+ },
+ "PHYS_d559a72a": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.8
+   }
+  }
+ },
+ "BIO_6c4c6016": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.6
+   }
+  }
+ },
+ "CHEM_b5cad581": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.4
+   }
+  }
+ },
+ "BIO_e1197b1e": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.2
+   }
+  }
+ },
+ "CHEM_02abea6b": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.0
+   }
+  }
+ },
+ "BIO_e03c5eda": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.8
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.8
+   }
+  }
+ },
+ "BIO_e847c7da": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.1
+   }
+  }
+ },
+ "PHYS_cdd82aad": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.8
+   }
+  }
+ },
+ "PHYS_d3231a10": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 27.7
+   }
+  }
+ },
+ "PHYS_d1c66440": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 28.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.3
+   }
+  }
+ },
+ "PHYS_6016dd74": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 29.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 30.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.0
+   }
+  }
+ },
+ "BIO_a3d5bacd": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 31.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 32.8
+   }
+  }
+ },
+ "PHYS_53cca413": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.2
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 33.8
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 34.9
+   }
+  }
+ },
+ "CHEM_ea7d6955": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 35.8
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 36.8
+   }
+  }
+ },
+ "CHEM_b6f36e3f": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 37.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.4
+   }
+  }
+ },
+ "PHYS_3bbc110c": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 38.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.3
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 39.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.3
+   }
+  }
+ },
+ "BIO_b5402ad4": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 40.7
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 41.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.1
+   }
+  }
+ },
+ "CHEM_f5c67ca2": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 42.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 43.6
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 44.1
+   }
+  }
+ },
+ "CHEM_7337f220": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 6.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 6.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 6.9
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.3
+   }
+  }
+ },
+ "CHEM_4dd41713": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 7.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.4
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 8.8
+   }
+  }
+ },
+ "PHYS_f5f5a7f1": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.3
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 9.7
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.2
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 10.7
+   }
+  }
+ },
+ "BIO_c75e3f6e": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 11.5
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.0
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.4
+   }
+  }
+ },
+ "BIO_524f49ce": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 12.8
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 13.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.1
+   }
+  }
+ },
+ "BIO_7ead6c79": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 14.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.2
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 15.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.1
+   }
+  }
+ },
+ "PHYS_2f6bcbec": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 16.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.5
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 17.9
+   }
+  }
+ },
+ "BIO_c723e65c": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.4
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 18.9
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 19.7
+   }
+  }
+ },
+ "BIO_2b141aa2": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.1
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 20.6
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.1
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 21.5
+   }
+  }
+ },
+ "PHYS_97b79908": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.0
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.4
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 22.8
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.3
+   }
+  }
+ },
+ "PHYS_32cf80eb": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 23.6
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.1
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 24.7
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.1
+   }
+  }
+ },
+ "BIO_f5c299dc": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 25.5
+   },
+   "B": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.0
+   },
+   "C": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.3
+   },
+   "D": {
+    "raw": "[ERROR ClientError]",
+    "pred": null,
+    "method": null,
+    "ct": 0,
+    "finish": false,
+    "secs": 26.8
+   }
+  }
+ }
+}
