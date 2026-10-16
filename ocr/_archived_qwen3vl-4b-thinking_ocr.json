@@ -1,0 +1,26 @@
+{
+ "BGS_350b6fd1": {
+  "hyp": "IN LOVING MEMORY OF THE MEN AND WOMEN OF THE 1ST BATTALION, THE ROYAL BRITISH LEGION, WHO GAVE THEIR LIVES IN THE GREAT WAR 1914-1918",
+  "ct": 291,
+  "finish": "stop",
+  "secs": 7.0
+ },
+ "BGS_a7fe4f76": {
+  "hyp": "A\nB\nC",
+  "ct": 1019,
+  "finish": "stop",
+  "secs": 23.3
+ },
+ "BGS_de095fb7": {
+  "hyp": "",
+  "ct": 2000,
+  "finish": "length",
+  "secs": 74.2
+ },
+ "BIO_0554c672": {
+  "hyp": "",
+  "ct": 2000,
+  "finish": "length",
+  "secs": 126.1
+ }
+}
