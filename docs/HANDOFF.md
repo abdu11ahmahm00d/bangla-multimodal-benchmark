@@ -1,4 +1,12 @@
-﻿## 1. What the project is
+﻿# HANDOFF â€” Bangla multimodal benchmark (VMMU reproduction)
+
+Project root: `C:\Users\YourName\Documents\3rd_paper`
+Repo: `C:\Users\YourName\Documents\3rd_paper\.git` â€” branch `main`.
+Last handoff: `d13880c docs: full handoff for session continuation`. This file **supersedes** the old `8d2994f` state and is the single spec to pick up from. Protocol unchanged; state, fixes and the resume path are new.
+
+---
+
+## 1. What the project is
 
 Reproduce VMMU (Vietnamese multimodal benchmark, paper 2508.13680v4) **for Bangla**,
 plus extra angles from nine related papers already downloaded into `papers/NOTES.md`.
@@ -235,12 +243,3 @@ model reads both.** That is the paper's story.
 **Before pushing anything:** do not reintroduce API key literals (10 files were scrubbed to
 `secrets_loader.py`). Commit the harness patches, the archived thinking result, and gemma's
 checkpoint deliberately.
-
-# HANDOFF â€” Bangla multimodal benchmark (VMMU reproduction)
-
-Project root: `C:\Users\YourName\Documents\3rd_paper`
-Repo: `C:\Users\YourName\Documents\3rd_paper\.git` â€” branch `main`.
-Last handoff: `d13880c docs: full handoff for session continuation`. This file **supersedes** the old `8d2994f` state and is the single spec to pick up from. Protocol unchanged; state, fixes and the resume path are new.
-
----
-
