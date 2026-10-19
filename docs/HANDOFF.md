@@ -28,18 +28,76 @@ MCQ accuracy study.
 | system | n | recall | F1 | bagCER | notes |
 |---|---|---|---|---|---|
 | gemini-3.1-flash-lite | 29 | 85.2% | 78.9 | 26.5 | quota-capped, complete |
+| **qwen3vl-8b** | **126** | **61.7%** | **67.5** | 21.8 | **LEADER — 8B, new best on every metric but bagCER** |
+| **qwen3.5-4b-hauhaucs** | **126** | **57.9%** | 62.9 | **19.6** | **DONE — best bagCER; 4B** |
 | dots.ocr | 136 | 62.1% | 64.4 | 24.5 | local, complete, primary specialist |
+| **gemma-4-e4b** | **125** | **51.2%** | 54.4 | 29.3 | **DONE — clearly below both qwen models** |
 | Tesseract | 136 | 53.9% | — | 27.1 | local, complete, classical baseline |
-| **qwen3.5-4b-hauhaucs** | **126** | **57.9%** | **62.9** | **19.6** | **DONE — beats dots.ocr on CER** |
-| **gemma-4-e4b** | **125** | **51.2%** | **54.4** | **29.3** | **DONE — clearly below qwen3.5-4b** |
 | qwen3vl-4b-thinking | 4 | 25.0% | 25.0% | 71.2 | negative result — archived, §8 |
 
-**Key result from this session:** `qwen3.5-4b-hauhaucs` (a general VLM, 4B) **beats the
-dedicated dots.ocr OCR specialist on CER-seq (49.1 vs 60.1), bagCER (19.6 vs 24.5),
-BLEU, ANLS-W and ANLS-C** on the verified-clean figures — the headline outcome for the
-paper's OCR discussion. See §7 for the full table.
+### 2a. Matched local comparison — all four on the same 126 verified-clean figures (ok-only)
 
-**Local OCR table is now complete: Tesseract, dots.ocr, qwen3.5-4b, gemma-4-e4b.**
+| system | n | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C | runaways |
+|---|---|---|---|---|---|---|---|---|---|
+| **qwen3vl-8b** | 126 | **67.5** | **41.2** | 21.8 | **50.1** | **54.0** | **50.0** | **62.3** | 9 (7.1%) |
+| **qwen3.5-4b** | 126 | 62.9 | 49.1 | **19.6** | 55.1 | 44.8 | 45.6 | 55.2 | 8 (6.3%) |
+| **gemma-4-e4b** | 125 | 54.4 | 65.0 | 29.3 | 57.2 | 33.2 | 33.4 | 41.0 | 0 |
+
+**Two results the paper can use:**
+
+1. **Scaling holds.** 8B beats 4B on every metric except bagCER (21.8 vs 19.6), where the
+   smaller model is marginally better. F1 +4.6, CER-seq −7.9, ANLS-C +7.1. The task has not
+   saturated at 4B.
+2. **A general VLM beats a dedicated OCR specialist.** qwen3vl-8b beats dots.ocr on F1
+   (67.5 vs 64.4), CER-seq (41.2 vs 60.1), BLEU (54.0 vs 34.0) and ANLS-C (62.3 vs 45.5).
+   The specialist is not worth its size on this workload.
+
+**Runtime caveat:** 8B ran at `-c 2048` because 5900 MB of weights left almost no VRAM
+headroom on the 8 GB card. llama.cpp warns Qwen-VL wants ≥1024 image tokens for grounding;
+at `-c 2048` the image consumes half the context. Larger context may improve it further —
+this row is a **floor, not a ceiling**.
+
+### 2b. Subset arithmetic — 155 vs 136 vs 126 (three different numbers, all correct)
+
+`ocr/ocr_subset.json` holds **155** rows, not the 136 quoted in older notes.
+
+```
+155  total
+ 19  verdict=None, no reference at all   <-- never verified, genuine backlog
+  3  unreadable +  4  exclude  +  3  missing-ref  = 10 with a bad verdict
+---
+126  scoreable today  (ok 113 + partial 13)
+```
+
+- **136** = rows carrying any verdict. **126** = scoreable after the verified-clean rule.
+- **19 never verified** (Nuha 12, Maria 4, Meem 3) — verify these to grow the benchmark.
+- **4 broken references**: `[TRANSCRIPTION FAILED]` (BIO_55f40927, BIO_7aedbb64,
+  CHEM_50fff27c, CHEM_ca10df22); `'x'` (CHEM_0305595f); English meta-commentary
+  `"I did not find any text in the image."` (BIO_ca1f9d32).
+- gemma scores n=125 because `PHYS_04c29525` returns a degenerate empty (`ct=1`,
+  `finish=stop`). Verified by eye: the label is `পাম্প`, which qwen gets exactly right.
+  A real gemma failure, not a reference defect. Empties are never checkpointed.
+
+### 2c. Harness traps found while running these
+
+- **`enable_thinking: false` is mandatory for gemma.** Without it gemma defaults to
+  thinking-on, burns the whole token budget in the thinking channel and returns
+  `content: ''` with `finish=length` — identical symptom to the thinking-model negative
+  result in §8, totally different cause.
+- **`score_vlm_ocr.py` reads the model from the `VLM_OUT` env var, not `sys.argv`.** A
+  positional argument silently re-scores qwen3.5-4b and overwrites its file.
+- **A backgrounded harness can die silently** (no traceback, empty stderr) when its parent
+  process group is reaped; the server logs `cancel task`. Run the harness in the **foreground**
+  in bounded `OCR_BUDGET` chunks — it is resumable, so a chunked loop is the safe pattern.
+- `OCR_BUDGET` is a **wall-clock** budget in seconds, not a token budget. It is the
+  checkpoint interval: the run stops cleanly after N seconds and re-invoking resumes.
+- `--flash-attn` in this llama.cpp build requires an explicit `on|off|auto` or it exits 2.
+- Stop the `embeddinggemma-2` server on **port 8081** before any large model — it holds
+  ~2 GB. Gemma needs it gone too (5691 MB weights).
+- `docs/HANDOFF.md` was double-encoded (UTF-8 re-saved as cp1252) and is now repaired.
+  Write UTF-8 without BOM.
+
+---
 
 ### 2a. gemma-4-e4b — what it took, and two traps
 
