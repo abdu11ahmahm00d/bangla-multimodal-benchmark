@@ -134,6 +134,30 @@ Get-CimInstance Win32_Process -Filter "Name='llama-server.exe'" |
 Windows holds ~1,400 MiB unattributed under WDDM regardless of what is running. Budget
 against ~6,700 MiB usable, not 8,192.
 
+### Weights deleted 2026-10-19 — do not try to launch these
+
+`dots-ocr`, `ovisocr2` and `gemma-4-e4b` were **removed from `D:\llms\vision\`** to reclaim
+8.5 GB. **All of their results survive in git** (`ocr/*_ocr.json`, `ocr/*_scores.json`), so no
+finding is lost. Repo IDs were not recorded — re-download from HuggingFace and verify against
+the filenames in those result files.
+
+**Still on disk and runnable:**
+
+| dir | contents | total |
+|---|---|---|
+| `qwen3vl-8b` | model + mmproj | 5,900 MB |
+| `qwen3.5-4b-hauhaucs` | model + mmproj | 3,226 MB |
+| `qwen3vl-4b-thinking` | model + mmproj | 2,815 MB — negative result, 4 figures |
+
+**Two loose ends that deletion did not resolve:**
+
+1. **ovisocr2 was never scored on the matched 126 basis.** Its only result is the earlier
+   62%-runaway finding on the old protocol. The specialist column is therefore incomplete —
+   `dots.ocr` and `Tesseract` both also still sit on the 136/131 basis and need re-scoring on
+   126 before any cross-system claim is defensible.
+2. **qwen3vl-8b ran without `-ctk q8_0 -ctv q8_0`**, so it is stuck at `-c 2048` with the
+   image consuming half the context. Re-run it with quantised KV before quoting its numbers.
+
 ## Running a long job without losing it
 
 The failure mode that cost the most time, in order of severity:
