@@ -418,5 +418,335 @@
   "ct": 2000,
   "finish": "length",
   "secs": 241.2
+ },
+ "CHEM_52ea37c7": {
+  "hyp": "ক্রোরিন গ্যাস হাইড্রোজেন গ্যাস\nNaCl দ্রবণ\nচিত্র ৪.০৫: সোডিয়াম ক্লোরাইড দ্রবণের তড়িৎ বিশ্লেষণ",
+  "ct": 28,
+  "finish": "stop",
+  "secs": 0.9
+ },
+ "CHEM_5809d80d": {
+  "hyp": "n = \\frac{V}{22.4}",
+  "ct": 13,
+  "finish": "stop",
+  "secs": 2.8
+ },
+ "CHEM_5a8f13a3": {
+  "hyp": "যোগের আণবিক ভর\nn =\nস্ফূল সংকেতের ভর",
+  "ct": 17,
+  "finish": "stop",
+  "secs": 2.1
+ },
+ "CHEM_62cc9bc6": {
+  "hyp": "কোনো যৌগ একটি মোলের শতকরা সংযুতি = $\\frac{\\text{মোলের পারমাণবিক ভর} \\times \\text{পরমাণুর সংখ্যা} \\times 100}{\\text{যৌগের আণবিক ভর}}$ %",
+  "ct": 52,
+  "finish": "stop",
+  "secs": 1.8
+ },
+ "CHEM_6a5d6bb9": {
+  "hyp": "CH₄ + Cl₂ → CH₃Cl + HCl বিক্রিয়ার বিক্রিয়া তাপের পরিবর্তন (ΔH) হিসাব করো।",
+  "ct": 26,
+  "finish": "stop",
+  "secs": 4.2
+ },
+ "CHEM_6ccf5827": {
+  "hyp": "Mg + H2SO4 $\\longrightarrow$ MgSO4 + H2$\\uparrow$",
+  "ct": 19,
+  "finish": "stop",
+  "secs": 3.6
+ },
+ "CHEM_7424d0b1": {
+  "hyp": "লঘু দ্রবণ এবং গাঢ় দ্রবণ",
+  "ct": 10,
+  "finish": "stop",
+  "secs": 1.3
+ },
+ "CHEM_7f46d08f": {
+  "hyp": "আইসোটেপ পর্যন্ততার শতকরা পরিমাণ\n146X 25\n154X 75\nএখানে X প্রতীক অর্থ, প্রচলিত কোনো মোলের প্রতীক নয়",
+  "ct": 37,
+  "finish": "stop",
+  "secs": 1.4
+ },
+ "CHEM_846c9fec": {
+  "hyp": "ståg\nসুতা\nইণ্ড্রিয়া\nঅগ্নি পাত্র\nচিত্র ২.০৬: ইণ্ড্রিয়ার গলনাঙ্ক নির্ণয়",
+  "ct": 33,
+  "finish": "stop",
+  "secs": 1.8
+ },
+ "CHEM_86e0e8cb": {
+  "hyp": "টেবিল ৭.০১: বিভিন্ন যৌগে পরমাণুর заряд সংখ্যা\n\nজারন সংখ্যার নিয়ম | যৌগের সংকেত | মোল ও জারন সংখ্যা\n---|---|---\nধাতুসমূহের জারন সংখ্যা ধনাত্মক এবং অধাতুসমূহের জারন সংখ্যা ঋণাত্মক হয়। | NaCl | Na = +1\n| | Cl = -1\nনিরপেক্ষ পরমাণু বা মুক্ত মৌলের জারন সংখ্যা শূন্য হয়। | Fe, H₂ | Fe = 0\n| | H = 0\nনিরপেক্ষ যৌগে পরমাণুসমূহের মোট জারন সংখ্যা শূন্য হয়। | H₂O | H = +1\n| | O = -2\n| | মোট = 0\nআধানবিশিষ্ট আয়নে পরমাণুসমূহের মোট জারন সংখ্যা আধান সংখ্যার সমান হয়। | SO₄²⁻, NH₄ | SO₄²⁻ = -2\n| | NH₄⁺ = +1\nযৌগে ক্ষার ধাতুসমূহের জারন সংখ্যা +1 হয়। | KCl, K₂CO₃ | K = +1\nযৌগে মূলক্ষার ধাতুসমূহের জারন সংখ্যা +2 হয়। | CaO, MgSO₄ | Ca = +2\n| | Mg = +2\nধাতব 할োহIDE হ্যালোজেনের জারন সংখ্যা -1 হয়। | MgCl₂, LiCl | Cl = -1\nঅধিকারণ যৌগে হাইড্রোজেনের জারন সংখ্যা +1 কিন্তু ধাতব হাইড্রাইডে হাইড্রোজেনের জারন সংখ্যা -1 হয়। | NH₃, LiAlH₄ | H = +1\n| | H = -1\nঅধিকারণ যৌগে (অক্সাইড) অক্সিজেনের জারন সংখ্যা -2 কিন্তু পার-অক্সাইডে অক্সিজেনের জারন সংখ্যা -1 হয় এবং সুপার-অক্সাইডে অক্সিজেনের জারন সংখ্যা -½। | K₂O, CaO | O = -2\n| | K₂O₂, H₂O₂ | O = -1\n| | Na₂O₂·K₂O₂ | O = -½",
+  "ct": 423,
+  "finish": "stop",
+  "secs": 14.4
+ },
+ "CHEM_8859235d": {
+  "hyp": "বিক্রিয়া:\nCH₃-C=CH $\\xrightarrow{Br_2}$ X $\\xrightarrow{Br_2}$ Y",
+  "ct": 27,
+  "finish": "stop",
+  "secs": 1.3
+ },
+ "CHEM_8afa4e56": {
+  "hyp": "Cl (1s²2s²2p⁶3s²3p⁵) + e⁻ → Cl⁻ (1s²2s²2p⁶3s²3p⁶)",
+  "ct": 42,
+  "finish": "stop",
+  "secs": 1.7
+ },
+ "CHEM_8d0767e9": {
+  "hyp": "4 9\nBe\nBeryllium\nबेरिलियम\n12 24\nMg\nMagnesium\nमैग्नीशियम\n20 40\nCa\nCalcium\nकैल्शियम\n38 88\nSr\nStrontium\nस्ट्रोंटियम\n56 137\nBa\nBarium\nबेरियम\n88 226\nRa\nRadium\nरेडियम",
+  "ct": 91,
+  "finish": "stop",
+  "secs": 3.2
+ },
+ "CHEM_94332ba2": {
+  "hyp": "H• + •H → H•H",
+  "ct": 10,
+  "finish": "stop",
+  "secs": 2.5
+ },
+ "CHEM_a20c4414": {
+  "hyp": "pH = -log[H+]",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 2.2
+ },
+ "CHEM_ad691ad1": {
+  "hyp": "টেবিল ৩.০৮: শক্তিস্তরে ইলেকট্রন বিন্যাস (n = 1 থেকে 4 পর্যন্ত)\n\n| শক্তিস্তর n | শক্তিস্তর অনুযায়ী উপশক্তিস্তর l-এর মান | অনুযায়ী অরবিটালে প্রতীক | অরবিটালে মোট ইলেকট্রন সংখ্যা | শক্তিস্তরে মোট ইলেকট্রন সংখ্যা |\n|---|---|---|---|---|\n| 1 | 0 | s | 2 | 2 |\n| 2 | 0 | s | 2 | 2 + 6 = 8 |\n| | 1 | p | 6 | |\n| 3 | 0 | s | 2 | 2 + 6 + 10 = 18 |\n| | 1 | p | 6 | |\n| | 2 | d | 10 | |\n| 4 | 0 | s | 2 | 2 + 6 + 10 + 14 = 32 |\n| | 1 | p | 6 | |\n| | 2 | d | 10 | |\n| | 3 | f | 14 | |",
+  "ct": 244,
+  "finish": "stop",
+  "secs": 8.7
+ },
+ "CHEM_bfec3331": {
+  "hyp": "$\\Delta H = \\text{উৎপাদসমূহের মোট অভ্যন্তরীণ শক্তি} (H_2) - \\text{বিক্রিয়কসমূহের মোট অভ্যন্তরীণ শক্তি} (H_1)$",
+  "ct": 41,
+  "finish": "stop",
+  "secs": 1.6
+ },
+ "CHEM_cc953d2c": {
+  "hyp": "চিত্র ৫.১২: খাদ্য লবণ (NaCl) এর\nজलीय দ্রবণে বিদ্যুৎ পরিবাহন",
+  "ct": 21,
+  "finish": "stop",
+  "secs": 1.1
+ },
+ "CHEM_ce1f3d94": {
+  "hyp": "CuSO₄ + 5H₂O → CuSO₄.5H₂O\n(পেন্টা হাইড্রেট কপার সালফেট)",
+  "ct": 30,
+  "finish": "stop",
+  "secs": 1.3
+ },
+ "CHEM_d993e3c1": {
+  "hyp": "$\\text{}^2\\text{H} + \\text{}^3\\text{H} \\longrightarrow \\text{}^4\\text{He} + \\text{}^1\\text{n} + \\text{প্রউত্তর শক্তি}$",
+  "ct": 53,
+  "finish": "stop",
+  "secs": 2.0
+ },
+ "CHEM_dab90c00": {
+  "hyp": "hv=\\frac{hc}{\\lambda}",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 0.6
+ },
+ "CHEM_df74a6c0": {
+  "hyp": "(Mg) ম্যাগনেসিয়াম পরমাণু\n(O) অক্সিজেন অণু\n(Mg-O) ম্যাগনেসিয়াম অক্সাইড অণু\nচিত্র ৬.০২: এখানে ম্যাগনেসিয়াম ধাতু লিমিটিং বিক্রিয়ক",
+  "ct": 46,
+  "finish": "stop",
+  "secs": 2.2
+ },
+ "CHEM_e9d808cc": {
+  "hyp": "$20^{\\circ} \\mathrm{C}$\nপেট্রোলাইয়াম গ্যাস\n$70^{\\circ} \\mathrm{C}$\nগ্যাসোলিন (পেট্রোল)\n$120^{\\circ} \\mathrm{C}$\nন্যাপথা\n$170^{\\circ} \\mathrm{C}$\nকেরোসিন\n$270^{\\circ} \\mathrm{C}$\nডিজেল তেল\n$340^{\\circ} \\mathrm{C}$\nলুব্রিকেটিং তেল,\nপারাফিন মোম\nখোয়ালানি তেল\nঅপরিশোধিত\nপেট্রোলাইয়াম\n(furnace)\n$340^{\\circ} \\mathrm{C}$\nবিটুমিন (পিচ)\nচিত্র ১১.০১: পেট্রোলাইয়ামের আংশিক পাতন",
+  "ct": 180,
+  "finish": "stop",
+  "secs": 7.0
+ },
+ "CHEM_ea3a9b72": {
+  "hyp": "N₂ (g) + 3H₂ (g) $\\rightleftharpoons$ Fe 2NH₃ (g) + 92 kJ\nনাইট্রোজেন হাইড্রোজেন $\\rightleftharpoons$ অ্যামোনিয়া তাপ\n200-250 atm\n450°C-550°C",
+  "ct": 65,
+  "finish": "stop",
+  "secs": 9.5
+ },
+ "CHEM_f05f40b6": {
+  "hyp": "n(CH2=CH2)\nইথিলিন\n200°C, 1000 atm\n(-CH2-CH2-)n\nপলিথিলিন",
+  "ct": 40,
+  "finish": "stop",
+  "secs": 6.3
+ },
+ "CHEM_f555ebe2": {
+  "hyp": "24 52\nCr\nChromium\nক্রোমিয়াম",
+  "ct": 15,
+  "finish": "stop",
+  "secs": 3.3
+ },
+ "CHEM_fc711770": {
+  "hyp": "9 19\nF\nFluorine\nफ्लोरीन\n17\n35.5 Cl\nChlorine\nक्लोरीन\n35 80\nBr\nBromine\nब्रोमीन\n53 127\nI\nIodine\nआयोडिन\n85 210\nAt\nAstatine\nएस्टाटिन\n117 294\nTs\nTennessine\nटेनेस्सिन",
+  "ct": 98,
+  "finish": "stop",
+  "secs": 8.4
+ },
+ "PHYS_0053e4ac": {
+  "hyp": "3.5V\n3V\n+1.5V\n-3V\n-1.5V",
+  "ct": 24,
+  "finish": "stop",
+  "secs": 1.2
+ },
+ "PHYS_04eb32aa": {
+  "hyp": "P = W/t",
+  "ct": 6,
+  "finish": "stop",
+  "secs": 2.3
+ },
+ "PHYS_0f23091b": {
+  "hyp": "A B C\nI $\\rightarrow$\n2 V\nI $\\rightarrow$\n$R_1 = 3\\Omega$\n$R_2 = 6\\Omega$\nD E F\n$\\leftarrow$ I",
+  "ct": 48,
+  "finish": "stop",
+  "secs": 7.3
+ },
+ "PHYS_1e580e68": {
+  "hyp": "শেষের কম্পাঙ্ক = 1200 Hz\nবায়ুর তাপমাত্রা = 30°C\ns শব্দের উৎস\n18 m",
+  "ct": 31,
+  "finish": "stop",
+  "secs": 5.2
+ },
+ "PHYS_22b920d8": {
+  "hyp": "A B C D\nग्राफ\nअक्ष",
+  "ct": 11,
+  "finish": "stop",
+  "secs": 2.9
+ },
+ "PHYS_22f115e0": {
+  "hyp": "টেবিল ৪.০১: বিভিন্ন পদার্থের ঘনত্ব\n\nপদার্থ ঘনত্ব\nবাতাস 0.00127\nকর্ক 0.25\nকাঠ 0.4 - 0.5\nমানবদেহ 0.995\nপানি 1.00\nকাঠ 2.60\nলোহা 7.80\nপারদ 13.6\nসোনা 19.30",
+  "ct": 92,
+  "finish": "stop",
+  "secs": 7.8
+ },
+ "PHYS_36bd03d5": {
+  "hyp": "R = $\\rho \\frac{L}{A}$",
+  "ct": 12,
+  "finish": "stop",
+  "secs": 0.7
+ },
+ "PHYS_389293c6": {
+  "hyp": "चित्र ८.१२: आबब बातासे चाप प्रयोब करेले बातास सङ्कुचित হয়।",
+  "ct": 29,
+  "finish": "stop",
+  "secs": 1.3
+ },
+ "PHYS_3fb79454": {
+  "hyp": "তাপমাত্রা (°C)\nসময় (s)",
+  "ct": 11,
+  "finish": "stop",
+  "secs": 2.6
+ },
+ "PHYS_440399d2": {
+  "hyp": "m = l'/l",
+  "ct": 6,
+  "finish": "stop",
+  "secs": 2.0
+ },
+ "PHYS_578e2467": {
+  "hyp": "চিত্র ৫.০২: উচ্চতার সাথে বায়ুমণ্ডলীয় চাপ কমে যায়",
+  "ct": 17,
+  "finish": "stop",
+  "secs": 0.9
+ },
+ "PHYS_5e45d5ad": {
+  "hyp": "(0) (1) (2) (3) (4) (5) (6) (7) (8) (9)",
+  "ct": 31,
+  "finish": "stop",
+  "secs": 1.4
+ },
+ "PHYS_610cd018": {
+  "hyp": "পদার্থ | আপেক্ষিক রোধ ($\\Omega$ m)\n---|---\nরূপা | $1.59 \\times 10^{-8}$\nতামা | $1.68 \\times 10^{-8}$\nসোনা | $2.44 \\times 10^{-8}$\nথ্যালাউড | $2.50 \\times 10^{-6}$\nইীরা | $1.00 \\times 10^{12}$\nবাতাস | $1.30 \\times 10^{16}$",
+  "ct": 122,
+  "finish": "stop",
+  "secs": 4.2
+ },
+ "PHYS_64eb1d83": {
+  "hyp": "+1.5 V $\\bigcirc$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$\n$\\text{---}$",
+  "ct": 2000,
+  "finish": "length",
+  "secs": 61.9
+ },
+ "PHYS_713969ca": {
+  "hyp": "0.1\n0\n-0.1\n1 2 3 4\n(m)\n(m)",
+  "ct": 27,
+  "finish": "stop",
+  "secs": 1.3
+ },
+ "PHYS_758565d3": {
+  "hyp": "cera (m/s)\n0 5 10 15 20\ncera (km)\n0 5 10 15 20",
+  "ct": 40,
+  "finish": "stop",
+  "secs": 2.0
+ },
+ "PHYS_770a6b25": {
+  "hyp": "গভীরতা (atm)\nগভীরতা (km)",
+  "ct": 14,
+  "finish": "stop",
+  "secs": 1.3
+ },
+ "PHYS_7a000a89": {
+  "hyp": "v = fλ",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 0.7
+ },
+ "PHYS_8c0cc89b": {
+  "hyp": "P = F/A",
+  "ct": 6,
+  "finish": "stop",
+  "secs": 0.7
+ },
+ "PHYS_914cc433": {
+  "hyp": "ਆਯਾਨਾ ($\\text{M}_2$) ਆਯਾਨਾ ($\\text{M}_1$)\n$\\text{d}_2$ $\\text{d}_1$\n$\\text{d}_3$ $\\text{d}_4$\n$\\text{X}''$ $\\text{X}'$ $\\text{d}_4$ $\\text{X}''$ $\\text{X}'''$",
+  "ct": 88,
+  "finish": "stop",
+  "secs": 3.4
+ },
+ "PHYS_968bda3d": {
+  "hyp": "$f_s = \\mu_s N$",
+  "ct": 12,
+  "finish": "stop",
+  "secs": 0.9
+ },
+ "PHYS_9a270c10": {
+  "hyp": "PV = nRT",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 0.7
+ },
+ "PHYS_a052e9cd": {
+  "hyp": "$\\lambda$\n$\\lambda$",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 1.5
+ },
+ "PHYS_b19380b6": {
+  "hyp": "A\nA\nh₁\nh₂",
+  "ct": 10,
+  "finish": "stop",
+  "secs": 0.8
+ },
+ "PHYS_c3a9a44e": {
+  "hyp": "せる器皿\n皿",
+  "ct": 6,
+  "finish": "stop",
+  "secs": 0.6
+ },
+ "PHYS_c54908b6": {
+  "hyp": "অভিলক্ষ\nX'\nθi\nθr\nO\nপরম মাধ্যম\nদ্বিতীয় মাধ্যম",
+  "ct": 22,
+  "finish": "stop",
+  "secs": 1.1
+ },
+ "PHYS_c588b606": {
+  "hyp": "$\\sigma = \\frac{1}{\\rho}$",
+  "ct": 11,
+  "finish": "stop",
+  "secs": 1.4
+ },
+ "PHYS_ed77ebc0": {
+  "hyp": "$\\gamma = 3\\alpha$",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 0.8
  }
 }
