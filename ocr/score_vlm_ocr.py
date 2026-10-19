@@ -6,8 +6,11 @@ sys.path.insert(0, os.path.join(ROOT, 'ocr'))
 from metrics import score_one, aggregate
 
 SUB = json.load(open(os.path.join(ROOT, 'ocr', 'ocr_subset.json'), encoding='utf-8'))
+# Primary basis is 'all' (every figure carrying a reference, n=136) -- the input-matched,
+# VMMU-respecting sample. 'clean' (n=126) is the verified-clean ROBUSTNESS CHECK.
+BASIS = os.environ.get('OCR_BASIS', 'all')
 REF = {r['id']: r for r in SUB
-       if r.get('reference') and r.get('verdict') not in ('unreadable', 'missing-ref', 'exclude')}
+       if r.get('reference') and (BASIS == 'all' or r.get('verdict') not in ('unreadable', 'missing-ref', 'exclude'))}
 NAME = os.environ.get('VLM_OUT', 'qwen3.5-4b-hauhaucs')
 PATH = os.path.join(ROOT, 'ocr', '%s_ocr.json' % NAME)
 if not os.path.exists(PATH):

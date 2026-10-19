@@ -16,9 +16,21 @@ BUDGET = float(os.environ.get('OCR_BUDGET', '1500'))
 MAXTOK = int(os.environ.get('OCR_MAXTOK', '2000'))
 TIMEOUT = 400
 
-rows = [r for r in json.load(open(SUB, encoding='utf-8'))
-        if r.get('reference') and r.get('verdict') not in ('unreadable', 'missing-ref', 'exclude')]
-print('%d scoreable figures (verified-clean rule)' % len(rows), flush=True)
+# Basis selection. The project's PRIMARY basis is 'all' = every figure carrying a
+# reference (n=136), which is the input-matched, VMMU-respecting sample.
+# 'clean' = verified-clean only (n=126), which is a ROBUSTNESS CHECK: OCR_RESULTS.md
+# records that restricting this way moves recall by ~1 point and leaves every ranking
+# intact. Do not promote 126 to the headline basis.
+BASIS = os.environ.get('OCR_BASIS', 'all')
+_bad = ('unreadable', 'missing-ref', 'exclude')
+
+if BASIS == 'clean':
+    rows = [r for r in json.load(open(SUB, encoding='utf-8'))
+            if r.get('reference') and r.get('verdict') not in _bad]
+else:
+    rows = [r for r in json.load(open(SUB, encoding='utf-8')) if r.get('reference')]
+
+print('%d scoreable figures (basis=%s)' % (len(rows), BASIS), flush=True)
 print('model=%s out=%s thinking=%s maxtok=%d budget=%.0f' % (MODEL, OUT, THINKING, MAXTOK, BUDGET), flush=True)
 
 run = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {}

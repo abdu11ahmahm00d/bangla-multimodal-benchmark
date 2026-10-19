@@ -754,5 +754,65 @@
   "ct": 6,
   "finish": "stop",
   "secs": 0.7
+ },
+ "BGS_350b6fd1": {
+  "hyp": "IN MEMORY OF\nTHE 1000000\nSOLDIERS\nWHO FELL IN THE\nFRENCH AND\nINDOCHINE CAMPAIGNS\n1914-1918\n1946-1954",
+  "ct": 59,
+  "finish": "stop",
+  "secs": 14.6
+ },
+ "BGS_de095fb7": {
+  "hyp": "বাসাণ : ৪৮৫০ টি. কি.\nসূচ্য দূরত্ব : ৫.৮\nকোটি কি. মি.\nসূচ্যতম গ্রহ",
+  "ct": 54,
+  "finish": "stop",
+  "secs": 5.8
+ },
+ "BIO_55f40927": {
+  "hyp": "1",
+  "ct": 2,
+  "finish": "stop",
+  "secs": 0.9
+ },
+ "BIO_7aedbb64": {
+  "hyp": "আলো\nH2O\nCO2\nপ্রামাণিক বা ধাইলাকায়ড\n(আলোক বিক্রিয়ার কেন্দ্রস্থল)\nআলোকনির্ভর\nপর্যায়\nট্রুইন\n(অন্ধকার বিক্রিয়ার কেন্দ্রস্থল)\nNADP+\nADP\n+ Pi\nক্যালভিন\nচক্র\nATP\nNADPH\nO2\nশর্করা",
+  "ct": 106,
+  "finish": "stop",
+  "secs": 5.1
+ },
+ "BIO_a894f0d3": {
+  "hyp": "मोती\nमोती",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 0.5
+ },
+ "BIO_ca1f9d32": {
+  "hyp": "1",
+  "ct": 2,
+  "finish": "stop",
+  "secs": 0.8
+ },
+ "CHEM_0305595f": {
+  "hyp": "X",
+  "ct": 2,
+  "finish": "stop",
+  "secs": 0.7
+ },
+ "CHEM_50fff27c": {
+  "hyp": "শোহার আকারিক,\nকোক,\nচুনাপাথর\nইস্পাতের\nআবরণ\nঅভিসহ\nইট\nগলিত\nআয়রন\nগলিত\nধাতুমল\nপারম বায়ু\nপারম বায়ু\nচিত্র ১০.০৯: বাত্যা চুল্লিতে আয়রন নিষ্কাশন",
+  "ct": 100,
+  "finish": "stop",
+  "secs": 14.0
+ },
+ "CHEM_ca10df22": {
+  "hyp": "Transcribe all text visible in this image. Output only the transcribed text, nothing else.",
+  "ct": 20,
+  "finish": "stop",
+  "secs": 2.4
+ },
+ "PHYS_a8e3ee11": {
+  "hyp": "$T = { \\frac { 1 } { 2 } } m v ^ { 2 }$",
+  "ct": 24,
+  "finish": "stop",
+  "secs": 0.9
  }
 }
