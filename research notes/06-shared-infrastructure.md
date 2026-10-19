@@ -3,6 +3,56 @@
 Everything that applies to every model, so it is written once here rather than repeated five
 times.
 
+**Current results live in `docs/HANDOFF.md` §2.** This file is the *how to run*, not the results.
+
+---
+
+## End-to-end recipe: run one model over all 126 figures
+
+Four steps. Steps 1–2 once per model; step 3 loops until done; step 4 scores.
+
+```powershell
+cd C:\Users\YourName\Documents\3rd_paper
+
+# 1. free the VRAM — the 8081 embedding server holds ~2 GB
+Get-CimInstance Win32_Process -Filter "Name='llama-server.exe'" |
+  Where-Object { $_.CommandLine -match '8081' } |
+  ForEach-Object { Stop-Process -Id $_.ProcessId -Force }
+
+# 2. start the server, wait for "model loaded" + "listening on"
+$exe = "C:\Users\YourName\llama-cuda-new2\llama-server.exe"
+Start-Process -FilePath $exe -ArgumentList `
+  '-m','D:\llms\vision\qwen3vl-8b\qwen3vl-8b-Q4_K_M.gguf',
+  '--mmproj','D:\llms\vision\qwen3vl-8b\mmproj-qwen3vl-8b-F16.gguf',
+  '-ngl','99','--host','127.0.0.1','--port','8085',
+  '-c','2048','--jinja','--flash-attn','on' `
+  -RedirectStandardOutput 'D:\llms\logs\model.log' `
+  -RedirectStandardError  'D:\llms\logs\model.log.err' -WindowStyle Hidden
+
+# 3. run the harness FOREGROUND, in bounded chunks, re-invoke until it stops early
+$env:VLM_MODEL='qwen3vl-8b'; $env:VLM_OUT='qwen3vl-8b'; $env:VLM_THINKING='off'
+$env:VLM_PORT='8085'; $env:OCR_MAXTOK='2000'; $env:OCR_BUDGET='780'
+$env:PYTHONIOENCODING='utf-8'
+python ocr\vlm_ocr_local.py          # resumable — re-run until "done 126/126"
+
+# 4. score (VLM_OUT, NOT an argument)
+$env:VLM_OUT='qwen3vl-8b'; python ocr\score_vlm_ocr.py
+
+# 5. tear down
+Get-CimInstance Win32_Process -Filter "Name='llama-server.exe'" |
+  ForEach-Object { Stop-Process -Id $_.ProcessId -Force }
+```
+
+**Foreground, not background.** See failure mode 3 below — a detached harness dies silently
+with an empty stderr and you lose the error message. The harness is resumable, so a loop of
+bounded foreground chunks is the safe pattern:
+
+```powershell
+while ((python -c "import json;print(len(json.load(open(r'ocr\qwen3vl-8b_ocr.json',encoding='utf-8'))))") -lt 126) { python ocr\vlm_ocr_local.py }
+```
+
+---
+
 ## Hardware
 
 | | |
@@ -25,7 +75,7 @@ Sourced from `D:\llms\scripts\start-*.ps1`, which already encoded the working co
 
 ```
 -ngl 99            all layers on GPU
--fa on             flash attention
+--flash-attn on    flash attention  <-- MUST take an explicit value in this build
 -ctk q8_0 -ctv q8_0   quantised KV cache -- the decisive memory lever
 --cache-prompt
 --jinja            required for correct VLM chat templates
@@ -35,7 +85,54 @@ Sourced from `D:\llms\scripts\start-*.ps1`, which already encoded the working co
 
 Add `--mmproj <file>` for any vision model.
 
-Per-model VRAM at load: dots.ocr 4,975 MiB · OvisOCR2 ~1,000 MiB · Qwen3-VL-8B 7,947 MiB (97%).
+> **`--flash-attn on` vs `-fa on`.** In `llama-cuda-new2\llama-server.exe` a bare `--flash-attn`
+> exits 2 with `error: --flash-attn requires an argument`. Always pass `on|off|auto`.
+> Note `-fa` is the older spelling and is **not** a synonym here.
+
+> **Use `-ctk q8_0 -ctv q8_0`.** qwen3vl-8b was run at `-c 2048` without it because 5,900 MB
+> of weights left no VRAM headroom — and llama.cpp then warns that Qwen-VL wants
+> **≥1024 image tokens** for grounding, which at 2048 lets the image eat half the context.
+> Quantised KV should buy a much larger `-c` for a few hundred MB and remove the caveat
+> entirely. **Do this before quoting qwen3vl-8b numbers as final.**
+
+### Verified working launch, qwen3vl-8b on 8,192 MiB
+
+```
+C:\Users\YourName\llama-cuda-new2\llama-server.exe `
+  -m    D:\llms\vision\qwen3vl-8b\qwen3vl-8b-Q4_K_M.gguf `
+  --mmproj D:\llms\vision\qwen3vl-8b\mmproj-qwen3vl-8b-F16.gguf `
+  -ngl 99 --host 127.0.0.1 --port 8085 -c 2048 --jinja --flash-attn on
+```
+
+Loads and listens in ~37 s. Measured 7,504 MiB at load. `-ngl 99` produces
+`failed to fit params to free device memory … abort` — that is **informational**; it means
+auto-fit declined, not that load failed. Check for `model loaded` + `listening on` before
+proceeding.
+
+### Free the VRAM first
+
+An `embeddinggemma-2` server on **port 8081** holds ~2,000 MiB and is unrelated to OCR.
+Kill it before any 5–6 GB model, or the load fails:
+
+```powershell
+Get-CimInstance Win32_Process -Filter "Name='llama-server.exe'" |
+  Where-Object { $_.CommandLine -match '8081' } |
+  ForEach-Object { Stop-Process -Id $_.ProcessId -Force }
+```
+
+### Measured VRAM at load (supersedes the older estimates)
+
+| model | weights + mmproj | measured at load |
+|---|---|---|
+| ovisocr2 | 505 + 111 MB | ~1,000 MiB |
+| qwen3vl-4b-thinking | 2,382 + 433 MB | ~2,800 MiB |
+| dots-ocr | 1,066 + 1,282 MB | 4,975 MiB |
+| qwen3.5-4b-hauhaucs | 2,582 + 644 MB | ~3,200 MiB |
+| gemma-4-e4b | 4,747 + 944 MB | ~5,700 MiB |
+| qwen3vl-8b | 4,795 + 1,105 MB | **7,504 MiB (92%)** |
+
+Windows holds ~1,400 MiB unattributed under WDDM regardless of what is running. Budget
+against ~6,700 MiB usable, not 8,192.
 
 ## Running a long job without losing it
 
@@ -54,8 +151,29 @@ killed within ~60 s, repeatedly, with empty logs, because a hard kill skips Pyth
 Prefer bounded synchronous batches: an internal `BUDGET` (210 s) inside the script so it exits
 cleanly under a 300 s harness cap instead of dying mid-item.
 
+> **Re-confirmed 2026-10-19.** A backgrounded `Start-Process` harness on qwen3vl-8b ran
+> 9 figures, then **died with empty stderr and zero traceback**. The server logged
+> `cancel task … release … n_tokens = 1711`, i.e. the client vanished mid-generation; the
+> model was still generating happily. Not OOM — 32 GB RAM with 5.8 GB free. The checkpointed
+> 9 figures were intact and the resume was clean.
+> **Signature to recognise: harness gone, stderr empty, server shows `cancel task`.**
+> **Fix: run in the foreground in `OCR_BUDGET`-bounded chunks and re-invoke until done.**
+> `OCR_BUDGET` is a **wall-clock** budget in seconds, not tokens — it is the checkpoint
+> interval. 780 s per chunk ran the remaining 117 figures of qwen3vl-8b in 3 chunks.
+
 **4. Tidy up.** Servers hold VRAM after a run finishes. Teardown must be part of the procedure,
 not an afterthought — this was flagged and is now standing practice.
+
+## The scoring script reads an env var, not argv
+
+```powershell
+$env:VLM_OUT='qwen3vl-8b'; python ocr\score_vlm_ocr.py     # correct
+python ocr\score_vlm_ocr.py qwen3vl-8b                        # WRONG — silently re-scores qwen3.5-4b
+```
+
+Passing a positional argument is **silently ignored**: `NAME = os.environ.get('VLM_OUT',
+'qwen3.5-4b-hauhaucs')`. It re-scores qwen and **overwrites `qwen3.5-4b_scores.json`**. Always
+set `VLM_OUT` and check the header line of the output before trusting it.
 
 ## Prompt formats are not interchangeable
 
@@ -63,9 +181,18 @@ not an afterthought — this was flagged and is now standing practice.
 |---|---|---|
 | dots.ocr | `Use OCR mode to extract the text from the image.` | free-form → `completion_tokens: 2`, empty |
 | OvisOCR2 | any wording, but emits structure | — loops on figure labels regardless |
+| qwen3vl-8b / qwen3.5-4b | `enable_thinking: False` | thinking on → budget burned, `content: ''` |
+| gemma-4-e4b | `enable_thinking: False` | thinking on → **same symptom as a broken model** |
 
 **Rule: an empty response is a prompt-distribution mismatch until proven otherwise.** Check
 `completion_tokens` first. Two tokens = a decline. Reached three times in this project.
+
+> **The `enable_thinking` trap (2026-10-19).** gemma-4-e4b defaulted to thinking-on when the
+> flag was omitted and burned all 400 probe tokens in the thinking channel, returning
+> `content: ''` with `finish=length`. That is **indistinguishable from the qwen3vl-4b-thinking
+> negative result** — same empty string, same finish reason — but the opposite conclusion:
+> one model is broken on this task, the other just needed the flag. The harness already sets
+> it from `VLM_THINKING` (default `off`); ad-hoc probes are where it gets forgotten.
 
 Never mix prompts within one experiment. Patch-and-continue produces an aggregate over two
 distributions, which is meaningless — dots.ocr's full set was re-run under a single prompt.
@@ -113,7 +240,7 @@ re-checked unconditionally: 136/136 clean each.
 Reference = question text + four options + Gemini transcription of the figure. Built with an
 image-only prompt so the reference cannot be reconstructed from context.
 
-**All 136 verified by eye**, dense diagrams first:
+**All 136 figures carrying a verdict were checked by eye**, dense diagrams first:
 
 | verdict | n | share |
 |---|---|---|
@@ -125,6 +252,26 @@ image-only prompt so the reference cannot be reconstructed from context.
 
 126 scoreable. Four defect classes: reference **inference** on an illegible plaque (worse than
 omission — it invents content), truncation, header mismatch, single-token slips.
+
+> **Three different counts, all correct — do not mix them up (clarified 2026-10-19).**
+> `ocr/ocr_subset.json` holds **155** rows.
+> ```
+> 155  total
+>  19  verdict=None, no reference at all   <-- NEVER VERIFIED, genuine backlog
+>   3  unreadable +  4  exclude  +  3  missing-ref = 10 with a bad verdict
+> ---
+> 126  scoreable (ok 113 + partial 13)
+> ```
+> - **136** = rows carrying any verdict. This is what older notes mean by "136".
+> - **126** = scoreable after the verified-clean rule. This is what model runs actually score.
+> - **19 never verified** (Nuha 12, Maria 4, Meem 3) — verify these to grow the benchmark.
+> - **4 broken references**: `[TRANSCRIPTION FAILED]` (BIO_55f40927, BIO_7aedbb64,
+>   CHEM_50fff27c, CHEM_ca10df22); `'x'` (CHEM_0305595f); English meta-commentary
+>   `"I did not find any text in the image."` (BIO_ca1f9d32).
+> - gemma-4-e4b scores **n=125** because `PHYS_04c29525` returns a degenerate empty
+>   (`ct=1, finish=stop`). Checked by eye: the label is `পাম্প`, which qwen transcribes
+>   exactly — a real gemma failure, **not** a reference defect. Empties are never
+>   checkpointed, so a degenerate figure silently drops out of the denominator.
 
 A reference records what is **printed**, not what is correct: the textbook's own misspelling
 `Cholorine` was transcribed faithfully and marked ok, while a spurious `র` in `অলিন্দ্র` was
