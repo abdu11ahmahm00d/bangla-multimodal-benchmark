@@ -13,15 +13,45 @@ comparable, and pretending otherwise is how a wrong headline happens.
 | system | n | recall | F1 | CER-seq | CER-bag | WER | BLEU | ANLS-W | ANLS-C | runaway |
 |---|---|---|---|---|---|---|---|---|---|---|
 | gemini-3.1-flash-lite-preview | 29 | 85.2 | 78.9 | — | 26.5 | 36.5 | 57.5 | — | — | — |
-| **qwen3vl-8b** | **126** | 61.7 | **67.5** | **41.2** | 21.8 | **50.1** | **54.0** | **50.0** | **62.3** | 9 (7.1%) |
+| **qwen3vl-8b** | **126** | **61.7** | **67.5** | **41.2** | 21.8 | **50.1** | **54.0** | **50.0** | **62.3** | 9 (7.1%) |
 | dots.ocr | 136 | **62.1** | 64.4 | 60.1 | 24.5 | 54.1 | 34.0 | 36.6 | 45.5 | 0 |
 | **qwen3.5-4b** | **126** | 57.9 | 62.9 | 49.1 | **19.6** | 55.1 | 44.8 | 45.6 | 55.2 | 8 (6.3%) |
 | Tesseract `ben+eng` | 136 | 58.5 | 59.4 | 49.7 | 25.6 | 61.2 | 34.2 | 19.4 | 34.9 | 0 |
 | gemma-4-e4b | 125 | 51.2 | 54.4 | 65.0 | 29.3 | 57.2 | 33.2 | 33.4 | 41.0 | 0 |
 | OvisOCR2 | 34 | 5.3 | — | — | 88.6 | 95.0 | 1.1 | 0.0 | — | 62% |
 | qwen3vl-4b-thinking | 4 | 25.0 | 25.0 | — | 71.2 | — | — | — | — | — |
+| **RapidOCR** | 136 | **0.0** | — | — | — | — | — | — | — | — |
 
 Bold = best within its own comparable group, not across the whole table.
+
+**RapidOCR is retained deliberately.** It produced **0 of 1,478 Bangla words** — not a low
+score, the absence of the capability being measured — while reading **716/1,020 (70.2%)** of
+the Latin/digit words, the best English reading in the experiment. That dissociation isolates
+script coverage as a first-order variable and rules out "the figures are just hard" as an
+explanation for the weak Bangla numbers across this project. See
+`research notes/10-rapidocr.md`.
+
+## The same comparison, restricted to the 126 verified-clean basis
+
+This is the only fully matched four-way comparison available.
+
+| system | n | recall | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C |
+|---|---|---|---|---|---|---|---|---|---|
+| **qwen3vl-8b** | 126 | **61.7** | **67.5** | **41.2** | 21.8 | **50.1** | **54.0** | **50.0** | **62.3** |
+| **qwen3.5-4b** | 126 | 57.9 | 62.9 | 49.1 | **19.6** | 55.1 | 44.8 | 45.6 | 55.2 |
+| **gemma-4-e4b** | 125 | 51.2 | 54.4 | 65.0 | 29.3 | 57.2 | 33.2 | 33.4 | 41.0 |
+| dots.ocr | 126 | 56.1 | 58.5 | 62.6 | — | — | — | 35.1 | — |
+| Tesseract `ben+eng` | 136 | 58.5 | 59.4 | 49.7 | 25.6 | 61.2 | 34.2 | 19.4 | 34.9 |
+
+On this basis **a general VLM beats the dedicated OCR specialist**: qwen3vl-8b over dots.ocr
+on F1 (67.5 vs 58.5), CER-seq (41.2 vs 62.6) and ANLS-W (50.0 vs 35.1). The 126-basis dots.ocr
+row was recovered from `research notes/02-dots-ocr.md`, which had recorded it all along.
+
+**The 4B wins bagCER** (19.6 vs the 8B's 21.8) — the order-insensitive measure that
+`06-shared-infrastructure.md` argues is primary for figures. Size helps ordering, not
+recognition. State it that way rather than picking the flattering column.
+
+Tesseract's 126-basis row is still missing — that is the one gap left in this table.
 
 ## Comparability groups
 
