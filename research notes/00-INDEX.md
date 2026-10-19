@@ -7,6 +7,8 @@ produced; where a number is provisional or sampled, it says so.
 **Nothing in here has been through a second pair of eyes except the reference verification
 (§6), which was done by looking at all 136 figures individually.**
 
+**The canonical results table is `ocr/OCR_TABLE.md`.** Read that rather than this file.
+
 ## Files
 
 | file | system | status |
@@ -15,61 +17,57 @@ produced; where a number is provisional or sampled, it says so.
 | [02-dots-ocr](02-dots-ocr.md) | dots.ocr 3B (rednote-hilab) | complete, 136/136 — dedicated specialist |
 | [03-ovisocr2](03-ovisocr2.md) | OvisOCR2 | **negative result**, n=34 |
 | [04-gemini](04-gemini.md) | gemini-3.1-flash-lite | quota-capped, 29/136 |
-| [05-qwen3vl-8b](05-qwen3vl-8b.md) | Qwen3-VL-8B-Instruct | **complete, 126/126 — current leader** |
+| [05-qwen3vl-8b](05-qwen3vl-8b.md) | Qwen3-VL-8B-Instruct | complete, 134/136 |
 | [06-shared-infrastructure](06-shared-infrastructure.md) | hardware, flags, metrics, verification, sampling | reference |
-| [07-qwen3.5-4b](07-qwen3.5-4b.md) | qwen3.5-4b-hauhaucs | complete, 126/126 — best bagCER |
-| [08-gemma-4-e4b](08-gemma-4-e4b.md) | Gemma-4-E4B-IT | complete, 125/126 — fastest |
+| [07-qwen3.5-4b](07-qwen3.5-4b.md) | qwen3.5-4b-hauhaucs | complete, 136/136 |
+| [08-gemma-4-e4b](08-gemma-4-e4b.md) | Gemma-4-E4B-IT | 126-basis only — weights deleted |
 | [09-qwen3vl-4b-thinking](09-qwen3vl-4b-thinking.md) | Qwen3-VL-4B-Thinking | **negative result**, n=4 |
 | [10-rapidocr](10-rapidocr.md) | RapidOCR | **dropped — 0/1,478 Bangla words** |
 
-> **Updated 2026-10-19.** §05 was previously recorded as *abandoned at 10/136*. It has since
-> been run to completion and leads the experiment; the abandonment was caused by three harness
-> bugs, not by the model. §07–§10 are new.
+> **Updated 2026-10-19.** §05 was previously recorded as *abandoned at 10/136*; it has since
+> been run to completion. §07–§10 are new. §05 and §07 have been re-run on the primary 136 basis.
 
 ## Headline results
 
-**The single canonical table is `ocr/OCR_TABLE.md` — read that rather than this one.**
-The rows below carry different denominators and are not mutually comparable.
-
-Input-matched on the 136 renders:
-
-| system | n | recall | CER-seq | CER-bag | WER | ANLS-W |
-|---|---|---|---|---|---|---|
-| **dots.ocr** | 136 | **62.1** | 60.1 | 24.5 | **54.1** | **36.6** |
-| **Tesseract** | 136 | 58.5 | **49.7** | 25.6 | 61.2 | 19.4 |
-
-Matched on the 126 verified-clean figures:
+**PRIMARY BASIS is n=136** — every figure carrying a reference, input-matched on the
+Integrated-MM renders. That is the sample that respects VMMU's methodology, and it is what the
+paper reports. The **n=126 verified-clean subset is a robustness check, not a second
+experiment**: the same 136 figures minus 10 that are not OCR items or have no usable reference.
 
 | system | n | recall | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C |
 |---|---|---|---|---|---|---|---|---|---|
-| **qwen3vl-8b** | 126 | **61.7** | **67.5** | **41.2** | 21.8 | **50.1** | **54.0** | **50.0** | **62.3** |
-| **qwen3.5-4b** | 126 | 57.9 | 62.9 | 49.1 | **19.6** | 55.1 | 44.8 | 45.6 | 55.2 |
-| **gemma-4-e4b** | 125 | 51.2 | 54.4 | 65.0 | 29.3 | 57.2 | 33.2 | 33.4 | 41.0 |
-| dots.ocr | 126 | 56.1 | 58.5 | 62.6 | — | — | — | 35.1 | — |
+| **qwen3vl-8b** | 134 | — | 64.1 | 51.0 | 24.9 | 72.6 | **51.3** | **47.2** | **59.3** |
+| **dots.ocr** | 136 | **62.1** | **64.4** | 60.1 | 24.5 | **54.1** | 34.0 | 36.6 | 45.5 |
+| Tesseract `ben+eng` | 136 | 58.5 | 59.4 | **49.7** | 25.6 | 61.2 | 34.2 | 19.4 | 34.9 |
+| **qwen3.5-4b** | 136 | — | 58.5 | 61.5 | 24.4 | 85.8 | 41.7 | 42.5 | 51.5 |
 
-Smaller, non-matched runs:
+Robustness check (n=126): qwen3vl-8b F1 67.5 / ANLS-C 62.3 · qwen3.5-4b 62.9 / 55.2 ·
+dots.ocr 58.5 · Tesseract 59.4 / 34.9.
 
-| system | n | recall | CER-seq | CER-bag | WER | BLEU | ANLS-W |
-|---|---|---|---|---|---|---|---|
-| gemini-3.1-flash-lite | 29 | **85.2** | 27.2 | 26.5 | 36.5 | 57.5 | — |
-| OvisOCR2 | 34 | 5.3 | — | 88.6 | 95.0 | 1.1 | 0.0 |
-| qwen3vl-4b-thinking | 4 | 25.0 | — | 71.2 | — | — | — |
+Smaller standalone runs: gemini-3.1-flash-lite n=29 F1 78.9 · OvisOCR2 n=34 recall 5.3% ·
+qwen3vl-4b-thinking n=4 F1 25.0 · **RapidOCR 0 of 1,478 Bangla words** (70.2% on Latin).
 
 ## Four findings that survived everything
 
-**1. A general VLM beats a dedicated OCR specialist.** qwen3vl-8b beats dots.ocr on F1
-(67.5 vs 58.5), CER-seq (41.2 vs 62.6) and ANLS-W (50.0 vs 35.1) *on the same 126 basis*. The
-specialist is not earning its place on this workload.
+**1. VLM and OCR specialist split by metric, and the primary basis is what reveals it.**
+On the same 136 figures qwen3vl-8b beats dots.ocr on BLEU (+17.3), ANLS-C (+13.8), ANLS-W
+(+10.6) and CER-seq (−9.1), while dots.ocr wins F1 (+0.3), bagCER (−0.4) and **WER (−18.5)**.
+The VLM wins on sentence-level similarity; the specialist wins on word-level. This is the same
+dissociation already documented between dots.ocr and Tesseract in §02.
 
-**2. Scaling holds, with one honest exception.** 8B beats 4B on F1 (+4.6), CER-seq (−7.9) and
-ANLS-C (+7.1) — but the **4B wins bagCER**, 19.6 against 21.8. bagCER is the order-insensitive
-measure and the one `06` argues is primary for figures. So: size helps ordering, not
-recognition. State it that way rather than picking the flattering column.
+**On the 126 subset the same comparison looks like a clean VLM victory (F1 67.5 vs 58.5). The
+conclusion flips between the primary basis and its own robustness check — which is exactly why
+the paper reports on 136.** The 10 removed figures are dominated by no-text and broken-reference
+items that penalise the VLM's verbose style.
 
-**3. ANLS-W is the most discriminative metric available.** On the 136 pair, dots.ocr 36.6
-against Tesseract 19.4 — nearly double, where BLEU is a dead heat (34.0 vs 34.2) and CER-seq
-reverses. ANLS's 0.5 threshold zeroes total misses, and total misses are most of what separates
-these systems.
+**2. Scaling holds, with one honest exception.** On 136, 8B beats 4B on F1 (+5.6), CER-seq
+(−10.5) and ANLS-C (+7.8) — but the **4B wins bagCER**, 24.4 against 24.9, the
+order-insensitive measure §06 argues is primary for figures. Size helps ordering, not
+recognition.
+
+**3. ANLS-W is the most discriminative metric available.** qwen3vl-8b 47.2 against Tesseract
+19.4, where BLEU is nearly a tie between dots.ocr and Tesseract (34.0 vs 34.2). ANLS's 0.5
+threshold zeroes total misses, and total misses are most of what separates these systems.
 
 **4. Thinking models are not a free upgrade.** `qwen3vl-4b-thinking` returned empty content on
 dense figures at 4096, 8000 and 2000 token budgets alike, while its non-thinking sibling read
@@ -88,9 +86,10 @@ not Bangla capability.
 | gap | why it matters |
 |---|---|
 | **No Vietnamese figure control** | script difficulty and content difficulty cannot be separated |
-| Gemini at 29/136 | the only frontier model is quota-capped |
-| OvisOCR2 at 34/136 | failure is categorical, so a sample characterises it |
+| **gemma-4-e4b has no 136-basis row** | weights deleted 2026-10-19; needs a 5.7 GB re-download |
 | **qwen3vl-8b ran without quantised KV** | its row is a floor, not a ceiling — re-run before citing |
+| **qwen3vl-8b is n=134, not 136** | 2 degenerate empties, `BIO_55f40927` and `CHEM_ca10df22` |
+| Gemini at 29/136 | the only frontier model is quota-capped |
 | RapidOCR config not recorded | not reproducible from the notes |
 | No thinking model reachable via API | the VMMU thinking axis is only testable locally |
 
@@ -99,8 +98,8 @@ The first two are the ones a reviewer will press. Neither is a code change.
 ## Reading order for writing
 
 1. `06` §metrics, §reference verification, §sample design — these are Method
-2. `05` + `07` — the matched comparison, scaling, and the specialist-beaten result
-3. `02` + `01` — the 136 pair and the word/character dissociation
+2. `05` + `07` — the matched comparison, scaling, and the word-vs-sentence dissociation
+3. `02` + `01` — the 136 pair and the word/character dissociation (same shape)
 4. `03`, `09`, `10` — three negative results, one paragraph each
 5. `04` — the frontier-model anchor, and how it reframes the classical-OCR result
 6. `08` — speed versus accuracy
