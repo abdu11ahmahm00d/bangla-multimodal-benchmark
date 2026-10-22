@@ -4,14 +4,12 @@ import io, json, os, sys
 OUT = r'C:\Users\YourName\Documents\3rd_paper\ocr'
 rows = json.load(open(os.path.join(OUT, 'full_table.json'), encoding='utf-8'))
 
-ORDER = ['gemini-3.1-flash-lite', 'gemini-2.5-flash', 'qwen3vl-8b',
-         'qwen3.5-4b-hauhaucs', 'gemma-4-e4b', 'qwen3vl-4b-thinking',
+ORDER = ['gemini-3.1-flash-lite', 'qwen3vl-8b',
+         'qwen3.5-4b-hauhaucs', 'gemma-4-e4b',
          'nanonets-ocr2-3b', 'ovisocr2', 'dots.ocr', 'RapidOCR',
          'Tesseract ben+eng']
 NOTE = {
     'gemini-3.1-flash-lite': 'quota-capped, partial run',
-    'gemini-2.5-flash': 'quota-capped, 1 figure only',
-    'qwen3vl-4b-thinking': 'negative result, thinking consumed the token budget',
     'ovisocr2': 'partial run, 62% runaway output',
     'RapidOCR': 'dropped: 0 of 1478 Bangla words recovered',
     'Tesseract ben+eng': 'two rows: figure-only and page-render runs',

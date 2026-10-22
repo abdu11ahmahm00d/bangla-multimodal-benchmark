@@ -11,11 +11,9 @@ The benchmark's real question: **can the model read a Bangla figure?** A page-pr
 | system | kind | n | produces | recall | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | gemini-3.1-flash-lite | closed VLM (quota-capped) | 28 | mixed | 90.4 | 43.6 | 348.4 | 4.2 | 301.3 | 23.6 | 4.6 | 6.9 |
-| gemini-2.5-flash | closed VLM (quota-capped) | 1 | page | 33.3 | 23.1 | 115.1 | 37.4 | 116.7 | 2.2 | 0.0 | 0.0 |
 | qwen3vl-8b | general 8B VLM (local) | 134 | figure | 59.0 | 59.4 | 184.7 | 28.3 | 205.6 | 47.5 | 43.7 | 54.9 |
 | qwen3.5-4b-hauhaucs | general 4B VLM (local) | 136 | figure | 56.6 | 55.3 | 159.6 | 27.0 | 197.5 | 39.4 | 40.1 | 48.5 |
 | gemma-4-e4b | general 4B VLM (local) | 125 | figure | 52.2 | 51.2 | 315.7 | 31.1 | 197.1 | 31.2 | 31.3 | 38.4 |
-| qwen3vl-4b-thinking | general 4B VLM, thinking (local) | 2 | figure | 50.0 | 50.0 | 118.9 | 42.5 | 104.2 | 50.0 | 50.0 | 50.0 |
 | nanonets-ocr2-3b | OCR specialist 3B (local) | 136 | figure | 40.8 | 40.9 | 136.4 | 41.3 | 139.5 | 29.7 | 29.1 | 35.9 |
 | ovisocr2 | OCR specialist (local) | 34 | figure | 15.4 | 14.9 | 84.1 | 74.7 | 89.3 | 5.5 | 3.3 | 11.6 |
 | dots.ocr | OCR specialist 3B (local) | 136 | page | 31.7 | 17.6 | 516.1 | 37.0 | 391.0 | 7.2 | 2.7 | 3.2 |
@@ -30,11 +28,9 @@ A **different task**: reproduce everything printed on the page. A figure-produci
 | system | kind | n | produces | recall | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | gemini-3.1-flash-lite | closed VLM (quota-capped) | 28 | mixed | 95.4 | 93.6 | 10.4 | 3.2 | 13.8 | 87.1 | 87.6 | 89.4 |
-| gemini-2.5-flash | closed VLM (quota-capped) | 1 | page | 69.4 | 61.6 | 39.8 | 35.2 | 48.9 | 35.9 | 51.1 | 60.2 |
 | qwen3vl-8b | general 8B VLM (local) | 134 | figure | 22.1 | 29.8 | 123.4 | 72.7 | 131.2 | 9.2 | 5.8 | 8.1 |
 | qwen3.5-4b-hauhaucs | general 4B VLM (local) | 136 | figure | 21.9 | 29.0 | 108.4 | 71.2 | 120.2 | 8.9 | 4.0 | 5.2 |
 | gemma-4-e4b | general 4B VLM (local) | 125 | figure | 19.7 | 26.2 | 145.2 | 72.7 | 124.8 | 7.3 | 4.2 | 4.5 |
-| qwen3vl-4b-thinking | general 4B VLM, thinking (local) | 2 | figure | 3.8 | 6.4 | 95.1 | 90.1 | 96.6 | 0.0 | 0.0 | 0.0 |
 | nanonets-ocr2-3b | OCR specialist 3B (local) | 136 | figure | 17.1 | 22.8 | 102.9 | 74.6 | 106.6 | 7.7 | 4.6 | 6.4 |
 | ovisocr2 | OCR specialist (local) | 34 | figure | 5.8 | 7.4 | 91.3 | 89.7 | 95.4 | 0.8 | 0.0 | 0.0 |
 | dots.ocr | OCR specialist 3B (local) | 136 | page | 71.0 | 74.0 | 35.3 | 23.6 | 36.3 | 56.0 | 58.5 | 62.3 |
@@ -54,11 +50,9 @@ A **different task**: reproduce everything printed on the page. A figure-produci
 | system | run | note |
 |---|---|---|
 | gemini-3.1-flash-lite | 28 of 136 | quota-capped, partial run |
-| gemini-2.5-flash | 1 of 136 | quota-capped, 1 figure only |
 | qwen3vl-8b | 134 of 136 | complete |
 | qwen3.5-4b-hauhaucs | 136 of 136 | complete |
 | gemma-4-e4b | 125 of 136 | complete |
-| qwen3vl-4b-thinking | 2 of 136 | negative result, thinking consumed the token budget |
 | nanonets-ocr2-3b | 136 of 136 | complete |
 | ovisocr2 | 34 of 136 | partial run, 62% runaway output |
 | dots.ocr | 136 of 136 | complete |

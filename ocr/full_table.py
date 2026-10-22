@@ -52,16 +52,12 @@ SYSTEMS = [
     ('gemini-3.1-flash-lite',   'closed VLM (quota-capped)',
      lambda: load_run('vlm_ocr_run.json',
                       model_filter='gemini-3.1-flash-lite-preview')),
-    ('gemini-2.5-flash',        'closed VLM (quota-capped)',
-     lambda: load_run('vlm_ocr_run.json', model_filter='gemini-2.5-flash')),
     ('qwen3vl-8b',              'general 8B VLM (local)',
      lambda: load_run('qwen3vl-8b_ocr.json')),
     ('qwen3.5-4b-hauhaucs',    'general 4B VLM (local)',
      lambda: load_run('qwen3.5-4b-hauhaucs_ocr.json')),
     ('gemma-4-e4b',             'general 4B VLM (local)',
      lambda: load_run('gemma-4-e4b_ocr.json')),
-    ('qwen3vl-4b-thinking',     'general 4B VLM, thinking (local)',
-     lambda: load_run('qwen3vl-4b-thinking_ocr.json')),
     ('nanonets-ocr2-3b',        'OCR specialist 3B (local)',
      lambda: load_run('nanonets-ocr2-3b_ocr.json')),
     ('ovisocr2',                'OCR specialist (local)',
@@ -78,6 +74,10 @@ SYSTEMS = [
      lambda: {k: v.get('tesseract_integrated', '') for k, v in SUBR.items()
               if v.get('tesseract_integrated') and k in FIGREF}),
 ]
+# Excluded from the table, with the reason recorded:
+#   qwen3vl-4b-thinking  n=2, thinking consumed the token budget and returned empty
+#   gemini-2.5-flash      n=1, quota-capped
+# Their run files are kept on disk so the negative results stay auditable.
 
 
 def scope(hyps):
