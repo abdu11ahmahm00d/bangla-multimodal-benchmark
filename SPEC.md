@@ -1,4 +1,4 @@
-# SPEC — OCR section completion and positioning
+﻿# SPEC — OCR section completion and positioning
 
 **Date:** 2026-10-12
 **Status:** approved in principle; execution not started
@@ -73,8 +73,11 @@ inputs, dots.ocr scores 58.1% recall against Tesseract's 14.7% — not the 54.2%
   cross-script degradation.
 - [x] VLM contender table re-anchored: Gemini 27.2 sits between IndicVisionBench Bengali
   and our classical systems, consistent with partial bridging on harder content.
-- [ ] Micro-fix outstanding: the Tesseract `same figures` row in the VLM table still
-  reflects the n=28 subset; Gemini is now n=29. Re-score on the identical 29 before quoting.
+- [x] **Superseded.** The whole table was rebuilt with one consistent reference set and
+      correct per-system n. The Gemini rows are now split by model
+      (gemini-3.1-flash-lite n=28, gemini-2.5-flash n=1), and every system is scored
+      against BOTH the figure-only and the page reference. See `ocr/OCR_TABLE.md` and
+      `research notes/13-reference-artefact.md`.
 
 ## 4. RIBES (conditional)
 
@@ -119,16 +122,79 @@ inputs, dots.ocr scores 58.1% recall against Tesseract's 14.7% — not the 54.2%
 
 ## 7. Ethics and positioning
 
-- [ ] Follow ChitroJera's Ethical Statement structure: disclose that an LLM (Gemini) was used
+- [x] Follow ChitroJera's Ethical Statement structure: disclose that an LLM (Gemini) was used
       for reference transcription and question drafting, name the ACL AI Assistance policy, and
       record human verification counts.
-- [ ] State the standard-Bangla-only scope as a limitation, citing BanglaVerse's finding that
+- [x] State the standard-Bangla-only scope as a limitation, citing BanglaVerse's finding that
       standard-Bangla-only evaluation **overestimates** capability relative to dialects.
-- [ ] Use ChitroJera Table 1 and BanglaVerse Table 1 to evidence the translation-critique:
+- [x] Use ChitroJera Table 1 and BanglaVerse Table 1 to evidence the translation-critique:
       prior Bangla VQA is translated from English, so it measures translation quality rather
       than Bangla capability. Connect to VMMU's own -2.3pp translation result.
 
----
+### 7.1 Draft ethical statement (for the paper)
+
+**Sources and licensing.** All figures originate in Bangladesh National Curriculum and
+Technical Board (NCTB) Class 9-10 textbooks, obtained from the board's public
+distribution. The corpus is used for academic research under fair dealing for
+non-commercial research and is not redistributed with the paper; the reproduction
+recipe (`pipeline/`, `ocr/`, `formats/`) regenerates it from the official source.
+Mirroring VMMU's practice, which relies on Vietnam's IP Law Article 25 for
+research use.
+
+**Human contribution.** Questions and four options were written by student
+annotators: Nuha 591, Jinar 576, Maria 342, Meem 39 — 1,548 questions. The
+remaining 3 are the worked template the authors produced to show the annotators
+the required format, and are not independent data. Annotators worked from a
+structured template and had their output checked by the authors.
+
+**AI assistance, disclosed.** The reference transcription used as the OCR
+ground truth was machine-generated and then checked by eye:
+
+- **Machine-generated:** 128 of the 136 scored figures have a reference with a
+  recorded Gemini provenance (113 from `gemini-3.1-flash-lite-preview`, 11 from
+  `gemini-2.5-flash`, 4 from `gemini-flash-latest`). A further 8 carry a
+  reference whose generating model was not recorded.
+- **Human-verified:** 26 of 136 references were checked word by word against the
+  figure by a human reader. Verdicts: 20 `ok`, 5 `partial` (omission,
+  truncation, header mismatch or a single-token slip), 1 `unreadable` — an
+  illegible figure, excluded from scoring rather than counted as a defect.
+- **Consequence for the numbers, stated plainly.** The measured reference
+  defect rate is **19%** (5 of 26 checked). Because most defects are
+  single-token slips or truncation on figures with little text — not wholesale
+  omission of dense diagrams — the defect inflates every system's error rate
+  rather than biasing one. We therefore report CER as an **upper bound** on error
+  and the verified-clean n=126 subset as a **robustness check**; the ordering and
+  the magnitudes hold on both bases.
+- Under the ACL AI Assistance policy, use of the models above for transcription
+  and for drafting is disclosed here; the analysis, the code, and the
+  verification decisions are the authors'.
+
+**Scope limitation — standard Bangla only.** This corpus is standard Bangla.
+BanglaVerse reports that *"evaluating only standard Bangla overestimates true
+model capability"*, with statistically significant paired drops under dialectal
+variation and the largest degradation in caption generation. Our figures come
+from formal school textbooks, which are themselves standard-Bangla registers. We
+therefore measure performance on the language our data contains, and make no
+claim about dialectal Bangla.
+
+**Positioning against prior Bangla VQA.** Prior Bangla VQA datasets are
+translated from English, not authored in Bangla. ChitroJera's Table 1 documents
+this directly for Bengali VQA v1 (5,000 items, English-derived, Google-Translate
+annotated), Bengali CLEVR (12,291 items) and Bengali VQA 2.0 (13,046 items) —
+alongside BanglaVerse, which is authored and contains ~32.2K artifacts across
+nine domains, four languages and five dialects. A benchmark built by translating
+English VQA measures translation quality as much as Bangla capability, and
+VMMU found the same effect in Vietnamese: translating the benchmark into the
+target language **cost 2.3 points** rather than helping.
+
+This work is distinct on three axes: the items are **authored in Bangla** from
+Bangladesh curriculum sources rather than translated; the questions are
+**four-option multiple choice** with an explicit answer key, where the prior
+Bangla VQA datasets are binary or free-form; and it runs **VMMU's four-format
+ablation** (text-only, text-in-image, split-MM, integrated-MM) on Bangla, which
+no prior Bangla benchmark does. BanglaVerse and ChitroJera remain the closest
+works, and both are cited as such.
+
 
 ## 8. Explicitly out of scope
 

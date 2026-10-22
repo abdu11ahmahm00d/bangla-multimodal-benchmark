@@ -48,7 +48,7 @@ MCQ accuracy study.
 1. **Scaling holds.** 8B beats 4B on every metric except bagCER (21.8 vs 19.6), where the
    smaller model is marginally better. F1 +4.6, CER-seq −7.9, ANLS-C +7.1. The task has not
    saturated at 4B.
-2. **A general VLM beats a dedicated OCR specialist.** qwen3vl-8b beats dots.ocr on F1
+2. **CORRECTED — the earlier claim was a reference artefact.** A single metric was scoring two different behaviours, so the ranking flipped with the reference. Measured per region: dots.ocr and Tesseract transcribe the WHOLE PAGE (90.1% question-token recall, 3.8/4 option labels found) while the VLMs read the FIGURE and ignore the surrounding text (5.5% question-token recall, 64.6% figure-token recall). On the figure-only reference (VMMU-aligned) qwen3vl-8b leads at F1 59.4 and dots.ocr scores 17.6; on the page reference dots.ocr leads at 74.0 and qwen3vl-8b scores 32.2. **Neither table is wrong; they measure different tasks.** See `research notes/13-reference-artefact.md`.
    (67.5 vs 64.4), CER-seq (41.2 vs 60.1), BLEU (54.0 vs 34.0) and ANLS-C (62.3 vs 45.5).
    The specialist is not worth its size on this workload.
 
