@@ -1,0 +1,818 @@
+{
+ "BGS_350b6fd1": {
+  "hyp": "1914-1918\n1939-1945",
+  "ct": 20,
+  "finish": "stop",
+  "secs": 6.8
+ },
+ "BGS_a7fe4f76": {
+  "hyp": "A\nB\nC",
+  "ct": 6,
+  "finish": "stop",
+  "secs": 7.0
+ },
+ "BGS_de095fb7": {
+  "hyp": "ব্যাস: ৪৮৫০ কি.মি.  ->  সূর্য থেকে দূরত্ব: ৫.৮ কোটি কি.মি.  ->  ক্ষুদ্রতম গ্রহ",
+  "ct": 85,
+  "finish": "stop",
+  "secs": 13.1
+ },
+ "BIO_0554c672": {
+  "hyp": "শ্বাস গ্রহণ বা প্রশ্বাল\nবক্ষ (প্রসারিত)\nফুসফুস\nমধ্যজ্ঞা (সংকুচিত)\nশ্বাস তাগ বা নিঃশ্বাস\nবক্ষ (সংকুচিত)\nফুসফুস\nমধ্যজ্ঞা (প্রসারিত)",
+  "ct": 131,
+  "finish": "stop",
+  "secs": 12.8
+ },
+ "BIO_063c0779": {
+  "hyp": "C₆H₁₂O₆ এনজাইম লুকোজ\n→ 2C₂H₅OH + 2CO₂ + শক্তি (56 k Cal / Mole)\nইথাইল অ্যালকোহল",
+  "ct": 72,
+  "finish": "stop",
+  "secs": 7.4
+ },
+ "BIO_066a2b17": {
+  "hyp": "<table>\n  <thead>\n    <tr>\n      <th colspan=\"4\">পূর্ববয়স্ক পুরুষ</th>\n      <th colspan=\"4\">পূর্ববয়স্ক নারী</th>\n    </tr>\n    <tr>\n      <th>খাদ্যশস্যের নাম</th>\n      <th>পরিশ্রমহীন (গ্রাম)</th>\n      <th>মোটামুটি পরিশ্রমী (গ্রাম)</th>\n      <th>পরিশ্রমী (গ্রাম)</th>\n      <th>পরিশ্রমহীন (গ্রাম)</th>\n      <th>মোটামুটি পরিশ্রমী (গ্রাম)</th>\n      <th>পরিশ্রমী (গ্রাম)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>শিম/বরবটি</td>\n      <td>20</td>\n      <td>25</td>\n      <td>30</td>\n      <td>20</td>\n      <td>22.5</td>\n      <td>25</td>\n    </tr>\n    <tr>\n      <td>ডিম মাছ/মাংস</td>\n      <td>1টি 30</td>\n      <td>1টি 30</td>\n      <td>1টি 30</td>\n      <td>1টি 30</td>\n      <td>1টি 30</td>\n      <td>1টি 30</td>\n    </tr>\n    <tr>\n      <td>পাতাযুক্ত শাক</td>\n      <td>40</td>\n      <td>40</td>\n      <td>40</td>\n      <td>100</td>\n      <td>100</td>\n      <td>150</td>\n    </tr>\n    <tr>\n      <td>অন্যান্য সবজি</td>\n      <td>60</td>\n      <td>70</td>\n      <td>80</td>\n      <td>40</td>\n      <td>40</td>\n      <td>100</td>\n    </tr>\n    <tr>\n      <td>আলু</td>\n      <td>50</td>\n      <td>60</td>\n      <td>80</td>\n      <td>50</td>\n      <td>50</td>\n      <td>60</td>\n    </tr>\n    <tr>\n      <td>দুধ</td>\n      <td>150</td>\n      <td>200</td>\n      <td>250</td>\n      <td>100</td>\n      <td>150</td>\n      <td>200</td>\n    </tr>\n    <tr>\n      <td>তেল/চর্বি</td>\n      <td>45</td>\n      <td>50</td>\n      <td>70</td>\n      <td>25</td>\n      <td>30</td>\n      <td>45</td>\n    </tr>\n    <tr>\n      <td>চিনি/গুড়</td>\n      <td>30</td>\n      <td>35</td>\n      <td>55</td>\n      <td>20</td>\n      <td>20</td>\n      <td>40</td>\n    </tr>\n  </tbody>\n</table>",
+  "ct": 942,
+  "finish": "stop",
+  "secs": 42.3
+ },
+ "BIO_09eaa46d": {
+  "hyp": "<table>\n   <thead>\n    <tr>\n     <td>\n      <b>\n       খাদ্যভের নাম (100 গ্রাম)\n      </b>\n     </td>\n     <td>\n      <b>\n       শক্তি (কিলোক্যালরি)\n      </b>\n     </td>\n    </tr>\n   </thead>\n   <tbody>\n    <tr>\n     <td>\n      চাল\n     </td>\n     <td>\n      346\n     </td>\n    </tr>\n    <tr>\n     <td>\n      গম (আটা)\n     </td>\n     <td>\n      341\n     </td>\n    </tr>\n    <tr>\n     <td>\n      ছোলা\n     </td>\n     <td>\n      360\n     </td>\n    </tr>\n    <tr>\n     <td>\n      মসুর\n     </td>\n     <td>\n      343\n     </td>\n    </tr>\n    <tr>\n     <td>\n      গাজর\n     </td>\n     <td>\n      48\n     </td>\n    </tr>\n    <tr>\n     <td>\n      গোল আলু\n     </td>\n     <td>\n      97\n     </td>\n    </tr>\n    <tr>\n     <td>\n      কলমিশক\n     </td>\n     <td>\n      28\n     </td>\n    </tr>\n    <tr>\n     <td>\n      পুঁইশাক\n     </td>\n     <td>\n      26\n     </td>\n    </tr>\n    <tr>\n     <td>\n      কুমড়া (ছোট)\n     </td>\n     <td>\n      60\n     </td>\n    </tr>\n    <tr>\n     <td>\n      বেগুন\n     </td>\n     <td>\n      24\n     </td>\n    </tr>\n    <tr>\n     <td>\n      ফুলকপি\n     </td>\n     <td>\n      30\n     </td>\n    </tr>\n    <tr>\n     <td>\n      বাঁধাকপি\n     </td>\n     <td>\n      27\n     </td>\n    </tr>\n    <tr>\n     <td>\n      বরবটি\n     </td>\n     <td>\n      26\n     </td>\n    </tr>\n    <tr>\n     <td>\n      খাদ্যভের নাম (100 গ্রাম)\n     </td>\n     <td>\n      শক্তি (কিলোক্যালরি)\n     </td>\n    </tr>\n    <tr>\n     <td>\n      শিম\n     </td>\n     <td>\n      96\n     </td>\n    </tr>\n    <tr>\n     <td>\n      ইলিশ মাছ\n     </td>\n     <td>\n      273\n     </td>\n    </tr>\n    <tr>\n     <td>\n      কাতলা মাছ\n     </td>\n     <td>\n      111\n     </td>\n    </tr>\n    <tr>\n     <td>\n      চিংড়ি\n     </td>\n     <td>\n      89\n     </td>\n    </tr>\n    <tr>\n     <td>\n      গরুর মাংস\n     </td>\n     <td>\n      114\n     </td>\n    </tr>\n    <tr>\n     <td>\n      ঠিম\n     </td>\n     <td>\n      173\n     </td>\n    </tr>\n    <tr>\n     <td>\n      মুরগির মাংস\n     </td>\n     <td>\n      109\n     </td>\n    </tr>\n    <tr>\n     <td>\n      খাসির মাংস\n     </td>\n     <td>\n      194\n     </td>\n    </tr>\n    <tr>\n     <td>\n      গরুর দুধ\n     </td>\n     <td>\n      67\n     </td>\n    </tr>\n    <tr>\n     <td>\n      মায়ের দুধ (মানুষ)\n     </td>\n     <td>\n      65\n     </td>\n    </tr>\n    <tr>\n     <td>\n      গরুর দুধের ঘি\n     </td>\n     <td>\n      900\n     </td>\n    </tr>\n    <tr>\n     <td>\n      রান্নার তেল\n     </td>\n     <td>\n      900\n     </td>\n    </tr>\n   </tbody>\n  </table>",
+  "ct": 1194,
+  "finish": "stop",
+  "secs": 77.4
+ },
+ "BIO_0a23e1ba": {
+  "hyp": "<table>\n  <tr>\n    <th>বিএমআই মান</th>\n    <th>করণীয়</th>\n  </tr>\n  <tr>\n    <td>18.5-এর নিচে</td>\n    <td>শরীরের ওজন কম। পরিমিত খাদ্যগ্রহণ করে ওজন বাড়াতে হবে।</td>\n  </tr>\n  <tr>\n    <td>18.5-24.9</td>\n    <td>সুস্বাস্থ্যের আদর্শ মান।</td>\n  </tr>\n  <tr>\n    <td>25-29.9</td>\n    <td>শরীরের ওজন অতিরিক্ত। ব্যায়াম করে অতিরিক্ত ওজন কমানো প্রয়োজন।</td>\n  </tr>\n  <tr>\n    <td>30-34.9</td>\n    <td>মোটা হওয়ার প্রথম স্তর। বেছে খাদ্যগ্রহণ ও ব্যায়াম করা প্রয়োজন।</td>\n  </tr>\n  <tr>\n    <td>35-39.9</td>\n    <td>মোটা হওয়ার দ্বিতীয় স্তর। পরিমিত খাদ্যগ্রহণ ও ব্যায়াম করা প্রয়োজন।</td>\n  </tr>\n  <tr>\n    <td>40 এর উপরে</td>\n    <td>অতিরিক্ত মোটাত্মা। মৃত্যুবুঁকির আশকা। ডাক্তারের পরামর্শের প্রয়োজন।</td>\n  </tr>\n</table>",
+  "ct": 596,
+  "finish": "stop",
+  "secs": 38.4
+ },
+ "BIO_0dc9ed0b": {
+  "hyp": "<img>Illustration of a scientific apparatus, likely a microscope, with a base, a column, and a stage with a lens. The image is framed with a black border.</img>",
+  "ct": 39,
+  "finish": "stop",
+  "secs": 8.3
+ },
+ "BIO_0ed3fe13": {
+  "hyp": "<mermaid>\ngraph TD\n    A[\"বাকুতজের উপাদানসমূহ\"] --> B[\"জন্তু উপাদান\"]\n    A --> C[\"তৌত উপাদান\"]\n    A --> D[\"জীব উপাদান\"]\n\n    B --> E[\"অজৈব বস্তু\"]\n    B --> F[\"জৈব বস্তু\"]\n\n    D --> G[\"উৎপাদক\"]\n    D --> H[\"খানক\"]\n    D --> I[\"বিয়াজক\"]\n\n    G --> J[\"তুণকোজী (১ম শতরের খাদক)\"]\n    G --> K[\"মাসোশী (২য় শতরের খাদক)\"]\n    G --> L[\"ওয়া শতরের খাদক\"]\n    G --> M[\"সর্বোচ্চ খাদক\"]\n</mermaid>",
+  "ct": 265,
+  "finish": "stop",
+  "secs": 28.3
+ },
+ "BIO_0fe596e1": {
+  "hyp": "**Human Skeleton Diagram**\n\n**Upper Body (Head, Neck, chest, shoulders, arms, hands, wrists, elbows, shoulders, hips, legs, feet, ankles, knees, ankles, feet, toes, hands, wrists, elbows, shoulders, hips, legs, feet, toes)**\n\n*   **Head**\n    *   কার্নিটিকা (Carnitine)\n    *   মাছিলা (maxilla)\n    *   মাতিকাল (mandible)\n*   **Neck**\n    *   বক্সার্পিচর (boxer's punch)\n    *   ক্রোটি (crochi)\n*   **Shoulder**\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্পিচর (boxer's punch)\n    *   বাক্সার্",
+  "ct": 2000,
+  "finish": "length",
+  "secs": 144.2
+ },
+ "BIO_17867832": {
+  "hyp": "নমুনা টিসু\nনমুনা টিসু কলালার স্থাপন\nকলালার তৈরি\nঅনুভূতা তৈরির জন্য কলালার থেকে অল্লো করা কেস\nপ্রাথমিক পরিবেশে শাখা পাত্রগুলোর জন্য মাটিতে স্থানান্তর\nমুদ্রু উৎপন্নকারী বালার\nঅনুভূতা",
+  "ct": 197,
+  "finish": "stop",
+  "secs": 28.8
+ },
+ "BIO_18fa1b33": {
+  "hyp": "করোটি\nকরপাস ক্যালোসাম\nমধ্যমস্তিষ্ক\nসুসুস্থা কাঠ\nসেরিত্রাম\nখ্যালামাস\nহাইপোথ্যালামাস\nসেরিকোলাম\nপনস\nমেডুলা অবলগোটা\nঅপ্রস্তুত মস্তিষ্ক\nপশ্চাত মস্তিষ্ক",
+  "ct": 156,
+  "finish": "stop",
+  "secs": 19.4
+ },
+ "BIO_20c2c908": {
+  "hyp": "পার্শ্বপাত্তির খাদ্য ও অক্সিজেন পার্তুলে বহনকারী ধরনি\nCO₂ ও অন্যান্য বহনশার্য আকৃতি রয়েছে ক্যানিস্কা\nপার্শ্বপাত্তির রেখে পূর্ণ প্রকাশ\nপার্তুলে বহনশার্য বহনকারী ধরনি\nপার্তুলে থেকে খাদ্য ও অক্সিজেন বহনকারী সিঙ্গা",
+  "ct": 220,
+  "finish": "stop",
+  "secs": 26.1
+ },
+ "BIO_233153d0": {
+  "hyp": "স্পোরোকাইট (2n)\nপ্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয়ের প্রাপ্তবয",
+  "ct": 2000,
+  "finish": "length",
+  "secs": 180.0
+ },
+ "BIO_244d2b9f": {
+  "hyp": "মন্থিতক\nমেরুরজ্বু\nশ্রায়",
+  "ct": 28,
+  "finish": "stop",
+  "secs": 8.4
+ },
+ "BIO_25a5e8dc": {
+  "hyp": "মহাথরনি\nহৃদয়বৃত্তির ব্যবস্থা\nভাল অলিপ্ত\nট্রাইকাসপিড তালাক\nনিম্ন মহাশিরা\nভাল নিলারা\nবাম অলিপ্ত\nনাইকাসপিড তালাক\nবাম নিলার",
+  "ct": 124,
+  "finish": "stop",
+  "secs": 19.1
+ },
+ "BIO_3dbaf513": {
+  "hyp": "রাজ্য (Kingdom)\nপর্ব (Phylum) / বিভাগ (Division)\nশ্রেণি (Class)\nবর্গ (Order)\nগোত্র (Family)\nগণ (Genus)\nপ্রজাতি (Species)",
+  "ct": 69,
+  "finish": "stop",
+  "secs": 16.6
+ },
+ "BIO_55d67a7e": {
+  "hyp": "পরাশেন্দু\nপর্বতমুক্ত\nপরাখনালিকা\nতিথক\nপরিশ্রম\nপ্রাণানো\nতিথকমুল\nসৃষ্টপ্রথম চিন্তা (নিউক্লিয়াস)\nপ্রতিশাদ কোষ\nনেকোরি নিউক্লিয়াস\nমুখালি\nতিথক\nসহকারী কোষ\nঅন্তর্গতক\nবর্ধিতক\nতিথকগুলু\nতিথকনাভি\nতিথকলাভী",
+  "ct": 207,
+  "finish": "stop",
+  "secs": 27.1
+ },
+ "BIO_55f40927": {
+  "hyp": "<img>Three sequential illustrations showing a plant with green seeds sprouting from a yellow soil. The first image shows the plant in the soil. The second image shows a black bird with a green seed in its beak, flying over the plant. The third image shows the plant with the seed now sprouted.</img>",
+  "ct": 65,
+  "finish": "stop",
+  "secs": 13.4
+ },
+ "BIO_59001526": {
+  "hyp": "শেখাল\nজুপ্রাংকটন\nবড় মাছ\nছোট মাছ\nবাজ পাখি",
+  "ct": 45,
+  "finish": "stop",
+  "secs": 14.4
+ },
+ "BIO_620bf839": {
+  "hyp": "নিচ্ছুল\nমূল\n(ক)\n(ব)",
+  "ct": 21,
+  "finish": "stop",
+  "secs": 14.2
+ },
+ "BIO_658b9459": {
+  "hyp": "জনন মাত্রকোষ (2n)\n(n)\n(n)\n(n)\n(n)\n(n)",
+  "ct": 28,
+  "finish": "stop",
+  "secs": 12.4
+ },
+ "BIO_67ea30a1": {
+  "hyp": "হাইপोথালামাস\nপিটুইটারি\nথাইরয়েড\nপ্যারাথিয়েড\nথাইমাস\nঅ্যাড্রেনাল\nঅপ্লাশয়\nগর্ভাশয়\nশুক্রাশয়",
+  "ct": 99,
+  "finish": "stop",
+  "secs": 20.3
+ },
+ "BIO_68353e0b": {
+  "hyp": "নালিকা গঞ্জারা\nমুখ গঞ্জারা\nগলবিল\nঅন্নালি\nভায়াজ্ঞাম\nপাকস্থলী\nঅঞ্চলপায়\nকেশনা\nমলাশয়\nপ্রতুজিন্দু\nসিকাম\nঅ্যাপেনডিক্স\nইলিয়াম",
+  "ct": 134,
+  "finish": "stop",
+  "secs": 20.8
+ },
+ "BIO_69fe7738": {
+  "hyp": "মাতা পিতা\nগ্যামেন্ট\nF1. উত্তিদ\n(সকলই লম্বা)\nF2. উত্তিদ\n(তিন তাপ লম্বা,\nএকতাগ খাটো)\n<table>\n  <tr>\n    <td></td>\n    <td>t</td>\n    <td>t</td>\n  </tr>\n  <tr>\n    <td>T</td>\n    <td>Tt</td>\n    <td>Tt</td>\n  </tr>\n  <tr>\n    <td>T</td>\n    <td>Tt</td>\n    <td>Tt</td>\n  </tr>\n</table>",
+  "ct": 177,
+  "finish": "stop",
+  "secs": 26.5
+ },
+ "BIO_728dadfd": {
+  "hyp": "(১) কালিশের প্রসারণ\n(২) কালিশের আরাসেল\n(৩) কালিশের সাকেরান\n(৪) কালিশের সাকেরান\n(৫) কালিশের সাকেরান\n(৬) কালিশের সাকেরান\n(৭) কালিশের সাকেরান\n(৮) কালিশের সাকেরান\n(৯) কালিশের সাকেরান\n(১০) কালিশের সাকেরান\n(১১) কালিশের সাকেরান\n(১২) কালিশের সাকেরান\n(১৩) কালিশের সাকেরান\n(১৪) কালিশের সাকেরান\n(১৫) কালিশের সাকেরান\n(১৬) কালিশের সাকেরান\n(১৭) কালিশের সাকেরান\n(১৮) কালিশের সাকেরান\n(১৯) কালিশের সাকেরান\n(২০) কালিশের সাকেরান\n(২১) কালিশের সাকেরান\n(২২) কালিশের সাকেরান\n(২৩) কালিশের সাকেরান\n(২৪) কালিশের সাকেরান\n(২৫) কালিশের সাকেরান\n(২৬) কালিশের সাকেরান\n(২৭) কালিশের সাকেরান\n(২৮) কালিশের সাকেরান\n(২৯) কালিশের সাকেরান\n(৩০) কালিশের সাকেরান\n(৩১) কালিশের সাকেরান\n(৩২) কালিশের সাকেরান\n(৩৩) কালিশের সাকেরান\n(৩৪) কালিশের সাকেরান\n(৩৫) কালিশের সাকেরান\n(৩৬) কালিশের সাকেরান\n(৩৭) কালিশের সাকেরান\n(৩৮) কালিশের সাকেরান\n(৩৯) কালিশের সাকেরান\n(৪০) কালিশের সাকেরান\n(৪১) কালিশের সাকেরান\n(৪২) কালিশের সাকেরান\n(৪৩) কালিশের সাকেরান\n(৪৪) কালিশের সাকেরান\n(৪৫) কালিশের সাকেরান\n(৪৬) কালিশের সাকেরান\n(৪৭) কালিশের সাকেরান\n(৪৮) কালিশের সাকেরান\n(৪৯) কালিশের সাকেরান\n(৫০) কালিশের সাকেরান\n(৫১) কালিশের সাকেরান\n(৫২) কালিশের সাকেরান\n(৫৩) কালিশের সাকেরান\n(৫৪) কালিশের সাকেরান\n(৫৫) কালিশের সাকেরান\n(৫৬) কালিশের সাকেরান\n(৫৭) কালিশের সাকেরান\n(৫৮) কালিশের সাকেরান\n(৫৯) কালিশের সাকেরান\n(৬০) কালিশের সাকেরান\n(৬১) কালিশের সাকেরান\n(৬২) কালিশের সাকেরান\n(৬৩) কালিশের সাকেরান\n(৬৪) কালিশের সাকেরান\n(৬৫) কালিশের সাকেরান\n(৬৬) কালিশের সাকেরান\n(৬৭) কালিশের সাকেরান\n(৬৮) কালিশের সাকেরান\n(৬৯) কালিশের সাকেরান\n(৭০) কালিশের সাকেরান\n(৭১) কালিশের সাকেরান\n(৭২) কালিশের সাকেরান\n(৭৩) কালিশের সাকেরান\n(৭৪) কালিশের সাকেরান\n(৭৫) কালিশের সাকেরান\n(৭৬) কালিশের সাকেরান\n(৭৭) কালিশের সাকেরান\n(৭৮) কালিশের সাকেরান\n(৭৯) কালিশের সাকেরান\n(৮০) কালিশের সাকেরান\n(৮১) কালিশের সাকেরান\n(৮২) কালিশের সাকেরান\n(৮৩) কালিশের সাকেরান\n(৮৪) কালিশের সাকেরান\n(৮৫) কালিশের সাকেরান\n(৮৬) কালিশের সাকেরান\n(৮৭) কালিশের সাকেরান\n(৮৮) কালিশের সাক",
+  "ct": 2000,
+  "finish": "length",
+  "secs": 164.2
+ },
+ "BIO_78111d99": {
+  "hyp": "<img>Illustration of a cell with a nucleus, a chromosome, and DNA strands.</img>\nক্লোরোপ্টিল\nহিস্টোলিন\nনিউক্লোজেন\nDNA কোম্পোজিট",
+  "ct": 71,
+  "finish": "stop",
+  "secs": 16.0
+ },
+ "BIO_7982898c": {
+  "hyp": "কূপ\nঢাকি\nঢেসেল\nজাহিশেম ফাহিবার",
+  "ct": 34,
+  "finish": "stop",
+  "secs": 7.4
+ },
+ "BIO_7aedbb64": {
+  "hyp": "<mermaid>\ngraph TD\n    subgraph Chloroplast\n        A[আলো] --> B[আলোকনিন্টার পর্যায়]\n        B --> C[NADP⁺]\n        B --> D[ADP]\n        B --> E[Pi]\n        B --> F[ক্যালভিন চক্র]\n        F --> G[ATP]\n        F --> H[NADPH]\n        F --> I[শর্বণ্যা]\n        F --> J[স্টোমা]\n        J --> K[স্নোটা]\n        K --> L[স্নোটা (হস্তকার বিক্রিয়ার কেন্দ্রস্থল)]\n        L --> M[প্রানামচক্র বা পাইলাক্যোড আলোক বিক্রিয়ার কেন্দ্রস্থল)]\n        M --> N[আলো]\n        N --> O[O₂]\n        O --> P[শর্বণ্যা]\n        P --> F\n    end\n</mermaid>",
+  "ct": 297,
+  "finish": "stop",
+  "secs": 34.8
+ },
+ "BIO_82a58281": {
+  "hyp": "টেনডন\nলিগামেন্ট\nচিত্র ১.০৫: টেনডন ও লিগামেন্ট",
+  "ct": 49,
+  "finish": "stop",
+  "secs": 9.9
+ },
+ "BIO_91925c7e": {
+  "hyp": "<img>Diagram of a knee joint showing the femoral condyle, tibial plateau, and menisci. Labels include: \"মেনিস্কুস\" (Meniscus), \"পেরিয়েক্সিয়াম\" (periosteum), \"লুট অর্ধি\" (lateral condyle), \"তরুণময় কিলি\" (young meniscus), \"সাইনোতিয়াল কিলি\" (sino-tibial meniscus), \"সাইনোতিয়াল গহণ্যা\" (sino-tibial gap), \"তরুণাম্ব\" (young meniscus), and \"লিগামেনট\" (ligament).</img>\nমেনিস্কুস\nপেরিয়েক্সিয়াম\nলুট অর্ধি\nতরুণময় কিলি\nসাইনোতিয়াল কিলি\nসাইনোতিয়াল গহণ্যা\n(সাইনোতিয়াল গহণ্যা)\nতরুণাম্ব\nলিগামেনট",
+  "ct": 338,
+  "finish": "stop",
+  "secs": 30.9
+ },
+ "BIO_976b749a": {
+  "hyp": "E. coli\n\n১. পুরী উৎস (E. coli ও দাতাকেশ) থেকে DNA-র পুরীতীবন\n২. রিকস্টিকশন এনজাইমের সাহায্যে উত্তর DNA-কে পরিত্রয় করলে\nপার্থন প্রাক্ত কার্যক্রম জিন\nDNA লাইসেনের সাহায্যে উত্তর DNA-র সংযোজন এবং রিকস্টিল্ট DNA সৃষ্টি\n- কার্যক্রম জিন\n৩. উন্নয়নমূলক পরিবর্তন রিকস্টিকশন DNA প্রাপ্তির এর ব্যাকটেরিয়ামে গঠন\n৪. ব্যাকটেরিয়ামের ক্লোনিং\n\nদাতাকেশ (প্রণিকেজ, উত্তরকেশ, ছত্তরকেশ, অনুজীবকেশ ইত্যাদি)",
+  "ct": 382,
+  "finish": "stop",
+  "secs": 36.8
+ },
+ "BIO_9a404d86": {
+  "hyp": "<img>Illustration of a human arm showing the biceps and triceps muscles. The left side shows the arm in a \"biceps push\" position, with the biceps muscle highlighted in red. The right side shows the arm in a \"triceps push\" position, with the triceps muscle highlighted in red. Labels in Bengali indicate \"biceps push\" and \"triceps push\" for each position.</img>",
+  "ct": 88,
+  "finish": "stop",
+  "secs": 16.3
+ },
+ "BIO_9d49a3cc": {
+  "hyp": "স্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থানীয় উদ্ভিদ\nসামুদ্রিক অগাধা\nস্থান",
+  "ct": 2000,
+  "finish": "length",
+  "secs": 148.7
+ },
+ "BIO_9f49d7c0": {
+  "hyp": "**বোমাল ক্যাপসুলের ভিতরে খ্রোমেরুলাস**\n\n**ইউরিয়ামুক্ত পরিশোধিত রঙ্গ শিরায় প্রত্যাবর্তন**\n\n**ইউরিয়া ও অন্যান্য বর্জ্যপদার্থ নিয়ে ধমনিতে রঙ্গের প্রবেশ**\n\n**রঙ্গ থেকে ইউরিয়া, পানি, প্লোকাজ ও খনিজ লবণ বৃক্ষ নালিকায় প্রবেশ**\n\n**প্লোকাজ ও প্রযোজনীয় খনিজ লবণের আবার রঙ্গে প্রত্যাবর্তন**\n\n**বৃক্ষ নালিকা থেকে রঙ্গে প্রযোজনীয় উপাদানের সর্বশেষ শোষণ ও নিঃসরণ**\n\n**বৃক্ষ নালিকার সংগ্রাহক নালিকা থেকে মূল নালিকায় গমন**",
+  "ct": 416,
+  "finish": "stop",
+  "secs": 47.8
+ },
+ "BIO_a0a36f77": {
+  "hyp": "কাপ্রিলিক লেয়ার\nGP 120\nGP 41\nকাপ্রিলিক\nRNA\nপ্রাইকোলোজিস\nবিক্রি উপকরণ",
+  "ct": 69,
+  "finish": "stop",
+  "secs": 17.3
+ },
+ "BIO_a59bdc05": {
+  "hyp": "A T C G",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 10.8
+ },
+ "BIO_a894f0d3": {
+  "hyp": "कृष्णकृष्ण\nकृष्णकृष्ण\nकृष्णकृष्ण\nकृष्णकृष्ण",
+  "ct": 52,
+  "finish": "stop",
+  "secs": 12.1
+ },
+ "BIO_aab1970f": {
+  "hyp": "कर्तन मीठ\nखनन मीठ\nअग्रांपेध्यण\nलेखन मीठ\nआकेल मीठ",
+  "ct": 44,
+  "finish": "stop",
+  "secs": 10.7
+ },
+ "BIO_af0df358": {
+  "hyp": "তিটামিন ও শর্তিন্দ্র গুণ\nপ্রেহ বা ফ্যাট গুণ\nঅ্যামিন গুণ\nশর্করা গুণ",
+  "ct": 71,
+  "finish": "stop",
+  "secs": 14.1
+ },
+ "BIO_b1df99ec": {
+  "hyp": "<img>Diagram of a plant cell showing organelles and their labels in Bengali.</img>\n<img>Diagram of a animal cell showing organelles and their labels in Bengali.</img>",
+  "ct": 41,
+  "finish": "stop",
+  "secs": 19.4
+ },
+ "BIO_b5618117": {
+  "hyp": "- V আকৃতি\n- L আকৃতি\n- J আকৃতি\n- I আকৃতি\n\nঅপর কোমোজেম\nশুক্রায় শিখন্দা ত্রু\nমেরু\n\nউত্তিদক্ষ\nপ্রাণিকোষ",
+  "ct": 106,
+  "finish": "stop",
+  "secs": 22.4
+ },
+ "BIO_be22f59f": {
+  "hyp": "পরারম্ভী\nগার্ড সেল\nসঙ্গী কোষ",
+  "ct": 32,
+  "finish": "stop",
+  "secs": 9.2
+ },
+ "BIO_bf76d95b": {
+  "hyp": "পরিপক্তন্ত্র\nমুখবিবর\nনাসানাশি\nখুঙ্গ\nবুহানা\nমালাশয় সংযুক্ত\n\nশুসনতন্ত্র\nমুসনাশি\nকৃস্কুসা\nভায়াক্রম\n\nতুকতন্ত্র\nমুখ\nসর্ব\n\nরেটনতন্ত্র\nমন্তির\nমেরুরচন্দ্র\nকার্য\nবুক\nইঠমেটার\nমুত্রনালি\nমুত্রনালি\n\nস্নায়ুতন্ত্র\nমন্তির\nনাইরোয়েক\nপারারাশাইরোয়েক\nআয়ারেন্নাল\nঅন্যান্যাশয়\nপাত্তর্কীয়\nশুকোপার\n\nঅস্তঃকর্মা গ্রহণ",
+  "ct": 324,
+  "finish": "stop",
+  "secs": 44.5
+ },
+ "BIO_8a5ebe56": {
+  "hyp": "চিত্র ৭.০৩: নাসাপথ ও গলবিল\n\nনাসাপথ\nনাসারাংশ\nনাসিকা গঠনার\nগলবিল\nস্বরযুগল\nট্রাক্টা\nকুসমুস\nপ্রকাস\nপ্রকোল",
+  "ct": 109,
+  "finish": "stop",
+  "secs": 18.4
+ },
+ "BIO_8c5beef0": {
+  "hyp": "(ক) প্রয়োজন\nমধ্য পর্দা\nপ্রাথমিক প্রাচীর\nবহির্স্থর\nমধ্যস্থর\nঅশস্তাঙ্গরা\nলৌণপ্রাচীরের\nতিনটি করা\n(খ) লম্বাজৈন্দ্র",
+  "ct": 118,
+  "finish": "stop",
+  "secs": 18.1
+ },
+ "BIO_8dba8036": {
+  "hyp": "<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n</table>\n\n<table>\n  <tr>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n    <td>\n      <img>Two human figures, one red and one blue, standing side-by-side.</img>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img>Two human",
+  "ct": 2000,
+  "finish": "length",
+  "secs": 142.4
+ },
+ "BIO_c4888244": {
+  "hyp": "চারটি প্রাণী বেগুন কোষ\nতিনটি নাট প্রাণী বেগুন কোষ\n\nতী বেগুন মাত্রাকেন\n→\n→\n→\n\nপ্রতিপান কোষ\nলৌণ কেপ্টিকা\nতিন্দ্রানু\nসহকারী কোষ",
+  "ct": 136,
+  "finish": "stop",
+  "secs": 15.2
+ },
+ "BIO_ca1f9d32": {
+  "hyp": "<img>A tiger is lying down on a patch of green grass. The tiger is facing towards the camera, with its head slightly turned to the side. Its body is stretched out, and its front paws are extended forward. The tiger has the characteristic orange and black stripes of its coat. The background is a blurry green field.</img>",
+  "ct": 69,
+  "finish": "stop",
+  "secs": 11.3
+ },
+ "BIO_d280433c": {
+  "hyp": "হংপিন্ড থেকে ফুসফুসে\nকার্বন ডাই-অক্সাইড যুক্ত রঙ্গুর প্রবেশ\nপালমোনারি ধমনি\nহংপিন্ডে অক্সিজেনযুক্ত রঙ্গুর প্রবেশ\nপালমোনারি শিরা\nব্রক্সাস\nব্রজিওলা\nআলডিওলাই\nজুন্ডাকার রক্তজালিকা বা কৈশিক জালিকা",
+  "ct": 203,
+  "finish": "stop",
+  "secs": 24.4
+ },
+ "BIO_dd07dbc2": {
+  "hyp": "<table>\n  <tr>\n    <td colspan=\"2\">বিভীমাস ইনডেক্স</td>\n    <td colspan=\"2\">বিভীমাস ইনডেক্স</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">প্রতি</td>\n    <td colspan=\"2\">প্রতি</td>\n  </tr>\n  <tr>\n    <td><img>Blue human silhouette</img></td>\n    <td><img>blue human silhouette</img></td>\n    <td><img>blue human silhouette</img></td>\n    <td><img>blue human silhouette</img></td>\n  </tr>\n  <tr>\n    <td>মান জৈন্ত</td>\n    <td>স্টিক গুলন</td>\n    <td>বেশি ওজন</td>\n    <td>স্পৃহ</td>\n  </tr>\n  <tr>\n    <td>&lt; 18.5</td>\n    <td>১৮.৫-২৪.৯</td>\n    <td>২৫-২৯.৯</td>\n    <td>&gt; ৩০</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\"><img>green human silhouette</img></td>\n    <td colspan=\"2\"><img>green human silhouette</img></td>\n  </tr>\n  <tr>\n    <td>কম জৈন্ত</td>\n    <td>স্টিক গুলন</td>\n    <td>বেশি ওজন</td>\n    <td>স্পৃহ</td>\n  </tr>\n  <tr>\n    <td>&lt; ১৮.৫</td>\n    <td>১৮.৫-২৪.৯</td>\n    <td>২৫-২৯.৯</td>\n    <td>&gt; ৩০</td>\n  </tr>\n</table>",
+  "ct": 508,
+  "finish": "stop",
+  "secs": 40.2
+ },
+ "BIO_e59d9a4d": {
+  "hyp": "চিত্র ২.০১: উভিদকোষের প্রধান অঞ্চলসমূহ\n\n**মসৃণ এডোপ্রাজমিক জালিকা**\n*   প্রাজমা মেম্ব্রেন\n*   সাইটোপ্রাজমীয় থার্ম\n\n**অমসৃণ এডোপ্রাজমিক জালিকা**\n*   নিট্রিক্যার রস্তু\n*   নিট্রিওলাস\n*   নিট্রিক্যার আক্রান্ত\n*   ক্রোমাটিন তথা\n*   নিট্রিক্যাপ্লাজম\n*   আক্তঃকোবিয় ফীক\n*   গলজি বন্ধ\n*   মাইটোকন্ড্রিয়া\n*   ক্লোরোপ্লাস্ট\n*   লাইসোসোম\n\n**নিট্রিক্যার রস্তু**\n*   নিট্রিক্যার রস্তু\n\n**নিট্রিওলাস**\n*   নিট্রিক্যার আক্রান্ত\n\n**নিট্রিক্যাপ্লাজম**\n*   নিট্রিক্যাপ্লাজম\n\n**ক্রোমাটিন**\n*   ক্রোমাটিন\n\n**নিট্রিক্যাপ্লাজম**\n*   নিট্রিক্যাপ্লাজম\n\n**মাইটোকন্ড্রিয়া**\n*   মাইটোকন্ড্রিয়া\n\n**গলজি বন্ধ**\n*   গলজি বন্ধ\n\n**লোসোসোম**\n*   লোসোসোম\n\n**নিট্রিক্যাপ্লাজম**\n*   নিট্রিক্যাপ্লাজম\n\n**এডোপ্রাজমিক রেটিকুলাম (মসৃণ)**\n*   এডোপ্রাজমিক রেটিকুলাম (মসৃণ)\n\n**লাইসোসোম**\n*   লাইসোসোম\n\n**চিত্র ২.০২: প্রাণিকোষের প্রধান অঞ্চলসমূহ**",
+  "ct": 784,
+  "finish": "stop",
+  "secs": 53.3
+ },
+ "BIO_eaa6adac": {
+  "hyp": "<mermaid>\ngraph TD\n    A[হাই] --> B[হাই]\n    A --> C[হাই]\n    A --> D[হাই]\n    A --> E[হাই]\n    A --> F[হাই]\n    A --> G[হাই]\n    A --> H[হাই]\n    A --> I[হাই]\n    A --> J[হাই]\n    A --> K[হাই]\n    A --> L[হাই]\n    A --> M[হাই]\n    A --> N[হাই]\n    A --> O[হাই]\n    A --> P[হাই]\n    A --> Q[হাই]\n    A --> R[হাই]\n    A --> S[হাই]\n    A --> T[হাই]\n    A --> U[হাই]\n    A --> V[হাই]\n    A --> W[হাই]\n    A --> X[হাই]\n    A --> Y[হাই]\n    A --> Z[হাই]\n</mermaid>",
+  "ct": 242,
+  "finish": "stop",
+  "secs": 30.0
+ },
+ "BIO_f75f8be1": {
+  "hyp": "সারণি: শর্করার শ্রেণিবিভাগ\n\n<table>\n  <thead>\n    <tr>\n      <th>শর্করা শ্রেণি</th>\n      <th>গঠন</th>\n      <th>উদাহরণ</th>\n      <th>উৎস</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>এক শর্করা (Mono-saccharide)</td>\n      <td>একটি মনোমার বিশিষ্ট শর্করা</td>\n      <td>গ্লুকোজ</td>\n      <td>মধু, ফলের রস</td>\n    </tr>\n    <tr>\n      <td>দ্বি-শর্করা (Disaccharide)</td>\n      <td>দুইটি মনোমারবিশিষ্ট (ডাইমার) শর্করা</td>\n      <td>সুক্রোজ, ল্যাকটোজ</td>\n      <td>চিনি ও দুধ</td>\n    </tr>\n    <tr>\n      <td>বহু শর্করা (Polysaccharide)</td>\n      <td>বহু মনোমারবিশিষ্ট (পলিমার) শর্করা</td>\n      <td>শ্লেতসার, গ্লাইকোজেন</td>\n      <td>চাল, আটা, আলু, সবুজ শাক-সবজি ইত্যাদি।</td>\n    </tr>\n  </tbody>\n</table>",
+  "ct": 477,
+  "finish": "stop",
+  "secs": 45.4
+ },
+ "CHEM_006caaed": {
+  "hyp": "চিত্র ১০.০৫: তেল ফেনা ভাসমান প্রণালি",
+  "ct": 41,
+  "finish": "stop",
+  "secs": 11.1
+ },
+ "CHEM_0305595f": {
+  "hyp": "<img>Yellow diamond with a black cross inside</img>",
+  "ct": 13,
+  "finish": "stop",
+  "secs": 10.1
+ },
+ "CHEM_06da92e5": {
+  "hyp": "বরফ\n(কঠিন)\n+তাপ\n(তরল)\n-তাপ\n\nগানি\n+তাপ\n(তরল)\n-তাপ\n\nগ্যাস",
+  "ct": 52,
+  "finish": "stop",
+  "secs": 11.2
+ },
+ "CHEM_09f79e26": {
+  "hyp": "HCl(aq) → H⁺(aq) + Cl⁻(aq)",
+  "ct": 18,
+  "finish": "stop",
+  "secs": 6.6
+ },
+ "CHEM_0bda6403": {
+  "hyp": "<table>\n  <tr>\n    <td>57</td>\n    <td>139</td>\n    <td>58</td>\n    <td>140</td>\n    <td>59</td>\n    <td>141</td>\n    <td>60</td>\n    <td>144</td>\n    <td>61</td>\n    <td>145</td>\n    <td>62</td>\n    <td>150</td>\n    <td>63</td>\n    <td>152</td>\n  </tr>\n  <tr>\n    <td><b>La</b></td>\n    <td><b>Ce</b></td>\n    <td><b>Pr</b></td>\n    <td><b>Nd</b></td>\n    <td><b>Pm</b></td>\n    <td><b>Sm</b></td>\n    <td><b>Eu</b></td>\n    <td></td>\n    <td></td>\n    <td></td>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>Lanthanum</td>\n    <td>Cerium</td>\n    <td>Praseodymium</td>\n    <td>Neodymium</td>\n    <td>Promethium</td>\n    <td>Samarium</td>\n    <td>Europium</td>\n    <td></td>\n    <td></td>\n    <td></td>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>ল্যানথানাম</td>\n    <td>সিরিয়াম</td>\n    <td>প্রাসিওডিমিয়াম</td>\n    <td>নিওডিমিয়াম</td>\n    <td>প্রোমেথিয়াম</td>\n    <td>সামারিয়াম</td>\n    <td>ইউরোপিয়াম</td>\n    <td></td>\n    <td></td>\n    <td></td>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n</table>",
+  "ct": 565,
+  "finish": "stop",
+  "secs": 53.3
+ },
+ "CHEM_0cc950df": {
+  "hyp": "<table>\n  <tr>\n    <td>\n      <img>Test tube with a cork stopper</img>\n      <br>\n      রানু\n      <br>\n      লোহার ত্যাগারিন অনার্থ CaCl₂\n    </td>\n    <td>\n      <img>Test tube with a cork stopper</img>\n      <br>\n      ফুটালা পানি\n    </td>\n    <td>\n      <img>Test tube with a cork stopper</img>\n      <br>\n      রানু\n      <br>\n      তোলের স্তর\n      <br>\n      ফুটালা পানি\n    </td>\n    <td>\n      <img>Test tube with a cork stopper</img>\n      <br>\n      অঙ্কিলেন\n      <br>\n      উচ্চা পানি\n    </td>\n  </tr>\n</table>",
+  "ct": 247,
+  "finish": "stop",
+  "secs": 32.7
+ },
+ "CHEM_11e9ec41": {
+  "hyp": "চিত্র ১০.১৩: স্পর্শ পদ্ধতিতে সালফিউরিক এসিড (H₂SO₄) প্রস্তুতি\n\nসার্কুলার স্পর্শ ব্যবস্থা\nসার্কুলার স্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব্যবস্থা\nস্পর্শ ব",
+  "ct": 2000,
+  "finish": "length",
+  "secs": 199.4
+ },
+ "CHEM_14335d5a": {
+  "hyp": "কোনো মৌলের আপেক্ষিক পারমাণবিক ভর হচ্ছে:\n\n<table>\n  <tr>\n    <td>মৌলের একটি পরমাণুর ভর</td>\n  </tr>\n  <tr>\n    <td>একটি কার্বন 12 আইসোটোপের পারমাণবিক ভরের 1/12 অংশ</td>\n  </tr>\n</table>",
+  "ct": 152,
+  "finish": "stop",
+  "secs": 23.8
+ },
+ "CHEM_14c46ff5": {
+  "hyp": "উৎপাদের শতকরা পরিমাণ = বিক্রিয়া হওয়ার পরে প্রাপ্ত প্রকৃত উৎপাদের পরিমাণ x 100\n/ রাসায়নিক বিক্রিয়ায় সমীকরণ থেকে হিসাবকৃত উৎপাদের পরিমাণ",
+  "ct": 146,
+  "finish": "stop",
+  "secs": 20.7
+ },
+ "CHEM_18b9ca9e": {
+  "hyp": "চিত্র ১০.০৭: তড়িৎ বিশ্লেষণের পদ্ধতিতে অ্যালুমিনিয়াম ধাতু নিষ্কাশন",
+  "ct": 76,
+  "finish": "stop",
+  "secs": 13.5
+ },
+ "CHEM_19627669": {
+  "hyp": "n = W/M",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 8.6
+ },
+ "CHEM_1c955992": {
+  "hyp": "NH<sub>4</sub>CNO  তাপ  H<sub>2</sub>N-CO-NH<sub>2</sub>",
+  "ct": 35,
+  "finish": "stop",
+  "secs": 10.2
+ },
+ "CHEM_217df875": {
+  "hyp": "চিত্র ১২.০৪: পরীক্ষাগারে অ্যামোনিয়া গ্যাসের প্রস্তুতি",
+  "ct": 63,
+  "finish": "stop",
+  "secs": 16.1
+ },
+ "CHEM_2da066cd": {
+  "hyp": "w = SVM/1000",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 10.8
+ },
+ "CHEM_322f21ac": {
+  "hyp": "<table>\n  <tr>\n    <td>8</td>\n    <td>16</td>\n  </tr>\n  <tr>\n    <td>O</td>\n    <td>Oxygen</td>\n  </tr>\n  <tr>\n    <td>অক্সিজেন</td>\n  </tr>\n  <tr>\n    <td>16</td>\n    <td>32</td>\n  </tr>\n  <tr>\n    <td>s</td>\n    <td>Sulfur</td>\n  </tr>\n  <tr>\n    <td>সালফার</td>\n  </tr>\n  <tr>\n    <td>34</td>\n    <td>79</td>\n  </tr>\n  <tr>\n    <td>Se</td>\n    <td>Selenium</td>\n  </tr>\n  <tr>\n    <td>সেলেনিয়াম</td>\n  </tr>\n  <tr>\n    <td>52</td>\n    <td>128</td>\n  </tr>\n  <tr>\n    <td>Te</td>\n    <td>Tellurium</td>\n  </tr>\n  <tr>\n    <td>টেলুরিয়াম</td>\n  </tr>\n  <tr>\n    <td>84</td>\n    <td>209</td>\n  </tr>\n  <tr>\n    <td>po</td>\n    <td>Polonium</td>\n  </tr>\n  <tr>\n    <td>পোলোনিয়াম</td>\n  </tr>\n  <tr>\n    <td>116</td>\n    <td>293</td>\n  </tr>\n  <tr>\n    <td>lv</td>\n    <td>Livermorium</td>\n  </tr>\n  <tr>\n    <td>লিভারমোরিয়াম</td>\n  </tr>\n</table>",
+  "ct": 468,
+  "finish": "stop",
+  "secs": 39.5
+ },
+ "CHEM_33f182f5": {
+  "hyp": "<table>\n  <tr>\n    <td>\n      <img>Diagram showing Bohr model of electron orbit in an atom. The diagram shows two orbits labeled n = 1 and n = 2. The orbit labeled n = 1 is shown as a blue circle, and the orbit labeled n = 2 is shown as a red circle. A black arrow points from the orbit labeled n = 1 to the orbit labeled n = 2, indicating an electron transition. A red arrow points from the orbit labeled n = 2 to the orbit labeled n = 1, indicating an electron transition. The diagram also includes text labels such as \"n = 2\", \"n = 1\", \"শক্তিকর\", \"শক্তি শোষিত হয়ে\", \"শক্তি নির্ণিত হয়ে\", \"শনাত্ক চার্জযুক্ত নিউক্লিয়াস\", and \"শক্তি শোষিত হয়ে\".</img>\n    </td>\n    <td>\n      <img>Diagram showing bohr model of electron orbit in an atom. The diagram shows two orbits labeled n = 1 and n = 2. The orbit labeled n = 1 is shown as a blue circle, and the orbit labeled n = 2 is shown as a red circle. A black arrow points from the orbit labeled n = 1 to the orbit labeled n = 2, indicating an electron transition. A red arrow points from the orbit labeled n = 2 to the orbit labeled n = 1, indicating an electron transition. The diagram also includes text labels such as \"n = 2\", \"n = 1\", \"শক্তিকর\", \"শক্তি শোষিত হয়ে\", \"শক্তি নির্ণিত হয়ে\", \"শনাত্ক চার্জযুক্ত নিউক্লিয়াস\", and \"শক্তি শোষিত হয়ে\".</img>\n    </td>\n  </tr>\n</table>\n\nচিত্র ৩.০৩: বোরের পরমাণু মডেল",
+  "ct": 544,
+  "finish": "stop",
+  "secs": 46.6
+ },
+ "CHEM_356a178a": {
+  "hyp": "NH₄Cl এর সামা শুরু\nHCl এসিড দ্বারা নিয়ে তৈরী করা\nNH₄OH প্রক্রিয়া নিয়ে তৈরী করা",
+  "ct": 88,
+  "finish": "stop",
+  "secs": 14.0
+ },
+ "CHEM_45fccc0c": {
+  "hyp": "23Na",
+  "ct": 4,
+  "finish": "stop",
+  "secs": 5.7
+ },
+ "CHEM_478e6ee5": {
+  "hyp": "চিত্র ১০.০৬: চৌষকীয় পৃথকীকরণ",
+  "ct": 39,
+  "finish": "stop",
+  "secs": 10.0
+ },
+ "CHEM_483a4d8c": {
+  "hyp": "<table>\n  <tr>\n    <td>পারমাণবিক সংখ্যা</td>\n    <td>মৌল</td>\n    <td>K</td>\n    <td>L</td>\n    <td>M</td>\n    <td>N</td>\n  </tr>\n  <tr>\n    <td>1</td>\n    <td>H</td>\n    <td>1</td>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>2</td>\n    <td>He</td>\n    <td>2</td>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>3</td>\n    <td>li</td>\n    <td>2</td>\n    <td>1</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>4</td>\n    <td>be</td>\n    <td>2</td>\n    <td>2</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>5</td>\n    <td>b</td>\n    <td>2</td>\n    <td>3</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>6</td>\n    <td>c</td>\n    <td>2</td>\n    <td>4</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>7</td>\n    <td>n</td>\n    <td>2</td>\n    <td>5</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>8</td>\n    <td>o</td>\n    <td>2</td>\n    <td>6</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>9</td>\n    <td>f</td>\n    <td>2</td>\n    <td>7</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>10</td>\n    <td>ne</td>\n    <td>2</td>\n    <td>8</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>11</td>\n    <td>na</td>\n    <td>2</td>\n    <td>8</td>\n    <td>1</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>12</td>\n    <td>mg</td>\n    <td>2</td>\n    <td>8</td>\n    <td>2</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>13</td>\n    <td>al</td>\n    <td>2</td>\n    <td>8</td>\n    <td>3</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>14</td>\n    <td>si</td>\n    <td>2</td>\n    <td>8</td>\n    <td>4</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>15</td>\n    <td>p</td>\n    <td>2</td>\n    <td>8</td>\n    <td>5</td>\n    <td></td>\n  </tr>\n</table>\n<table>\n  <tr>\n    <td>পারমাণবিক সংখ্যা</td>\n    <td>মৌল</td>\n    <td>K</td>\n    <td>L</td>\n    <td>M</td>\n    <td>N</td>\n  </tr>\n  <tr>\n    <td>16</td>\n    <td>s</td>\n    <td>2</td>\n    <td>8</td>\n    <td>6</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>17</td>\n    <td>cl</td>\n    <td>2</td>\n    <td>8</td>\n    <td>7</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>18</td>\n    <td>ar</td>\n    <td>2</td>\n    <td>8</td>\n    <td>8</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>19</td>\n    <td>k</td>\n    <td>2</td>\n    <td>8</td>\n    <td>8</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>20</td>\n    <td>ca</td>\n    <td>2</td>\n    <td>8</td>\n    <td>8</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td>21</td>\n    <td>sc</td>\n    <td>2</td>\n    <td>8</td>\n    <td>9</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td>22</td>\n    <td>ti</td>\n    <td>2</td>\n    <td>8</td>\n    <td>10</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td>23</td>\n    <td>v</td>\n    <td>2</td>\n    <td>8</td>\n    <td>11</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td>24</td>\n    <td>cr</td>\n    <td>2</td>\n    <td>8</td>\n    <td>13</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>25</td>\n    <td>mn</td>\n    <td>2</td>\n    <td>8</td>\n    <td>13</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td>26</td>\n    <td>fe</td>\n    <td>2</td>\n    <td>8</td>\n    <td>14</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td>27</td>\n    <td>co</td>\n    <td>2</td>\n    <td>8</td>\n    <td>15</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td>28</td>\n    <td>ni</td>\n    <td>2</td>\n    <td>8</td>\n    <td>16</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td>29</td>\n    <td>cu</td>\n    <td>2</td>\n    <td>8</td>\n    <td>18</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>30</td>\n    <td>zn</td>\n    <td>2</td>\n    <td>8</td>\n    <td>18</td>\n    <td>2</td>\n  </tr>\n</table>",
+  "ct": 1794,
+  "finish": "stop",
+  "secs": 162.9
+ },
+ "CHEM_48e13b39": {
+  "hyp": "<table>\n  <tr>\n    <td>29</td>\n    <td>63.5</td>\n    <td><b>Cu</b></td>\n  </tr>\n  <tr>\n    <td colspan=\"3\">Copper</td>\n  </tr>\n  <tr>\n    <td colspan=\"3\">কপার</td>\n  </tr>\n  <tr>\n    <td>47</td>\n    <td>108</td>\n    <td><b>Ag</b></td>\n  </tr>\n  <tr>\n    <td colspan=\"3\">silver</td>\n  </tr>\n  <tr>\n    <td colspan=\"3\">সিলভার</td>\n  </tr>\n  <tr>\n    <td>79</td>\n    <td>197</td>\n    <td><b>Au</b></td>\n  </tr>\n  <tr>\n    <td colspan=\"3\">gold</td>\n  </tr>\n  <tr>\n    <td colspan=\"3\">গোল্ড</td>\n  </tr>\n  <tr>\n    <td>111</td>\n    <td>272</td>\n    <td><b>Rg</b></td>\n  </tr>\n  <tr>\n    <td colspan=\"3\">roentgenium</td>\n  </tr>\n  <tr>\n    <td colspan=\"3\">রন্টজেনিয়াম</td>\n  </tr>\n</table>",
+  "ct": 345,
+  "finish": "stop",
+  "secs": 31.1
+ },
+ "CHEM_50fff27c": {
+  "hyp": "চিত্র ১০.০৯: বাত্যা চুল্লিতে আয়রন নিষ্কাশন\n\nলোহার আকরিক, কোক, চুল্লাপাশর\n\nইঞ্জিনের আবরণ\n\nঅপ্লিসহ ইট\n\nগরম বায়ু\n\nগণিত আয়রণ\n\nগলিত ধাতুমাল",
+  "ct": 146,
+  "finish": "stop",
+  "secs": 16.2
+ },
+ "CHEM_51330e0a": {
+  "hyp": "<table>\n  <tr>\n    <td colspan=\"2\">টেবিল ৮.০১: বন্ধন এবং বন্ধন শক্তি</td>\n  </tr>\n  <tr>\n    <td>বন্ধন</td>\n    <td>বন্ধন শক্তি<br>(কিলোজুল/মোল)</td>\n    <td>বন্ধন</td>\n    <td>বন্ধন শক্তি<br>(কিলোজুল/মোল)</td>\n  </tr>\n  <tr>\n    <td>C-H</td>\n    <td>414</td>\n    <td>N-H</td>\n    <td>391</td>\n  </tr>\n  <tr>\n    <td>C-Cl</td>\n    <td>326</td>\n    <td>O-H</td>\n    <td>464</td>\n  </tr>\n  <tr>\n    <td>C-C</td>\n    <td>344</td>\n    <td>O=O</td>\n    <td>498</td>\n  </tr>\n  <tr>\n    <td>C=C</td>\n    <td>615</td>\n    <td>c= c</td>\n    <td>812</td>\n  </tr>\n  <tr>\n    <td>N≡n</td>\n    <td>946</td>\n    <td>cl-cl</td>\n    <td>244</td>\n  </tr>\n  <tr>\n    <td>br-br</td>\n    <td>193</td>\n    <td>i-i</td>\n    <td>151</td>\n  </tr>\n  <tr>\n    <td>o-o</td>\n    <td>143</td>\n    <td>h-h</td>\n    <td>436</td>\n  </tr>\n  <tr>\n    <td>h-cl</td>\n    <td>431</td>\n    <td>h-br</td>\n    <td>366</td>\n  </tr>\n  <tr>\n    <td>h-i</td>\n    <td>299</td>\n    <td>h-f</td>\n    <td>563</td>\n  </tr>\n  <tr>\n    <td>c=0</td>\n    <td>724</td>\n    <td>c-o</td>\n    <td>350</td>\n  </tr>\n</table>",
+  "ct": 614,
+  "finish": "stop",
+  "secs": 57.6
+ },
+ "CHEM_52ea37c7": {
+  "hyp": "চিত্র ৮.০৫: সোডিয়াম ক্লোরাইড দ্রবণের তড়িৎ বিশ্লেষণ\n\n**Diagram Description:**\n\nThe diagram illustrates a cell for the electrolysis of sodium chloride (NaCl) solution to produce sodium hydroxide (NaOH) and chlorine gas.\n\n**Left Half (Cathode chamber):**\n- A red arrow labeled \"NaCl দ্রবণ\" (NaCl solution) enters the left chamber.\n- A red arrow labeled \"NaOH দ্রবণ\" (NaOH solution) exits the right chamber.\n- A red arrow labeled \"K\" (cathode) points to the left chamber.\n- A red arrow labeled \"OH\" (cathode) points to the left chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"Cl\" (anode) points to the right chamber.\n- A red arrow labeled \"H\" (anode) points to the right chamber.\n- A red arrow labeled \"",
+  "ct": 2000,
+  "finish": "length",
+  "secs": 185.1
+ },
+ "CHEM_5809d80d": {
+  "hyp": "n = V/22.4",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 6.7
+ },
+ "CHEM_5a8f13a3": {
+  "hyp": ", η = যৌগের আণবিক ভর / স্থূল সংকেতের ভর",
+  "ct": 41,
+  "finish": "stop",
+  "secs": 10.3
+ },
+ "CHEM_62cc9bc6": {
+  "hyp": "কোনো যৌগে একটি মৌলের শতকরা সংযুতি = $\\frac{মৌলের পারমাণবিক ভর\\times পরমাণুর সংখ্যা\\times100}{যৌগের আণবিক ভর}$%",
+  "ct": 105,
+  "finish": "stop",
+  "secs": 19.1
+ },
+ "CHEM_6a5d6bb9": {
+  "hyp": "CH₄ + Cl₂ → CH₃Cl + HCl বিক্রিয়া তাপের পরিবর্তন (ΔH) হিসাব করো।",
+  "ct": 57,
+  "finish": "stop",
+  "secs": 15.3
+ },
+ "CHEM_6ccf5827": {
+  "hyp": "Mg + H₂SO₄ → MgSO₄ + H₂↑",
+  "ct": 18,
+  "finish": "stop",
+  "secs": 11.9
+ },
+ "CHEM_7424d0b1": {
+  "hyp": "লম্বু দ্রবণ\nগাড় দ্রবণ\n\nচিত্র ৬.০১: লম্বু দ্রবণ এবং গাড় দ্রবণ",
+  "ct": 70,
+  "finish": "stop",
+  "secs": 14.9
+ },
+ "CHEM_7f46d08f": {
+  "hyp": "<table>\n  <tr>\n    <th>আইসোটোপ</th>\n    <th>পর্যাপ্ততার শতকরা পরিমাণ</th>\n  </tr>\n  <tr>\n    <td>146X</td>\n    <td>25</td>\n  </tr>\n  <tr>\n    <td>154X</td>\n    <td>75</td>\n  </tr>\n</table>\nএখানে X প্রতীকী অর্ধে, প্রচলিত কোনো মৌলের প্রতীক নয়",
+  "ct": 175,
+  "finish": "stop",
+  "secs": 17.1
+ },
+ "CHEM_846c9fec": {
+  "hyp": "চিত্র ২.০৬: ইউরিয়ার গলনাঙ্ক নির্ণয়",
+  "ct": 42,
+  "finish": "stop",
+  "secs": 11.1
+ },
+ "CHEM_86e0e8cb": {
+  "hyp": "<table>\n  <tr>\n    <td colspan=\"3\">টেবিল ৭.০১: বিভিন্ন যৌগে পরমাণুর জারণ সংখ্যা</td>\n  </tr>\n  <tr>\n    <td>জারণ সংখ্যার নিয়ম</td>\n    <td>যৌগের সংকেত</td>\n    <td>মৌল ও জারণ সংখ্যা</td>\n  </tr>\n  <tr>\n    <td>ধাতুসমূহের জারণ সংখ্যা ধনাত্বক এবং অধাতুসমূহের জারণ সংখ্যা ঋণাত্বক হয়।</td>\n    <td>NaCl</td>\n    <td>Na = +1<br>Cl = -1</td>\n  </tr>\n  <tr>\n    <td>নিরপেক্ষ পরমাণু বা মুক্ত মৌলের জারণ সংখ্যা শূন্য হয়।</td>\n    <td>Fe, H<sub>2</sub></td>\n    <td>Fe = 0<br>H = 0</td>\n  </tr>\n  <tr>\n    <td>নিরপেক্ষ যৌগে পরমাণুসমূহের মোট জারণ সংখ্যা শূন্য হয়।</td>\n    <td>H<sub>2</sub>O</td>\n    <td>H = +1<br>O = -2<br>মোট = 0</td>\n  </tr>\n  <tr>\n    <td>আধানবিশিষ্ট আয়নে পরমাণুসমূহের মোট জারণ সংখ্যা আধান সংখ্যার সমান হয়।</td>\n    <td>SO<sub>4</sub><sup>-2</sup>, NH<sub>4</sub><sup>+</sup></td>\n    <td>SO<sub>4</sub><sup>-2</sup> = -2<br>NH<sub>4</sub><sup>+</sup> = +1</td>\n  </tr>\n  <tr>\n    <td>যৌগে ক্ষার ধাতুসমূহের জারণ সংখ্যা +1 হয়।</td>\n    <td>KCl, K<sub>2</sub>CO<sub>3</sub></td>\n    <td>K = +1</td>\n  </tr>\n  <tr>\n    <td>যৌগে মৃৎক্ষার ধাতুসমূহের জারণ সংখ্যা +2 হয়।</td>\n    <td>CaO, MgSO<sub>4</sub></td>\n    <td>Ca = +2<br>Mg = +2</td>\n  </tr>\n  <tr>\n    <td>ধাতব হ্যালাইডে হ্যালোজেনের জারণ সংখ্যা -1 হয়।</td>\n    <td>MgCl<sub>2</sub>, LiCl</td>\n    <td>Cl = -1</td>\n  </tr>\n  <tr>\n    <td>অধিকাংশ যৌগে হাইড্রোজেনের জারণ সংখ্যা +1 কিন্তু ধাতব হাইড্রাইডে হাইড্রোজেনের জারণ সংখ্যা -1 হয়।</td>\n    <td>NH<sub>3</sub>, LiAlH<sub>4</sub></td>\n    <td>H = +1<br>H = -1</td>\n  </tr>\n  <tr>\n    <td>অধিকাংশ যৌগে (অক্সাইডে) অক্সিজেনের জারণ সংখ্যা -2 কিন্তু পার-অক্সাইডে অক্সিজেনের জারণ সংখ্যা -1 হয় এবং সুপার-অক্সাইডে অক্সিজেনের জারণ সংখ্যা -1/2</td>\n    <td>K<sub>2</sub>O, CaO<br>K<sub>2</sub>o<sub>2</sub>, H<sub>2</sub>o<sub>2</sub><br>Nao<sub>2</sub>, ko<sub>2</sub></td>\n    <td>O = -2<br>O = -1<br>O = -1/2</td>\n  </tr>\n</table>",
+  "ct": 1355,
+  "finish": "stop",
+  "secs": 120.6
+ },
+ "CHEM_8859235d": {
+  "hyp": "বিক্রিয়া:\nCH₃-c≡ch Br₂ → X Br₂ → Y",
+  "ct": 26,
+  "finish": "stop",
+  "secs": 13.4
+ },
+ "CHEM_8afa4e56": {
+  "hyp": "Cl (1s²2s²2p⁶3s²3p⁵) + e⁻ → Cl⁻ (1s²2s²2p⁶3s²3p⁶)",
+  "ct": 46,
+  "finish": "stop",
+  "secs": 11.1
+ },
+ "CHEM_8d0767e9": {
+  "hyp": "<table>\n  <tr>\n    <td>4</td>\n    <td>9</td>\n    <td><b>Be</b></td>\n    <td>Beryllium</td>\n    <td>বেরিলিয়াম</td>\n  </tr>\n  <tr>\n    <td>12</td>\n    <td>24</td>\n    <td><b>Mg</b></td>\n    <td>Magnesium</td>\n    <td>ম্যাগনেসিয়াম</td>\n  </tr>\n  <tr>\n    <td>20</td>\n    <td>40</td>\n    <td><b>Ca</b></td>\n    <td>calcium</td>\n    <td>ক্যালসিয়াম</td>\n  </tr>\n  <tr>\n    <td>38</td>\n    <td>88</td>\n    <td><b>Sr</b></td>\n    <td>strontium</td>\n    <td>স্ট্রোনসিয়াম</td>\n  </tr>\n  <tr>\n    <td>56</td>\n    <td>137</td>\n    <td><b>Ba</b></td>\n    <td>barium</td>\n    <td>বেরিয়াম</td>\n  </tr>\n  <tr>\n    <td>88</td>\n    <td>226</td>\n    <td><b>R</b></td>\n    <td>radium</td>\n    <td>রেডিয়াম</td>\n  </tr>\n</table>",
+  "ct": 400,
+  "finish": "stop",
+  "secs": 31.1
+ },
+ "CHEM_94332ba2": {
+  "hyp": "H· + ·H → H··H",
+  "ct": 10,
+  "finish": "stop",
+  "secs": 8.3
+ },
+ "CHEM_a20c4414": {
+  "hyp": "pH = -log[H+]",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 6.2
+ },
+ "CHEM_ad691ad1": {
+  "hyp": "<table>\n  <tr>\n    <td colspan=\"6\">টেবিল ৩.০৮: শক্তিতের ইলেকট্রন বিন্যাস (n = 1 থেকে 4 পর্যন্ত)</td>\n  </tr>\n  <tr>\n    <td>n</td>\n    <td>শক্তিতের অনুযায়ী উপশক্তিতর l-এর মান</td>\n    <td>l অনুযায়ী অরবিটালের নাম</td>\n    <td>অরবিটালের প্রতীক</td>\n    <td>অরবিটালে মোট ইলেকট্রন সংখ্যা 2(2l + 1)</td>\n    <td>শক্তিতের মোট ইলেকট্রন সংখ্যা 2n²</td>\n  </tr>\n  <tr>\n    <td>1</td>\n    <td>0</td>\n    <td>s</td>\n    <td>1s</td>\n    <td>2</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">2</td>\n    <td>0</td>\n    <td>s</td>\n    <td>2s</td>\n    <td>2</td>\n    <td rowspan=\"2\">2 + 6 = 8</td>\n  </tr>\n  <tr>\n    <td>1</td>\n    <td>p</td>\n    <td>2p</td>\n    <td>6</td>\n  </tr>\n  <tr>\n    <td rowspan=\"3\">3</td>\n    <td>0</td>\n    <td>s</td>\n    <td>3s</td>\n    <td>2</td>\n    <td rowspan=\"3\">2 + 6 + 10 = 18</td>\n  </tr>\n  <tr>\n    <td>1</td>\n    <td>p</td>\n    <td>3p</td>\n    <td>6</td>\n  </tr>\n  <tr>\n    <td>2</td>\n    <td>d</td>\n    <td>3d</td>\n    <td>10</td>\n  </tr>\n  <tr>\n    <td rowspan=\"4\">4</td>\n    <td>0</td>\n    <td>s</td>\n    <td>4s</td>\n    <td>2</td>\n    <td rowspan=\"4\">2 + 6 + 10 + 14 = 32</td>\n  </tr>\n  <tr>\n    <td>1</td>\n    <td>p</td>\n    <td>4p</td>\n    <td>6</td>\n  </tr>\n  <tr>\n    <td>2</td>\n    <td>d</td>\n    <td>4d</td>\n    <td>10</td>\n  </tr>\n  <tr>\n    <td>3</td>\n    <td>f</td>\n    <td>4f</td>\n    <td>14</td>\n  </tr>\n</table>",
+  "ct": 805,
+  "finish": "stop",
+  "secs": 75.0
+ },
+ "CHEM_bfec3331": {
+  "hyp": "ΔH = উৎপাদসমূহের মোট অভ্যন্তরীণ শক্তি (H₂) - বিক্রিয়কসমূহের মোট অভ্যন্তরীণ শক্তি (H₁)",
+  "ct": 90,
+  "finish": "stop",
+  "secs": 17.5
+ },
+ "CHEM_ca10df22": {
+  "hyp": "<img>Three 3D cubes. The first cube is a large cube with a smaller cube inside it. The second cube is a large cube with a smaller cube on one of its faces. The third cube is a large cube with a grid of small dots on its faces.</img>",
+  "ct": 59,
+  "finish": "stop",
+  "secs": 15.4
+ },
+ "CHEM_cc953d2c": {
+  "hyp": "চিত্র ৫.১২: খাদ্য লবণ (NaCl) এর জলীয় দ্রবণে বিদ্যুৎ পরিবহণ",
+  "ct": 63,
+  "finish": "stop",
+  "secs": 16.7
+ },
+ "CHEM_ce1f3d94": {
+  "hyp": "CuSO₄ + 5H₂O  →  CuSO₄.5H₂O\n(পেন্টা হাইড্রেট কপার সালফেট)",
+  "ct": 53,
+  "finish": "stop",
+  "secs": 9.8
+ },
+ "CHEM_d993e3c1": {
+  "hyp": "$\\frac{2}{1}H + \\frac{3}{1}H \\longrightarrow \\frac{4}{2}He + \\frac{1}{0}n +$ প্রচুর শক্তি",
+  "ct": 53,
+  "finish": "stop",
+  "secs": 10.9
+ },
+ "CHEM_dab90c00": {
+  "hyp": "$hv=\\frac{hc}{\\lambda}$",
+  "ct": 11,
+  "finish": "stop",
+  "secs": 7.5
+ },
+ "CHEM_df74a6c0": {
+  "hyp": "<img>Diagram showing magnesium oxide molecules before and after hydration, with labels for magnesium and oxygen atoms.</img>\n\n<table>\n  <tr>\n    <td><img>Magnesium atom symbol</img> Mg</td>\n    <td>ম্যাগনেসিয়াম</td>\n  </tr>\n  <tr>\n    <td><img>oxygen atom symbol</img> O</td>\n    <td>পরমাণু</td>\n  </tr>\n  <tr>\n    <td><img>oxygen molecule symbol</img> O</td>\n    <td>অক্সিজেন</td>\n  </tr>\n  <tr>\n    <td><img>oxygen molecule symbol</img> O</td>\n    <td>অণু</td>\n  </tr>\n  <tr>\n    <td><img>oxygen molecule symbol</img> O</td>\n    <td>ম্যাগনেসিয়াম অক্সাইড</td>\n  </tr>\n  <tr>\n    <td><img>oxygen molecule symbol</img> O</td>\n    <td>অণু</td>\n  </tr>\n</table>\n\nচিত্র ৬.০২: এখানে ম্যাগনেসিয়াম ধাতু লিমিটিং বিক্রিয়া",
+  "ct": 339,
+  "finish": "stop",
+  "secs": 36.4
+ },
+ "CHEM_e9d808cc": {
+  "hyp": "<table>\n  <tr>\n    <td>20°C</td>\n    <td>পেট্রোলিয়াম গ্যাস</td>\n  </tr>\n  <tr>\n    <td>70°C</td>\n    <td>গ্যাসোলিন (পেট্রোল)</td>\n  </tr>\n  <tr>\n    <td>120°C</td>\n    <td>ন্যাপথা</td>\n  </tr>\n  <tr>\n    <td>170°C</td>\n    <td>ক্রোসিন</td>\n  </tr>\n  <tr>\n    <td>270°C</td>\n    <td>ডিজেল তেল</td>\n  </tr>\n  <tr>\n    <td>340°C</td>\n    <td>লুব্রিকেটিং তেল, প্যারাফিন মোম</td>\n  </tr>\n  <tr>\n    <td>340°C</td>\n    <td>ম্লালানি তেল</td>\n  </tr>\n  <tr>\n    <td></td>\n    <td>বিটুমিন (পিচ)</td>\n  </tr>\n</table>\n\nচিত্র ১১.০১: পেট্রোলিয়ামের আংশিক পাতন",
+  "ct": 371,
+  "finish": "stop",
+  "secs": 35.2
+ },
+ "CHEM_ea3a9b72": {
+  "hyp": "N₂ (g) + 3H₂ (g) ⇌ Fe 2NH₃ (g) + 92 kJ\nনাইট্রোজেন হাইড্রোজেন 200-250 atm 450°C-550°C অ্যামোনিয়া তাপ",
+  "ct": 92,
+  "finish": "stop",
+  "secs": 12.7
+ },
+ "CHEM_f05f40b6": {
+  "hyp": "n(CH<sub>2</sub>=CH<sub>2</sub>) → O<sub>2</sub> → (-CH<sub>2</sub>-ch<sub>2</sub>-)<sub>n</sub>\nইথিলিন 200°C, 1000 atm পলিথিন",
+  "ct": 76,
+  "finish": "stop",
+  "secs": 15.1
+ },
+ "CHEM_f555ebe2": {
+  "hyp": "24 52\nCr\nChromium\nক্রোমিয়াম",
+  "ct": 24,
+  "finish": "stop",
+  "secs": 18.2
+ },
+ "CHEM_fc711770": {
+  "hyp": "<table>\n  <tr>\n    <td>9</td>\n    <td>19</td>\n    <td>F</td>\n    <td>Fluorine</td>\n    <td>ফ্লোরিন</td>\n  </tr>\n  <tr>\n    <td>17</td>\n    <td>35.5</td>\n    <td>Cl</td>\n    <td>Chlorine</td>\n    <td>ক্লোরিন</td>\n  </tr>\n  <tr>\n    <td>35</td>\n    <td>80</td>\n    <td>Br</td>\n    <td>Bromine</td>\n    <td>ব্রোমিন</td>\n  </tr>\n  <tr>\n    <td>53</td>\n    <td>127</td>\n    <td>I</td>\n    <td>Iodine</td>\n    <td>আইয়োডিন</td>\n  </tr>\n  <tr>\n    <td>85</td>\n    <td>210</td>\n    <td>At</td>\n    <td>Astatine</td>\n    <td>অ্যাস্টাটিন</td>\n  </tr>\n  <tr>\n    <td>117</td>\n    <td>294</td>\n    <td>Ts</td>\n    <td>Tennessee</td>\n    <td>টেনেসিন</td>\n  </tr>\n</table>",
+  "ct": 363,
+  "finish": "stop",
+  "secs": 28.1
+ },
+ "PHYS_0053e4ac": {
+  "hyp": "1.5V\n3V\n+1.5V\n-3V",
+  "ct": 18,
+  "finish": "stop",
+  "secs": 6.5
+ },
+ "PHYS_04c29525": {
+  "hyp": "পাম্প",
+  "ct": 6,
+  "finish": "stop",
+  "secs": 8.8
+ },
+ "PHYS_04eb32aa": {
+  "hyp": "$P=\\frac{W}{t}$",
+  "ct": 10,
+  "finish": "stop",
+  "secs": 13.6
+ },
+ "PHYS_0f23091b": {
+  "hyp": "A\n2V\nB\nR₁ = 3Ω\nC\nR₂ = 6Ω\nD\nE\nF",
+  "ct": 29,
+  "finish": "stop",
+  "secs": 12.2
+ },
+ "PHYS_1e580e68": {
+  "hyp": "শব্দের কমপক্ষে = 1200 Hz\nবায়ুর তাপমাত্রা = 30°C\n\nশব্দের উৎস\n18 m",
+  "ct": 61,
+  "finish": "stop",
+  "secs": 13.0
+ },
+ "PHYS_22b920d8": {
+  "hyp": "A B C D",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.2
+ },
+ "PHYS_22f115e0": {
+  "hyp": "<table>\n  <tr>\n    <td colspan=\"2\">টেবিল ৫.০১: বিভিন্ন পদার্থের ঘনত্ব</td>\n  </tr>\n  <tr>\n    <td>পদার্থ</td>\n    <td>ঘনত্ব<br>(gm/cc)</td>\n  </tr>\n  <tr>\n    <td>বাতাস</td>\n    <td>0.00127</td>\n  </tr>\n  <tr>\n    <td>কর্ক</td>\n    <td>0.25</td>\n  </tr>\n  <tr>\n    <td>কাঠ</td>\n    <td>0.4 - 0.5</td>\n  </tr>\n  <tr>\n    <td>মানবদেহ</td>\n    <td>0.995</td>\n  </tr>\n  <tr>\n    <td>পানি</td>\n    <td>1.00</td>\n  </tr>\n  <tr>\n    <td>কাচ</td>\n    <td>2.60</td>\n  </tr>\n  <tr>\n    <td>লোহা</td>\n    <td>7.80</td>\n  </tr>\n  <tr>\n    <td>পারদ</td>\n    <td>13.6</td>\n  </tr>\n  <tr>\n    <td>সোনা</td>\n    <td>19.30</td>\n  </tr>\n</table>",
+  "ct": 382,
+  "finish": "stop",
+  "secs": 35.4
+ },
+ "PHYS_36bd03d5": {
+  "hyp": "$R=\\rho\\frac{L}{A}$",
+  "ct": 12,
+  "finish": "stop",
+  "secs": 6.5
+ },
+ "PHYS_389293c6": {
+  "hyp": "চিত্র ৫.১২: আবন্ধ বাতাসে চাপ প্রয়োগ করলে বাতাস সংকৃতিত হয়।",
+  "ct": 69,
+  "finish": "stop",
+  "secs": 13.4
+ },
+ "PHYS_3fb79454": {
+  "hyp": "<signature>राजवाडा</signature>\nसमय (s)\nग्रहणांक (°C)",
+  "ct": 31,
+  "finish": "stop",
+  "secs": 12.2
+ },
+ "PHYS_440399d2": {
+  "hyp": "$m=\\overline{l}$",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 9.0
+ },
+ "PHYS_578e2467": {
+  "hyp": "<table>\n  <tr>\n    <td>৫.০৯: উচ্চতার সাথে বাতাসের চাপ কমে যায়</td>\n  </tr>\n</table>",
+  "ct": 64,
+  "finish": "stop",
+  "secs": 21.7
+ },
+ "PHYS_5e45d5ad": {
+  "hyp": "<img>A diagram showing a series of 10 identical spring-mass systems hanging from a horizontal beam. Each system is represented by a square block connected to a spring. The vertical position of each block is labeled, and the vertical velocity (v) and acceleration (a) are indicated for some blocks. The labels include: (0), (1), (2), (3), (4), (5), (6), (7), (8), (9).</img>",
+  "ct": 98,
+  "finish": "stop",
+  "secs": 16.6
+ },
+ "PHYS_610cd018": {
+  "hyp": "<table>\n<tr>\n<th>পদার্থ</th>\n<th>আপেক্সিক রোধ (Ω m)</th>\n</tr>\n<tr>\n<td>রূপা</td>\n<td>1.59 × 10<sup>-8</sup></td>\n</tr>\n<tr>\n<td>তামা</td>\n<td>1.68 × 10<sup>-8</sup></td>\n</tr>\n<tr>\n<td>সোনা</td>\n<td>2.44 × 10<sup>-8</sup></td>\n</tr>\n<tr>\n<td>গ্রাফাইট</td>\n<td>2.50 × 10<sup>-6</sup></td>\n</tr>\n<tr>\n<td>হীরা</td>\n<td>1.00 × 10<sup>12</sup></td>\n</tr>\n<tr>\n<td>বাতাস</td>\n<td>1.30 × 10<sup>16</sup></td>\n</tr>\n</table>",
+  "ct": 251,
+  "finish": "stop",
+  "secs": 34.6
+ },
+ "PHYS_64eb1d83": {
+  "hyp": "+1.5V O\n(a)\n-1.5V O\n(b)",
+  "ct": 19,
+  "finish": "stop",
+  "secs": 7.4
+ },
+ "PHYS_713969ca": {
+  "hyp": "<img>A graph showing the concentration of a substance (in mg) on the y-axis (from -0.1 to 0.1) against distance (m) on the x-axis (from 0 to 4). The graph shows a series of peaks and troughs, indicating periodic concentration changes.</img>",
+  "ct": 65,
+  "finish": "stop",
+  "secs": 11.6
+ },
+ "PHYS_758565d3": {
+  "hyp": "<table>\n  <tr>\n    <td>ক্রোট (m/s²)</td>\n    <td>ক্রোট (km/s)</td>\n  </tr>\n  <tr>\n    <td>0</td>\n    <td>0</td>\n  </tr>\n  <tr>\n    <td>5</td>\n    <td>0.5</td>\n  </tr>\n  <tr>\n    <td>10</td>\n    <td>1.0</td>\n  </tr>\n  <tr>\n    <td>15</td>\n    <td>1.5</td>\n  </tr>\n  <tr>\n    <td>20</td>\n    <td>2.0</td>\n  </tr>\n</table>",
+  "ct": 178,
+  "finish": "stop",
+  "secs": 28.2
+ },
+ "PHYS_770a6b25": {
+  "hyp": "গভীরতা (km)\nমানচিত্র বর্গ (atm)\n0 1 2 3 4 5 6\n100 200 300 400 500 600",
+  "ct": 65,
+  "finish": "stop",
+  "secs": 13.2
+ },
+ "PHYS_7a000a89": {
+  "hyp": "v = f λ",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.9
+ },
+ "PHYS_8c0cc89b": {
+  "hyp": "$P=\\frac{F}{A}$",
+  "ct": 10,
+  "finish": "stop",
+  "secs": 8.1
+ },
+ "PHYS_914cc433": {
+  "hyp": "আয়না (M₂) আয়না (M₁)\nd₂ d₂ d₁ d₁\nd₃ d₃ d₄ d₄\nX\" X' d₄ X' d₄ X\" X\"",
+  "ct": 60,
+  "finish": "stop",
+  "secs": 18.4
+ },
+ "PHYS_968bda3d": {
+  "hyp": "f_{s}=\\mu_{s}N",
+  "ct": 11,
+  "finish": "stop",
+  "secs": 7.4
+ },
+ "PHYS_9a270c10": {
+  "hyp": "PV = nRT",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 7.2
+ },
+ "PHYS_a052e9cd": {
+  "hyp": "→λk\n→λk",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 7.6
+ },
+ "PHYS_a8e3ee11": {
+  "hyp": "T = 1/2 mv²",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 8.9
+ },
+ "PHYS_b19380b6": {
+  "hyp": "A",
+  "ct": 2,
+  "finish": "stop",
+  "secs": 7.7
+ },
+ "PHYS_c3a9a44e": {
+  "hyp": "স্বু বক্তা\nপারদ",
+  "ct": 17,
+  "finish": "stop",
+  "secs": 10.1
+ },
+ "PHYS_c54908b6": {
+  "hyp": "অভিলম্ব\nপ্রথম মাধ্যম\nভিত্তিয় মাধ্যম\n90°\nθi\nθr",
+  "ct": 48,
+  "finish": "stop",
+  "secs": 16.0
+ },
+ "PHYS_c588b606": {
+  "hyp": "$\\sigma=\\frac{1}{\\rho}$",
+  "ct": 11,
+  "finish": "stop",
+  "secs": 7.7
+ },
+ "PHYS_ed77ebc0": {
+  "hyp": "$\\gamma = 3 \\alpha$",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 6.9
+ }
+}

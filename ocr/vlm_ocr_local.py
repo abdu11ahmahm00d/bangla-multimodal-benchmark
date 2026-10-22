@@ -42,6 +42,16 @@ if poisoned:
     print('dropped %d poisoned empty entries (will retry): %s' % (len(poisoned), poisoned[:5]), flush=True)
     json.dump(run, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 todo = [r for r in rows if r['id'] not in run]
+
+# Shard across parallel workers. "VLM_SHARD=0/2" takes every second item, so
+# two workers cover the set without racing on the same output file. Merge the
+# shards afterwards.
+_sh = os.environ.get('VLM_SHARD', '')
+if _sh:
+    _i, _n = (int(x) for x in _sh.split('/'))
+    todo = todo[_i::_n]
+    print('shard %d of %d' % (_i, _n), flush=True)
+
 print('%d already done, %d to go' % (len(run), len(todo)), flush=True)
 T0 = time.time()
 

@@ -29,30 +29,59 @@ n below 136 = quota cap (gemini), categorical failure sampled (OvisOCR2), or neg
 
 ## The headline finding, stated correctly
 
-**On the primary basis the VLM/specialist result is a trade, not a sweep.** Comparing
-qwen3vl-8b against dots.ocr on the same 136 figures:
+**The earlier reading of this table was wrong, and the cause is worth stating precisely.**
+A single metric was scoring two different behaviours, so the ranking depended on which
+reference was used. The corrected account:
 
-| metric | winner | margin |
-|---|---|---|
-| BLEU | **qwen3vl-8b** | +17.3 |
-| ANLS-C | **qwen3vl-8b** | +13.8 |
-| ANLS-W | **qwen3vl-8b** | +10.6 |
-| CER-seq | **qwen3vl-8b** | −9.1 |
-| F1 | dots.ocr | +0.3 (tie) |
-| bagCER | dots.ocr | −0.4 (tie) |
-| **WER** | **dots.ocr** | **−18.5** |
+| system | question-token recall | figure-token recall | option labels found |
+|---|---|---|---|
+| dots.ocr | **90.1%** | 30.9% | **3.8 / 4** |
+| qwen3vl-8b | **5.5%** | **64.6%** | 1.1 / 4 |
 
-**The general VLM wins on sentence-level similarity; the dedicated OCR specialist wins on
-word-level.** That is the same dissociation already documented between dots.ocr and Tesseract
-(`research notes/02-dots-ocr.md`) — dots recovers more whole words while the VLM produces
-fluent, correctly-ordered transcriptions. It is a real and more interesting result than a
-sweep.
+**dots.ocr and Tesseract are document-image engines** -- they reproduce a whole page,
+which is the task they were trained on, so their output contains the question and the
+options. **The VLMs are figure readers** -- they read the diagram and ignore the
+surrounding text.
 
-**This is why the primary basis matters.** On the verified-clean 126 subset the same comparison
-looks like a clean VLM victory (F1 67.5 vs 58.5) because the 10 removed figures are dominated
-by figures with no embedded text or broken references, which penalise the VLM's verbose
-style and inflate its advantage. **A conclusion that flips between the primary basis and its
-own robustness check must be reported on the primary basis.**
+So there are two legitimate experiments and they are not the same measurement.
+
+### A. Figure-only reference -- VMMU-aligned, and the benchmark's actual question
+
+Every system is scored on the **figure labels only**. This is the comparison VMMU
+makes, and the one that answers "can the model read a Bangla figure".
+
+| system | kind | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C |
+|---|---|---|---|---|---|---|---|---|
+| **qwen3vl-8b** | general 8B VLM | **64.1** | **51.0** | **24.9** | 72.6 | **51.3** | **47.2** | **59.3** |
+| qwen3.5-4b | general 4B VLM | 58.6 | 61.4 | 24.4 | 85.7 | 41.8 | 42.6 | 51.5 |
+| gemma-4-e4b | general 4B VLM (E4B) | 54.4 | 65.0 | 29.3 | **57.2** | 33.2 | 33.4 | 41.0 |
+| nanonets-ocr2-3b | OCR specialist 3B | 45.9 | 73.2 | 36.3 | 75.7 | 33.4 | 32.7 | 40.3 |
+
+### B. Page reference -- document transcription, a different task
+
+Scored on question + options + figure. The engines lead because that is what they do.
+
+| system | kind | F1 | CER-seq | BLEU | ANLS-W | ANLS-C |
+|---|---|---|---|---|---|---|
+| **dots.ocr** | OCR specialist 3B | **74.0** | **35.3** | **56.0** | **58.5** | **62.3** |
+| Tesseract | classical engine | 62.2 | 44.5 | 44.7 | 24.5 | 39.4 |
+| qwen3vl-8b | general 8B VLM | 32.2 | 76.3 | 10.0 | 6.3 | 8.8 |
+| qwen3.5-4b | general 4B VLM | 30.7 | 76.2 | 9.5 | 4.3 | 5.5 |
+| nanonets-ocr2-3b | OCR specialist 3B | 30.7 | 76.2 | 9.5 | 4.3 | 5.5 |
+| gemma-4-e4b | general 4B VLM (E4B) | 27.8 | 79.1 | 7.7 | 4.5 | 4.8 |
+
+**No system leads both tables, because they are doing different work.** The OCR-specialist
+row is not a competitor to the VLMs in table A -- it is a control that shows what the
+task looks like when the whole page is transcribed.
+
+This also reframes VMMU's mechanism. They found VLMs fail on Bangla in ways OCR
+explains, because the model must OCR its own question. This project shows the same
+asymmetry from the other side: a document OCR engine scores superbly on a
+page-transcription metric while being useless for the actual task, and a VLM scores
+superbly on the task while being useless at page transcription.
+
+Full analysis: `research notes/13-reference-artefact.md`. Reproduce with
+`OCR_REF=figure` (table A) and `OCR_REF=page` (table B).
 
 ## Robustness check — n=126 verified-clean
 
