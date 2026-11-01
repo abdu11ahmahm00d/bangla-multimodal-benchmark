@@ -1,0 +1,132 @@
+# Bangla Multimodal Benchmark
+
+A Bangla reproduction of VMMU's four-format ablation, built on 1,551 four-option questions drawn from NCTB Class 9-10 textbook figures.
+
+![Python](https://img.shields.io/badge/Python-3.11-3776AB)
+![Language](https://img.shields.io/badge/Language-Bangla-1f6feb)
+![Status](https://img.shields.io/badge/Status-work%20in%20progress-orange)
+![License](https://img.shields.io/badge/License-none-lightgrey)
+
+**Status:** work in progress, unpublished. The OCR comparison is complete and regenerates from the stored hypotheses. The four-format ablation, which is the project's main claim, has not been run. The MCQ pilot (n=200) exists but is secondary. No manuscript is included.
+
+![The four question formats](assets/fig2_formats.png)
+
+*The four question representations inherited from VMMU. (A) text only, (B) question text with the figure baked into the image, (C) question text and the figure as separate inputs, (D) question text and figure composited into one image.*
+
+## What this is
+
+VMMU is a Vietnamese multimodal reasoning benchmark that asks whether a vision language model reads a diagram better when the question arrives as text or inside the image. This repository rebuilds that experiment for Bangla.
+
+The corpus is 1,551 four-option multiple-choice questions over 401 figures from the NCTB Class 9-10 textbooks. The questions were written in Bangla by student annotators from the figures, not translated from an English benchmark. Subject split: Biology 592, Chemistry 577, Physics 343, Bangladesh and Global Studies 39. Answer key: A 468, B 564, C 352, D 167. Figures carry 3.87 questions on average, with a maximum of 20.
+
+The project's stated contribution, recorded in `SPEC.md`, is to be the first Bangla benchmark to run VMMU's four-format ablation. That ablation is not yet run, so the contribution is currently a plan rather than a result. What is finished is the diagnostic VMMU used to motivate the ablation: the OCR experiment. Its finding is that Bengali is not the obstacle. The figure is.
+
+## Key results
+
+OCR on 136 textbook figures, scored against the figure-only reference, which is the benchmark's real question. `n` is what each system actually ran; nothing is extrapolated.
+
+| System | n | Produces | Recall | F1 | bagCER | BLEU |
+|---|---|---|---|---|---|---|
+| gemini-3.1-flash-lite | 28 | mixed | 90.4 | 43.6 | 4.2 | 23.6 |
+| qwen3vl-8b | 134 | figure | 59.0 | 59.4 | 28.3 | 47.5 |
+| qwen3.5-4b-hauhaucs | 136 | figure | 56.6 | 55.3 | 27.0 | 39.4 |
+| gemma-4-e4b | 125 | figure | 52.2 | 51.2 | 31.1 | 31.2 |
+| nanonets-ocr2-3b | 136 | figure | 40.8 | 40.9 | 41.3 | 29.7 |
+| ovisocr2 | 34 | figure | 15.4 | 14.9 | 74.7 | 5.5 |
+| dots.ocr | 136 | page | 31.7 | 17.6 | 37.0 | 7.2 |
+| RapidOCR | 122 | figure | 23.9 | 27.9 | 66.5 | 15.1 |
+| Tesseract, figure render | 129 | figure | 34.1 | 32.5 | 52.4 | 20.2 |
+| Tesseract, page render | 136 | page | 30.5 | 16.4 | 38.0 | 5.4 |
+
+**The ranking flips with the reference, and that flip is the result.** Measured per region, dots.ocr and Tesseract reproduce the whole page (90.1% question-token recall, 30.9% figure-token recall, 3.8 of 4 option labels found), while the VLMs read the figure and ignore the surrounding text (5.5% question-token recall, 64.6% figure-token recall, 1.1 of 4 option labels). Scored against the full page instead, dots.ocr leads at F1 74.0 and the page-render Tesseract reaches 62.2, while the figure-only systems fall to F1 7.4 to 29.8 because roughly 60% of the reference is page text they never transcribe. Neither table is the correct one in isolation: they are two different tasks. The earlier claim that a general VLM beats a dedicated OCR specialist was an artefact of scoring page output against a figure-only reference and is withdrawn; the post-mortem is `research notes/13-reference-artefact.md`.
+
+Three further results:
+
+- **Classical OCR fails on geometry, not on script.** Tesseract on plain Bangla prose at 300 DPI reaches BLEU 88.81, token-F1 94.47 and WER 8.78. VMMU's five frontier VLMs on Vietnamese prose reach 89.01, 94.30 and 9.33. The Bengali model is fine; scattered diagram labels are not.
+- **RapidOCR has no Bengali capability.** It recovers 70.2% of Latin words and 0 of 1,478 Bangla words. It is retained as the script-coverage control, not as a contender.
+- **A pre-registered prediction was falsified.** Nanonets-OCR2-3B, a Qwen2.5-VL-derived specialist, was predicted to beat dots.ocr on Bangla. It emits document markup in 41 of 136 outputs and corrupts Bangla orthography (`শ্বাস গ্রহণ` becomes `শুশুস গ্রহণ`). It is reported as a negative result.
+
+**Protocol:** 136 questions on 136 distinct figures, seed 20261005, stratified by visual type with a floor of 8 and subject allocation 52/51/30/3. References were transcribed from the figure alone, then verified by eye: 113 ok, 13 partial, 4 exclude, 3 unreadable, 3 missing, leaving 126 scoreable. The 136-reference basis is primary; the 126 verified-clean subset moves recall by 0.8 to 1.0 points and is a robustness check. Metrics are computed on Unicode grapheme clusters, not codepoints, because a Bangla conjunct is two or three codepoints. No seed-variance study of the metric is reported, and partial runs are marked rather than padded.
+
+## Repository layout
+
+```
+pipeline/            ingest, dedupe, quarantine; out/master.json holds the 1,551 rows
+formats/             the four renders; text_only is tracked, the two image formats regenerate
+ocr/                 OCR harness, metrics, references, stored hypotheses, canonical table
+eval/                MCQ pilot harness (secondary), rubric, sanity gates
+bangla_audit/        audit verdicts and problem-row reports
+research notes/      per-system reports and post-mortems
+docs/                handoff and methodology notes
+papers/              nine related papers; PDFs excluded, NOTES.md kept
+SPEC.md              work specification, all sections closed except deferred RIBES items
+PROJECT_LOG.md       dated log of decisions and corrections
+```
+
+The repository root also holds one-off scripts from earlier phases (`download_*.py`, `vlm_*.py`, `generate_formats*.py`). The maintained entry points are the ones above; `formats/build_formats.py` supersedes the `generate_formats*` family.
+
+The textbook figures, the VMMU corpus, the model weights and the rendered image formats are not shipped. The figures and the corpus belong to the NCTB and the VMMU authors; the weights are re-downloadable; the renders regenerate from `formats/build_formats.py`.
+
+## Install
+
+Python 3.11, Tesseract OCR with `ben.traineddata` and `eng.traineddata`, and a Chromium build for Bangla text shaping.
+
+```bash
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# Linux or macOS
+source .venv/bin/activate
+
+pip install openpyxl playwright pytesseract regex sacrebleu
+python -m playwright install chromium
+```
+
+The scripts call `C:\Program Files\Tesseract-OCR\tesseract.exe` by default; edit that path if Tesseract is installed elsewhere. Rendering goes through Chromium because PIL and PyMuPDF do not shape Bangla conjuncts. The closed-model path reads a Gemini API key from a file outside the repository through `secrets_loader.py`; no credential is stored here.
+
+Local VLMs run through a `llama-server` binary with GGUF weights that are not part of this repository. The launch line, the context-size rule and the harness variables are in `docs/HANDOFF.md`.
+
+## Reproduce
+
+**Stage 1, rebuild the canonical OCR table.** Reads the stored hypotheses in `ocr/*_ocr.json` and the score files, prints both reference tables, and writes `ocr/full_table.json`.
+
+```bash
+python -X utf8 ocr\full_table.py
+```
+
+**Stage 2, regenerate the four-format renders.** Needs the textbook figures under `collected bangla data/`, which are not shipped.
+
+```bash
+python formats\build_formats.py
+```
+
+**Stage 3, run and score one local model.** Needs the GGUF weights and a running `llama-server` on port 8085.
+
+```bash
+$env:VLM_MODEL='qwen3vl-8b'; $env:VLM_OUT='qwen3vl-8b'; $env:OCR_REF='figure'
+python -X utf8 -u ocr\vlm_ocr_local.py
+python -X utf8 ocr\score_vlm_ocr.py
+```
+
+The runner is resumable and skips completed IDs. `score_vlm_ocr.py` reads the model from `VLM_OUT`, not from a positional argument.
+
+Stage 1 was run for this README. Stages 2 and 3 were not: the figures and the model weights are not in this repository, and no `llama-server` is running here.
+
+## Citation
+
+```bibtex
+@misc{mahmood2026bangla,
+  title  = {Bangla Multimodal Benchmark},
+  author = {Mahmood, Abdullah},
+  year   = {2026},
+  note   = {Work in progress, Daffodil International University}
+}
+```
+
+## License
+
+No LICENSE file is included. The code is published here for review and reproduction of the OCR comparison. The NCTB Class 9-10 figures, the VMMU corpus and the related papers remain under their original rights and are not redistributed.
+
+## Acknowledgements
+
+The question set was written by five student annotators from NCTB Class 9-10 sources. The study reproduces VMMU and anchors its OCR numbers to IndicVisionBench.
