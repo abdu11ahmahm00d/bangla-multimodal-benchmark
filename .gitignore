@@ -31,7 +31,9 @@ fonts/
 research_prelearning/
 
 # The VMMU paper and text extracted from it. Someone else's copyright.
+# Our own generated methodology PDF is exempt and is versioned.
 *.pdf
+!docs/methodology/METHODOLOGY.pdf
 paper_text.txt
 
 # ---------------------------------------------------------------------------
