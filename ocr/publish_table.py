@@ -16,22 +16,31 @@ NOTE = {
 }
 
 
+def INPUT_OF(r):
+    """Which image this row's model was actually fed. Part of the result."""
+    if r['system'] in ('dots.ocr', 'gemini-3.1-flash-lite'):
+        return '**page** (format D)'
+    if str(r.get('kind', '')).endswith('(page render)'):
+        return '**page** (format D)'
+    return 'figure crop'
+
+
 def table(key, title, note):
     L = []
     L.append('### %s' % title)
     L.append('')
     L.append(note)
     L.append('')
-    L.append('| system | kind | n | produces | recall | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C |')
-    L.append('|---|---|---|---|---|---|---|---|---|---|---|---|')
+    L.append('| system | recall | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C |')
+    L.append('|---|---|---|---|---|---|---|---|---|')
     for r in rows:
         d = r[key]
         if not d:
             continue
         def f(v):
             return ('%.1f' % v) if isinstance(v, (int, float)) else 'n/a'
-        L.append('| %s | %s | %d | %s | %s | %s | %s | %s | %s | %s | %s | %s |' % (
-            r['system'], r['kind'], r['n'], r['produces'],
+        L.append('| %s | %s | %s | %s | %s | %s | %s | %s | %s |' % (
+            r['system'],
             f(d.get('recall')), f(d.get('f1')), f(d.get('cer_seq')),
             f(d.get('cer')), f(d.get('wer')), f(d.get('bleu')),
             f(d.get('anls_w')), f(d.get('anls_c'))))
@@ -42,16 +51,25 @@ def table(key, title, note):
 body = []
 body.append('# OCR results — the full table')
 body.append('')
-body.append('**Primary basis: n=136** — every figure carrying a human-verified reference, '
-            'input-matched on the Integrated-MM renders. The n=126 verified-clean subset '
-            'is a robustness check (see `research notes/13-reference-artefact.md`).')
+body.append('**Primary basis: n=136** — every figure carrying a human-verified reference. '
+            'The n=126 verified-clean subset is a robustness check. '
+            'Baseline, sample and input conditions: `BASELINE.md`.')
 body.append('')
-body.append('**Two reference sets, because the systems do two different jobs.** '
-            'Measured per region, dots.ocr and Tesseract transcribe the *whole page* '
-            '(90.1% question-token recall, 3.8 of 4 option labels found) while the VLMs '
-            'read the *figure* and ignore the surrounding text (5.5% question-token '
-            'recall, 64.6% figure-token recall). A single metric therefore scores two '
-            'different behaviours, and the ranking flips with the reference.')
+body.append('> **READ THIS BEFORE QUOTING A ROW: the table mixes two input conditions.** '
+            'The four local VLM rows and the Tesseract `figure` row read the **source '
+            'figure crop** (~250 px); dots.ocr, the Tesseract `page render` row and Gemini '
+            'read the **Integrated-MM page** (1000 px). Reference matching was fixed; '
+            'input matching was not. Rows on different inputs are not comparable, and the '
+            'per-region split is confounded with input rather than demonstrated as a '
+            'behavioural difference. Full audit: `BASELINE.md` §4.')
+body.append('')
+body.append('**Two reference sets, because the two tasks are different.** Scored per '
+            'region, dots.ocr and page-Tesseract transcribe the *whole page* '
+            '(90.1% question-token recall, 3.8 of 4 option labels found); the local VLMs '
+            'read the *figure* (5.5-6.1% question-token recall, 52-59% figure-token '
+            'recall). Part of that gap is what they were shown: on page input, qwen3vl-8b '
+            'reaches 92.7% question-token recall (n=7). A single metric scores two '
+            'different tasks, and the ranking flips with the reference.')
 body.append('')
 body.append(table('A_figure', 'A. Figure-only reference — VMMU-aligned',
                   'The benchmark\'s real question: **can the model read a Bangla figure?** '
@@ -79,11 +97,11 @@ body.append('- **RapidOCR is the script-coverage control**: 70.2% of Latin words
 body.append('')
 body.append('### Systems and how far each was run')
 body.append('')
-body.append('| system | run | note |')
-body.append('|---|---|---|')
+body.append('| system | n | input fed | note |')
+body.append('|---|---|---|---|')
 for r in rows:
-    body.append('| %s | %d of 136 | %s |' % (
-        r['system'], r['n'], NOTE.get(r['system'], 'complete')))
+    body.append('| %s | %d of 136 | %s | %s |' % (
+        r['system'], r['n'], INPUT_OF(r), NOTE.get(r['system'], 'complete')))
 body.append('')
 body.append('`n` in the tables is what was actually run. Nothing was extrapolated, and '
             'partial runs are marked rather than padded.')
@@ -99,8 +117,8 @@ body.append('```')
 body.append('')
 body.append('Per-region scope diagnostic: `ocr/diagnose_page_ref.py`. '
             'Page reference builder: `ocr/build_page_reference.py`. '
-            'Method and the reference-artefact post-mortem: '
-            '`research notes/13-reference-artefact.md`.')
+            'The baseline — sample, input condition per run, and both reference sets — '
+            'is `BASELINE.md`.')
 
 p = os.path.join(OUT, 'OCR_TABLE.md')
 io.open(p, 'w', encoding='utf-8').write('\n'.join(body))

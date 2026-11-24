@@ -3,7 +3,7 @@
 Everything that applies to every model, so it is written once here rather than repeated five
 times.
 
-**Current results live in `docs/HANDOFF.md` §2.** This file is the *how to run*, not the results.
+**Current baseline, sample and results: `BASELINE.md`.** This file is the *how to run*, not the results.
 
 ---
 
@@ -325,7 +325,7 @@ Justification is intrinsic, not comparative — no number depends on "because VM
 | 136 | 100% |
 
 Paired comparison: systems differ by >20 CER points on 87% of figures; paired difference with a
-figure-level cluster bootstrap excludes zero. Full reasoning in `ocr/SAMPLE_DEFENSE.md`.
+figure-level cluster bootstrap excludes zero. Full reasoning in `Archive/SAMPLE_DEFENSE.md`.
 
 ## Prior art located during this work
 

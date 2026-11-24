@@ -1,0 +1,6 @@
+What is this step-by-step method of classification (where an upper step is a larger set and a lower step is its subset) called?
+
+A. Nested Hierarchy
+B. Binomial nomenclature system
+C. Binary classification
+D. Taxonomic Key

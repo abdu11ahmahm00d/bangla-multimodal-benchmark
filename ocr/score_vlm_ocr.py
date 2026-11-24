@@ -1,7 +1,7 @@
 import io, json, os, sys
 from collections import defaultdict
 
-ROOT = r'C:\Users\YourName\Documents\3rd_paper'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'ocr'))
 from metrics import score_one, aggregate
 from textnorm import strip_markup, has_markup
@@ -22,7 +22,16 @@ BASIS = os.environ.get('OCR_BASIS', 'all')
 # scoring must use the same one; mixing them penalises a model for correctly
 # reading the question. See ocr/build_page_reference.py.
 REFMODE = os.environ.get('OCR_REF', 'page')
-if REFMODE == 'page':
+if REFMODE == 'page_en':
+    # English arm: English question + labelled options + the unchanged Bangla
+    # figure text. Build with ocr/build_page_reference_en.py. See BASELINE.md.
+    _p = os.path.join(ROOT, 'ocr', 'ocr_page_reference_en.json')
+    _paged = json.load(open(_p, encoding='utf-8'))
+    REF = {k: {'reference': v} for k, v in _paged.items()
+           if BASIS == 'all' or next((r.get('verdict') for r in SUB
+                                     if r.get('id') == k), None) not in
+           ('unreadable', 'missing-ref', 'exclude')}
+elif REFMODE == 'page':
     _p = os.path.join(ROOT, 'ocr', 'ocr_page_reference.json')
     _paged = json.load(open(_p, encoding='utf-8'))
     REF = {k: {'reference': v} for k, v in _paged.items()

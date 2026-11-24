@@ -1,0 +1,6 @@
+Analyze the given carbohydrate classification chart and tell, into which simple sugar do disaccharides and polysaccharides need to be converted to be absorbable in the human digestive system?
+
+A. Lactose
+B. Sucrose
+C. Glucose (monosaccharide)
+D. Glycogen

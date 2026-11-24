@@ -1,0 +1,6 @@
+What are the values of the two resistors R_1 and R_2 connected in parallel in the circuit diagram?
+
+A. R_1 = 3 Ω and R_2 = 6 Ω
+B. R_1 = 2 Ω and R_2 = 4 Ω
+C. R_1 = 5 Ω and R_2 = 10 Ω
+D. All resistors are equal.

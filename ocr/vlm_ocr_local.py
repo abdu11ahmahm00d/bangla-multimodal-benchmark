@@ -1,8 +1,9 @@
 import io, json, os, sys, time, urllib.request
 
-ROOT = r'C:\Users\YourName\Documents\3rd_paper'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'ocr'))
 from metrics import cer as cer_seq, cer_bag, token_f1, bleu, words as W
+from paths import resolve_image
 
 MODEL = os.environ.get('VLM_MODEL', 'qwen3.5-4b-hauhaucs')
 OUT_NAME = os.environ.get('VLM_OUT', MODEL)
@@ -18,11 +19,32 @@ TIMEOUT = 400
 
 # Basis selection. The project's PRIMARY basis is 'all' = every figure carrying a
 # reference (n=136), which is the input-matched, VMMU-respecting sample.
-# 'clean' = verified-clean only (n=126), which is a ROBUSTNESS CHECK: OCR_RESULTS.md
-# records that restricting this way moves recall by ~1 point and leaves every ranking
-# intact. Do not promote 126 to the headline basis.
+# 'clean' = verified-clean only (n=126), which is a ROBUSTNESS CHECK: it moves recall by
+# ~1 point and leaves every ranking intact (BASELINE.md section 3). Never promote 126 to
+# the headline basis.
 BASIS = os.environ.get('OCR_BASIS', 'all')
 _bad = ('unreadable', 'missing-ref', 'exclude')
+
+# INPUT CONDITION. This is part of the result, not a convenience setting.
+#   'figure' (default) = the bare source figure crop stored in ocr_subset.json['img']
+#                        (~225-255 px wide).
+#   'page'             = the Integrated-MM render (format D) in
+#                        formats/integrated_mm/<id>.png (1000 px page: question +
+#                        ka/kha/ga/gha options + figure). This is what dots.ocr,
+#                        the page-Tesseract row and Gemini read.
+# Runs on different inputs are NOT comparable. See BASELINE.md.
+INPUT = os.environ.get('OCR_INPUT', 'figure')
+IMG_ROOT = os.path.join(ROOT, 'formats', 'integrated_mm')
+IMG_ROOT_EN = os.path.join(ROOT, 'formats_en', 'integrated_mm')
+REFMODE = os.environ.get('OCR_REF', 'page')
+
+
+def image_for(r):
+    if INPUT == 'page':
+        return os.path.join(IMG_ROOT, r['id'] + '.png')
+    if INPUT == 'page_en':
+        return os.path.join(IMG_ROOT_EN, r['id'] + '.png')
+    return resolve_image(r)
 
 if BASIS == 'clean':
     rows = [r for r in json.load(open(SUB, encoding='utf-8'))
@@ -31,7 +53,23 @@ else:
     rows = [r for r in json.load(open(SUB, encoding='utf-8')) if r.get('reference')]
 
 print('%d scoreable figures (basis=%s)' % (len(rows), BASIS), flush=True)
-print('model=%s out=%s thinking=%s maxtok=%d budget=%.0f' % (MODEL, OUT, THINKING, MAXTOK, BUDGET), flush=True)
+print('model=%s out=%s thinking=%s maxtok=%d budget=%.0f'
+      % (MODEL, OUT, THINKING, MAXTOK, BUDGET), flush=True)
+print('input=%s  (figure=source crop, page=Integrated-MM render, '
+      'page_en=English Integrated-MM render)' % INPUT, flush=True)
+if INPUT != REFMODE:
+    print('WARNING: input=%s but the scorer reference is OCR_REF=%s. A %s-input run '
+          'scored against the %s reference is penalised for text it never saw or never '
+          'had to read. Set OCR_REF=%s when scoring, or use the same condition. '
+          'See BASELINE.md section 5.' % (INPUT, REFMODE, INPUT, REFMODE, INPUT),
+          flush=True)
+json.dump({'model': MODEL, 'out': OUT_NAME, 'input': INPUT, 'prompt': PROMPT,
+           'max_tokens': MAXTOK, 'thinking': THINKING, 'basis': BASIS,
+           'scorer_reference': REFMODE, 'n_scoreable': len(rows),
+           'started': time.strftime('%Y-%m-%d %H:%M:%S'),
+           'note': 'input condition is part of the result; do not compare across inputs'},
+          open(os.path.join(ROOT, 'ocr', '%s_runmeta.json' % OUT_NAME), 'w',
+               encoding='utf-8'), ensure_ascii=False, indent=1)
 
 run = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {}
 # drop poisoned entries: empty hyp from a length-stop must retry, never skip
@@ -57,10 +95,11 @@ T0 = time.time()
 
 import base64, mimetypes
 for i, r in enumerate(todo, 1):
-    if not os.path.exists(r['img']):
-        run[r['id']] = {'hyp': '', 'err': 'missing image'}; continue
-    mime = mimetypes.guess_type(r['img'])[0] or 'image/png'
-    with open(r['img'], 'rb') as fh:
+    img = image_for(r)
+    if not os.path.exists(img):
+        run[r['id']] = {'hyp': '', 'err': 'missing image: %s' % img}; continue
+    mime = mimetypes.guess_type(img)[0] or 'image/png'
+    with open(img, 'rb') as fh:
         b64 = base64.b64encode(fh.read()).decode()
     body = json.dumps({'model': MODEL, 'temperature': 0.0,
         'max_tokens': MAXTOK, 'stream': False,

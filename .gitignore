@@ -77,6 +77,12 @@ bangla_audit/zoom/*
 issue-showcase/assets/issues/*
 ocr/control/page*.png
 
+# Generated English-arm renders and release bundles. Regenerate from the scripts;
+# the bundled OCR-136 figures under data/ocr136/ ARE tracked.
+dist/
+formats_en/integrated_mm/
+formats_en/text_in_image_mm/
+
 # Local scratch
 scratch/
 tmp/

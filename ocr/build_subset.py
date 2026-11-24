@@ -18,6 +18,10 @@ os.makedirs(OUT, exist_ok=True)
 TARGET = 210
 SEED = 20261005
 FLOOR = 8
+# WARNING: running this file today does NOT reproduce the stored sample. The artefacts in
+# use are ocr/ocr_subset.json (155 rows) with 136 references, and TARGET=210 would draw a
+# different set. Every reported number rests on the stored 136; do not regenerate the
+# subset without restating n and re-running every system. See BASELINE.md §8.
 
 master = json.load(open(os.path.join(ROOT, r'pipeline\out\master.json'),
                         encoding='utf-8'))['records']

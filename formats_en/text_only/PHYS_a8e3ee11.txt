@@ -1,0 +1,6 @@
+A force of 10N is applied for 10s on a stationary object of mass 10kg. What is the kinetic energy of the object after 20s?
+
+A. 250J
+B. 500J
+C. 750J
+D. 1000J

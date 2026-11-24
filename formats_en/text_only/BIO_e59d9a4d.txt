@@ -1,0 +1,6 @@
+In Figure 2.02, the cell's shape is irregular/spherical, but in contrast, in Figure 2.01, the cell's shape is rectangular and fixed. What is the reason for this morphological difference in the cell?
+
+A. Animal cells lack a cell wall, so their shape is irregular; plant cells have a rigid cell wall, so their shape is fixed
+B. Plant cells lack centrioles, so their shape is fixed
+C. Animal cells have a large nucleus, so their shape is irregular
+D. Plant cells have more ribosomes, so their shape is fixed

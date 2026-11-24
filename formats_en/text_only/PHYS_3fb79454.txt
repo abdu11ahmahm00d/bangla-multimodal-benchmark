@@ -1,0 +1,6 @@
+In the given graph, which quantity does the y-axis (Vertical axis) indicate?
+
+A. Time
+B. Temperature
+C. Heat
+D. Pressure

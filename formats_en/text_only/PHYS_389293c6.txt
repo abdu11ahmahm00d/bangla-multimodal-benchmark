@@ -1,0 +1,6 @@
+At constant temperature, what is the relationship between gas pressure (P) and volume (V)?
+
+A. Proportional
+B. Inversely proportional
+C. Equal
+D. Proportional to the square

@@ -1,0 +1,818 @@
+{
+ "BGS_350b6fd1": {
+  "bytes": 25512,
+  "file": "BGS_350b6fd1.jpg",
+  "sha256": "1f81fa2f48bca7b53bcc244ab898cc6b8ccca7a3bd16fff99cda47379e4f617b",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_04.jpg"
+ },
+ "BGS_a7fe4f76": {
+  "bytes": 9069,
+  "file": "BGS_a7fe4f76.jpg",
+  "sha256": "fd2d842468fdceb0d5773603c769ce36eae1ef6b6aa33c8a5ba8cb22f6cbeca5",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_27(8).jpg"
+ },
+ "BGS_de095fb7": {
+  "bytes": 8841,
+  "file": "BGS_de095fb7.jpg",
+  "sha256": "024f2e558d4488c74210f50000cd765846d656d5234e98725a6ab99c563f58c3",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Meem\\images\\BGS_Page_28.jpg"
+ },
+ "BIO_0554c672": {
+  "bytes": 145533,
+  "file": "BIO_0554c672.png",
+  "sha256": "f6c954b1686d72ff8daa29b8a304dab8b2bd70add58ee54ad0ecb8e5893a24b2",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 07\\Bio_Page_167_diagram_7.05.png"
+ },
+ "BIO_063c0779": {
+  "bytes": 19297,
+  "file": "BIO_063c0779.png",
+  "sha256": "efdb5f0204993ff6fda12e02dc8f6b18d288d517d14dea74b62f0b2e42804ef5",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 04\\Bio_Page_77_formula.png"
+ },
+ "BIO_066a2b17": {
+  "bytes": 90676,
+  "file": "BIO_066a2b17.png",
+  "sha256": "0450cd26c824a2102c5da7691c6013755c786ecf01de90272cd665bde9bccaee",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_98_table.png"
+ },
+ "BIO_09eaa46d": {
+  "bytes": 92121,
+  "file": "BIO_09eaa46d.png",
+  "sha256": "49773f4e670c74a8c85b458dfb5c70e9946967cb8fbb2930f0822f6826f6d377",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_99_table.png"
+ },
+ "BIO_0a23e1ba": {
+  "bytes": 50607,
+  "file": "BIO_0a23e1ba.png",
+  "sha256": "db20af777d95096e3ee879be52a24b26dc39fc1e515d0dca95c536ae4cb4b077",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_106_table.png"
+ },
+ "BIO_0dc9ed0b": {
+  "bytes": 73738,
+  "file": "BIO_0dc9ed0b.png",
+  "sha256": "1bc3c61ed3adedbf47f99e59ced011b706d6b1b75a3d943956e763db800490e2",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_43_photo_2.26.png"
+ },
+ "BIO_0ed3fe13": {
+  "bytes": 54844,
+  "file": "BIO_0ed3fe13.png",
+  "sha256": "f9363d4cfbb4ffae37e9c842fce7bffc80b3853bfccce44c7cf9e64518567558",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_286_flowchart.png"
+ },
+ "BIO_0fe596e1": {
+  "bytes": 242630,
+  "file": "BIO_0fe596e1.png",
+  "sha256": "7db71d4a159cb243015205dcf51ba5d22f8054b50af33a2c7971e536696b7628",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 09\\Bio_Page_192_diagram_9.01.png"
+ },
+ "BIO_17867832": {
+  "bytes": 110631,
+  "file": "BIO_17867832.png",
+  "sha256": "02ec5783e77a7b0692a41ac64c952b61fcfa344fc9dc17b1e2c975fab3739de3",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 14\\Bio_Page_309_diagram_14.01.pngA"
+ },
+ "BIO_18fa1b33": {
+  "bytes": 164542,
+  "file": "BIO_18fa1b33.png",
+  "sha256": "4abfbce898f19ae5823c9d0bd4bd030077b6a19a933e700bac06114d3a36217f",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 10\\Bio_Page_213_diagram_10.02.png"
+ },
+ "BIO_20c2c908": {
+  "bytes": 110113,
+  "file": "BIO_20c2c908.png",
+  "sha256": "6536942075f9f0c772ec0ee0025cb4fe74ea3269360295bcb1c35b79d6661756",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_247_diagram_11.12.png"
+ },
+ "BIO_233153d0": {
+  "bytes": 168073,
+  "file": "BIO_233153d0.png",
+  "sha256": "44308a8d87024fbd7fa9952cdebcf88e38def9930d7dccca84e4c049941331b4",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_241_diagram_11.09.png"
+ },
+ "BIO_244d2b9f": {
+  "bytes": 134019,
+  "file": "BIO_244d2b9f.png",
+  "sha256": "d92c78549d546c5e01050b4705e2656032411718d403bca8a167aa40cfe46bc7",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 10\\Bio_Page_214_diagram_10.03.png"
+ },
+ "BIO_25a5e8dc": {
+  "bytes": 58359,
+  "file": "BIO_25a5e8dc.png",
+  "sha256": "a40a6ec550c8127958e25db2ce81b73fc32f18e1a35d02b5ebae754a136aabf0",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 06\\Bio_Page_146_diagram_6.13.png"
+ },
+ "BIO_3dbaf513": {
+  "bytes": 25454,
+  "file": "BIO_3dbaf513.png",
+  "sha256": "559c124d532fff3146e8fcf9a1fc727597e5881c365f4d16b1fbe946798d447b",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 01\\Bio_page_10_flowchart.png"
+ },
+ "BIO_55d67a7e": {
+  "bytes": 97650,
+  "file": "BIO_55d67a7e.png",
+  "sha256": "dbccebcb257ad29f5643812be2d7b0326e66f48ab242cce41deb9ba6e008ef42",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_242_diagram_11.10.png"
+ },
+ "BIO_55f40927": {
+  "bytes": 50124,
+  "file": "BIO_55f40927.png",
+  "sha256": "d9d5b106f46313083c2fa57e7cf7816a01094111954dbb9d4f3005ef3452633d",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_279_diagram_12.14.png"
+ },
+ "BIO_59001526": {
+  "bytes": 64428,
+  "file": "BIO_59001526.png",
+  "sha256": "3234bec16f5cef044828e3b21690461ebd1de2ccdb307bdb2b0cacdb922121a3",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_290_diagram_13.03.png"
+ },
+ "BIO_620bf839": {
+  "bytes": 51245,
+  "file": "BIO_620bf839.png",
+  "sha256": "ce538847f58592a2f2033efe31b15bbb7e640566b29598fd80c568288737d534",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_297_diagram_13.08.png"
+ },
+ "BIO_658b9459": {
+  "bytes": 150817,
+  "file": "BIO_658b9459.png",
+  "sha256": "88552edbe9fd461c02d891003b3fbeb950b56afd751b467788ebbfc5c38f831b",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 03\\Bio_Page_59_photo_3.09.png"
+ },
+ "BIO_67ea30a1": {
+  "bytes": 203849,
+  "file": "BIO_67ea30a1.png",
+  "sha256": "6a21e99937130cdbeec6b90c0818eaa3f25e06ccbf6d69b415a7a0135810c949",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 10\\Bio_Page_220_diagram_10.09.png"
+ },
+ "BIO_68353e0b": {
+  "bytes": 138295,
+  "file": "BIO_68353e0b.png",
+  "sha256": "0eb5ff4affc2b79b371a39be6e57d01a1e0f4d662610f3b56578507d624723f6",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_111_diagram_5.07.png"
+ },
+ "BIO_69fe7738": {
+  "bytes": 95144,
+  "file": "BIO_69fe7738.png",
+  "sha256": "2d729c245c09b391b459b9b3a1fd70b258099bc6cb7026623264a9c6ae4b9878",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_263_diagram_12.05.png"
+ },
+ "BIO_728dadfd": {
+  "bytes": 92455,
+  "file": "BIO_728dadfd.png",
+  "sha256": "82488d0ffbaf19f08d8b5a2a6696ac49db7c938d3b59550c138c08216158d697",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 06\\Bio_Page_147_diagram_6.14.png"
+ },
+ "BIO_78111d99": {
+  "bytes": 64034,
+  "file": "BIO_78111d99.png",
+  "sha256": "9a2f7ed2b5ac88c9cc12854ae0172952e2128312fea4e370430385dc288145a8",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_256_diagram_12.01.png"
+ },
+ "BIO_7982898c": {
+  "bytes": 142299,
+  "file": "BIO_7982898c.png",
+  "sha256": "c24d652977d5bf14895d0947438b7ed77884baf9a443cdf49bc527c67b28868f",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_31_photo 2.14.png"
+ },
+ "BIO_7aedbb64": {
+  "bytes": 231971,
+  "file": "BIO_7aedbb64.png",
+  "sha256": "19b1f705afab3eb3e80ca4cf1207a621889b39801eefa82dccb6db9bd99057d7",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 04\\Bio_Page_70_diagram_4.04.png"
+ },
+ "BIO_82a58281": {
+  "bytes": 43767,
+  "file": "BIO_82a58281.png",
+  "sha256": "73d3bc427374f433a7a20b2773e85be6412c804d82c8b184eb649c62a8a1105f",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 09\\Bio_Page_198_diagram_9.05.png"
+ },
+ "BIO_8a5ebe56": {
+  "bytes": 86281,
+  "file": "BIO_8a5ebe56.png",
+  "sha256": "5fd9bbc56ac7236f3bd8e3aa264a17276d63712872555b1e887e87d7b6272aec",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 07\\Bio_Page_164_diagram_7.03.png"
+ },
+ "BIO_8c5beef0": {
+  "bytes": 316086,
+  "file": "BIO_8c5beef0.png",
+  "sha256": "769cbfef4a93b5e588a93da20ac6befe471267852c7d81c9f426cec213f28909",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_21_photo 2.03.png"
+ },
+ "BIO_8dba8036": {
+  "bytes": 75563,
+  "file": "BIO_8dba8036.png",
+  "sha256": "57d7e39d482c17cb698ff1d7dfd6b19eeb2b63558053b520dee7e73f05d05b5c",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_269_diagram_12.12.png"
+ },
+ "BIO_91925c7e": {
+  "bytes": 111105,
+  "file": "BIO_91925c7e.png",
+  "sha256": "c0d890e48a908cbd9899ee05ad98b65b6d6943683439284bc319a42258e84072",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 09\\Bio_Page_195_diagram_9.02.png"
+ },
+ "BIO_976b749a": {
+  "bytes": 114938,
+  "file": "BIO_976b749a.png",
+  "sha256": "6504d8976fbf82153d62650c341293a5e529d961698657f343146752f63cf183",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 14\\Bio_Page_314_diagram_14.02.png"
+ },
+ "BIO_9a404d86": {
+  "bytes": 99510,
+  "file": "BIO_9a404d86.png",
+  "sha256": "0013e12715fef7ab7d5265a96285fd30da983e07ba8adf9bedeab5b4a3104ea2",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 09\\Bio_Page_197_diagram_9.04.png"
+ },
+ "BIO_9d49a3cc": {
+  "bytes": 225137,
+  "file": "BIO_9d49a3cc.png",
+  "sha256": "67a747515db30c1868f86b78c3cb36d34f8e201c4d2c30f193f3ce7fb1bceca0",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_272_diagram_12.13.png"
+ },
+ "BIO_9f49d7c0": {
+  "bytes": 137037,
+  "file": "BIO_9f49d7c0.png",
+  "sha256": "215f45972218f35be6b34a5c3b30501524713077682d8c0aeea7c6e4c30c7347",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 08\\Bio_Page_183_diagram_8.04.png"
+ },
+ "BIO_a0a36f77": {
+  "bytes": 52414,
+  "file": "BIO_a0a36f77.png",
+  "sha256": "c7b45b23d549f745808cbeed36824fd163204fa137e1a6f3696809a5c4c96931",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_249_diagram_11.14.png"
+ },
+ "BIO_a59bdc05": {
+  "bytes": 125921,
+  "file": "BIO_a59bdc05.png",
+  "sha256": "a6749d92eb7d6c7adbc1e01e1cb90270f90ba458289d108eb2d2810ec4b04a0f",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 12\\Bio_Page_257_diagram_12.02.png"
+ },
+ "BIO_a894f0d3": {
+  "bytes": 78184,
+  "file": "BIO_a894f0d3.png",
+  "sha256": "3574f0092adfbb7640b4babf8e9e5e89dba51d13f2fbddace9befda2bb1e236e",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_299_photo_13.10.png"
+ },
+ "BIO_aab1970f": {
+  "bytes": 117288,
+  "file": "BIO_aab1970f.png",
+  "sha256": "90957978a720addef7eb9966cbb4f782704401211670721a5959bf5ed92d060b",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_112_diagram_5.08.png"
+ },
+ "BIO_af0df358": {
+  "bytes": 252044,
+  "file": "BIO_af0df358.png",
+  "sha256": "9c4f59e91d111d2733dfedc45dc2602b954155982b498571877a752b137eb9ac",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_96_diagram_5.04.png"
+ },
+ "BIO_b1df99ec": {
+  "bytes": 108521,
+  "file": "BIO_b1df99ec.png",
+  "sha256": "61f98980ad0c828fe589843e0655d28150d5c42e7b07fdd8ecb6c43f372f19cb",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 03\\Bio_Page_53_photo_3.03.png"
+ },
+ "BIO_b5618117": {
+  "bytes": 107474,
+  "file": "BIO_b5618117.png",
+  "sha256": "36b0902350a02367d406d3f09881e617e72c0447f6791df94413bc41374f00d9",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 03\\Bio_Page_55_3.05.png"
+ },
+ "BIO_be22f59f": {
+  "bytes": 156901,
+  "file": "BIO_be22f59f.png",
+  "sha256": "31db692f59d5a465a8413481840dd509a35dc3873619ee230dff003e9ff8fb71",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 04\\Bio_Page_69_photo_4.03.png"
+ },
+ "BIO_bf76d95b": {
+  "bytes": 451657,
+  "file": "BIO_bf76d95b.png",
+  "sha256": "6bc140cf094116fb5709c0558a3725b504c4a0156bf94441e21c4d776c0f7d1a",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_41_photo_2.25.png"
+ },
+ "BIO_c4888244": {
+  "bytes": 63119,
+  "file": "BIO_c4888244.png",
+  "sha256": "9cc9a1145df8bd83e5dfadd9757de321ddb3eb3b06d2cfcef0a26b1e68591359",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 11\\Bio_Page_240_diagram_11.08.png"
+ },
+ "BIO_ca1f9d32": {
+  "bytes": 119519,
+  "file": "BIO_ca1f9d32.png",
+  "sha256": "0e4109411b241d601ac811dc2ae91751f168d10f22c19112effaeeeb5b53f2d5",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 01\\Bio_page_10_photo_1.06.png"
+ },
+ "BIO_d280433c": {
+  "bytes": 226989,
+  "file": "BIO_d280433c.png",
+  "sha256": "160f7fb35518336ffbdf4c7300f5096df344b402f8138f3efdfcf2c1bfee6db8",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 07\\Bio_Page_165_diagram_7.04.png"
+ },
+ "BIO_dd07dbc2": {
+  "bytes": 152858,
+  "file": "BIO_dd07dbc2.png",
+  "sha256": "62537841ee54ee6610995bbe0195379f78c8d6df3d70549a9994ac9fa5389ede",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_107_diagram_5.06.png"
+ },
+ "BIO_e59d9a4d": {
+  "bytes": 288604,
+  "file": "BIO_e59d9a4d.png",
+  "sha256": "f7672c3d32649d39834e44d751b90bf20d213ee02136483188a5e5e8c4d913e7",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 02\\Bio_Page_20_photo 2.01-2.02.png"
+ },
+ "BIO_eaa6adac": {
+  "bytes": 118121,
+  "file": "BIO_eaa6adac.png",
+  "sha256": "eb91ced023976c5406d8104f8c027381f8ea9d90d3af2d302ad35fe9b75a0bec",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 13\\Bio_Page_291_diagram_13.04.png"
+ },
+ "BIO_f75f8be1": {
+  "bytes": 75384,
+  "file": "BIO_f75f8be1.png",
+  "sha256": "4c9f1037ee14d38feef7cc413fea5d29fffa2b904c0d192cb7d351dda4c634e6",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Nuha\\image\\Chapter 05\\Bio_Page_92_table.png"
+ },
+ "CHEM_006caaed": {
+  "bytes": 93323,
+  "file": "CHEM_006caaed.png",
+  "sha256": "861985d58d51b99e6b6b35aa96de5fae5e4b4eb8d6d3ba2e3426cf233f4fabf3",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_239.png"
+ },
+ "CHEM_0305595f": {
+  "bytes": 34357,
+  "file": "CHEM_0305595f.png",
+  "sha256": "e036f7d81d16be072a0015efc0d71a6457f6cd7d6eb3dc3bbeeca8439cc3a1d7",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\chem_pg_13(d).png"
+ },
+ "CHEM_06da92e5": {
+  "bytes": 16799,
+  "file": "CHEM_06da92e5.png",
+  "sha256": "00a7c1d79cde007dc939d477af48c6780dbcbd0ae398940961c04006b562f458",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_137.png"
+ },
+ "CHEM_09f79e26": {
+  "bytes": 6684,
+  "file": "CHEM_09f79e26.png",
+  "sha256": "90721bbdd8207097cf31bb5a9a4f3a5096d0211974f4cbb762da89e21096fa3b",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_208(a).png"
+ },
+ "CHEM_0bda6403": {
+  "bytes": 35179,
+  "file": "CHEM_0bda6403.png",
+  "sha256": "af4d1bd654d5b5186c90bef4430a619807d26331987c2ff37790ee0c00c67a99",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_62(d).png"
+ },
+ "CHEM_0cc950df": {
+  "bytes": 156641,
+  "file": "CHEM_0cc950df.png",
+  "sha256": "5d933f59c3281f8827d968c25f2df2cb05f370e25d658a88f63a3b9aab59d75a",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_258.png"
+ },
+ "CHEM_11e9ec41": {
+  "bytes": 276399,
+  "file": "CHEM_11e9ec41.png",
+  "sha256": "2d523987c8506ad87c438cc73181cfa356c20c93ab902e64fe460b33d95d92ec",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_255.png"
+ },
+ "CHEM_14335d5a": {
+  "bytes": 31004,
+  "file": "CHEM_14335d5a.png",
+  "sha256": "a3e4e4791e2874b9cbda938f2264014df2b1c9726ac9b97098223a2e4e8a8d7c",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_51.png"
+ },
+ "CHEM_14c46ff5": {
+  "bytes": 24914,
+  "file": "CHEM_14c46ff5.png",
+  "sha256": "6edd1911d58a4d9f40b8591ae91d0feaffd217c14655c2ac863ae11d4c92149d",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_135.png"
+ },
+ "CHEM_18b9ca9e": {
+  "bytes": 193787,
+  "file": "CHEM_18b9ca9e.png",
+  "sha256": "1d928680245871812c54e9afeafef4051a5659216fba7b5f9b22e5a821a1cf3d",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_243.png"
+ },
+ "CHEM_19627669": {
+  "bytes": 1682,
+  "file": "CHEM_19627669.png",
+  "sha256": "b5f593a16c487ac66cb6fe21f481816437d60b93259988539d32f75324c7b1e3",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_113(a).png"
+ },
+ "CHEM_1c955992": {
+  "bytes": 5505,
+  "file": "CHEM_1c955992.png",
+  "sha256": "c53ae0626fd2351219eaa0aab43b5cac0ea73632269c54c972051279adfdcfbf",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_157(a).png"
+ },
+ "CHEM_217df875": {
+  "bytes": 106981,
+  "file": "CHEM_217df875.png",
+  "sha256": "cafc1135ff096d0aba7438b1c62cb4ee530d9d652a124a6b958e9c467878fa4a",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_300.png"
+ },
+ "CHEM_2da066cd": {
+  "bytes": 3377,
+  "file": "CHEM_2da066cd.png",
+  "sha256": "44fb58cb1d0b3e702e2f69f3a2f83d8f0277536a6ae528825d863589609e9bf7",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_116.png"
+ },
+ "CHEM_322f21ac": {
+  "bytes": 36230,
+  "file": "CHEM_322f21ac.png",
+  "sha256": "769864a72f22099d48e4ca635cb86c79e8775cdab6e621cb9bedfdf027736339",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_63(c).png"
+ },
+ "CHEM_33f182f5": {
+  "bytes": 246825,
+  "file": "CHEM_33f182f5.png",
+  "sha256": "5fc5357033be92e617521dd7bafef2aab5c8d6358593249ed39e5f9bc9ca99ba",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_44(b).png"
+ },
+ "CHEM_356a178a": {
+  "bytes": 105443,
+  "file": "CHEM_356a178a.png",
+  "sha256": "693559f2b3d688bdb78c3931bc3b6f2d38e6a3635b30b9a55c7b9fd1d1f69469",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_23.png"
+ },
+ "CHEM_45fccc0c": {
+  "bytes": 6496,
+  "file": "CHEM_45fccc0c.png",
+  "sha256": "54ef5d37857a48b088f8fb60b459b59f81bdf37d1bd65005a8676dc2c12fa0c6",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_41(a).png"
+ },
+ "CHEM_478e6ee5": {
+  "bytes": 180067,
+  "file": "CHEM_478e6ee5.png",
+  "sha256": "089f02d5c1bb6f2d155e6c8c543fc1d3a9476fbdfc54382132a365d8706e4163",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_240.png"
+ },
+ "CHEM_483a4d8c": {
+  "bytes": 90182,
+  "file": "CHEM_483a4d8c.png",
+  "sha256": "b1f3ee4c89558b8e45b0ec0fceb6412acf883037a672886b7a7911a64c5d3e6d",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_46.png"
+ },
+ "CHEM_48e13b39": {
+  "bytes": 23242,
+  "file": "CHEM_48e13b39.png",
+  "sha256": "6e398d6c09c07c14321779e1cb40b00b9fc1fc37d087a7436311bd96a4bdc504",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_63(d).png"
+ },
+ "CHEM_50fff27c": {
+  "bytes": 295012,
+  "file": "CHEM_50fff27c.png",
+  "sha256": "7c4367c47179032b3c982746b1338dec18b7e5fa24c9cf8faf1890d62a6359f6",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_246.png"
+ },
+ "CHEM_51330e0a": {
+  "bytes": 60791,
+  "file": "CHEM_51330e0a.png",
+  "sha256": "e35f120f085b55bf3783dca8f8b320558f78b19d091da252b0b1655e0fce4c12",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_175(a).png"
+ },
+ "CHEM_52ea37c7": {
+  "bytes": 222841,
+  "file": "CHEM_52ea37c7.png",
+  "sha256": "df68745606e135e1336cf6eee141fabf4ac111ed156a17905cbd3773601da6c4",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_185.png"
+ },
+ "CHEM_5809d80d": {
+  "bytes": 2119,
+  "file": "CHEM_5809d80d.png",
+  "sha256": "a70a4adc512ced75e260b5f58ef923744e5735fb01f82702b2fac24bafa18796",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_113(b).png"
+ },
+ "CHEM_5a8f13a3": {
+  "bytes": 9222,
+  "file": "CHEM_5a8f13a3.png",
+  "sha256": "8a762350cf70d0e2a1630777e067e24212f1812e61c908e0c9d755f79717eb37",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_124.png"
+ },
+ "CHEM_62cc9bc6": {
+  "bytes": 22235,
+  "file": "CHEM_62cc9bc6.png",
+  "sha256": "c04011431b760ace0044b14b2f7656a2207ae81f2441e87b68af61ca055f7ac3",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_119.png"
+ },
+ "CHEM_6a5d6bb9": {
+  "bytes": 11781,
+  "file": "CHEM_6a5d6bb9.png",
+  "sha256": "735b5f6d6a0394887ec7e5f622da193efc78990d064e5735e784ec27c082743b",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_175(b).png"
+ },
+ "CHEM_6ccf5827": {
+  "bytes": 5204,
+  "file": "CHEM_6ccf5827.png",
+  "sha256": "5c3c9b273fc2023e963354f44f882d3737ec6708ac467b28739914130ec55969",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_210.png"
+ },
+ "CHEM_7424d0b1": {
+  "bytes": 43973,
+  "file": "CHEM_7424d0b1.png",
+  "sha256": "2cd662f57acc10d2cc39661da6c2047ab39db6a9cd920cce50b6488aab610518",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_115(b).png"
+ },
+ "CHEM_7f46d08f": {
+  "bytes": 28551,
+  "file": "CHEM_7f46d08f.png",
+  "sha256": "0c31d0eecd00e8c90b13230d764131acbf672eb18914e5fdcd1a110958bd9673",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_57.png"
+ },
+ "CHEM_846c9fec": {
+  "bytes": 201936,
+  "file": "CHEM_846c9fec.png",
+  "sha256": "ef827eebbabcad735f904eb963def6a60a7040959273b2f179ca05d3ae38184d",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_26.png"
+ },
+ "CHEM_86e0e8cb": {
+  "bytes": 191715,
+  "file": "CHEM_86e0e8cb.png",
+  "sha256": "585870b271f903d0eec5149e6423ff12ce10b25cf7f79815b3a10b524af5eb58",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_149.png"
+ },
+ "CHEM_8859235d": {
+  "bytes": 6312,
+  "file": "CHEM_8859235d.png",
+  "sha256": "a88ce0bf103d4e5efa5614822f72f8d01f1226ad030b10ed7d881de2a791dd29",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_285.png"
+ },
+ "CHEM_8afa4e56": {
+  "bytes": 12965,
+  "file": "CHEM_8afa4e56.png",
+  "sha256": "e6a5d18f59db602a73ac8f95c525c483d1496039705cabdc58377e58909d91fa",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_69(b).png"
+ },
+ "CHEM_8d0767e9": {
+  "bytes": 34009,
+  "file": "CHEM_8d0767e9.png",
+  "sha256": "efb840b99008485d4b7b44c6bb5cf77cbd3c062fa13dcc47bfbec8e65e68e9b7",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_62(c).png"
+ },
+ "CHEM_94332ba2": {
+  "bytes": 1746,
+  "file": "CHEM_94332ba2.png",
+  "sha256": "5cf9592093282e03c952ea3f759d4c7314237465db835db4e918d3b95fdc6680",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_98(a).png"
+ },
+ "CHEM_a20c4414": {
+  "bytes": 4054,
+  "file": "CHEM_a20c4414.png",
+  "sha256": "b84385b26d2e6fbdc8f5af2b75b8232f154dabe05d4b52dba44a2a947e301c3d",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_219.png"
+ },
+ "CHEM_ad691ad1": {
+  "bytes": 67797,
+  "file": "CHEM_ad691ad1.png",
+  "sha256": "41b0969a21e4dd89680085036b34d55c78f7499df4297bbd193703ef031f4d82",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_48.png"
+ },
+ "CHEM_bfec3331": {
+  "bytes": 18501,
+  "file": "CHEM_bfec3331.png",
+  "sha256": "61a710ab4c3038ab4650118afeeb23e3c101f55129d744f2d2141b92f0ab787d",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_172.png"
+ },
+ "CHEM_ca10df22": {
+  "bytes": 188686,
+  "file": "CHEM_ca10df22.png",
+  "sha256": "ebcf49d0c87ab05cb85d3e34fc909f50b55fa383d74f9e84c7187af17c7b6051",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_20.png"
+ },
+ "CHEM_cc953d2c": {
+  "bytes": 141261,
+  "file": "CHEM_cc953d2c.png",
+  "sha256": "f623e150bac29dcf8f54e84bac65f73a332640c705de3cd503f3a266296201c4",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_102.png"
+ },
+ "CHEM_ce1f3d94": {
+  "bytes": 12664,
+  "file": "CHEM_ce1f3d94.png",
+  "sha256": "3b04c2079bf337cbef778be07ab8a68fbd58d2236b3273f55af5dae98db76073",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_156(b).png"
+ },
+ "CHEM_d993e3c1": {
+  "bytes": 7842,
+  "file": "CHEM_d993e3c1.png",
+  "sha256": "c5ef4933b06a3e3a1ccc0f07af295cee79f3e255c3c0b3acb2630df22cf49c80",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_198(b).png"
+ },
+ "CHEM_dab90c00": {
+  "bytes": 2727,
+  "file": "CHEM_dab90c00.png",
+  "sha256": "9c2a06fc6e6f3032c6157869747db52d0e94451ff5278eb3236376da883ffa21",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_44(c).png"
+ },
+ "CHEM_df74a6c0": {
+  "bytes": 134478,
+  "file": "CHEM_df74a6c0.png",
+  "sha256": "5e8296aa1c7b9148b408044badaf692d4c4050209ab5dc2aaa2117a8faece4a6",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_133.png"
+ },
+ "CHEM_e9d808cc": {
+  "bytes": 377274,
+  "file": "CHEM_e9d808cc.png",
+  "sha256": "f5dda2ebb36233488950d43cfc347b741e1b81ab4465cd91cf221d542a97c8e3",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_264.png"
+ },
+ "CHEM_ea3a9b72": {
+  "bytes": 22988,
+  "file": "CHEM_ea3a9b72.png",
+  "sha256": "84d2443ec1b9c4166f11c8a897b9fc07d211e027416cd06bc38ea6fbf824bd0c",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_146(c).png"
+ },
+ "CHEM_f05f40b6": {
+  "bytes": 13184,
+  "file": "CHEM_f05f40b6.png",
+  "sha256": "c5f8d0652dfe703c1c1e0b90ac23286b2d247447f754e2d594506356aae8823f",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_157(b).png"
+ },
+ "CHEM_f555ebe2": {
+  "bytes": 7859,
+  "file": "CHEM_f555ebe2.png",
+  "sha256": "fb17ce46b3bae360f3c21b119cd9547afdeeb4bcf7591a6673742a086b2c372d",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_62(a).png"
+ },
+ "CHEM_fc711770": {
+  "bytes": 29306,
+  "file": "CHEM_fc711770.png",
+  "sha256": "0573f182ecfde83ec4762b2f5da978bfa0e4c0a0e5b2d4520631c302389fef7b",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Jinar\\images\\Chem_pg_63(a).png"
+ },
+ "PHYS_0053e4ac": {
+  "bytes": 26671,
+  "file": "PHYS_0053e4ac.png",
+  "sha256": "563a5f21755de6155fa55faa7bd35dbe313a709aae21952daec780425f476a73",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_302.png"
+ },
+ "PHYS_04c29525": {
+  "bytes": 79162,
+  "file": "PHYS_04c29525.png",
+  "sha256": "740cb3ca800e417b61fc335b75c5c176b3732405e8db8e892cde0b3442ce871b",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_199_1.png"
+ },
+ "PHYS_04eb32aa": {
+  "bytes": 1435,
+  "file": "PHYS_04eb32aa.png",
+  "sha256": "da02c93b289f0e42a148580e8608886f0cd8c76c1eaa35d9763c645a814e2f1c",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_120.png"
+ },
+ "PHYS_0f23091b": {
+  "bytes": 62037,
+  "file": "PHYS_0f23091b.png",
+  "sha256": "d3466ee1bb95d102133f31b21e8b2bf6c750f3de577eea608d56855d9db50058",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_313.png"
+ },
+ "PHYS_1e580e68": {
+  "bytes": 73114,
+  "file": "PHYS_1e580e68.png",
+  "sha256": "b56b9e5893efae7b90d320b2e52f9ba26ac5d524c7712e9796090cb941c65b0b",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_208.png"
+ },
+ "PHYS_22b920d8": {
+  "bytes": 34560,
+  "file": "PHYS_22b920d8.png",
+  "sha256": "d73ee7e9d888fcf1e1ae2142297988ce826193865dc70df8a2070ea6f54bbfb6",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_43.png"
+ },
+ "PHYS_22f115e0": {
+  "bytes": 26868,
+  "file": "PHYS_22f115e0.png",
+  "sha256": "115fac6b40b2a6f9eda1e829c75327a8c3d0a6651391ac09446b5f4c2f08fa71",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_131.png"
+ },
+ "PHYS_36bd03d5": {
+  "bytes": 1904,
+  "file": "PHYS_36bd03d5.png",
+  "sha256": "f7d9b24dfad66c2dbb671db3fd96cb57d9766bdf1ce078a8b88c4f0becd8bfcd",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_306_1.png"
+ },
+ "PHYS_389293c6": {
+  "bytes": 91623,
+  "file": "PHYS_389293c6.png",
+  "sha256": "7c9cc4ae7aa37ea39da7665dfa39d2f6f1f3cca049a0883af293ccc5e09a9bc3",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_150.png"
+ },
+ "PHYS_3fb79454": {
+  "bytes": 93418,
+  "file": "PHYS_3fb79454.png",
+  "sha256": "718c5c1a2809b7b0023a3ba5886538d49391fd18290325319e24ba8355f2be48",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_176.png"
+ },
+ "PHYS_440399d2": {
+  "bytes": 1344,
+  "file": "PHYS_440399d2.png",
+  "sha256": "d1b2eb8faffcf979e60f05ffe9396ee876edc95c662d9ff182d341e6cab6c9da",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_234.png"
+ },
+ "PHYS_578e2467": {
+  "bytes": 62384,
+  "file": "PHYS_578e2467.png",
+  "sha256": "7afbdd177657ef217b4a18161a27928b114dae685d867bf265d40d678c2eb580",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_144.png"
+ },
+ "PHYS_5e45d5ad": {
+  "bytes": 138625,
+  "file": "PHYS_5e45d5ad.png",
+  "sha256": "413ff4b7d1f0ea1111833781950dca6c5b92629ab2c84af815dce404622fc8b6",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_189.png"
+ },
+ "PHYS_610cd018": {
+  "bytes": 24458,
+  "file": "PHYS_610cd018.png",
+  "sha256": "0c0217a97d33af85ab58a74fdb1427bb3eb3cae13b18c6ca1b047d8c8f9f6dd7",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_307.png"
+ },
+ "PHYS_64eb1d83": {
+  "bytes": 16519,
+  "file": "PHYS_64eb1d83.png",
+  "sha256": "4b023039e4f3ff3c77aaf4c261c9cdefe40fcb1fe91561b708782d9861f35789",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_301.png"
+ },
+ "PHYS_713969ca": {
+  "bytes": 45707,
+  "file": "PHYS_713969ca.png",
+  "sha256": "94f4820faf25a0993e115f5e97d1a1a20995441903a0dff703b8e27ec5ffc624",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_196.png"
+ },
+ "PHYS_758565d3": {
+  "bytes": 76152,
+  "file": "PHYS_758565d3.png",
+  "sha256": "5ee871bf14ab8ea0d9fd829c42a8080f292a8b73d9526dad4ad204737e7663a5",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_78.png"
+ },
+ "PHYS_770a6b25": {
+  "bytes": 145365,
+  "file": "PHYS_770a6b25.png",
+  "sha256": "adf3ccbc353185b78d0b6a7e1b9ca63c6e8999e295a6603506d9e6cf6ee1dd2c",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_135.png"
+ },
+ "PHYS_7a000a89": {
+  "bytes": 1357,
+  "file": "PHYS_7a000a89.png",
+  "sha256": "01664c42353a8b9edc20bb10ab57341b355773b571295b4582470ccd15c3eb8e",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_195.png"
+ },
+ "PHYS_8c0cc89b": {
+  "bytes": 1067,
+  "file": "PHYS_8c0cc89b.png",
+  "sha256": "9ccd5729e4302c8255ba8c3a5a763aa39da62ab02f738054714c19afa0389be8",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_129.png"
+ },
+ "PHYS_914cc433": {
+  "bytes": 84594,
+  "file": "PHYS_914cc433.png",
+  "sha256": "6d1ef6c6cdae7423418d5465970fcc009a005e673328f0010bcc2c100cbe0cc1",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_216.png"
+ },
+ "PHYS_968bda3d": {
+  "bytes": 1561,
+  "file": "PHYS_968bda3d.png",
+  "sha256": "ff6eeee542a05f7f65c69fd69fb5392a88ba0bed7348a6ae901ccb44cb9415cf",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_89.png"
+ },
+ "PHYS_9a270c10": {
+  "bytes": 2703,
+  "file": "PHYS_9a270c10.png",
+  "sha256": "195a06a78f552884f080965ebe84106335d4026ce2a0e747a0af030124a6d749",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_174.png"
+ },
+ "PHYS_a052e9cd": {
+  "bytes": 131584,
+  "file": "PHYS_a052e9cd.png",
+  "sha256": "39aa4c0b2ed409fc22fc6aadf794cb9cfbff641aa5a9664f537d38c99e580275",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_193.png"
+ },
+ "PHYS_a8e3ee11": {
+  "bytes": 2633,
+  "file": "PHYS_a8e3ee11.png",
+  "sha256": "10b236e4cdadcdf497d46f70bf567c1e606914634a749fdb1a942de2bf3aafb9",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_104.png"
+ },
+ "PHYS_b19380b6": {
+  "bytes": 154233,
+  "file": "PHYS_b19380b6.png",
+  "sha256": "4cf8526a53693ffd17ace0222526219097155d07ddf972a57a23a2b8244fe3a4",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_137.png"
+ },
+ "PHYS_c3a9a44e": {
+  "bytes": 15871,
+  "file": "PHYS_c3a9a44e.png",
+  "sha256": "b3c6419720d73d399f9ece2e744d23616cb9483ba1adafac2e8fc5b33fe30a9e",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_172.png"
+ },
+ "PHYS_c54908b6": {
+  "bytes": 77997,
+  "file": "PHYS_c54908b6.png",
+  "sha256": "7f1ff25e60075b9b8428e7fb3c699279d5e0487148704de5bca118bc0091e950",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_215.png"
+ },
+ "PHYS_c588b606": {
+  "bytes": 1433,
+  "file": "PHYS_c588b606.png",
+  "sha256": "9d59a3a4808e8e15a6015eb7506251842fc0dd6826e6f4b0c09e52e37b9f0c54",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_307_1.png"
+ },
+ "PHYS_ed77ebc0": {
+  "bytes": 2629,
+  "file": "PHYS_ed77ebc0.png",
+  "sha256": "9088503813c54f98dad8f4c9a83aaa13072c9d62e7101d2061268fe856ebf8e7",
+  "source": "C:\\Users\\YourName\\Documents\\3rd_paper\\collected bangla data\\Maria\\images\\physics_page_170.png"
+ }
+}

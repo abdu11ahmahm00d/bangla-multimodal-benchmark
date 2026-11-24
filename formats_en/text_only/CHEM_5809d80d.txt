@@ -1,0 +1,6 @@
+Under which condition is this formula applicable?
+
+A. At normal temperature and pressure
+B. At STP (0°C and 1 atm)
+C. At high pressure
+D. At low temperature

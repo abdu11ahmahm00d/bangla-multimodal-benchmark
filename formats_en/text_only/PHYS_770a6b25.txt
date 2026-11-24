@@ -1,0 +1,6 @@
+Which quantity does the horizontal axis represent in the graph?
+
+A. Pressure
+B. Depth
+C. Temperature
+D. Density

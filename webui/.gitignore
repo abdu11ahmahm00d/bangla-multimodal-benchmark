@@ -1,0 +1,6 @@
+﻿uploads/
+__pycache__/
+*.pyc
+showcase/node_modules/
+showcase/showcase-out/
+

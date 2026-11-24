@@ -1,0 +1,6 @@
+Which is the correct formula for determining the magnification of the image?
+
+A. m=l′/l
+B. m=l+l′
+C. m=l/l′
+D. m=l−l′

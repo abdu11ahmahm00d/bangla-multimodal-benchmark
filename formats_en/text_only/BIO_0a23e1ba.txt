@@ -1,0 +1,6 @@
+According to the table, if the BMI value is greater than 40, what is the most serious risk and the necessary action for the patient?
+
+A. It indicates a normal value of good health
+B. Due to extreme obesity and high risk of death, it is essential to consult a doctor immediately
+C. The amount of food must be doubled
+D. Physical labor must be stopped completely

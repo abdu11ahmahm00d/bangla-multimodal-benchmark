@@ -1,0 +1,6 @@
+What is the dimension of power from the given formula?
+
+A. [ML²T⁻³]
+B. [MLT⁻²]
+C. [ML²T⁻²]
+D. [ML⁻¹T⁻²]

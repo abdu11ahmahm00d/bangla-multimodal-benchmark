@@ -1,0 +1,26 @@
+{
+ "model": "smoke-test",
+ "n": 0,
+ "figure": {
+  "recall": 0.0,
+  "f1": 0.0,
+  "cer_seq": 0.0,
+  "cer": 0.0,
+  "wer": 0.0,
+  "bleu": 0.0,
+  "anls_w": 0.0,
+  "anls_c": 0.0,
+  "n": 0
+ },
+ "page": {
+  "recall": 0.0,
+  "f1": 0.0,
+  "cer_seq": 0.0,
+  "cer": 0.0,
+  "wer": 0.0,
+  "bleu": 0.0,
+  "anls_w": 0.0,
+  "anls_c": 0.0,
+  "n": 0
+ }
+}

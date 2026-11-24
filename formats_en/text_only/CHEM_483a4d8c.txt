@@ -1,0 +1,6 @@
+What is the exception in the electron configuration of Cr (Z=24)?
+
+A. 13 electrons in M shell, 1 in N shell
+B. 12 in M shell, 2 in N shell
+C. 14 in M shell, 2 in N shell
+D. 13 in M shell, 2 in N shell

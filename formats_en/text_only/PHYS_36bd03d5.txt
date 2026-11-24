@@ -1,0 +1,6 @@
+In the equation, what does the symbol 'ρ' (rho) indicate?
+
+A. Resistivity
+B. Density
+C. Conductivity
+D. Potential difference

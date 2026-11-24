@@ -88,7 +88,7 @@ produces nothing usable on these figures.
 
 Tables read worst here because the reference now includes question + options + figure, and a
 dense table contributes the most missed words. On figure text alone, tables read *best*
-(ruled cells give the layout engine something to lock onto) — see `FORMAT_OCR_COST.md`.
+(ruled cells give the layout engine something to lock onto) — see `Archive/FORMAT_OCR_COST.md`.
 
 Circuit and flowchart counts are tiny by construction; they exist so the failure is observed,
 not so a mean over 2–3 items is quoted.

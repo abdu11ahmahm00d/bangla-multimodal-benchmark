@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Methodology</title>
+<style>
+@page { size: A4; margin: 16mm 14mm 15mm 14mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "Times New Roman", "Nirmala UI", serif;
+  font-size: 9.7pt;
+  line-height: 1.33;
+  color: #111;
+  text-align: justify;
+  hyphens: auto;
+}
+.masthead { border-bottom: 1.2pt solid #1f3a5f; padding-bottom: 3mm; margin-bottom: 5mm; }
+.docline {
+  font-size: 7.6pt; letter-spacing: 0.12em; text-transform: uppercase;
+  color: #4a7ba7; margin-bottom: 1.5mm;
+}
+h1 {
+  font-size: 15pt; font-weight: normal; margin: 0; color: #1f3a5f;
+  letter-spacing: 0.02em;
+}
+.body { column-count: 2; column-gap: 7mm; column-fill: auto; }
+p { margin: 0 0 2.2mm 0; orphans: 2; widows: 2; }
+h2 {
+  font-size: 9.8pt; font-style: italic; font-weight: bold;
+  margin: 3.4mm 0 1.4mm 0; color: #1f3a5f;
+  break-after: avoid;
+}
+h2 .lbl { font-style: normal; }
+.bn { font-family: "Nirmala UI", "Noto Sans Bengali", serif; }
+figure { margin: 2.6mm 0 2.8mm 0; break-inside: avoid; }
+figure.full { column-span: all; margin: 3mm 0 3.4mm 0; }
+figure img { width: 100%; display: block; }
+figcaption {
+  font-size: 7.7pt; line-height: 1.28; color: #222; margin-top: 1.2mm;
+  text-align: justify;
+}
+figcaption .fnum { font-weight: bold; }
+table {
+  width: 100%; border-collapse: collapse; font-size: 7.6pt; line-height: 1.25;
+  margin: 1mm 0 2.2mm 0;
+  break-inside: avoid; -webkit-column-break-inside: avoid;
+}
+table.full { column-span: all; font-size: 7.9pt; }
+table.tight { font-size: 7.4pt; }
+table.tight th, table.tight td { padding: 0.5mm 1.2mm; }
+caption {
+  caption-side: top; text-align: left; font-size: 7.7pt; color: #222;
+  padding-bottom: 1.2mm;
+}
+caption .tnum { font-weight: bold; }
+th, td { padding: 0.9mm 1.2mm; text-align: left; vertical-align: top; }
+thead th { border-top: 0.7pt solid #333; border-bottom: 0.7pt solid #333; font-weight: bold; }
+tbody tr:last-child td { border-bottom: 0.7pt solid #333; }
+tbody tr { break-inside: avoid; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.ctr { text-align: center; }
+.eq {
+  display: flex; align-items: baseline; margin: 1.6mm 0; break-inside: avoid;
+}
+.eq .f { flex: 1; text-align: center; font-size: 9.2pt; }
+.eq .n { width: 7mm; text-align: right; font-size: 8pt; }
+.eq2 { align-items: center; line-height: 1.5; }
+.prompt {
+  font-size: 8.2pt; line-height: 1.3; margin: 1.2mm 0 1.6mm 0;
+  padding-left: 2.6mm; border-left: 1.4pt solid #c26b3a;
+}
+.prompt .gloss { color: #444; font-style: italic; }
+.small { font-size: 7.8pt; color: #333; }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="docline">Bangla multimodal benchmark · NCTB Class 9-10</div>
+  <h1>III. Methodology</h1>
+</header>
+
+<div class="body">
+
+<h2><span class="lbl">A.</span> Overview</h2>
+<p>The study asks two questions about Bangla multiple-choice items built from textbook figures. First, how much does performance depend on how the question is delivered: as text, as a page image, as text plus a separate figure, or as text and figure interleaved in one image. Second, whether embedded-text reading limits what a vision model can do with a Bangla figure, measured directly rather than inferred from answer accuracy. Fig. 1 shows the pipeline.</p>
+
+<p>A corpus of 1,551 questions, each tied to one textbook figure, was rendered into the four representations from a single stored form. Nine OCR systems were run on 136 figures drawn from the corpus, with identical items for every system; a vision-language baseline was run on a 200-question stratified sample across all four formats. Every hypothesis was scored against two reference sets, figure-only and full-page, and every comparison was computed on paired items.</p>
+
+<figure class="full">
+  <img src="figures/fig1_pipeline.png" alt="Study pipeline">
+  <figcaption><span class="fnum">Fig. 1.</span> Study pipeline. Collection and reference construction feed a single stored representation, which is rendered into four inputs. Inference is run on identical items for all systems, and scoring is repeated against two reference sets before paired analysis.</figcaption>
+</figure>
+
+<h2><span class="lbl">B.</span> Corpus and annotation</h2>
+<p>Questions were taken from the Bangladesh National Curriculum and Textbook Board (NCTB) Class 9-10 textbooks in Biology, Chemistry, Physics, and Bangladesh and Global Studies (BGS). Four undergraduate annotators wrote each item as a stem, four options, one key, a subject label, and a visual-type label, using a fixed template. The corpus holds 1,551 items: 1,548 written by annotators (Nuha 591, Jinar 576, Maria 342, Meem 39) and three worked examples that the authors produced to demonstrate the template. The three examples are retained for completeness and marked as non-independent.</p>
+
+<p>The 1,551 items reference 401 distinct figures, an average of 3.87 questions per figure and a maximum of 20, stored as 436 image files. Table I gives the subject distribution. Each figure also carries one visual-type label, and the type composition of the collection and of the OCR sample is given in Table II.</p>
+
+<table class="tight">
+  <caption><span class="tnum">Table I.</span> Corpus composition by subject and the corresponding OCR sample.</caption>
+  <thead>
+    <tr><th>Subject</th><th class="num">Questions</th><th class="num">Share (%)</th><th class="num">OCR sample</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Biology</td><td class="num">592</td><td class="num">38.2</td><td class="num">52</td></tr>
+    <tr><td>Chemistry</td><td class="num">577</td><td class="num">37.2</td><td class="num">51</td></tr>
+    <tr><td>Physics</td><td class="num">343</td><td class="num">22.1</td><td class="num">30</td></tr>
+    <tr><td>BGS</td><td class="num">39</td><td class="num">2.5</td><td class="num">3</td></tr>
+    <tr><td>Total</td><td class="num">1,551</td><td class="num">100.0</td><td class="num">136</td></tr>
+  </tbody>
+</table>
+
+<p>The answer key is uneven: A 30.2%, B 36.4%, C 22.6%, D 10.8%, against 25% for a uniform key (Fig. 2b). The skew is reported and tested rather than corrected. A model that predicts from the label prior will track the key, and the key-independence gate in Section I exists to catch that.</p>
+
+<h2><span class="lbl">C.</span> OCR reference and sample</h2>
+<p>The OCR experiment takes the figure as its unit. The sample holds 136 questions on 136 distinct figures, drawn with a fixed seed (20261005) and one question per figure, so no figure enters twice and no figure-level clustering correction is needed within the sample. The full collection averages 3.87 questions per figure, where clustering would matter; that correction applies to any later expansion, not to this sample.</p>
+
+<p>Subject allocation follows the collection: 52 Biology, 51 Chemistry, 30 Physics, and 3 BGS (Table I). Proportional rather than equal-quota allocation is deliberate. The experiment estimates how systems read the text this collection contains, not how subjects differ, and a per-subject quota would over-weight BGS at 2.5% of the corpus while under-weighting Biology and Chemistry, which together supply three quarters of the figures. Deviations from proportionality are integer rounding only. BGS at n=3 is retained for completeness and is not used for per-domain reporting.</p>
+
+<p>Visual types follow the same principle with one deliberate exception (Table II). A floor of eight items was applied to every type that could supply them, so circuits (4 figures, 1.0% of the collection) and flowcharts (2 figures, 0.5%) enter in full, and formulas and graphs enter at roughly twice their proportional share. Common types are held at their share of the collection; rare types are boosted until a measurement exists at all. A proportional draw would probably have omitted circuits and flowcharts and lost the only evidence about them, so their results are read as counts of figures rather than as general estimates. Photos fall under their proportional share, because a floor of eight is below the 21 that proportionality would give, and the shortfall is stated rather than corrected.</p>
+
+<p>Two checks support the size. A resampling check of the paired contrast between the classical and learned engines showed the comparison separating in every resample from n=90 upward, so 136 leaves margin for references that fail verification without weakening a comparison, and pairing on identical items is what makes a sample this size informative. Three claims are not supported and are not made: per-domain ability for BGS at n=3; absolute Bangla OCR quality, since references omit text in the densest figures and error rates are therefore upper bounds; and per-type means for circuits and flowcharts, which are present so that failure is observed, not so that a mean is quoted. Fig. 2 shows allocation, key skew, the sampling path, and the reference outcomes.</p>
+
+<table class="tight">
+  <caption><span class="tnum">Table II.</span> Figure type in the collection and in the OCR sample.</caption>
+  <thead>
+    <tr><th>Type</th><th class="num">Collection</th><th class="num">Share (%)</th><th class="num">Sample</th><th class="num">Sampled (%)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Diagram</td><td class="num">230</td><td class="num">57.4</td><td class="num">78</td><td class="num">33.9</td></tr>
+    <tr><td>Photo</td><td class="num">62</td><td class="num">15.5</td><td class="num">8</td><td class="num">12.9</td></tr>
+    <tr><td>Formula</td><td class="num">48</td><td class="num">12.0</td><td class="num">22</td><td class="num">45.8</td></tr>
+    <tr><td>Table</td><td class="num">42</td><td class="num">10.5</td><td class="num">16</td><td class="num">38.1</td></tr>
+    <tr><td>Graph</td><td class="num">13</td><td class="num">3.2</td><td class="num">6</td><td class="num">46.2</td></tr>
+    <tr><td>Circuit</td><td class="num">4</td><td class="num">1.0</td><td class="num">4</td><td class="num">100.0</td></tr>
+    <tr><td>Flowchart</td><td class="num">2</td><td class="num">0.5</td><td class="num">2</td><td class="num">100.0</td></tr>
+    <tr><td>Total</td><td class="num">401</td><td class="num">100.0</td><td class="num">136</td><td class="num">33.9</td></tr>
+  </tbody>
+</table>
+
+<p>A reference contains only the text printed inside the figure: axis labels, callouts, chemical formulas, table cells, and plaque text. Question stems and options are excluded, because the reference measures figure reading, not page transcription. Transcription ran image-only, with no question text in the prompt, so item context could not be reconstructed from the prompt. Every reference was then checked against its figure at full resolution, dense diagrams first. The verdicts were 113 accepted, 13 partial (omission, truncation, or a single-token slip), 4 excluded, 3 unreadable, and 3 missing, leaving 126 scoreable figures. Corrections were stored beside the original string, with no contributor file altered. The 136-figure set is the primary basis; the 126-figure set is reported as a robustness check.</p>
+
+<p>The references hold roughly 1,480 Bangla word tokens and 1,020 Latin or numeric tokens. The mix matters for metric choice: a system that reads Latin script and formulas but not Bangla can score on part of the reference while missing the prose.</p>
+
+<figure class="full">
+  <img src="figures/fig3_corpus.png" alt="Corpus and sample">
+  <figcaption><span class="fnum">Fig. 2.</span> Corpus and sample. (a) Subject allocation of the full corpus and the 136-figure OCR sample, which follows the corpus proportions. (b) Answer-key distribution against a uniform key. (c) Sampling path from 1,551 questions to 126 scoreable figures. (d) Reference verdicts after visual verification of all 136 references.</figcaption>
+</figure>
+
+<h2><span class="lbl">D.</span> Question representations</h2>
+<p>The four representations differ only in what the model receives and how the material is arranged (Table III, Fig. 3). Format A passes the stem and options as plain text and no image. Format B renders the same stem and options as pixels, with the figure below in strict sequence. Format C passes the stem and options as text and the figure as a separate image input. Format D renders stem, options, and figure into one image, with the figure floated right at 42% of a 1,000 px canvas so the text wraps around it.</p>
+
+<p>B and D share font, size, figure pixels, and canvas width; the arrangement is the only difference. That pairing isolates layout from content, which is the contrast VMMU attributes its gap to. C isolates the cost of reading the question as pixels: the figure is identical to D, but the stem arrives as text.</p>
+
+<table class="full">
+  <caption><span class="tnum">Table III.</span> Construction of the four question representations. The same stored record produces all four.</caption>
+  <thead>
+    <tr><th>Format</th><th>Model receives</th><th>Figure position</th><th>Reading load</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>A. Text-only</td><td>stem and options as text</td><td>none</td><td>none</td></tr>
+    <tr><td>B. Text-in-image-MM</td><td>stem and options as pixels, figure below</td><td>sequential, below text</td><td>text and figure as pixels</td></tr>
+    <tr><td>C. Split-MM</td><td>stem and options as text, figure as a separate image</td><td>separate image input</td><td>figure only</td></tr>
+    <tr><td>D. Integrated-MM</td><td>stem, options, and figure in one image</td><td>floated right, 42% width</td><td>text wrapped around figure</td></tr>
+  </tbody>
+</table>
+
+<p>Rendering used Chromium, which carries HarfBuzz and therefore applies OpenType shaping. Bengali conjuncts and vowel signs require shaping; PIL and matplotlib emit code points and break them into separate glyphs. Two fonts are loaded, Noto Sans for Latin and digits and Noto Sans Bengali for Bengali, and the browser resolves each glyph against the pair. The canvas is fixed at 1,000 px with 28 px vertical and 32 px horizontal padding, 16 px body type, 17 px stems, and 15.5 px options. Option labels are <span class="bn">ক / খ / গ / ঘ</span> and all type is black. Colour carries no meaning for a reader and would hand a vision model a free cue, so no text or label is colour-coded.</p>
+
+<p>Each record is rendered in every format, giving 1,551 text files and 3,102 images. The answer key is never rendered. A verifier scans every file for the key string and fails the build on a hit, and it checks that D interleaves text and figure rather than stacking them. The absence of a key and the geometry of the interleave are build conditions, not review notes.</p>
+
+<figure class="full">
+  <img src="figures/fig2_formats.png" alt="Four representations">
+  <figcaption><span class="fnum">Fig. 3.</span> The four question representations. Grey bars denote text, hatched boxes denote the figure. B and D use identical text and figure pixels; only the arrangement differs. C supplies the figure as a separate image with the stem as text.</figcaption>
+</figure>
+
+<h2><span class="lbl">E.</span> Systems and inference</h2>
+<p>The OCR arm evaluates nine systems in ten configurations (Table IV). Three are general vision-language models, three are OCR specialists, one is a proprietary vision model reached through a vendor API, and two are classical engines. Tesseract contributes two of the ten configurations, because page segmentation changes what a classical engine can recover, and its rows are separated by run in the table. RapidOCR is included as a script-coverage control rather than a contender: it recognises Latin and digits and returns no Bangla word.</p>
+
+<p>Every local system ran on a single workstation: an Intel Core i7-7700HQ processor at 2.8 GHz, 32 GB of system memory, and an NVIDIA GeForce GTX 1080 Max-Q with 8 GB of video memory, under Windows 11. No local model was reached over a network; the only remote system is the vendor endpoint identified in Table IV. Each request carries one image and one text instruction, never a conversation history.</p>
+
+<table class="full tight">
+  <caption><span class="tnum">Table IV.</span> Systems evaluated on the 136-figure OCR set.</caption>
+  <thead>
+    <tr><th>System</th><th>Class</th><th>Access</th><th>Role in the comparison</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Qwen3-VL-8B</td><td>general VLM</td><td>local</td><td>capacity reference at 8B</td></tr>
+    <tr><td>Qwen3.5-4B</td><td>general VLM</td><td>local</td><td>MCQ baseline and OCR contender</td></tr>
+    <tr><td>Gemma 4 E4B</td><td>general VLM</td><td>local</td><td>second family at 4B</td></tr>
+    <tr><td>Nanonets-OCR2-3B</td><td>OCR specialist</td><td>local</td><td>dedicated document model</td></tr>
+    <tr><td>dots.ocr</td><td>OCR specialist</td><td>local</td><td>page-transcription specialist</td></tr>
+    <tr><td>OvisOCR2</td><td>OCR specialist</td><td>local</td><td>compact specialist</td></tr>
+    <tr><td>Gemini 3.1 Flash Lite</td><td>proprietary VLM</td><td>vendor API</td><td>frontier reference point</td></tr>
+    <tr><td>Tesseract 5 (ben+eng)</td><td>classical engine</td><td>local</td><td>figure-only run, sparse-text mode</td></tr>
+    <tr><td>Tesseract 5 (ben+eng)</td><td>classical engine</td><td>local</td><td>page-render run, default segmentation</td></tr>
+    <tr><td>RapidOCR</td><td>classical engine</td><td>local</td><td>script-coverage control</td></tr>
+  </tbody>
+</table>
+
+<p>The OCR prompt is a single sentence, identical for every system that accepts free-form instructions:</p>
+<div class="prompt">Transcribe all text visible in this image. Output only the transcribed text, nothing else.</div>
+
+<p>The MCQ prompt is in Bangla and is shared by all four formats, so no format receives extra guidance:</p>
+<div class="prompt"><span class="bn">চিত্রসহ বহুনির্বাচনি প্রশ্ন। শুধু উত্তরের অক্ষরটি লিখুন, কোনো ব্যাখ্যা নয়। আপনার উত্তর কোঁকড়া বন্ধনীতে লিখুন, যেমন: {ক}</span><br><span class="gloss">Multiple-choice question with figure. Write only the letter of the answer, no explanation. Put the answer in curly braces, for example {ক}.</span></div>
+
+<p>Answer extraction scans the reply for one option character, accepting Bangla letters <span class="bn">ক / খ / গ / ঘ</span> and Latin A to D, with or without braces, brackets, markdown, or LaTeX wrappers, and tolerating a short explanation around the letter. A digit guard rejects a letter that sits inside a larger number. Thirty-eight unit tests cover the accepted and rejected forms, and extraction rate is reported apart from accuracy so that a model which refuses the output format is not scored as a model that reasons badly.</p>
+
+<h2><span class="lbl">F.</span> Scoring</h2>
+<p>Normalisation is applied identically to reference and hypothesis before any comparison. Text is NFC-normalised; nukta sequences are composed; zero-width space, zero-width non-joiner, byte-order mark, and soft hyphen are removed while the zero-width joiner is kept, because it is load-bearing inside Bengali conjuncts; Bangla digits are folded to ASCII; Unicode subscripts and superscripts are folded to plain characters, since SO<sub>4</sub><sup>2-</sup> and SO42- are the same reading; runs of whitespace are collapsed.</p>
+
+<p>Characters are counted as grapheme clusters using the Unicode <span class="small">\X</span> boundary, not code points. A conjunct such as <span class="bn">ক্ষ</span> can span three code points, and code-point counting would charge a system for encoding the same glyph cluster a different way. Table V lists the metrics, their units, and whether they depend on order.</p>
+
+<table class="full">
+  <caption><span class="tnum">Table V.</span> Metrics. Higher is better unless marked. Every metric is computed per item and then averaged without weighting.</caption>
+  <thead>
+    <tr><th>Metric</th><th>Unit</th><th>Direction</th><th>Order-sensitive</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Token recall</td><td>word multiset</td><td>higher</td><td>no</td></tr>
+    <tr><td>F1</td><td>word multiset</td><td>higher</td><td>no</td></tr>
+    <tr><td>CER-seq</td><td>grapheme</td><td>lower</td><td>yes</td></tr>
+    <tr><td>bagCER</td><td>grapheme multiset</td><td>lower</td><td>no</td></tr>
+    <tr><td>WER</td><td>word</td><td>lower</td><td>yes</td></tr>
+    <tr><td>BLEU</td><td>n-gram</td><td>higher</td><td>yes</td></tr>
+    <tr><td>ANLS-W</td><td>word</td><td>higher</td><td>yes</td></tr>
+    <tr><td>ANLS-C</td><td>grapheme</td><td>higher</td><td>yes</td></tr>
+  </tbody>
+</table>
+
+<div class="eq"><div class="f">CER = 100 · (S + D + I) / N</div><div class="n">(1)</div></div>
+<div class="eq"><div class="f">bagCER = 100 · (1 − Σ<sub>g</sub> min(c<sub>r</sub>(g), c<sub>h</sub>(g)) / Σ<sub>g</sub> c<sub>r</sub>(g))</div><div class="n">(2)</div></div>
+<div class="eq"><div class="f">WER = 100 · L(w<sub>r</sub>, w<sub>h</sub>) / |w<sub>r</sub>|</div><div class="n">(3)</div></div>
+<div class="eq eq2"><div class="f">P = |R ∩ H| / |H|,&nbsp; Rec = |R ∩ H| / |R|<br>F1 = 2·P·Rec / (P + Rec)</div><div class="n">(4)</div></div>
+<div class="eq"><div class="f">ANLS = (1 − L / N) · [1 − L / N ≥ τ],&nbsp; τ = 0.5</div><div class="n">(5)</div></div>
+
+<p>Equation 1 counts substitutions, deletions, and insertions over grapheme clusters, and equation 2 replaces the sequence with a multiset. bagCER is the primary character measure on figures because a diagram has no single reading order: the same labels emitted in a different sequence are the same reading. CER-seq is reported beside it to expose layout-driven ordering. Equation 3 is the same edit distance over words. Equation 4 is a bag-of-words F1 with multiset matching, so a repeated word can match only as many reference occurrences as exist. BLEU follows the standard n-gram formulation with effective order, which avoids a zero score on very short references, and is computed with the sacrebleu implementation. Equation 5 is average normalised Levenshtein similarity, with scores under the threshold set to zero.</p>
+
+<p>Token recall is the mean share of reference words present in the hypothesis. It is reported separately from F1 because F1 penalises over-emission: a system that transcribes the whole page can recover every figure token and still score low for the text it added. Empty and runaway outputs are classified rather than averaged in. An output is empty when nothing is returned, and runaway when it exceeds 50 words with a five-gram repeated six times. Both counts are reported beside every system mean.</p>
+
+<p>Each item contributes one score, and the reported value is the unweighted mean over items, so a dense figure cannot dominate through token count.</p>
+
+<h2><span class="lbl">G.</span> Two reference sets and region diagnosis</h2>
+<p>Every hypothesis is scored twice. The figure-only reference asks the benchmark question: can the system read a Bangla figure. The page reference is assembled from the stem, the labelled options, and the figure, and asks a different question: can the system reproduce a printed page. The two are not interchangeable, and a single reference would score two different behaviours. A document engine that reproduces the page is penalised on the figure reference for the stem and options it correctly read, while a figure reader is penalised on the page reference for text it never attempted.</p>
+
+<p>A per-region diagnostic separates the two behaviours. For each item it reports question-token recall, figure-token recall, and the number of option labels found, so the region a system actually transcribed is visible before any aggregate is interpreted. Rankings are read within a reference and never across the two.</p>
+
+<h2><span class="lbl">H.</span> Statistical analysis</h2>
+<p>Each accuracy carries a Wilson score interval at 95%. Format contrasts are paired because every format is evaluated on the same questions: the difference is computed per item, and the interval comes from the standard error of those paired differences. This is tighter than comparing two independent intervals and it respects the design.</p>
+
+<p>OCR contrasts use a paired bootstrap over figures with 4,000 resamples and a fixed seed. Means are reported with the item count, and no value is extrapolated from a partial run. Agreement between formats is reported as a raw count and a proportion, since two formats can reach similar accuracy by answering the same items correctly or by making offsetting errors. The format contrasts are pre-specified, not selected after inspection. No family-wise correction is applied, and intervals are read as descriptive.</p>
+
+<h2><span class="lbl">I.</span> Admission gates</h2>
+<p>A run enters a table only after seven gates pass (Table VI). Each gate has been negative-tested: it has been observed to fail on data with that fault inserted. A quarantined run is not compared, charted, or quoted.</p>
+
+<table class="full">
+  <caption><span class="tnum">Table VI.</span> Admission gates. A run must pass all seven before any number from it is reported.</caption>
+  <thead>
+    <tr><th>Gate</th><th>Test</th><th>Threshold</th><th>Fault it catches</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>G0</td><td>sample non-empty</td><td>≥ 1 item</td><td>empty or mis-pointed run file</td></tr>
+    <tr><td>G1</td><td>Bangla language floor</td><td>≥ 10% on Bangla prose</td><td>a model that cannot read the script</td></tr>
+    <tr><td>G2</td><td>extraction rate</td><td>≥ 90% in every format</td><td>an unreadable output scored as a wrong answer</td></tr>
+    <tr><td>G3</td><td>degeneracy rate</td><td>&lt; 5% runaway</td><td>a repetition loop read as weak reasoning</td></tr>
+    <tr><td>G4</td><td>key independence</td><td>TVD ≤ 0.25</td><td>a model answering from the key prior</td></tr>
+    <tr><td>G5</td><td>self-consistency</td><td>≥ 95% on repeat</td><td>unstable image preprocessing under fixed decoding</td></tr>
+    <tr><td>G6</td><td>format sensitivity</td><td>predictions must differ</td><td>a model that ignores the image in all four formats</td></tr>
+  </tbody>
+</table>
+
+<p>G5 is measured, not assumed. Greedy decoding makes output deterministic for identical input, but image preprocessing can still vary between requests, so a repeat run supplies the number before the gate passes.</p>
+
+<h2><span class="lbl">J.</span> Verification and reproducibility</h2>
+<p>Sampling and ordering use seed 20261005, and the bootstrap uses seed 11. Rendering, reference construction, inference, extraction, scoring, and gate checks are separate scripts, and each writes its own artefact. Reference transcriptions, hypotheses, and score files are kept per item, so any aggregate can be recomputed from the item level without rerunning a model. The rendering verifier fails on an answer-key leak or a non-interleaved D; the extraction suite fails on any of its 38 cases; the gate script returns an explicit admissible or quarantined verdict. A number that cannot be reproduced from the stored items is not reported.</p>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+In the figure, which one is correct for the pressure P2 on the lower surface and P1 on the upper surface of the submerged object?
+
+A. P1>P2
+B. P1=P2
+C. P2>P1
+D. Both pressures are zero

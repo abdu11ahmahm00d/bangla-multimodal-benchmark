@@ -1,0 +1,6 @@
+Which is the correct relationship among wave velocity, frequency, and wavelength?
+
+A. v=fλ
+B. v=λ/f
+C. v=f/λ
+D. v=f+λ

@@ -1,0 +1,6 @@
+If the mass and temperature of a specific gas remain constant, what will be the value of PV?
+
+A. Constant
+B. Zero
+C. Infinite
+D. Variable

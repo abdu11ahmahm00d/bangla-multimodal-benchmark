@@ -1,0 +1,6 @@
+In the figure, what is the correct relationship between the angle of incidence \(\theta_i\) and the angle of reflection \(\theta_r\)?
+
+A. \(\theta_i > \theta_r\)
+B. \(\theta_i < \theta_r\)
+C. \(\theta_i = \theta_r\)
+D. \(\theta_i + \theta_r = 90^\circ\)

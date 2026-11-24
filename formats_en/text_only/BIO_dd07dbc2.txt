@@ -1,0 +1,6 @@
+Among the BMI physical profiles of the human body shown in the figure, which one is the ideal indicator for a long-term disease-free life?
+
+A. Underweight category (< 18.5)
+B. Normal weight category (18.5 - 24.9)
+C. Overweight category (25 - 29.9)
+D. Obesity category (> 30)

@@ -1,0 +1,6 @@
+What do the various phases (0 to 9) in the figure represent in sequence?
+
+A. States at different moments of a complete oscillation
+B. Change in temperature
+C. Refraction of sound waves
+D. Electric current

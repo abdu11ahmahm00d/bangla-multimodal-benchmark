@@ -28,7 +28,7 @@ English translation −2.3pp · visual ablation −21pp · open-source 35.5%
 ## 2026-07-22 — Vision pipeline protocol written down
 
 Discovered other sessions could not reproduce the OCR+VLM approach. Wrote
-`vision_pipeline_universal.md` as a generic, agent-agnostic protocol and
+`Archive/vision_pipeline_universal.md` as a generic, agent-agnostic protocol and
 registered it as a loadable skill.
 
 ## 2026-07-24 — Novice collection pipeline
@@ -177,13 +177,13 @@ so there was nothing further to measure. Its output stays in `ocr_subset.json` s
 the decision remains auditable.
 
 **`PROJECT_LOG.md` created.** No narrative log existed before; `pipeline/README.md`
-documents code and `ocr/OCR_RESULTS.md` documents the OCR work, but neither
+documents code and `Archive/OCR_RESULTS.md` documents the OCR work, but neither
 carries history. Every subsequent milestone gets a dated entry there.
 
 **Credentials scrubbed.** Ten files carried hardcoded API keys — five Google
 `AQ.` keys in `vlm_*.py`, one dead Google `AIza` key in `vlm_analyze.py`, one
 OpenRouter key in `vlm_analyze_v2.py`, and — my own mistake — a live key quoted
-into `pipeline_reference.md`. All now read from `~/.config/opencode/keys.md`
+into `Archive/pipeline_reference.md`. All now read from `~/.config/opencode/keys.md`
 through `secrets_loader.py`, which lives outside every repository.
 
 **Private repo opened:** https://github.com/abdu11ahmahm00d/bangla-multimodal-benchmark
@@ -252,7 +252,7 @@ already hardest. D had *more* pixels and still read worse; pinning to equal size
 *reduced* the gap from +3.77 to +2.32, so the resolution advantage D held was
 masking part of the effect rather than creating it.
 
-Full write-up: `ocr/FORMAT_OCR_COST.md`.
+Full write-up: `Archive/FORMAT_OCR_COST.md`.
 
 ### What this does not establish
 
@@ -280,7 +280,7 @@ WER 8.78, better than their 9.33.
 
 ### The earlier claim was wrong
 
-OCR_RESULTS.md said "classical OCR is not a bottleneck that can be tuned, it is a
+Archive/OCR_RESULTS.md said "classical OCR is not a bottleneck that can be tuned, it is a
 wall." Too strong, and this control refutes the natural reading. Corrected: **the
 Bengali language is not the bottleneck, figure geometry is.** The `ben` model is
 fine. What fails is text scattered around a drawing with no column structure —

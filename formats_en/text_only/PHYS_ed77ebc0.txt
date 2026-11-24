@@ -1,0 +1,6 @@
+Which is the correct relationship between the volume expansion coefficient (γ) and the linear expansion coefficient (α)?
+
+A. γ = α
+B. γ = 2α
+C. γ = 3α
+D. γ = α/3

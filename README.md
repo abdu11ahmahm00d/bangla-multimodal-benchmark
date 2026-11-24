@@ -38,7 +38,7 @@ OCR on 136 textbook figures, scored against the figure-only reference, which is 
 | Tesseract, figure render | 129 | figure | 34.1 | 32.5 | 52.4 | 20.2 |
 | Tesseract, page render | 136 | page | 30.5 | 16.4 | 38.0 | 5.4 |
 
-**The ranking flips with the reference, and that flip is the result.** Measured per region, dots.ocr and Tesseract reproduce the whole page (90.1% question-token recall, 30.9% figure-token recall, 3.8 of 4 option labels found), while the VLMs read the figure and ignore the surrounding text (5.5% question-token recall, 64.6% figure-token recall, 1.1 of 4 option labels). Scored against the full page instead, dots.ocr leads at F1 74.0 and the page-render Tesseract reaches 62.2, while the figure-only systems fall to F1 7.4 to 29.8 because roughly 60% of the reference is page text they never transcribe. Neither table is the correct one in isolation: they are two different tasks. The earlier claim that a general VLM beats a dedicated OCR specialist was an artefact of scoring page output against a figure-only reference and is withdrawn; the post-mortem is `research notes/13-reference-artefact.md`.
+**The ranking flips with the reference, and that flip is the result.** Measured per region, dots.ocr and Tesseract reproduce the whole page (90.1% question-token recall, 30.9% figure-token recall, 3.8 of 4 option labels found), while the four local VLM rows read the figure (5.5% question-token recall, 64.6% figure-token recall, 1.1 of 4 option labels) — and those rows were fed the **bare figure crop**, not the page, so the absent question text is an input condition, not a model choice. On page input the same model recovers 92.7% of the question (n=7). Scored against the full page instead, dots.ocr leads at F1 74.0 and the page-render Tesseract reaches 62.2, while the figure-only systems fall to F1 7.4 to 29.8 because roughly 60% of the reference is page text they never transcribe. Neither table is the correct one in isolation: they are two different tasks. The earlier claim that a general VLM beats a dedicated OCR specialist was an artefact of scoring page output against a figure-only reference and is withdrawn; the post-mortem is archived at `Archive/13-reference-artefact.md`, and the evaluation baseline is `BASELINE.md`.
 
 Three further results:
 
@@ -65,7 +65,7 @@ PROJECT_LOG.md       dated log of decisions and corrections
 
 The repository root also holds one-off scripts from earlier phases (`download_*.py`, `vlm_*.py`, `generate_formats*.py`). The maintained entry points are the ones above; `formats/build_formats.py` supersedes the `generate_formats*` family.
 
-The textbook figures, the VMMU corpus, the model weights and the rendered image formats are not shipped. The figures and the corpus belong to the NCTB and the VMMU authors; the weights are re-downloadable; the renders regenerate from `formats/build_formats.py`.
+The 136 figures used by the OCR benchmark are bundled in `data/ocr136/` with SHA-256 hashes, so a clone can run and score that benchmark on a new model; see `REPRODUCE.md`. The wider textbook-figure collection, the VMMU corpus, the model weights and the rendered image formats are not shipped. The figures and the corpus belong to the NCTB and the VMMU authors; the weights are re-downloadable; the renders regenerate from `formats/build_formats.py`.
 
 ## Install
 
@@ -84,9 +84,12 @@ python -m playwright install chromium
 
 The scripts call `C:\Program Files\Tesseract-OCR\tesseract.exe` by default; edit that path if Tesseract is installed elsewhere. Rendering goes through Chromium because PIL and PyMuPDF do not shape Bangla conjuncts. The closed-model path reads a Gemini API key from a file outside the repository through `secrets_loader.py`; no credential is stored here.
 
-Local VLMs run through a `llama-server` binary with GGUF weights that are not part of this repository. The launch line, the context-size rule and the harness variables are in `docs/HANDOFF.md`.
+Local VLMs run through a `llama-server` binary with GGUF weights that are not part of this repository. The launch line, the context-size rule, the harness variables and the run protocol are in `BASELINE.md` §7.
 
 ## Reproduce
+
+**To run the 136-figure OCR benchmark with a new model, start at `REPRODUCE.md`.** The
+bundled figures, hashes and portable paths are described there.
 
 **Stage 1, rebuild the canonical OCR table.** Reads the stored hypotheses in `ocr/*_ocr.json` and the score files, prints both reference tables, and writes `ocr/full_table.json`.
 

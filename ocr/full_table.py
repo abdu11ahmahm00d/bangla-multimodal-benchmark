@@ -16,7 +16,7 @@ with the n they actually have, and are marked, not quietly padded.
 import json, os, sys
 from collections import Counter
 
-OUT = r'C:\Users\YourName\Documents\3rd_paper\ocr'
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'ocr')
 sys.path.insert(0, OUT)
 from metrics import (normalise, score_one, aggregate, words as W)
 from textnorm import strip_markup
@@ -26,7 +26,7 @@ SUBR = {r['id']: r for r in SUB}
 FIGREF = {k: v['reference'] for k, v in SUBR.items() if v.get('reference')}
 PAGEREF = json.load(open(os.path.join(OUT, 'ocr_page_reference.json'), encoding='utf-8'))
 MASTER = {r['id']: r for r in json.load(open(
-    r'C:\Users\YourName\Documents\3rd_paper\pipeline\out\master.json',
+    os.path.join(os.path.dirname(OUT), 'pipeline', 'out', 'master.json'),
     encoding='utf-8'))['records']}
 
 

@@ -1,0 +1,6 @@
+From the graph, which conclusion is correct?
+
+A. If height increases, atmospheric pressure increases
+B. If height increases, atmospheric pressure decreases
+C. There is no relationship between height and pressure
+D. If height increases, pressure remains unchanged

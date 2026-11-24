@@ -1,0 +1,6 @@
+In a velocity-time graph of an object, the velocity increased linearly from 0 to 200 m/s during the time 0–10 s. How much distance will the object cover during this time?
+
+A. 500m
+B. 1000m
+C. 1500m
+D. 2000m

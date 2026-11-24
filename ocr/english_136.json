@@ -1,0 +1,1498 @@
+{
+ "BGS_350b6fd1": {
+  "question_en": "What does the mentioned picture indicate?",
+  "options_en": {
+   "A": "Jatiyo Smriti Soudho",
+   "B": "Jalokendriyo Shaheed Minar",
+   "C": "Prothom Shaheed Minar",
+   "D": "Suhrawardy Udyan"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BGS_a7fe4f76": {
+  "question_en": "What is the important reason for human habitation on planet 'B' compared to planet 'C'?",
+  "options_en": {
+   "A": "Due to the percentage of nitrogen and oxygen being higher than other gases",
+   "B": "The percentage of carbon dioxide is unchanged",
+   "C": "The heat emitted from the sun is unbearable for humans",
+   "D": "The troposphere layer is located at the highest level"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BGS_de095fb7": {
+  "question_en": "With which planet is the stimulus similar?",
+  "options_en": {
+   "A": "Mercury",
+   "B": "Venus",
+   "C": "Earth",
+   "D": "Mars"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_0554c672": {
+  "question_en": "When the volume of the thoracic cavity increases during inhalation, what change occurs in the internal air pressure of the lungs, causing air to enter?",
+  "options_en": {
+   "A": "The air pressure inside the lungs decreases compared to the atmospheric pressure",
+   "B": "The internal pressure of the lungs doubles compared to the outside",
+   "C": "The internal pressure remains unchanged",
+   "D": "The formation of a vacuum in the lungs stops"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_063c0779": {
+  "question_en": "In which of the following microorganisms does the given anaerobic respiration process usually occur?",
+  "options_en": {
+   "A": "In yeast and some anaerobic bacteria",
+   "B": "In advanced green plants",
+   "C": "In nerve cells of the human body",
+   "D": "In the liver of mammals"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_066a2b17": {
+  "question_en": "According to the chart, which principle must be followed when preparing a balanced diet for a pregnant or lactating mother?",
+  "options_en": {
+   "A": "Increasing the amount of food rich in extra calories and protein compared to a normal woman",
+   "B": "Excluding all types of fatty foods",
+   "C": "Doubling the amount of salt in food",
+   "D": "Consuming only liquid food"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_09eaa46d": {
+  "question_en": "According to the data in the table, despite vegetables (e.g., Water spinach 28 kcal, Malabar spinach 26 kcal, Cabbage 27 kcal) being low in calories, what is the reason for including them in a balanced diet daily?",
+  "options_en": {
+   "A": "These make the body obese quickly",
+   "B": "These provide plenty of vitamins, mineral salts, and dietary fiber in low calories, keeping weight and blood pressure under control",
+   "C": "Because they do not contain any water",
+   "D": "These directly increase the level of fat in the blood"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "BIO_0a23e1ba": {
+  "question_en": "According to the table, if the BMI value is greater than 40, what is the most serious risk and the necessary action for the patient?",
+  "options_en": {
+   "A": "It indicates a normal value of good health",
+   "B": "Due to extreme obesity and high risk of death, it is essential to consult a doctor immediately",
+   "C": "The amount of food must be doubled",
+   "D": "Physical labor must be stopped completely"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "BIO_0dc9ed0b": {
+  "question_en": "Which of the following parts is used in the instrument shown in the figure to reflect and focus light on the object to be viewed?",
+  "options_en": {
+   "A": "Clip",
+   "B": "Mirror",
+   "C": "Draw tube",
+   "D": "Handle"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "BIO_0ed3fe13": {
+  "question_en": "According to the flowchart shown in the figure, into which three main components has an ecosystem been divided?",
+  "options_en": {
+   "A": "Only producers and consumers",
+   "B": "Water, air, and soil",
+   "C": "Abiotic components, physical components, and biotic components",
+   "D": "Herbivores and carnivores"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "BIO_0fe596e1": {
+  "question_en": "What are the two bones located on the thumb side and the little finger side of the human forearm, respectively?",
+  "options_en": {
+   "A": "Tibia and Fibula",
+   "B": "Radius and Ulna",
+   "C": "Carpal and Metacarpal",
+   "D": "Femur and Patella"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "BIO_17867832": {
+  "question_en": "To completely sterilize the test tube and culture medium for tissue culture, at what standard temperature and pressure are they kept in an autoclave machine?",
+  "options_en": {
+   "A": "100° Celsius at normal pressure for 10 minutes",
+   "B": "121° Celsius temperature and 15 pounds/square inch pressure for 20 minutes",
+   "C": "In cold air at 50° Celsius",
+   "D": "At 200° Celsius for 1 hour"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "BIO_18fa1b33": {
+  "question_en": "What are the outer gray-colored layer and the inner white-colored layer of the cerebrum called, respectively?",
+  "options_en": {
+   "A": "Gray matter or cortex and White matter or medulla",
+   "B": "White matter and Gray matter",
+   "C": "Renal cortex and Pelvis",
+   "D": "Cell body and Axon"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "BIO_20c2c908": {
+  "question_en": "What is the name of the thin protective sac filled with liquid amniotic fluid in the mother's womb that protects the embryo from any external shock and injury?",
+  "options_en": {
+   "A": "Pleura",
+   "B": "Amnion or Foetal membrane",
+   "C": "Pericardium",
+   "D": "Meninges"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "BIO_233153d0": {
+  "question_en": "In flowering plants, what is it called when two male gametes almost simultaneously unite, one with the egg cell and the other with the secondary nucleus?",
+  "options_en": {
+   "A": "Single fertilization",
+   "B": "Self-pollination",
+   "C": "Asexual reproduction",
+   "D": "Double fertilization"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_244d2b9f": {
+  "question_en": "Through which large opening (Foramen) located at the back of the skull does the spinal cord enter the vertebral column from the brain?",
+  "options_en": {
+   "A": "Synovial cavity",
+   "B": "Foramen magnum",
+   "C": "Renal sinus",
+   "D": "Pulmonary notch"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_25a5e8dc": {
+  "question_en": "Which blood vessel is seen entering the left atrium in the figure, carrying oxygen-rich pure blood from the lungs?",
+  "options_en": {
+   "A": "Pulmonary veins",
+   "B": "Superior vena cava",
+   "C": "Pulmonary artery",
+   "D": "Capillary duct"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_3dbaf513": {
+  "question_en": "What is this step-by-step method of classification (where an upper step is a larger set and a lower step is its subset) called?",
+  "options_en": {
+   "A": "Nested Hierarchy",
+   "B": "Binomial nomenclature system",
+   "C": "Binary classification",
+   "D": "Taxonomic Key"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_55d67a7e": {
+  "question_en": "After fertilization, what do the ovule inside the ovary and the entire ovary transform into, respectively?",
+  "options_en": {
+   "A": "Ovule into fruit and ovary into seed",
+   "B": "Both transform into leaves",
+   "C": "The ovule gets destroyed",
+   "D": "Ovule into seed and ovary into fruit"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_55f40927": {
+  "question_en": "According to the textbook, what is the phenomenon of an increase in chromosome number in a cell during cell division called, for the origin of new species in the displayed natural selection process?",
+  "options_en": {
+   "A": "Isolation",
+   "B": "Polyploidy",
+   "C": "Hybridization",
+   "D": "Mitosis division"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_59001526": {
+  "question_en": "In the food web diagram, which two different aquatic animals are shown by arrows to be directly supplied with food by the green producer component?",
+  "options_en": {
+   "A": "Zooplankton and small fish",
+   "B": "Large fish and hawk",
+   "C": "Only hawk",
+   "D": "Only large fish"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_620bf839": {
+  "question_en": "Which beneficial bacteria lives inside the small nodules formed on the roots of the plant marked 'ক' (Ka) in the figure?",
+  "options_en": {
+   "A": "E. coli bacteria",
+   "B": "Rhizobium bacteria",
+   "C": "Vibrio cholerae",
+   "D": "Lactobacillus"
+  },
+  "has_bangla": true,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_658b9459": {
+  "question_en": "Which type of cell division does the process shown in the figure indicate?",
+  "options_en": {
+   "A": "Amitosis",
+   "B": "Mitosis",
+   "C": "Meiosis",
+   "D": "Binary fission"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_67ea30a1": {
+  "question_en": "Which hormone secreted from the adrenal or suprarenal glands located on top of both kidneys helps to cope with mental and physical stress in emergency situations?",
+  "options_en": {
+   "A": "Adrenalin (Adrenalin / Epinephrine)",
+   "B": "Thyroxine",
+   "C": "Glucagon",
+   "D": "Testosterone"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_68353e0b": {
+  "question_en": "What is the main function of hydrochloric acid (HCl) secreted from the gastric glands of the stomach wall shown in the figure?",
+  "options_en": {
+   "A": "Directly converting food into an alkaline medium",
+   "B": "Absorbing fatty foods",
+   "C": "Promoting bone growth",
+   "D": "Destroying harmful germs coming with food and activating the pepsinogen enzyme"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_69fe7738": {
+  "question_en": "In the figure, after self-pollination of the F1 generation hybrid tall (Tt) plant, how many different types of genotypes are observed in the F2 generation offspring?",
+  "options_en": {
+   "A": "Only 1 genotype",
+   "B": "2 genotypes",
+   "C": "3 different genotypes (TT, Tt and tt)",
+   "D": "4 completely different genotypes"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_728dadfd": {
+  "question_en": "In step 'Ga' of the figure, during the strong contraction of the two ventricles (Ventricular Systole), through which two main arteries does blood exit the heart?",
+  "options_en": {
+   "A": "Aorta (Aorta) and Pulmonary artery (Pulmonary artery)",
+   "B": "Superior vena cava and inferior vena cava",
+   "C": "Pulmonary vein and Aorta",
+   "D": "Only capillary network"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_78111d99": {
+  "question_en": "In the figure, around which spherical protein cluster is the DNA molecule seen arranged deep within the chromatin network of the nucleus?",
+  "options_en": {
+   "A": "Keratin protein",
+   "B": "Hemoglobin protein",
+   "C": "Albumin protein",
+   "D": "Histone protein (Histone protein)"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_7982898c": {
+  "question_en": "Among the components shown in the figure, which cell has two narrow and pointed ends and allows water to pass through lateral paired pits?",
+  "options_en": {
+   "A": "Tracheid (Tracheid)",
+   "B": "Vessel",
+   "C": "Xylem fiber",
+   "D": "Sieve tube"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_7aedbb64": {
+  "question_en": "In the Hatch and Slack cycle (C4 pathway), what is the name of the first stable substance and how many carbon atoms does it contain?",
+  "options_en": {
+   "A": "3-Phosphoglyceric acid (3-carbon)",
+   "B": "Glucose (6-carbon)",
+   "C": "Oxaloacetic acid (4-carbon OAA)",
+   "D": "Malic acid (5-carbon)"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_82a58281": {
+  "question_en": "Which elastic ligament firmly holds one bone with another bone, preventing displacement?",
+  "options_en": {
+   "A": "Tendon",
+   "B": "Muscle fiber",
+   "C": "Ligament or bone ligament (Ligament)",
+   "D": "Rib cage"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_8a5ebe56": {
+  "question_en": "While swallowing food and water, which organ shown in the figure closes the posterior passage of the nasal cavity and prevents food from entering the nostrils?",
+  "options_en": {
+   "A": "Vocal cord",
+   "B": "Alveolus",
+   "C": "Bronchus",
+   "D": "Uvula or soft palate (Soft palate / Uvula)"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_8c5beef0": {
+  "question_en": "The middle lamella shown in the figure is primarily composed of which chemical substance?",
+  "options_en": {
+   "A": "Cellulose and hemicellulose",
+   "B": "Lignin and suberin",
+   "C": "Pectin",
+   "D": "Chitin and peptidoglycan"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_8dba8036": {
+  "question_en": "What is the genotypic condition of the child 'severely affected (Thalassemia Major)' identified by the completely red human figure in the image?",
+  "options_en": {
+   "A": "'rr' condition with two defective recessive alleles",
+   "B": "Pure healthy 'RR' condition",
+   "C": "Latent carrier 'Rr' condition",
+   "D": "'XY' condition with sex chromosomes"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_91925c7e": {
+  "question_en": "Of the synovial joint shown in the figure, the two ends of the bone are covered by which smooth tissue?",
+  "options_en": {
+   "A": "Muscle layer",
+   "B": "Liquid plasma",
+   "C": "Cartilage or articular cartilage (Cartilage)",
+   "D": "Hard enamel"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_976b749a": {
+  "question_en": "In the figure, which enzyme has been used to cut and separate the specific base sequence of the plasmid and donor DNA like molecular scissors?",
+  "options_en": {
+   "A": "DNA ligase",
+   "B": "DNA polymerase",
+   "C": "Restriction enzyme (Restriction enzyme)",
+   "D": "Helicase"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_9a404d86": {
+  "question_en": "When straightening a bent arm or elbow, what changes occur in the triceps and biceps muscles?",
+  "options_en": {
+   "A": "Triceps contracts and biceps relaxes and extends",
+   "B": "Biceps contracts even more",
+   "C": "Both muscles contract simultaneously",
+   "D": "Both muscles become inactive"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_9d49a3cc": {
+  "question_en": "In the phylogenetic evolutionary tree shown in the figure, which two advanced classes are shown to have originated directly from the two branches above reptiles on the main stem of vertebrates?",
+  "options_en": {
+   "A": "Fish and amphibians",
+   "B": "Sponges and Cnidaria",
+   "C": "Insects and spiders",
+   "D": "Birds (Aves) and Mammals (Mammalia)"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_9f49d7c0": {
+  "question_en": "From the collecting duct where urine is formed in the nephron, through which path is it finally expelled from the body?",
+  "options_en": {
+   "A": "Collecting duct -> Renal pelvis -> Ureter -> Urinary bladder -> Urethra",
+   "B": "Collecting duct -> Liver -> Heart -> Lungs",
+   "C": "Collecting duct -> Esophagus -> Stomach -> Anus",
+   "D": "Collecting duct -> Blood vessel -> Brain"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_a0a36f77": {
+  "question_en": "What is the full scientific name of the AIDS (AIDS) disease caused by the virus shown in the figure?",
+  "options_en": {
+   "A": "Acute Infection Disease System",
+   "B": "Auto Immune Disorder Syndrome",
+   "C": "Acquired Immune Deficiency Syndrome",
+   "D": "Active Immune Development Stage"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_a59bdc05": {
+  "question_en": "In the figure, according to the color code of the DNA ladder's double helix model, which blue (Blue) colored base is shown paired opposite the red (Red) colored base 'G'?",
+  "options_en": {
+   "A": "Cytosine or C (Cytosine)",
+   "B": "Thymine (T)",
+   "C": "Adenine (A)",
+   "D": "Uracil (U)"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_a894f0d3": {
+  "question_en": "The parasitic plant marked 'ক' (Ka) shown in the figure absorbs food by inserting which special sucking organ into the host plant's body?",
+  "options_en": {
+   "A": "Haustorium (Haustorium)",
+   "B": "Rhizoid",
+   "C": "Root hair",
+   "D": "Tendril"
+  },
+  "has_bangla": true,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_aab1970f": {
+  "question_en": "What is the correct number and arrangement of permanent teeth in each jaw (upper or lower) of the human jaw shown in the figure?",
+  "options_en": {
+   "A": "16 teeth in each jaw, total 32 teeth (4 incisors, 2 canines, 4 premolars, and 6 molars)",
+   "B": "10 teeth in each jaw, total 20 teeth",
+   "C": "20 teeth in each jaw, total 40 teeth",
+   "D": "8 teeth in each jaw, total 16 teeth"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_af0df358": {
+  "question_en": "What is the main health significance of having a layer of vegetables and fruits directly above the carbohydrate layer in the pyramid?",
+  "options_en": {
+   "A": "To supply plenty of fat",
+   "B": "To supply adequate vitamins, mineral salts, and dietary fiber (roughage) for body metabolism and disease prevention",
+   "C": "To reduce the amount of water in the body",
+   "D": "To prevent blood clotting"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_b1df99ec": {
+  "question_en": "What is the condition of the nuclear membrane and nucleolus during the pro-metaphase stage shown in the figure?",
+  "options_en": {
+   "A": "Remains completely intact and distinct",
+   "B": "Reforms anew",
+   "C": "Undergoes disintegration (remains in a nearly vanished state)",
+   "D": "Doubles in size"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_b5618117": {
+  "question_en": "Among the chromosomes shown next to the figure, if the centromere is located exactly in the middle, which English letter does the chromosome resemble?",
+  "options_en": {
+   "A": "L shape (submetacentric)",
+   "B": "J shape (acrocentric)",
+   "C": "V shape (metacentric)",
+   "D": "I shape (telocentric)"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_be22f59f": {
+  "question_en": "Due to the presence of which organelle in the guard cells surrounding the stomata shown in the figure, can they produce food?",
+  "options_en": {
+   "A": "Mitochondria",
+   "B": "Centriole",
+   "C": "Lysosome",
+   "D": "Chloroplast"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_bf76d95b": {
+  "question_en": "Excreting harmful nitrogenous waste products from the body is the function of which system shown in the figure?",
+  "options_en": {
+   "A": "Digestive system",
+   "B": "Respiratory system",
+   "C": "Excretory system",
+   "D": "Integumentary system"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_c4888244": {
+  "question_en": "How many nuclei are arranged in total inside the mature embryo sac shown in the figure?",
+  "options_en": {
+   "A": "2 nuclei",
+   "B": "4 nuclei",
+   "C": "8 nuclei (4 from each pole, total 8)",
+   "D": "16 nuclei"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_ca1f9d32": {
+  "question_en": "Due to which characteristic is the animal shown in the figure heterotrophic?",
+  "options_en": {
+   "A": "Because they lack a cell wall",
+   "B": "Because they lack plastids",
+   "C": "Because they lack mitochondria",
+   "D": "Because they lack a nucleus"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_d280433c": {
+  "question_en": "Into how many lobes are the right lung and left lung of the human body divided respectively?",
+  "options_en": {
+   "A": "The right lung is divided into 3 lobes and the left lung into 2 lobes",
+   "B": "The right lung is divided into 2 lobes and the left lung into 3 lobes",
+   "C": "Both lungs are divided into 4 lobes each",
+   "D": "Both lungs are a single indivisible lobe"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_dd07dbc2": {
+  "question_en": "Among the BMI physical profiles of the human body shown in the figure, which one is the ideal indicator for a long-term disease-free life?",
+  "options_en": {
+   "A": "Underweight category (< 18.5)",
+   "B": "Normal weight category (18.5 - 24.9)",
+   "C": "Overweight category (25 - 29.9)",
+   "D": "Obesity category (> 30)"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_e59d9a4d": {
+  "question_en": "In Figure 2.02, the cell's shape is irregular/spherical, but in contrast, in Figure 2.01, the cell's shape is rectangular and fixed. What is the reason for this morphological difference in the cell?",
+  "options_en": {
+   "A": "Animal cells lack a cell wall, so their shape is irregular; plant cells have a rigid cell wall, so their shape is fixed",
+   "B": "Plant cells lack centrioles, so their shape is fixed",
+   "C": "Animal cells have a large nucleus, so their shape is irregular",
+   "D": "Plant cells have more ribosomes, so their shape is fixed"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_eaa6adac": {
+  "question_en": "In the food chain 'Green plant -> Snail -> Frog -> Snake -> Peacock' shown in the figure, the reptile (Snake) is a consumer of which trophic level?",
+  "options_en": {
+   "A": "Primary consumer",
+   "B": "Secondary consumer",
+   "C": "Tertiary consumer",
+   "D": "Producer"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "BIO_f75f8be1": {
+  "question_en": "Analyze the given carbohydrate classification chart and tell, into which simple sugar do disaccharides and polysaccharides need to be converted to be absorbable in the human digestive system?",
+  "options_en": {
+   "A": "Lactose",
+   "B": "Sucrose",
+   "C": "Glucose (monosaccharide)",
+   "D": "Glycogen"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_006caaed": {
+  "question_en": "What is the role of oil in this process?",
+  "options_en": {
+   "A": "To melt the ore",
+   "B": "To float the ore particles",
+   "C": "To dissolve the gangue",
+   "D": "To purify water"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_0305595f": {
+  "question_en": "What kind of substance's danger does the following symbol indicate?",
+  "options_en": {
+   "A": "Toxic substance",
+   "B": "Irritant substance",
+   "C": "Health hazardous substance",
+   "D": "Explosive substance"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_06da92e5": {
+  "question_en": "To prepare 250 mL of 0.1 M solution, what is the value of V in the formula w = SVM/1000?",
+  "options_en": {
+   "A": "100.0",
+   "B": "150.0",
+   "C": "200.0",
+   "D": "250.0"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_09f79e26": {
+  "question_en": "What happens when NaOH(aq) is mixed with HCl(aq)?",
+  "options_en": {
+   "A": "Neutralization reaction",
+   "B": "Oxidation reaction",
+   "C": "Decomposition reaction",
+   "D": "Addition reaction"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_0bda6403": {
+  "question_en": "How many valence electrons do these elements usually have?",
+  "options_en": {
+   "A": "2",
+   "B": "3",
+   "C": "4",
+   "D": "5"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_0cc950df": {
+  "question_en": "Based on the experiment, the conclusions that can be drawn are—\n(i) Oxygen is essential for rusting\n(ii) Salt acts as a catalyst\n(iii) Rusting does not occur only in the presence of oxygen\n\nWhich of the following is correct?",
+  "options_en": {
+   "A": "i and ii",
+   "B": "ii and iii",
+   "C": "i and iii",
+   "D": "i, ii and iii"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_11e9ec41": {
+  "question_en": "What is the temperature in the reaction for producing SO₃ from SO₂?",
+  "options_en": {
+   "A": "100°C",
+   "B": "200°C",
+   "C": "450°C",
+   "D": "1000°C"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_14335d5a": {
+  "question_en": "What is the above formula used to determine?",
+  "options_en": {
+   "A": "Molecular mass",
+   "B": "Relative atomic mass",
+   "C": "Molar mass",
+   "D": "Mass number"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_14c46ff5": {
+  "question_en": "If the theoretical yield in a reaction is 10 g and the actual yield is 8 g, what is the percentage yield?",
+  "options_en": {
+   "A": "0.6",
+   "B": "0.7",
+   "C": "0.8",
+   "D": "0.9"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_18b9ca9e": {
+  "question_en": "Which is the cathode in the figure?",
+  "options_en": {
+   "A": "Carbon rod",
+   "B": "Carbon pot lining",
+   "C": "Copper wire",
+   "D": "Glass container"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_19627669": {
+  "question_en": "What can be determined using this formula?",
+  "options_en": {
+   "A": "Volume",
+   "B": "Number of moles",
+   "C": "Concentration",
+   "D": "Temperature"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_1c955992": {
+  "question_en": "What is the historical significance of this reaction?",
+  "options_en": {
+   "A": "First synthesis of organic compounds from inorganic",
+   "B": "First synthesis of inorganic compounds from organic",
+   "C": "First oxidation-reduction reaction",
+   "D": "First neutralization reaction"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_217df875": {
+  "question_en": "What is the color of ammonia gas?",
+  "options_en": {
+   "A": "White",
+   "B": "Colorless",
+   "C": "Blue",
+   "D": "Green"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_2da066cd": {
+  "question_en": "How many grams of NaOH are required to prepare 1 L 0.5 M NaOH solution? (M of NaOH = 40)",
+  "options_en": {
+   "A": "10 g",
+   "B": "20 g",
+   "C": "30 g",
+   "D": "40 g"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_322f21ac": {
+  "question_en": "What is the number of valence electrons of the elements in this group?",
+  "options_en": {
+   "A": "7",
+   "B": "6",
+   "C": "5",
+   "D": "4"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_33f182f5": {
+  "question_en": "According to Bohr's model, in which energy level does an electron have less energy?",
+  "options_en": {
+   "A": "n=1",
+   "B": "n=2",
+   "C": "n=3",
+   "D": "Equal in all levels"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_356a178a": {
+  "question_en": "Which experiment does the above image indicate?",
+  "options_en": {
+   "A": "Diffusion of solids",
+   "B": "Diffusion of liquids",
+   "C": "Diffusion of gases",
+   "D": "Effusion"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_45fccc0c": {
+  "question_en": "What is the neutron number of Na?",
+  "options_en": {
+   "A": "11.0",
+   "B": "12.0",
+   "C": "23.0",
+   "D": "34.0"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_478e6ee5": {
+  "question_en": "What is used in this process?",
+  "options_en": {
+   "A": "Oil",
+   "B": "Magnet",
+   "C": "Acid",
+   "D": "Base"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_483a4d8c": {
+  "question_en": "What is the exception in the electron configuration of Cr (Z=24)?",
+  "options_en": {
+   "A": "13 electrons in M shell, 1 in N shell",
+   "B": "12 in M shell, 2 in N shell",
+   "C": "14 in M shell, 2 in N shell",
+   "D": "13 in M shell, 2 in N shell"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_48e13b39": {
+  "question_en": "Which elements of this group were used for making coins in ancient times?",
+  "options_en": {
+   "A": "Cu and Ag",
+   "B": "Ag and Au",
+   "C": "Cu, Ag and Au",
+   "D": "Only Au"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_50fff27c": {
+  "question_en": "What is the role of coke in a blast furnace?",
+  "options_en": {
+   "A": "Fuel and reducing agent",
+   "B": "Only fuel",
+   "C": "Only reducing agent",
+   "D": "Lowering the melting point"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_51330e0a": {
+  "question_en": "What is the difference in bond energy between C-C and C=C?",
+  "options_en": {
+   "A": "271 kJ/mol",
+   "B": "344 kJ/mol",
+   "C": "615 kJ/mol",
+   "D": "96 kJ/mol"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_52ea37c7": {
+  "question_en": "Which gas is produced at the anode in the figure above?",
+  "options_en": {
+   "A": "Hydrogen",
+   "B": "Chlorine",
+   "C": "Oxygen",
+   "D": "Nitrogen"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "CHEM_5809d80d": {
+  "question_en": "Under which condition is this formula applicable?",
+  "options_en": {
+   "A": "At normal temperature and pressure",
+   "B": "At STP (0°C and 1 atm)",
+   "C": "At high pressure",
+   "D": "At low temperature"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "CHEM_5a8f13a3": {
+  "question_en": "If the empirical formula of a compound is HO and the molecular mass is 34, what is n? (Mass of HO = 17)",
+  "options_en": {
+   "A": "1.0",
+   "B": "2.0",
+   "C": "3.0",
+   "D": "4.0"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "CHEM_62cc9bc6": {
+  "question_en": "What is the percentage composition of Na in NaOH? (Na=23, O=16, H=1)",
+  "options_en": {
+   "A": "0.4",
+   "B": "0.575",
+   "C": "0.23",
+   "D": "0.6"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "CHEM_6a5d6bb9": {
+  "question_en": "What is the total bond energy (B2) of the products?",
+  "options_en": {
+   "A": "1900 kJ/mol",
+   "B": "1999 kJ/mol",
+   "C": "1568 kJ/mol",
+   "D": "431 kJ/mol"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "CHEM_6ccf5827": {
+  "question_en": "Which one is reduced in this reaction?",
+  "options_en": {
+   "A": "Mg",
+   "B": "H",
+   "C": "S",
+   "D": "O"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "CHEM_7424d0b1": {
+  "question_en": "What must be done to prepare a concentrated solution?",
+  "options_en": {
+   "A": "More solvent must be added",
+   "B": "More solute must be added",
+   "C": "Less solute must be added",
+   "D": "Heat must be applied"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "CHEM_7f46d08f": {
+  "question_en": "What is the relative atomic mass of element 'X'?",
+  "options_en": {
+   "A": "148.0",
+   "B": "150.0",
+   "C": "152.0",
+   "D": "153.0"
+  },
+  "has_bangla": false,
+  "model": "gemini-3.1-flash-lite-preview"
+ },
+ "CHEM_846c9fec": {
+  "question_en": "Which experiment does the above image indicate?",
+  "options_en": {
+   "A": "Determination of boiling point of liquid",
+   "B": "Determination of melting point of solid",
+   "C": "Diffusion of gas",
+   "D": "Diffusion of liquid"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_86e0e8cb": {
+  "question_en": "What is the oxidation number of O in H2O2?",
+  "options_en": {
+   "A": "-2",
+   "B": "-1",
+   "C": "0",
+   "D": "1"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_8859235d": {
+  "question_en": "Compound 'X' in the stimulus— (i) undergoes addition reaction (ii) is used in plastic manufacturing (iii) is less reactive than Y Which of the following is correct?",
+  "options_en": {
+   "A": "i and ii",
+   "B": "ii and iii",
+   "C": "i and iii",
+   "D": "i, ii and iii"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_8afa4e56": {
+  "question_en": "What type of change is this for Cl?",
+  "options_en": {
+   "A": "Oxidation",
+   "B": "Reduction",
+   "C": "Neutralization",
+   "D": "Combustion"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_8d0767e9": {
+  "question_en": "What is the common name for the elements in this group?",
+  "options_en": {
+   "A": "Alkali metals",
+   "B": "Alkaline earth metals",
+   "C": "Halogens",
+   "D": "Transition metals"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_94332ba2": {
+  "question_en": "How many electrons does each H atom gain in an H₂ molecule?",
+  "options_en": {
+   "A": "0",
+   "B": "1",
+   "C": "2",
+   "D": "3"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_a20c4414": {
+  "question_en": "If pH = 2, what is [H⁺]?",
+  "options_en": {
+   "A": "10⁻¹ M",
+   "B": "10⁻² M",
+   "C": "10⁻³ M",
+   "D": "10⁻⁴ M"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_ad691ad1": {
+  "question_en": "How many total electrons can be in the n=3 energy level?",
+  "options_en": {
+   "A": "8.0",
+   "B": "18.0",
+   "C": "32.0",
+   "D": "2.0"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_bfec3331": {
+  "question_en": "If the value of ΔH is negative, what type of reaction is it?",
+  "options_en": {
+   "A": "Endothermic",
+   "B": "Exothermic",
+   "C": "Both",
+   "D": "None of these"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_ca10df22": {
+  "question_en": "In which state does the substance take the shape of the container in the above figure?",
+  "options_en": {
+   "A": "Solid",
+   "B": "Liquid",
+   "C": "Gaseous",
+   "D": "Solid and gaseous"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_cc953d2c": {
+  "question_en": "Why does an aqueous solution of NaCl conduct electricity?",
+  "options_en": {
+   "A": "It is a covalent compound",
+   "B": "It is an ionic compound and dissociates into ions",
+   "C": "It is insoluble in water",
+   "D": "It donates electrons"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_ce1f3d94": {
+  "question_en": "What does 5H2O indicate in CuSO4·5H2O?",
+  "options_en": {
+   "A": "5 hydrogen atoms",
+   "B": "5 oxygen atoms",
+   "C": "5 water molecules (water of crystallization)",
+   "D": "5 hydroxide groups"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_d993e3c1": {
+  "question_en": "What type of reaction is the above reaction?",
+  "options_en": {
+   "A": "Nuclear fission",
+   "B": "Nuclear fusion",
+   "C": "Chemical reaction",
+   "D": "Neutralization reaction"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_dab90c00": {
+  "question_en": "The formula establishes a relationship between which two quantities?",
+  "options_en": {
+   "A": "Mass and energy",
+   "B": "Frequency and wavelength",
+   "C": "Velocity and acceleration",
+   "D": "Pressure and volume"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_df74a6c0": {
+  "question_en": "Which is the balanced equation for the reaction of Mg and O₂?",
+  "options_en": {
+   "A": "Mg + O₂ → MgO",
+   "B": "2Mg + O₂ → 2MgO",
+   "C": "Mg + 2O₂ → MgO₂",
+   "D": "2Mg + 2O₂ → 2MgO"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_e9d808cc": {
+  "question_en": "In this process, in which vessel is crude petroleum heated?",
+  "options_en": {
+   "A": "Furnace",
+   "B": "Fractional distillation tower",
+   "C": "Cold condenser",
+   "D": "Reflux column"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_ea3a9b72": {
+  "question_en": "What temperature is required for this reaction?",
+  "options_en": {
+   "A": "100°C–200°C",
+   "B": "300°C–400°C",
+   "C": "450°C–550°C",
+   "D": "600°C–700°C"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_f05f40b6": {
+  "question_en": "What generally happens in a polymerization reaction?",
+  "options_en": {
+   "A": "Numerous monomers combine to form a polymer",
+   "B": "The polymer breaks down into monomers",
+   "C": "Monomers act as catalysts",
+   "D": "Polymers act as solvents"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_f555ebe2": {
+  "question_en": "What is the mass number of Chromium?",
+  "options_en": {
+   "A": "24",
+   "B": "52",
+   "C": "28",
+   "D": "76"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "CHEM_fc711770": {
+  "question_en": "To which group do the elements in the above figure belong?",
+  "options_en": {
+   "A": "Group-1",
+   "B": "Group-2",
+   "C": "Group-17",
+   "D": "Group-18"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_0053e4ac": {
+  "question_en": "The concept of obtaining different voltages by connecting cells in various arrangements is part of which chapter of physics?",
+  "options_en": {
+   "A": "Current Electricity",
+   "B": "Static Electricity",
+   "C": "Modern Physics",
+   "D": "Waves and Sound"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_04c29525": {
+  "question_en": "Why is the sound of an electric bell not heard if all the air inside the jar is removed?",
+  "options_en": {
+   "A": "Due to the absence of a medium (like air) for sound propagation.",
+   "B": "Because the bell is broken.",
+   "C": "Because the electricity is gone.",
+   "D": "Because the temperature has dropped excessively."
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_04eb32aa": {
+  "question_en": "What is the dimension of power from the given formula?",
+  "options_en": {
+   "A": "[ML²T⁻³]",
+   "B": "[MLT⁻²]",
+   "C": "[ML²T⁻²]",
+   "D": "[ML⁻¹T⁻²]"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_0f23091b": {
+  "question_en": "What are the values of the two resistors R_1 and R_2 connected in parallel in the circuit diagram?",
+  "options_en": {
+   "A": "R_1 = 3 Ω and R_2 = 6 Ω",
+   "B": "R_1 = 2 Ω and R_2 = 4 Ω",
+   "C": "R_1 = 5 Ω and R_2 = 10 Ω",
+   "D": "All resistors are equal."
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_1e580e68": {
+  "question_en": "In the given figure, what is the distance in meters from the sound source (S) to the wall?",
+  "options_en": {
+   "A": "18 m",
+   "B": "30 m",
+   "C": "1200 m",
+   "D": "332 m"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_22b920d8": {
+  "question_en": "What is the acceleration of the object in part B of the graph?",
+  "options_en": {
+   "A": "Positive",
+   "B": "Negative",
+   "C": "Zero",
+   "D": "Infinite"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_22f115e0": {
+  "question_en": "According to the table, what is the density of water?",
+  "options_en": {
+   "A": "0.25 g/cm³",
+   "B": "0.995 g/cm³",
+   "C": "1.00 g/cm³",
+   "D": "2.60 g/cm³"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_36bd03d5": {
+  "question_en": "In the equation, what does the symbol 'ρ' (rho) indicate?",
+  "options_en": {
+   "A": "Resistivity",
+   "B": "Density",
+   "C": "Conductivity",
+   "D": "Potential difference"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_389293c6": {
+  "question_en": "At constant temperature, what is the relationship between gas pressure (P) and volume (V)?",
+  "options_en": {
+   "A": "Proportional",
+   "B": "Inversely proportional",
+   "C": "Equal",
+   "D": "Proportional to the square"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_3fb79454": {
+  "question_en": "In the given graph, which quantity does the y-axis (Vertical axis) indicate?",
+  "options_en": {
+   "A": "Time",
+   "B": "Temperature",
+   "C": "Heat",
+   "D": "Pressure"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_440399d2": {
+  "question_en": "Which is the correct formula for determining the magnification of the image?",
+  "options_en": {
+   "A": "m=l′/l",
+   "B": "m=l+l′",
+   "C": "m=l/l′",
+   "D": "m=l−l′"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_578e2467": {
+  "question_en": "From the graph, which conclusion is correct?",
+  "options_en": {
+   "A": "If height increases, atmospheric pressure increases",
+   "B": "If height increases, atmospheric pressure decreases",
+   "C": "There is no relationship between height and pressure",
+   "D": "If height increases, pressure remains unchanged"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_5e45d5ad": {
+  "question_en": "What do the various phases (0 to 9) in the figure represent in sequence?",
+  "options_en": {
+   "A": "States at different moments of a complete oscillation",
+   "B": "Change in temperature",
+   "C": "Refraction of sound waves",
+   "D": "Electric current"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_610cd018": {
+  "question_en": "According to the table, what is the resistivity of graphite?",
+  "options_en": {
+   "A": "2.50 × 10^-6 Ω m",
+   "B": "1.59 × 10^-8 Ω m",
+   "C": "1.00 × 10^12 Ω m",
+   "D": "1.30 × 10^{16} Ω m"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_64eb1d83": {
+  "question_en": "What is the electric potential of the terminal indicated in figure (a)?",
+  "options_en": {
+   "A": "+1.5 V",
+   "B": "-1.5 V",
+   "C": "0 V",
+   "D": "3.0 V"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_713969ca": {
+  "question_en": "What will be the frequency (Frequency, f) of this wave?",
+  "options_en": {
+   "A": "0.5 Hz",
+   "B": "1.0 Hz",
+   "C": "2.0 Hz",
+   "D": "5.0 Hz"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_758565d3": {
+  "question_en": "In a velocity-time graph of an object, the velocity increased linearly from 0 to 200 m/s during the time 0–10 s. How much distance will the object cover during this time?",
+  "options_en": {
+   "A": "500m",
+   "B": "1000m",
+   "C": "1500m",
+   "D": "2000m"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_770a6b25": {
+  "question_en": "Which quantity does the horizontal axis represent in the graph?",
+  "options_en": {
+   "A": "Pressure",
+   "B": "Depth",
+   "C": "Temperature",
+   "D": "Density"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_7a000a89": {
+  "question_en": "Which is the correct relationship among wave velocity, frequency, and wavelength?",
+  "options_en": {
+   "A": "v=fλ",
+   "B": "v=λ/f",
+   "C": "v=f/λ",
+   "D": "v=f+λ"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_8c0cc89b": {
+  "question_en": "According to the formula of pressure, if the same force is applied, in which case will the pressure be the highest?",
+  "options_en": {
+   "A": "If force is applied on a large area",
+   "B": "If force is applied on a small area",
+   "C": "If the area remains unchanged",
+   "D": "If the force is zero"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_914cc433": {
+  "question_en": "What is the main reason for the formation of multiple images when a candle is placed between two mirrors in the figure?",
+  "options_en": {
+   "A": "Absorption of light",
+   "B": "Repeated reflection of light",
+   "C": "Refraction of light",
+   "D": "Dispersion of light"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_968bda3d": {
+  "question_en": "What kind of law is shown in the figure?",
+  "options_en": {
+   "A": "Static friction",
+   "B": "Kinetic friction",
+   "C": "Rolling friction",
+   "D": "Fluid friction"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_9a270c10": {
+  "question_en": "If the mass and temperature of a specific gas remain constant, what will be the value of PV?",
+  "options_en": {
+   "A": "Constant",
+   "B": "Zero",
+   "C": "Infinite",
+   "D": "Variable"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_a052e9cd": {
+  "question_en": "In the given figure, which symbol is used to indicate the wavelength with the propagation of sound waves?",
+  "options_en": {
+   "A": "λ (Lambda)",
+   "B": "μ (Mu)",
+   "C": "ν (Nu)",
+   "D": "π (Pi)"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_a8e3ee11": {
+  "question_en": "A force of 10N is applied for 10s on a stationary object of mass 10kg. What is the kinetic energy of the object after 20s?",
+  "options_en": {
+   "A": "250J",
+   "B": "500J",
+   "C": "750J",
+   "D": "1000J"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_b19380b6": {
+  "question_en": "In the figure, which one is correct for the pressure P2 on the lower surface and P1 on the upper surface of the submerged object?",
+  "options_en": {
+   "A": "P1>P2",
+   "B": "P1=P2",
+   "C": "P2>P1",
+   "D": "Both pressures are zero"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_c3a9a44e": {
+  "question_en": "What does point B indicate in the figure?",
+  "options_en": {
+   "A": "Real expansion",
+   "B": "Lowering of the liquid level due to the expansion of the container",
+   "C": "Evaporation point",
+   "D": "Constant temperature point"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_c54908b6": {
+  "question_en": "In the figure, what is the correct relationship between the angle of incidence \\(\\theta_i\\) and the angle of reflection \\(\\theta_r\\)?",
+  "options_en": {
+   "A": "\\(\\theta_i > \\theta_r\\)",
+   "B": "\\(\\theta_i < \\theta_r\\)",
+   "C": "\\(\\theta_i = \\theta_r\\)",
+   "D": "\\(\\theta_i + \\theta_r = 90^\\circ\\)"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_c588b606": {
+  "question_en": "How is the conductivity of pure conductive materials (such as silver or copper) compared to ordinary insulators?",
+  "options_en": {
+   "A": "Is much higher",
+   "B": "Is much lower",
+   "C": "Is zero",
+   "D": "Remains the same"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ },
+ "PHYS_ed77ebc0": {
+  "question_en": "Which is the correct relationship between the volume expansion coefficient (γ) and the linear expansion coefficient (α)?",
+  "options_en": {
+   "A": "γ = α",
+   "B": "γ = 2α",
+   "C": "γ = 3α",
+   "D": "γ = α/3"
+  },
+  "has_bangla": false,
+  "model": "gemini-2.5-flash"
+ }
+}

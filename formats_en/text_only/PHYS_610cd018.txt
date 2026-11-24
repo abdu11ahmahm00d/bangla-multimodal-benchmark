@@ -1,0 +1,6 @@
+According to the table, what is the resistivity of graphite?
+
+A. 2.50 × 10^-6 Ω m
+B. 1.59 × 10^-8 Ω m
+C. 1.00 × 10^12 Ω m
+D. 1.30 × 10^{16} Ω m
