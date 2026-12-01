@@ -18,7 +18,7 @@ with the figure. The project builds that experiment for Bangla from first princi
   English benchmark;
 - **all four question representations** rendered from one stored record (A text-only,
   B text-in-image, C split image input, D integrated image), 1,551 of each;
-- a completed **OCR diagnostic** over 136 figures with nine systems in ten configurations,
+- a completed **OCR diagnostic** over 136 figures with eleven systems in twelve configurations,
   scored against two independently constructed reference sets;
 - a **200-item multiple-choice pilot** with the full format contrast and a seven-gate
   admission protocol;
@@ -67,8 +67,8 @@ Took 136 questions on 136 distinct figures (8.8% of the corpus), with one questi
 figure verified, subject allocation 52 / 51 / 30 / 3 mirroring the collection, and an
 eight-item floor per visual type so rare types (circuits 4/4, flowcharts 2/2) are actually
 measured. Built human-verified references for all 136 and constructed a second full-page
-reference from the stem, options and figure. Ran nine systems in ten configurations —
-three local VLM families, three OCR specialists, a proprietary VLM, Tesseract in two
+reference from the stem, options and figure. Ran eleven systems in twelve configurations —
+four local VLM families, three OCR specialists, a proprietary VLM, Tesseract in two
 segmentation modes, and RapidOCR as a script-coverage control — on identical images.
 
 The finding is structural: **the ranking flips with the reference**. On the figure-only
@@ -198,7 +198,7 @@ and delegation.
 
 Python 3.11; Chromium/Playwright for shaped Bangla rendering; PIL and matplotlib for figure
 generation; llama.cpp (`llama-server`) with GGUF weights and mmproj; Tesseract with Bengali
-and English language data; RapidOCR, dots.ocr, OvisOCR2, Nanonets-OCR2-3B, Qwen3-VL-8B,
+and English language data; RapidOCR, dots.ocr, OvisOCR2, Nanonets-OCR2-3B, LFM3-VL-2B, Qwen3-VL-8B,
 Gemma 4 E4B, Gemini 3.1 Flash Lite; `regex`, `sacrebleu`, Flask; HTML-to-PDF via headless
 Edge; Git, GitHub Issues and GitHub Projects for tracking.
 
@@ -210,7 +210,7 @@ Edge; Git, GitHub Issues and GitHub Projects for tracking.
   401 figures, designing the annotation schema, ingestion pipeline and quality audits.
 - Rendered a four-way question-format ablation at 1,551 items per format using HarfBuzz-based
   Bangla shaping, with automated answer-leak and layout-conformance verifiers.
-- Designed and ran a 136-figure OCR diagnostic across nine systems and two reference sets,
+- Designed and ran a 136-figure OCR diagnostic across eleven systems and two reference sets,
   showing that system rankings invert with reference scope and that layout geometry, not
   the Bengali script, drives failure on textbook figures.
 - Implemented a grapheme-aware eight-metric OCR evaluation suite with empty/runaway

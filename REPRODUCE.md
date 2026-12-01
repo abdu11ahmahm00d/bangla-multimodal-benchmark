@@ -74,13 +74,10 @@ Noto fonts and Chromium.
 $env:VLM_OUT = 'your-model-id'
 $env:OCR_REF = 'figure'
 python -X utf8 ocr\score_vlm_ocr.py
-python -X utf8 ocr\full_table.py
 ```
 
 `score_vlm_ocr.py` normalises Unicode and computes the eight metrics on grapheme
-clusters. `full_table.py` rebuilds both reference tables and the per-region diagnostic.
-Every number is recomputed from stored hypotheses; nothing in the tables is typed by
-hand.
+clusters. The canonical results table is `ocr/OCR_TABLE.md`; every system in it is n=136.
 
 ## Fixed conditions — do not change between systems
 

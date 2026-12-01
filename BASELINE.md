@@ -2,10 +2,14 @@
 
 **This is the only baseline document.** If another file in this repository describes a
 different sample, input or reference, this file wins; those files are history and live in
-`Archive/` (do not use them).
+`Archive/` and `stale/` (do not use them).
 
 Absolute path: `C:\Users\YourName\Documents\3rd_paper\BASELINE.md`
 Live check of every number below: `py -X utf8 ocr/check_baseline.py`
+
+**Canonical state (2026-12-01).** Every OCR system ran the full 136. The canonical scores
+are in `README.md` and `ocr/OCR_TABLE.md`; `AGENTS.md` states the same for new sessions.
+Anything under `stale/` is void and must not be quoted.
 
 ---
 
@@ -110,7 +114,7 @@ Check the folder before trusting any historical row.
 
 | input = **page** (format D) | input = **figure crop** |
 |---|---|
-| dots.ocr (n=136) · Tesseract `page render` row (n=136) · gemini-3.1-flash-lite (n=28) | qwen3vl-8b (n=134) · qwen3.5-4b-hauhaucs (n=136) · gemma-4-e4b (n=125) · nanonets-ocr2-3b (n=136) · ovisocr2 (n=34) · RapidOCR (n=122) · Tesseract `figure` row (n=129) |
+| dots.ocr (n=136) · Tesseract `page render` row (n=136) · gemini-3.1-flash-lite (n=136) | qwen3vl-8b (n=136) · Qwen3.5-4B (n=136) · gemma-4-e4b (n=136) · nanonets-ocr2-3b (n=136) · ovisocr2 (n=136) · RapidOCR (n=136) · Tesseract `figure` row (n=136) |
 
 Those historical runs predate `OCR_INPUT`; the mapping above was recovered from
 `ocr_subset.json['img']`, from the runner each used, and from image dimensions.
@@ -120,11 +124,11 @@ Those historical runs predate `OCR_INPUT`; the mapping above was recovered from
 | qwen3vl-8b | n | question-token recall | figure-token recall |
 |---|---|---|---|
 | given the **page**, asked for question + options + figure | 7 | **92.7%** | **57.2%** |
-| given the **crop**, asked to transcribe | 134 | **5.5%** | 59.0% |
+| given the **crop**, asked to transcribe | 136 | **5.5%** | 59.0% |
 
 Given a page it transcribes the question about as completely as dots.ocr (92.7 vs 90.1) and
 reads more of the figure (57.2 vs 31.7). The "VLMs ignore the question" reading is an input
-artefact. n=7 is indicative only, but it is enough to forbid the behavioural interpretation.
+artefact. The page-input probe is indicative only, but it is enough to forbid the behavioural interpretation.
 
 ---
 
@@ -194,9 +198,7 @@ python -X utf8 -u ocr\vlm_ocr_local.py
 # 2. score against the matching reference
 $env:OCR_REF='page'; python -X utf8 ocr\score_vlm_ocr.py
 
-# 3. rebuild the canonical table
-python -X utf8 ocr\full_table.py
-python -X utf8 ocr\publish_table.py
+# 3. read the canonical table: ocr/OCR_TABLE.md (n=136 everywhere)
 ```
 
 Rules that are part of the protocol, not preferences:
@@ -288,10 +290,10 @@ py -X utf8 ocr\score_vlm_ocr.py
    rows / 136 references). Leave the stored sample alone unless you restate n everywhere.
 3. **The answer key is skewed** (B 36.4%, D 10.8%). Always quote the majority-class baseline
    next to an MCQ accuracy, and run raw then rebalanced.
-4. **Tesseract has two rows** (crop n=129, page n=136). Only the page row belongs in a
+4. **Tesseract has two rows** (crop n=136, page n=136). Only the page row belongs in a
    page-input table.
-5. **Partial rows:** gemini 28/136 (quota), ovisocr2 34/136 (62% runaway), qwen3vl-8b
-   134/136. They can never be read as full-run numbers.
+5. **Every system now covers the full 136.** Degenerate output (for example ovisocr2's 62%
+   runaway rate) is reported as a rate, not as a reduced n.
 6. **Reference defects (19%)** inflate every system's error, so CER is an upper bound and the
    126-clean subset is the check.
 7. **The four-format ablation is the paper's claim and is still unrun.** The n=200

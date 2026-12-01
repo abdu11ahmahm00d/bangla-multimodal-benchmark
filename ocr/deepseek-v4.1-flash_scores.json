@@ -1,0 +1,23 @@
+{
+ "system": "DeepSeek V4.1 Flash",
+ "reference": "figure",
+ "input": "figure crop",
+ "scores": {
+  "n": 136,
+  "n_ok": 130,
+  "n_empty": 6,
+  "n_runaway": 0,
+  "bleu": 57.2248,
+  "f1": 73.9577,
+  "cer": 20.607,
+  "cer_seq": 37.84,
+  "wer": 54.0946,
+  "anls_w": 55.6499,
+  "anls_c": 60.2248,
+  "anls_w_ok": 58.2184,
+  "anls_c_ok": 63.0044,
+  "recall": 76.6426,
+  "n_exact": 19
+ },
+ "note": "Canonical run: figure-only reference, figure-crop input, n=136."
+}

@@ -1,0 +1,13 @@
+{
+ "model": "lfm3-vl-2b",
+ "out": "lfm3-vl-2b",
+ "input": "figure",
+ "prompt": "Transcribe all text visible in this image. Output only the transcribed text, nothing else.",
+ "max_tokens": 2000,
+ "thinking": false,
+ "basis": "all",
+ "scorer_reference": "figure",
+ "n_scoreable": 136,
+ "started": "2026-12-01 13:43:52",
+ "note": "input condition is part of the result; do not compare across inputs"
+}

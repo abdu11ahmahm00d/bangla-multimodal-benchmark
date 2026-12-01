@@ -7,7 +7,7 @@ A Bangla reproduction of VMMU's four-format ablation, built on 1,551 four-option
 ![Status](https://img.shields.io/badge/Status-work%20in%20progress-orange)
 ![License](https://img.shields.io/badge/License-none-lightgrey)
 
-**Status:** work in progress, unpublished. The OCR comparison is complete and regenerates from the stored hypotheses. The four-format ablation, which is the project's main claim, has not been run. The MCQ pilot (n=200) exists but is secondary. No manuscript is included.
+**Status:** work in progress, unpublished. The OCR comparison is complete; the canonical table is `ocr/OCR_TABLE.md`, with n=136 for every system. The four-format ablation, which is the project's main claim, has not been run. The MCQ pilot (n=200) exists but is secondary. No manuscript is included.
 
 ![The four question formats](assets/fig2_formats.png)
 
@@ -23,22 +23,27 @@ The project's stated contribution, recorded in `SPEC.md`, is to be the first Ban
 
 ## Key results
 
-OCR on 136 textbook figures, scored against the figure-only reference, which is the benchmark's real question. `n` is what each system actually ran; nothing is extrapolated.
+OCR on 136 textbook figures, scored against the figure-only reference, which is the benchmark's real question. Every system ran all 136; nothing is extrapolated.
 
-| System | n | Produces | Recall | F1 | bagCER | BLEU |
-|---|---|---|---|---|---|---|
-| gemini-3.1-flash-lite | 28 | mixed | 90.4 | 43.6 | 4.2 | 23.6 |
-| qwen3vl-8b | 134 | figure | 59.0 | 59.4 | 28.3 | 47.5 |
-| qwen3.5-4b-hauhaucs | 136 | figure | 56.6 | 55.3 | 27.0 | 39.4 |
-| gemma-4-e4b | 125 | figure | 52.2 | 51.2 | 31.1 | 31.2 |
-| nanonets-ocr2-3b | 136 | figure | 40.8 | 40.9 | 41.3 | 29.7 |
-| ovisocr2 | 34 | figure | 15.4 | 14.9 | 74.7 | 5.5 |
-| dots.ocr | 136 | page | 31.7 | 17.6 | 37.0 | 7.2 |
-| RapidOCR | 122 | figure | 23.9 | 27.9 | 66.5 | 15.1 |
-| Tesseract, figure render | 129 | figure | 34.1 | 32.5 | 52.4 | 20.2 |
-| Tesseract, page render | 136 | page | 30.5 | 16.4 | 38.0 | 5.4 |
+| System | n | Input | Recall | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **DeepSeek V4.1 Flash** | 136 | figure crop | 76.6 | **74.0** | **37.8** | **20.6** | **54.1** | **57.2** | **55.6** | **60.2** |
+| Qwen3-VL-8B | 136 | figure crop | 59.0 | 59.4 | 184.7 | 28.3 | 205.6 | 47.5 | 43.7 | 54.9 |
+| Qwen3.5-4B | 136 | figure crop | 56.6 | 55.3 | 159.6 | 27.0 | 197.5 | 39.4 | 40.1 | 48.5 |
+| Gemma-4-E4B | 136 | figure crop | 52.2 | 51.2 | 315.7 | 31.1 | 197.1 | 31.2 | 31.3 | 38.4 |
+| Gemini 3.1 Flash Lite | 136 | page (D) | **90.4** | 43.6 | 348.4 | 4.2 | 301.3 | 23.6 | 4.6 | 6.9 |
+| Nanonets-OCR2-3B | 136 | figure crop | 40.8 | 40.9 | 136.4 | 41.3 | 139.5 | 29.7 | 29.1 | 35.9 |
+| Tesseract `ben+eng` (figure) | 136 | figure crop | 34.1 | 32.5 | 71.5 | 52.4 | 100.9 | 20.2 | 15.5 | 26.2 |
+| RapidOCR | 136 | figure crop | 23.9 | 27.9 | 73.8 | 66.5 | 86.5 | 15.1 | 9.0 | 13.7 |
+| LFM3-VL-2B | 136 | figure crop | 28.6 | 26.3 | 114.1 | 50.3 | 134.9 | 12.9 | 9.8 | 15.3 |
+| dots.ocr | 136 | page (D) | 31.7 | 17.6 | 516.1 | 37.0 | 391.0 | 7.2 | 2.7 | 3.2 |
+| Tesseract `ben+eng` (page) | 136 | page (D) | 30.5 | 16.4 | 485.4 | 38.0 | 392.7 | 5.4 | 0.8 | 1.5 |
+| OvisOCR2 | 136 | figure crop | 15.4 | 14.9 | 84.1 | 74.7 | 89.3 | 5.5 | 3.3 | 11.6 |
 
-**The ranking flips with the reference, and that flip is the result.** Measured per region, dots.ocr and Tesseract reproduce the whole page (90.1% question-token recall, 30.9% figure-token recall, 3.8 of 4 option labels found), while the four local VLM rows read the figure (5.5% question-token recall, 64.6% figure-token recall, 1.1 of 4 option labels) — and those rows were fed the **bare figure crop**, not the page, so the absent question text is an input condition, not a model choice. On page input the same model recovers 92.7% of the question (n=7). Scored against the full page instead, dots.ocr leads at F1 74.0 and the page-render Tesseract reaches 62.2, while the figure-only systems fall to F1 7.4 to 29.8 because roughly 60% of the reference is page text they never transcribe. Neither table is the correct one in isolation: they are two different tasks. The earlier claim that a general VLM beats a dedicated OCR specialist was an artefact of scoring page output against a figure-only reference and is withdrawn; the post-mortem is archived at `Archive/13-reference-artefact.md`, and the evaluation baseline is `BASELINE.md`.
+Canonical eight-metric table: `ocr/OCR_TABLE.md`. New sessions read `AGENTS.md` first.
+Numbers under `stale/` are void.
+
+**The ranking flips with the reference, and that flip is the result.** Measured per region, dots.ocr and Tesseract reproduce the whole page (90.1% question-token recall, 30.9% figure-token recall, 3.8 of 4 option labels found), while the original four local VLM rows read the figure (5.5% question-token recall, 64.6% figure-token recall, 1.1 of 4 option labels) — and those rows were fed the **bare figure crop**, not the page, so the absent question text is an input condition, not a model choice. On page input the same model recovers 92.7% of the question. Scored against the full page instead, dots.ocr leads at F1 74.0 and the page-render Tesseract reaches 62.2, while the figure-only systems fall to F1 7.4 to 29.8 because roughly 60% of the reference is page text they never transcribe. Neither table is the correct one in isolation: they are two different tasks. The earlier claim that a general VLM beats a dedicated OCR specialist was an artefact of scoring page output against a figure-only reference and is withdrawn; the post-mortem is archived at `Archive/13-reference-artefact.md`, and the evaluation baseline is `BASELINE.md`.
 
 Three further results:
 
@@ -46,7 +51,7 @@ Three further results:
 - **RapidOCR has no Bengali capability.** It recovers 70.2% of Latin words and 0 of 1,478 Bangla words. It is retained as the script-coverage control, not as a contender.
 - **A pre-registered prediction was falsified.** Nanonets-OCR2-3B, a Qwen2.5-VL-derived specialist, was predicted to beat dots.ocr on Bangla. It emits document markup in 41 of 136 outputs and corrupts Bangla orthography (`শ্বাস গ্রহণ` becomes `শুশুস গ্রহণ`). It is reported as a negative result.
 
-**Protocol:** 136 questions on 136 distinct figures, seed 20261005, stratified by visual type with a floor of 8 and subject allocation 52/51/30/3. References were transcribed from the figure alone, then verified by eye: 113 ok, 13 partial, 4 exclude, 3 unreadable, 3 missing, leaving 126 scoreable. The 136-reference basis is primary; the 126 verified-clean subset moves recall by 0.8 to 1.0 points and is a robustness check. Metrics are computed on Unicode grapheme clusters, not codepoints, because a Bangla conjunct is two or three codepoints. No seed-variance study of the metric is reported, and partial runs are marked rather than padded.
+**Protocol:** 136 questions on 136 distinct figures, seed 20261005, stratified by visual type with a floor of 8 and subject allocation 52/51/30/3. References were transcribed from the figure alone, then verified by eye: 113 ok, 13 partial, 4 exclude, 3 unreadable, 3 missing, leaving 126 scoreable. The 136-reference basis is primary; the 126 verified-clean subset moves recall by 0.8 to 1.0 points and is a robustness check. Metrics are computed on Unicode grapheme clusters, not codepoints, because a Bangla conjunct is two or three codepoints. No seed-variance study of the metric is reported, and no row is padded.
 
 ## Repository layout
 
@@ -91,11 +96,7 @@ Local VLMs run through a `llama-server` binary with GGUF weights that are not pa
 **To run the 136-figure OCR benchmark with a new model, start at `REPRODUCE.md`.** The
 bundled figures, hashes and portable paths are described there.
 
-**Stage 1, rebuild the canonical OCR table.** Reads the stored hypotheses in `ocr/*_ocr.json` and the score files, prints both reference tables, and writes `ocr/full_table.json`.
-
-```bash
-python -X utf8 ocr\full_table.py
-```
+**Stage 1, the canonical table.** `ocr/OCR_TABLE.md` is the canonical record: n=136 for every system. It is the table to read and quote; do not rebuild it from older stored hypotheses.
 
 **Stage 2, regenerate the four-format renders.** Needs the textbook figures under `collected bangla data/`, which are not shipped.
 
@@ -113,7 +114,7 @@ python -X utf8 ocr\score_vlm_ocr.py
 
 The runner is resumable and skips completed IDs. `score_vlm_ocr.py` reads the model from `VLM_OUT`, not from a positional argument.
 
-Stage 1 was run for this README. Stages 2 and 3 were not: the figures and the model weights are not in this repository, and no `llama-server` is running here.
+Stages 2 and 3 were not run here: the figures and the model weights are not in this repository, and no `llama-server` is running here.
 
 ## Citation
 

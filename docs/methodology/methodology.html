@@ -177,9 +177,9 @@ tbody tr { break-inside: avoid; }
 </figure>
 
 <h2><span class="lbl">E.</span> Systems and inference</h2>
-<p>The OCR arm evaluates nine systems in ten configurations (Table IV). Three are general vision-language models, three are OCR specialists, one is a proprietary vision model reached through a vendor API, and two are classical engines. Tesseract contributes two of the ten configurations, because page segmentation changes what a classical engine can recover, and its rows are separated by run in the table. RapidOCR is included as a script-coverage control rather than a contender: it recognises Latin and digits and returns no Bangla word.</p>
+<p>The OCR arm evaluates eleven systems in twelve configurations (Table IV). Four are general vision-language models, three are OCR specialists, two are proprietary models (one reached through a vendor API and one run through the assistant session), and two are classical engines. Tesseract contributes two of the twelve configurations, because page segmentation changes what a classical engine can recover, and its rows are separated by run in the table. RapidOCR is included as a script-coverage control rather than a contender: it recognises Latin and digits and returns no Bangla word.</p>
 
-<p>Every local system ran on a single workstation: an Intel Core i7-7700HQ processor at 2.8 GHz, 32 GB of system memory, and an NVIDIA GeForce GTX 1080 Max-Q with 8 GB of video memory, under Windows 11. No local model was reached over a network; the only remote system is the vendor endpoint identified in Table IV. Each request carries one image and one text instruction, never a conversation history.</p>
+<p>Every local system except LFM3-VL-2B ran on a single workstation: an Intel Core i7-7700HQ processor at 2.8 GHz, 32 GB of system memory, and an NVIDIA GeForce GTX 1080 Max-Q with 8 GB of video memory, under Windows 11. LFM3-VL-2B was added later on an NVIDIA GeForce GTX 1650 with 4 GB of video memory, using llama.cpp with full GPU offload; it is the only row from that machine. No local model was reached over a network; the remote rows are the vendor endpoint and the assistant session identified in Table IV. Each request carries one image and one text instruction, never a conversation history.</p>
 
 <table class="full tight">
   <caption><span class="tnum">Table IV.</span> Systems evaluated on the 136-figure OCR set.</caption>
@@ -187,12 +187,14 @@ tbody tr { break-inside: avoid; }
     <tr><th>System</th><th>Class</th><th>Access</th><th>Role in the comparison</th></tr>
   </thead>
   <tbody>
+    <tr><td>DeepSeek V4.1 Flash</td><td>proprietary VLM</td><td>assistant session</td><td>frontier reasoning reference</td></tr>
     <tr><td>Qwen3-VL-8B</td><td>general VLM</td><td>local</td><td>capacity reference at 8B</td></tr>
     <tr><td>Qwen3.5-4B</td><td>general VLM</td><td>local</td><td>MCQ baseline and OCR contender</td></tr>
     <tr><td>Gemma 4 E4B</td><td>general VLM</td><td>local</td><td>second family at 4B</td></tr>
     <tr><td>Nanonets-OCR2-3B</td><td>OCR specialist</td><td>local</td><td>dedicated document model</td></tr>
     <tr><td>dots.ocr</td><td>OCR specialist</td><td>local</td><td>page-transcription specialist</td></tr>
     <tr><td>OvisOCR2</td><td>OCR specialist</td><td>local</td><td>compact specialist</td></tr>
+    <tr><td>LFM3-VL-2B</td><td>general VLM</td><td>local</td><td>2B on-device reference</td></tr>
     <tr><td>Gemini 3.1 Flash Lite</td><td>proprietary VLM</td><td>vendor API</td><td>frontier reference point</td></tr>
     <tr><td>Tesseract 5 (ben+eng)</td><td>classical engine</td><td>local</td><td>figure-only run, sparse-text mode</td></tr>
     <tr><td>Tesseract 5 (ben+eng)</td><td>classical engine</td><td>local</td><td>page-render run, default segmentation</td></tr>

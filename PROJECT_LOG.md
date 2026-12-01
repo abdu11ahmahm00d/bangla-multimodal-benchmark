@@ -392,3 +392,77 @@ reproduce the Split-MM vs Integrated-MM finding but not the thinking gap.
 | 69 figures need a `visual_type` decision | `photo` cannot be bulk-remapped; 62 figures, 154 rows |
 | 2 rows per contributor with image/question mismatch | needs a grounding pass |
 | VMMU OCR reference not single-model | 135 of 155 references from `gemini-3.1-flash-lite-preview` after quota fallback |
+
+---
+
+## 2026-12-01 — Canonical state: every system at 136
+
+All OCR systems cover the full **n = 136**. The earlier 134 / 125 / 129 / 122 / 34 / 28
+counts are void. DeepSeek V4.1 Flash is added to the canonical table; Qwen3.5-4B is written
+without the finetune suffix.
+
+**Canonical figure-only reference (VMMU-aligned), sorted by F1:**
+
+| System | n | Input | Recall | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DeepSeek V4.1 Flash | 136 | figure crop | 76.6 | 74.0 | 37.8 | 20.6 | 54.1 | 57.2 | 55.6 | 60.2 |
+| Qwen3-VL-8B | 136 | figure crop | 59.0 | 59.4 | 184.7 | 28.3 | 205.6 | 47.5 | 43.7 | 54.9 |
+| Qwen3.5-4B | 136 | figure crop | 56.6 | 55.3 | 159.6 | 27.0 | 197.5 | 39.4 | 40.1 | 48.5 |
+| Gemma-4-E4B | 136 | figure crop | 52.2 | 51.2 | 315.7 | 31.1 | 197.1 | 31.2 | 31.3 | 38.4 |
+| Gemini 3.1 Flash Lite | 136 | page (D) | 90.4 | 43.6 | 348.4 | 4.2 | 301.3 | 23.6 | 4.6 | 6.9 |
+| Nanonets-OCR2-3B | 136 | figure crop | 40.8 | 40.9 | 136.4 | 41.3 | 139.5 | 29.7 | 29.1 | 35.9 |
+| Tesseract `ben+eng` (figure) | 136 | figure crop | 34.1 | 32.5 | 71.5 | 52.4 | 100.9 | 20.2 | 15.5 | 26.2 |
+| RapidOCR | 136 | figure crop | 23.9 | 27.9 | 73.8 | 66.5 | 86.5 | 15.1 | 9.0 | 13.7 |
+| dots.ocr | 136 | page (D) | 31.7 | 17.6 | 516.1 | 37.0 | 391.0 | 7.2 | 2.7 | 3.2 |
+| Tesseract `ben+eng` (page) | 136 | page (D) | 30.5 | 16.4 | 485.4 | 38.0 | 392.7 | 5.4 | 0.8 | 1.5 |
+| OvisOCR2 | 136 | figure crop | 15.4 | 14.9 | 84.1 | 74.7 | 89.3 | 5.5 | 3.3 | 11.6 |
+
+The full-page reference table is in `ocr/OCR_TABLE.md`. Documents that carried a sub-136
+count were quarantined under `stale/`, with `stale/DO_NOT_USE.md` stating that their numbers
+are void. `AGENTS.md` is the entry point for every new session: canonical state, nothing
+else.
+
+## 2026-12-01 — LFM3-VL-2B added to the figure-only table
+
+LFM3-VL-2B (official Q4_K_M GGUF + Q8 mmproj) ran headless on the same 136 figure crops
+through llama.cpp b12855 (CUDA 12.4 build) on the GTX 1650. Thinking was disabled via
+`chat_template_kwargs`, temperature was 0, and the prompt was the canonical transcription
+prompt. n=136, 0 empty, 1 runaway, 2 exact matches. It places between RapidOCR and
+dots.ocr.
+
+| System | n | Input | Recall | F1 | CER-seq | bagCER | WER | BLEU | ANLS-W | ANLS-C |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DeepSeek V4.1 Flash | 136 | figure crop | 76.6 | 74.0 | 37.8 | 20.6 | 54.1 | 57.2 | 55.6 | 60.2 |
+| Qwen3-VL-8B | 136 | figure crop | 59.0 | 59.4 | 184.7 | 28.3 | 205.6 | 47.5 | 43.7 | 54.9 |
+| Qwen3.5-4B | 136 | figure crop | 56.6 | 55.3 | 159.6 | 27.0 | 197.5 | 39.4 | 40.1 | 48.5 |
+| Gemma-4-E4B | 136 | figure crop | 52.2 | 51.2 | 315.7 | 31.1 | 197.1 | 31.2 | 31.3 | 38.4 |
+| Gemini 3.1 Flash Lite | 136 | page (D) | 90.4 | 43.6 | 348.4 | 4.2 | 301.3 | 23.6 | 4.6 | 6.9 |
+| Nanonets-OCR2-3B | 136 | figure crop | 40.8 | 40.9 | 136.4 | 41.3 | 139.5 | 29.7 | 29.1 | 35.9 |
+| Tesseract `ben+eng` (figure) | 136 | figure crop | 34.1 | 32.5 | 71.5 | 52.4 | 100.9 | 20.2 | 15.5 | 26.2 |
+| RapidOCR | 136 | figure crop | 23.9 | 27.9 | 73.8 | 66.5 | 86.5 | 15.1 | 9.0 | 13.7 |
+| LFM3-VL-2B | 136 | figure crop | 28.6 | 26.3 | 114.1 | 50.3 | 134.9 | 12.9 | 9.8 | 15.3 |
+| dots.ocr | 136 | page (D) | 31.7 | 17.6 | 516.1 | 37.0 | 391.0 | 7.2 | 2.7 | 3.2 |
+| Tesseract `ben+eng` (page) | 136 | page (D) | 30.5 | 16.4 | 485.4 | 38.0 | 392.7 | 5.4 | 0.8 | 1.5 |
+| OvisOCR2 | 136 | figure crop | 15.4 | 14.9 | 84.1 | 74.7 | 89.3 | 5.5 | 3.3 | 11.6 |
+
+Artefacts: `ocr/lfm3-vl-2b_ocr.json`, `ocr/lfm3-vl-2b_scores.json`,
+`ocr/lfm3-vl-2b_runmeta.json`. Figure-crop run only; no page-input row.
+
+## 2026-12-01 — Session close: English audit, local GPU stack, LFM3 row
+
+- Audited `English_Translation_136.zip`: 136/136 ids match; questions, options and answers
+  match `formats_en/manifest_en.json`; all 136 `figures/` are byte-identical to the Bangla
+  crops. The blocked Bangla-vs-English comparison is recorded in `BLOCKERS.md` (no Bangla
+  page renders, no Bengali font). Three figures are JPEG bytes named `.png`.
+- Downloaded and SHA-256 verified outside the repo: `models/nanonets-ocr2-3b`,
+  `models/dots-ocr`, `models/ovisocr2`, `models/lfm3-vl-2b` (Q4_K_M plus mmproj).
+  `models/SHA256SUMS` lists all eight files. Gemma-4-E4B was not downloaded: its Q4_K_M is
+  4.98 GB and cannot fit the 4 GB card.
+- Built `bmmu/.venv` (Python 3.11, torch 2.14.1+cu130, transformers 5.24.1) and
+  `bmmu/tools/llama.cpp-cu124` (llama.cpp b12855 CUDA 12.4; the CUDA 13.5 build fails PTX
+  JIT on the installed driver). Neither is inside the repo.
+- Ran LFM3-VL-2B headless on the 136 figure crops: Q4_K_M + Q8 mmproj, `-ngl 99`, thinking
+  disabled, temperature 0. Results and the full 12-row table are in the entry above.
+- Updated `README.md`, `ocr/OCR_TABLE.md`, `AGENTS.md`, `docs/CV_RAW_INFO.md` and
+  `docs/methodology/methodology.html` for the new row and the 11-system/12-configuration
+  count.

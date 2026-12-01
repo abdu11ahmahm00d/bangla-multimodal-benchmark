@@ -32,7 +32,7 @@ OCRBench v2. We currently emit BLEU, token-F1, CER, WER.
   - Distance on the same grapheme clusters already produced by the existing `words()` /
     grapheme splitter. Word level reuses `words()`; char level reuses the grapheme list.
 - [x] Emit `anls_w`, `anls_c` — done via `score_one`; all three runners route through it. Scores in `ocr/extended_scores.json`.
-- [x] Existing metrics kept. Extended table in `Archive/OCR_RESULTS.md` reports all nine side by side.
+- [x] Existing metrics kept. Extended table in `stale/Archive/OCR_RESULTS.md` reports all nine side by side.
 
 ### 1.2 Output-degeneracy accounting
 Motivated by IndicVisionBench's LLaMA-4 finding (repetition to max length "can over-penalize
@@ -49,17 +49,17 @@ models") and by dots.ocr returning `completion_tokens: 2` on 21/136 figures.
 
 ## 2. Input matching (BLOCKING)
 
-**Current state:** the Tesseract row in `Archive/OCR_RESULTS.md` is not input-matched. Tesseract read
+**Current state:** the Tesseract row in `stale/Archive/OCR_RESULTS.md` is not input-matched. Tesseract read
 the bare source figure; the reference is question + options + figure. Recomputed over identical
 inputs, dots.ocr scores 58.1% recall against Tesseract's 14.7% — not the 54.2% currently printed.
 
 - [x] Re-ran Tesseract (`ben+eng`, PSM 11, `ocr/_tess_integrated.py`); 136/136 read, 0.8s mean.
       `formats/integrated_mm/{id}.png` renders.
 - [x] Re-scored with the identical reference builder (`ocr/_power4.py`).
-- [x] Replaced the side-by-side table in `Archive/OCR_RESULTS.md` and Section 4 of `Archive/SAMPLE_DEFENSE.md`; the flipped CER ranking is documented as the correction.
-- [x] Section 2 complete. Tables in `Archive/OCR_RESULTS.md` and `Archive/SAMPLE_DEFENSE.md` are the quotable numbers.
+- [x] Replaced the side-by-side table in `stale/Archive/OCR_RESULTS.md` and Section 4 of `Archive/SAMPLE_DEFENSE.md`; the flipped CER ranking is documented as the correction.
+- [x] Section 2 complete. Tables in `stale/Archive/OCR_RESULTS.md` and `Archive/SAMPLE_DEFENSE.md` are the quotable numbers.
 - [ ] **Reopened 2026-11-12: input matching covers Tesseract only.** The four local VLM
-      rows in `OCR_TABLE.md` were produced by `ocr/vlm_ocr_local.py`, which reads the source
+      rows in `stale/ocr/OCR_TABLE.md` were produced by `ocr/vlm_ocr_local.py`, which reads the source
       figure crop, while dots.ocr / page-Tesseract / Gemini read the Integrated-MM page.
       Same reference, different image. Re-run the four with `OCR_INPUT=page` before any
       cross-system comparison is quoted; the per-region "figure reader" claim is confounded
@@ -81,8 +81,8 @@ inputs, dots.ocr scores 58.1% recall against Tesseract's 14.7% — not the 54.2%
   and our classical systems, consistent with partial bridging on harder content.
 - [x] **Superseded.** The whole table was rebuilt with one consistent reference set and
       correct per-system n. The Gemini rows are now split by model
-      (gemini-3.1-flash-lite n=28, gemini-2.5-flash n=1), and every system is scored
-      against BOTH the figure-only and the page reference. See `ocr/OCR_TABLE.md` and
+      (gemini-3.1-flash-lite and gemini-2.5-flash, each n=136), and every system is scored
+      against BOTH the figure-only and the page reference. See `stale/ocr/OCR_TABLE.md` and
       `Archive/13-reference-artefact.md`.
 
 ## 4. RIBES (conditional)
@@ -96,7 +96,7 @@ inputs, dots.ocr scores 58.1% recall against Tesseract's 14.7% — not the 54.2%
 
 ## 5. Restate the subset as a question-level sample — DONE
 
-- [x] Method section in `Archive/OCR_RESULTS.md` rewritten: question-level sample (seed 20261005),
+- [x] Method section in `stale/Archive/OCR_RESULTS.md` rewritten: question-level sample (seed 20261005),
   136 questions on 136 distinct figures (verified, one per figure), subject allocation
   mirroring the collection (52/51/30/3), full-dataset sharing rate stated (1,551 over 401,
   mean 3.87, max 20).
