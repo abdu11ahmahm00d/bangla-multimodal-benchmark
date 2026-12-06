@@ -1,0 +1,38 @@
+{
+  "n_ids": 136,
+  "all_in_master": true,
+  "all_in_image_bundle": true,
+  "gt_mismatches_master_vs_manifest_en": [],
+  "empty_bangla": [],
+  "empty_english": [],
+  "hash_mismatches": [],
+  "translator_models": {
+    "gemini-2.5-flash": 120,
+    "gemini-3.1-flash-lite-preview": 16
+  },
+  "subjects": {
+    "BGS": 3,
+    "Biology": 52,
+    "Chemistry": 51,
+    "Physics": 30
+  },
+  "visual_types": {
+    "photo": 10,
+    "diagram": 77,
+    "table": 17,
+    "formula": 21,
+    "flowchart": 2,
+    "circuit": 3,
+    "graph": 6
+  },
+  "ground_truth_distribution": {
+    "C": 31,
+    "A": 44,
+    "B": 53,
+    "D": 8
+  },
+  "has_bangla_letter_in_english": [
+    "BIO_620bf839",
+    "BIO_a894f0d3"
+  ]
+}

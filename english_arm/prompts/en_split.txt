@@ -1,0 +1,2 @@
+{question_block}
+Based on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.
