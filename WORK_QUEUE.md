@@ -10,7 +10,7 @@ no model-server changes, no new heavy dependencies, no training run yet.
 - [x] 2. **T-003 translation.** Done; board closed.
 - [x] 3. **T-007 English conditions.** Done: C_EN 87.5, A_EN 83.0 against
   C_BN 73.5, A_BN 76.5; results in `eval/TRANSLATION_RESULTS.md`. Board closed.
-- [ ] 4. **T-012 proposed model - decision note first.** Supervisor asked for
+- [x] 4. **T-012 proposed model - decision note first.** Done: `eval/PROPOSED_MODEL.md` (candidate comparison, recommended QLoRA on 3B VLM, recipe, compute, owner decisions). No training run. Supervisor asked for
   a proposed model on our own data, starting from BVQA/MCRAN
   (`eftekhar-hossain/Bengali-VQA`). Read `tasks/scheduled/T-012.md`.
   The particulars are not fixed. Check anything better than MCRAN for this
