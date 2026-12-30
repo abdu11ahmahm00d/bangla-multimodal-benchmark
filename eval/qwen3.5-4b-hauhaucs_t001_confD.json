@@ -1,0 +1,1802 @@
+{
+ "PHYS_64eb1d83": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.11
+ },
+ "CHEM_c55a2eea": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.91
+ },
+ "BIO_3dbaf513": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.46
+ },
+ "PHYS_e04af0a9": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.11
+ },
+ "PHYS_7320701d": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ঘ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.16
+ },
+ "BIO_ad6acbd9": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.37
+ },
+ "PHYS_b2f7aa8d": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.67
+ },
+ "CHEM_e00e8a8c": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "B",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 3.44
+ },
+ "BIO_823ed736": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.37
+ },
+ "CHEM_1b59fd25": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.42
+ },
+ "PHYS_3cc51c1b": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.5
+ },
+ "BIO_a000078f": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.35
+ },
+ "CHEM_25d8f33c": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.34
+ },
+ "CHEM_d413e0b0": {
+  "pred": "C",
+  "conf": 85,
+  "gt": "C",
+  "raw": "{গ} 85",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.87
+ },
+ "BIO_0ed3fe13": {
+  "pred": "C",
+  "conf": 95,
+  "gt": "C",
+  "raw": "{গ} 95",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.6
+ },
+ "CHEM_6ca2ccf8": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.7
+ },
+ "PHYS_3f821da6": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 7.02
+ },
+ "BIO_bbece589": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.66
+ },
+ "CHEM_7f46d08f": {
+  "pred": "B",
+  "conf": 50,
+  "gt": "C",
+  "raw": "{খ} 50",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.44
+ },
+ "BIO_abb80858": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.94
+ },
+ "BIO_ab0d5e7f": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.5
+ },
+ "BIO_fee5dfb9": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "D",
+  "raw": "{ঘ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 2.2
+ },
+ "PHYS_87dc03e3": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.82
+ },
+ "BIO_68ee48f3": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.88
+ },
+ "CHEM_434a8572": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 8.24
+ },
+ "PHYS_4a471c21": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 6.83
+ },
+ "BIO_9ac3d836": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.35
+ },
+ "BIO_ab17bd9d": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.75
+ },
+ "PHYS_7bd314a4": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.02
+ },
+ "PHYS_8c27284e": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.21
+ },
+ "BIO_5787a7e8": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.47
+ },
+ "CHEM_076aaefe": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 9.86
+ },
+ "PHYS_2e65764d": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 9.05
+ },
+ "CHEM_a20c4414": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.3
+ },
+ "PHYS_d867e4b0": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "raw": "{খ} 95",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.61
+ },
+ "BIO_7ce7e2da": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 7.98
+ },
+ "CHEM_eb3fd60a": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 12.81
+ },
+ "PHYS_e237608e": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 8.47
+ },
+ "PHYS_d30e2189": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "C",
+  "raw": "{ক} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 2.74
+ },
+ "PHYS_22b920d8": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "C",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 5.36
+ },
+ "BIO_f7d59a66": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.97
+ },
+ "CHEM_db483839": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "C",
+  "raw": "{খ} ১০০",
+  "ct": 11,
+  "finish": "stop",
+  "secs": 8.03
+ },
+ "BIO_710b4d4d": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.83
+ },
+ "BIO_184b05bb": {
+  "pred": "C",
+  "conf": 38,
+  "gt": "D",
+  "raw": "{ঘ} ৩৮",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 2.75
+ },
+ "PHYS_3a2c0371": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.48
+ },
+ "BIO_99f29bf7": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.95
+ },
+ "CHEM_5fd17b70": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ঘ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.6
+ },
+ "PHYS_ddf9e301": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.15
+ },
+ "PHYS_23bf668b": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.0
+ },
+ "PHYS_968bda3d": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.75
+ },
+ "PHYS_21f2e967": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 4.24
+ },
+ "BIO_5271d37e": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.24
+ },
+ "PHYS_cac7efd0": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{ঘ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 3.53
+ },
+ "BIO_ebe21593": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "raw": "{খ} 95",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 7.9
+ },
+ "PHYS_59ef7dd4": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 7.38
+ },
+ "PHYS_3fb79454": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "B",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 10.83
+ },
+ "BIO_2052e86f": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "raw": "{খ} 95",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.34
+ },
+ "CHEM_322f21ac": {
+  "pred": "D",
+  "conf": 50,
+  "gt": "B",
+  "raw": "{ঘ} 50",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.99
+ },
+ "CHEM_356a178a": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.52
+ },
+ "CHEM_f131ae39": {
+  "pred": "C",
+  "conf": 33,
+  "gt": "C",
+  "raw": "{গ} 33",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.53
+ },
+ "PHYS_d1840bfc": {
+  "pred": "B",
+  "conf": 75,
+  "gt": "C",
+  "raw": "{খ} 75",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 7.94
+ },
+ "BIO_bf76d95b": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 12.98
+ },
+ "PHYS_41788bf0": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.92
+ },
+ "BIO_478acc7d": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "D",
+  "raw": "{ঘ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 2.89
+ },
+ "BIO_0ed7a63f": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "D",
+  "raw": "{খ} ১০০",
+  "ct": 11,
+  "finish": "stop",
+  "secs": 5.78
+ },
+ "BIO_f0320be8": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 9.04
+ },
+ "BIO_3ef05f2b": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 8.02
+ },
+ "PHYS_d35a969a": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.33
+ },
+ "PHYS_b92a40d9": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.92
+ },
+ "PHYS_6cc8f55a": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{ঘ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 4.72
+ },
+ "PHYS_b5f3346a": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 7.58
+ },
+ "BGS_c809c00c": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.41
+ },
+ "BGS_69b47399": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{ঘ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 1.45
+ },
+ "CHEM_8a796a90": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.73
+ },
+ "PHYS_08fa40f4": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.65
+ },
+ "PHYS_758565d3": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 8.05
+ },
+ "BIO_7d4cbc7b": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.85
+ },
+ "BIO_09eaa46d": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.25
+ },
+ "BIO_3a93cdec": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.9
+ },
+ "PHYS_bbe87d2d": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.29
+ },
+ "PHYS_cc99641c": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 10.54
+ },
+ "BIO_8caecc66": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 13.37
+ },
+ "BIO_f75f8be1": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.53
+ },
+ "BIO_601a6b49": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.75
+ },
+ "CHEM_99341cb9": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "D",
+  "raw": "{ঘ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 1.53
+ },
+ "BIO_7ad44080": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.87
+ },
+ "BIO_a63dca3e": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 10.91
+ },
+ "PHYS_680ed774": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.52
+ },
+ "BIO_2788dee2": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{ক} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 3.69
+ },
+ "CHEM_2946817f": {
+  "pred": "B",
+  "conf": 99,
+  "gt": "A",
+  "raw": "{খ} 99",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.31
+ },
+ "PHYS_97d0afd4": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.72
+ },
+ "BIO_4cb57e90": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{ঘ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 7.05
+ },
+ "CHEM_285c25d8": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{ক} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 26.37
+ },
+ "BIO_17867832": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.3
+ },
+ "CHEM_097a3a0d": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "B",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 1.4
+ },
+ "PHYS_c7802a80": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "B",
+  "raw": "{ক} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 17.67
+ },
+ "BGS_5e55af63": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.7
+ },
+ "CHEM_d1cba6db": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "B",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 3.2
+ },
+ "CHEM_5688e2d0": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "C",
+  "raw": "{গ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 5.49
+ },
+ "CHEM_ccc430fc": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "C",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 1.46
+ },
+ "PHYS_86aa5445": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.18
+ },
+ "CHEM_25e7b133": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "C",
+  "raw": "{গ} 90",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.67
+ },
+ "BIO_242b2c27": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.15
+ },
+ "BIO_55d67a7e": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.37
+ },
+ "PHYS_25fc0cba": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.82
+ },
+ "CHEM_0374bb61": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "D",
+  "raw": "{খ} 95",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.63
+ },
+ "BGS_a2e36734": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 7.23
+ },
+ "PHYS_69485c27": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 8.48
+ },
+ "CHEM_dbb12512": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{ক} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 10.74
+ },
+ "CHEM_630e8893": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.35
+ },
+ "PHYS_2984caea": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 8.42
+ },
+ "BIO_ded16c20": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.68
+ },
+ "PHYS_e8238502": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{ঘ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 3.92
+ },
+ "BIO_a839e90f": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 9.39
+ },
+ "CHEM_89a48510": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.87
+ },
+ "PHYS_770a6b25": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "B",
+  "raw": "{ক} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 9.93
+ },
+ "BIO_38757545": {
+  "pred": "D",
+  "conf": 45,
+  "gt": "B",
+  "raw": "{ক} 45",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.05
+ },
+ "BIO_0ca4c6ba": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "B",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 6.51
+ },
+ "CHEM_0d3bb50b": {
+  "pred": "C",
+  "conf": 80,
+  "gt": "C",
+  "raw": "{গ} ৮০",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 4.75
+ },
+ "CHEM_f9becdde": {
+  "pred": "B",
+  "conf": 60,
+  "gt": "C",
+  "raw": "{খ} 60",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.67
+ },
+ "PHYS_a35c067e": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.79
+ },
+ "CHEM_6f440851": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.23
+ },
+ "CHEM_48e13b39": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 14.4
+ },
+ "BIO_ee478474": {
+  "pred": "D",
+  "conf": 95,
+  "gt": "D",
+  "raw": "{ঘ} 95",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 7.25
+ },
+ "BIO_947f0224": {
+  "pred": "B",
+  "conf": 50,
+  "gt": "D",
+  "raw": "{খ} ৫০",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 4.4
+ },
+ "BIO_6b1f95c0": {
+  "pred": "D",
+  "conf": 95,
+  "gt": "D",
+  "raw": "{ঘ} 95",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.25
+ },
+ "PHYS_4c4a83b5": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.77
+ },
+ "PHYS_f32286b8": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.23
+ },
+ "BIO_a76fd664": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.43
+ },
+ "PHYS_589fdeb7": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{গ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 1.2
+ },
+ "PHYS_713969ca": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.34
+ },
+ "BIO_7232b8da": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.44
+ },
+ "CHEM_51330e0a": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 9.29
+ },
+ "PHYS_5d0ef227": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.68
+ },
+ "CHEM_db7e6d34": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.21
+ },
+ "PHYS_f64f5089": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 11.39
+ },
+ "BIO_19174d53": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 8.41
+ },
+ "BIO_0a23e1ba": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 6.0
+ },
+ "BIO_2dd333ea": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{গ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.41
+ },
+ "CHEM_76c5ce91": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.24
+ },
+ "PHYS_d559a72a": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 13.87
+ },
+ "BIO_6c4c6016": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{গ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 8.92
+ },
+ "CHEM_b5cad581": {
+  "pred": "A",
+  "conf": 50,
+  "gt": "C",
+  "raw": "{ক} 50",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.23
+ },
+ "BIO_e1197b1e": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.26
+ },
+ "CHEM_02abea6b": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.42
+ },
+ "BIO_e03c5eda": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ঘ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.8
+ },
+ "BIO_e847c7da": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "D",
+  "raw": "{ক} ১০০",
+  "ct": 11,
+  "finish": "stop",
+  "secs": 14.27
+ },
+ "PHYS_cdd82aad": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} ৭২",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 6.67
+ },
+ "PHYS_d3231a10": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.89
+ },
+ "PHYS_d1c66440": {
+  "pred": "A",
+  "conf": 50,
+  "gt": "A",
+  "raw": "{ক} 50",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.81
+ },
+ "PHYS_6016dd74": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.3
+ },
+ "BIO_a3d5bacd": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.28
+ },
+ "PHYS_53cca413": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.74
+ },
+ "CHEM_ea7d6955": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "B",
+  "raw": "{ক} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 2.63
+ },
+ "CHEM_b6f36e3f": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.42
+ },
+ "PHYS_3bbc110c": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "B",
+  "raw": "{খ} 80",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.56
+ },
+ "BIO_b5402ad4": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "raw": "{খ} 95",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.72
+ },
+ "CHEM_f5c67ca2": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "B",
+  "raw": "{গ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 1.87
+ },
+ "CHEM_7337f220": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.81
+ },
+ "CHEM_4dd41713": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "C",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 1.95
+ },
+ "PHYS_f5f5a7f1": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.5
+ },
+ "BIO_c75e3f6e": {
+  "pred": "C",
+  "conf": 95,
+  "gt": "C",
+  "raw": "{গ} 95",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.32
+ },
+ "BIO_524f49ce": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.48
+ },
+ "BIO_7ead6c79": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ঘ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.79
+ },
+ "PHYS_2f6bcbec": {
+  "pred": "B",
+  "conf": 50,
+  "gt": "D",
+  "raw": "{খ} 50",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.91
+ },
+ "BIO_c723e65c": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.55
+ },
+ "BIO_2b141aa2": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.24
+ },
+ "PHYS_97b79908": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.44
+ },
+ "PHYS_32cf80eb": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{ঘ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 4.0
+ },
+ "BIO_f5c299dc": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.01
+ },
+ "PHYS_fe1c92e4": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.3
+ },
+ "BIO_2d0fe897": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.19
+ },
+ "BGS_de095fb7": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.66
+ },
+ "CHEM_a7cb3ea4": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.8
+ },
+ "CHEM_62fb1c7e": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.37
+ },
+ "PHYS_34999b29": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.47
+ },
+ "BIO_35c0a3be": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.61
+ },
+ "CHEM_edfe2280": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 10.55
+ },
+ "PHYS_0d43d855": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.18
+ },
+ "BIO_4567f577": {
+  "pred": "B",
+  "conf": 12,
+  "gt": "C",
+  "raw": "{খ} ১২",
+  "ct": 9,
+  "finish": "stop",
+  "secs": 3.43
+ },
+ "PHYS_f2284fa5": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.9
+ },
+ "BIO_b1df99ec": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.68
+ },
+ "BGS_3bd7b634": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "C",
+  "raw": "{খ} ১০০",
+  "ct": 11,
+  "finish": "stop",
+  "secs": 3.38
+ },
+ "BIO_e8e0b337": {
+  "pred": "C",
+  "conf": 33,
+  "gt": "D",
+  "raw": "{গ} 33",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.61
+ },
+ "CHEM_4c94f679": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "D",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 3.93
+ },
+ "BIO_60d93d86": {
+  "pred": "D",
+  "conf": 95,
+  "gt": "D",
+  "raw": "{ঘ} 95",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.61
+ },
+ "PHYS_73274ee1": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "D",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.93
+ },
+ "PHYS_668006b3": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "raw": "{খ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 4.54
+ },
+ "PHYS_5e45d5ad": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.2
+ },
+ "PHYS_95cc9292": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.07
+ },
+ "PHYS_849d432b": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.01
+ },
+ "BIO_75deb81b": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.45
+ },
+ "CHEM_483a4d8c": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "A",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 11.05
+ },
+ "CHEM_d579327f": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{ক} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 12.83
+ },
+ "BIO_f0b77518": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 7.88
+ },
+ "PHYS_7335b047": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 16.93
+ },
+ "BIO_7e627a70": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "B",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.99
+ },
+ "CHEM_86e0e8cb": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "B",
+  "raw": "{ঘ} 100",
+  "ct": 8,
+  "finish": "stop",
+  "secs": 9.35
+ },
+ "CHEM_d004cd5a": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 5.18
+ },
+ "CHEM_0c944057": {
+  "pred": "B",
+  "conf": 72,
+  "gt": "C",
+  "raw": "{খ} 72",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.53
+ }
+}

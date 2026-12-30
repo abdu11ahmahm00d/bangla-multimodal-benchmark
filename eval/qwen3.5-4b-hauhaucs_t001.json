@@ -1,0 +1,7802 @@
+{
+ "PHYS_64eb1d83": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1.2
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1.5
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 3.4
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 4.5
+   }
+  }
+ },
+ "CHEM_c55a2eea": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 5.9
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 6.7
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 7.7
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 8.8
+   }
+  }
+ },
+ "BIO_3dbaf513": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 10.3
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 12.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 14.9
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 17.8
+   }
+  }
+ },
+ "PHYS_e04af0a9": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 19.0
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 21.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 23.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 25.8
+   }
+  }
+ },
+ "PHYS_7320701d": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 27.0
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 28.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 28.9
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 30.0
+   }
+  }
+ },
+ "BIO_ad6acbd9": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 30.7
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 34.2
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 36.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 38.9
+   }
+  }
+ },
+ "PHYS_b2f7aa8d": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 40.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 42.7
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 45.5
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 49.3
+   }
+  }
+ },
+ "CHEM_e00e8a8c": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 50.4
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 52.9
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 54.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 57.1
+   }
+  }
+ },
+ "BIO_823ed736": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 57.6
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 58.6
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 59.5
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 60.7
+   }
+  }
+ },
+ "CHEM_1b59fd25": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 61.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 62.1
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 62.8
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 63.7
+   }
+  }
+ },
+ "PHYS_3cc51c1b": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 64.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 65.3
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 70.1
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 72.6
+   }
+  }
+ },
+ "BIO_a000078f": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 73.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 74.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 75.2
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 76.7
+   }
+  }
+ },
+ "CHEM_25d8f33c": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 77.3
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 82.5
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 89.5
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 98.1
+   }
+  }
+ },
+ "CHEM_d413e0b0": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 100.1
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 103.3
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 104.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 109.8
+   }
+  }
+ },
+ "BIO_0ed3fe13": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 110.5
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 114.1
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 117.8
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 119.9
+   }
+  }
+ },
+ "CHEM_6ca2ccf8": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 120.4
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 121.4
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 122.3
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 123.4
+   }
+  }
+ },
+ "PHYS_3f821da6": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 125.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 130.5
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 135.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 143.5
+   }
+  }
+ },
+ "BIO_bbece589": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 145.5
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 148.5
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 150.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 152.9
+   }
+  }
+ },
+ "CHEM_7f46d08f": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 153.5
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 154.5
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 159.8
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 168.0
+   }
+  }
+ },
+ "BIO_abb80858": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 170.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 174.3
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 177.4
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 182.4
+   }
+  }
+ },
+ "BIO_ab0d5e7f": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 184.4
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 188.1
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 190.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 194.7
+   }
+  }
+ },
+ "BIO_fee5dfb9": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 195.6
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 196.7
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 197.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 203.5
+   }
+  }
+ },
+ "PHYS_87dc03e3": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 206.6
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 211.2
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 216.1
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 220.5
+   }
+  }
+ },
+ "BIO_68ee48f3": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 222.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 224.2
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 225.1
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 229.3
+   }
+  }
+ },
+ "CHEM_434a8572": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 230.7
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 234.0
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 235.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 239.5
+   }
+  }
+ },
+ "PHYS_4a471c21": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 240.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 241.2
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 242.9
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 245.0
+   }
+  }
+ },
+ "BIO_9ac3d836": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 245.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 246.9
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 251.7
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 253.3
+   }
+  }
+ },
+ "BIO_ab17bd9d": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "flowchart",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 254.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 255.4
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 256.6
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 258.2
+   }
+  }
+ },
+ "PHYS_7bd314a4": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 259.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 260.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 261.8
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 263.2
+   }
+  }
+ },
+ "PHYS_8c27284e": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 264.1
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 265.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 267.1
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 268.7
+   }
+  }
+ },
+ "BIO_5787a7e8": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 269.7
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 271.3
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 272.6
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 274.1
+   }
+  }
+ },
+ "CHEM_076aaefe": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 275.1
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 276.7
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 286.1
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 298.5
+   }
+  }
+ },
+ "PHYS_2e65764d": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 300.3
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 302.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 304.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 307.2
+   }
+  }
+ },
+ "CHEM_a20c4414": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 308.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 309.9
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 311.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 312.9
+   }
+  }
+ },
+ "PHYS_d867e4b0": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 315.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 318.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 327.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 339.8
+   }
+  }
+ },
+ "BIO_7ce7e2da": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 342.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 344.9
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 346.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 352.0
+   }
+  }
+ },
+ "CHEM_eb3fd60a": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 352.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 357.9
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 359.7
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 362.4
+   }
+  }
+ },
+ "PHYS_e237608e": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 363.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 365.1
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 366.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 369.3
+   }
+  }
+ },
+ "PHYS_d30e2189": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 370.3
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 371.8
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 376.2
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 382.4
+   }
+  }
+ },
+ "PHYS_22b920d8": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 384.8
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 386.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 387.5
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 395.8
+   }
+  }
+ },
+ "BIO_f7d59a66": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 398.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 401.2
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 402.3
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 408.7
+   }
+  }
+ },
+ "CHEM_db483839": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 410.5
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 416.1
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 422.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 428.7
+   }
+  }
+ },
+ "BIO_710b4d4d": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 432.2
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 436.7
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 438.2
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 439.4
+   }
+  }
+ },
+ "BIO_184b05bb": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 440.0
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 441.1
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 442.1
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 443.6
+   }
+  }
+ },
+ "PHYS_3a2c0371": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 444.4
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 449.8
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 460.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 467.1
+   }
+  }
+ },
+ "BIO_99f29bf7": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 468.1
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 469.5
+   },
+   "C": {
+    "raw": "{ড}",
+    "pred": null,
+    "method": null,
+    "ct": 4,
+    "finish": "stop",
+    "secs": 473.9
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 480.0
+   }
+  }
+ },
+ "CHEM_5fd17b70": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 481.5
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 482.8
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 488.0
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 507.9
+   }
+  }
+ },
+ "PHYS_ddf9e301": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 509.6
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 511.3
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 513.3
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 515.4
+   }
+  }
+ },
+ "PHYS_23bf668b": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 516.4
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 521.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 528.9
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 540.5
+   }
+  }
+ },
+ "PHYS_968bda3d": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 542.4
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 544.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 547.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 549.6
+   }
+  }
+ },
+ "PHYS_21f2e967": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 550.6
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 552.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 553.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 555.4
+   }
+  }
+ },
+ "BIO_5271d37e": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 558.3
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 563.7
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 565.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 567.0
+   }
+  }
+ },
+ "PHYS_cac7efd0": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 567.8
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 573.3
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 578.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 584.7
+   }
+  }
+ },
+ "BIO_ebe21593": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 586.6
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 591.1
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 594.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 596.7
+   }
+  }
+ },
+ "PHYS_59ef7dd4": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 597.7
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 599.8
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 601.2
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 602.6
+   }
+  }
+ },
+ "PHYS_3fb79454": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 603.5
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 604.8
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 611.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 621.0
+   }
+  }
+ },
+ "BIO_2052e86f": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 624.6
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 629.7
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 632.0
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 638.3
+   }
+  }
+ },
+ "CHEM_322f21ac": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 639.8
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 645.2
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 649.8
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 667.6
+   }
+  }
+ },
+ "CHEM_356a178a": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 669.7
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 673.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 679.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 684.8
+   }
+  }
+ },
+ "CHEM_f131ae39": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 685.6
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 686.7
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 689.8
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 695.1
+   }
+  }
+ },
+ "PHYS_d1840bfc": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 696.8
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 700.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 703.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 708.5
+   }
+  }
+ },
+ "BIO_bf76d95b": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 710.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 713.3
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 715.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 733.4
+   }
+  }
+ },
+ "PHYS_41788bf0": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 734.0
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 735.0
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 736.2
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 737.8
+   }
+  }
+ },
+ "BIO_478acc7d": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 738.5
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 739.5
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 741.2
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 743.3
+   }
+  }
+ },
+ "BIO_0ed7a63f": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 744.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 745.4
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 751.4
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 759.2
+   }
+  }
+ },
+ "BIO_f0320be8": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 760.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 761.5
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 766.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 774.4
+   }
+  }
+ },
+ "BIO_3ef05f2b": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 775.9
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 779.7
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 781.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 783.4
+   }
+  }
+ },
+ "PHYS_d35a969a": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 786.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 792.3
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 795.9
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 801.1
+   }
+  }
+ },
+ "PHYS_b92a40d9": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 804.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 805.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 807.1
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 808.6
+   }
+  }
+ },
+ "PHYS_6cc8f55a": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 809.5
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 814.4
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 817.9
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 823.6
+   }
+  }
+ },
+ "PHYS_b5f3346a": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 825.7
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 829.7
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 832.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 836.0
+   }
+  }
+ },
+ "BGS_c809c00c": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 839.5
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 845.2
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 848.5
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 851.9
+   }
+  }
+ },
+ "BGS_69b47399": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 853.9
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 858.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 862.0
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 863.1
+   }
+  }
+ },
+ "CHEM_8a796a90": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 863.7
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 869.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 872.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 877.1
+   }
+  }
+ },
+ "PHYS_08fa40f4": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 880.7
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 885.4
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 889.0
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 890.4
+   }
+  }
+ },
+ "PHYS_758565d3": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 893.0
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 897.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 900.5
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 905.4
+   }
+  }
+ },
+ "BIO_7d4cbc7b": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 907.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 911.3
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 913.8
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 916.5
+   }
+  }
+ },
+ "BIO_09eaa46d": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 917.5
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 922.5
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 928.1
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 931.0
+   }
+  }
+ },
+ "BIO_3a93cdec": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 931.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 937.4
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 941.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 946.5
+   }
+  }
+ },
+ "PHYS_bbe87d2d": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 949.6
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 954.4
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 957.1
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 958.6
+   }
+  }
+ },
+ "PHYS_cc99641c": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 961.0
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 965.4
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 969.3
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 977.4
+   }
+  }
+ },
+ "BIO_8caecc66": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 980.3
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 983.4
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 986.1
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 999.6
+   }
+  }
+ },
+ "BIO_f75f8be1": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1002.1
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1007.6
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1013.1
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1024.1
+   }
+  }
+ },
+ "BIO_601a6b49": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1026.5
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1031.4
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1037.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1040.2
+   }
+  }
+ },
+ "CHEM_99341cb9": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1041.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1043.1
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1044.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1051.6
+   }
+  }
+ },
+ "BIO_7ad44080": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1054.7
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1058.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1061.4
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1065.1
+   }
+  }
+ },
+ "BIO_a63dca3e": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1067.0
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1070.7
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1078.3
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1083.3
+   }
+  }
+ },
+ "PHYS_680ed774": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1084.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1088.8
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1091.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1095.9
+   }
+  }
+ },
+ "BIO_2788dee2": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1097.1
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1098.2
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1101.8
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1106.6
+   }
+  }
+ },
+ "CHEM_2946817f": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1107.5
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1108.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1109.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1110.4
+   }
+  }
+ },
+ "PHYS_97d0afd4": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1110.9
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1112.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1118.7
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1127.5
+   }
+  }
+ },
+ "BIO_4cb57e90": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1129.6
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1132.9
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1135.2
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1138.0
+   }
+  }
+ },
+ "CHEM_285c25d8": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1138.6
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1139.7
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1161.5
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1171.0
+   }
+  }
+ },
+ "BIO_17867832": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1175.6
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1182.0
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1185.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1194.1
+   }
+  }
+ },
+ "CHEM_097a3a0d": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1196.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1201.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1203.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1208.0
+   }
+  }
+ },
+ "PHYS_c7802a80": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1210.6
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1211.7
+   },
+   "C": {
+    "raw": "{ব}",
+    "pred": null,
+    "method": null,
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1213.4
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1227.1
+   }
+  }
+ },
+ "BGS_5e55af63": {
+  "gt": "B",
+  "subject": "BGS",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1231.7
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1235.8
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1237.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1238.6
+   }
+  }
+ },
+ "CHEM_d1cba6db": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1240.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1244.7
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1251.8
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1261.6
+   }
+  }
+ },
+ "CHEM_5688e2d0": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1264.6
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1265.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1269.9
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1277.3
+   }
+  }
+ },
+ "CHEM_ccc430fc": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1279.2
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1283.1
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1285.2
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1289.1
+   }
+  }
+ },
+ "PHYS_86aa5445": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1290.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1292.2
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1293.6
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1295.2
+   }
+  }
+ },
+ "CHEM_25e7b133": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1295.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1296.7
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1297.7
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1299.0
+   }
+  }
+ },
+ "BIO_242b2c27": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1299.6
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1300.8
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1302.4
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1304.2
+   }
+  }
+ },
+ "BIO_55d67a7e": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1305.1
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1307.0
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1308.3
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1309.6
+   }
+  }
+ },
+ "PHYS_25fc0cba": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1310.4
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1311.6
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1312.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1313.8
+   }
+  }
+ },
+ "CHEM_0374bb61": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1314.6
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1315.8
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1316.8
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1318.1
+   }
+  }
+ },
+ "BGS_a2e36734": {
+  "gt": "D",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1319.0
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1320.7
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1322.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1323.8
+   }
+  }
+ },
+ "PHYS_69485c27": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1324.9
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1326.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1328.7
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1332.0
+   }
+  }
+ },
+ "CHEM_dbb12512": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1333.1
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1334.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1336.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1339.5
+   }
+  }
+ },
+ "CHEM_630e8893": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1340.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1342.8
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1344.6
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1346.5
+   }
+  }
+ },
+ "PHYS_2984caea": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1348.5
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1351.7
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1353.5
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1355.4
+   }
+  }
+ },
+ "BIO_ded16c20": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1356.9
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1359.5
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1361.0
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1362.9
+   }
+  }
+ },
+ "PHYS_e8238502": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1364.9
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1366.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1369.1
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1371.5
+   }
+  }
+ },
+ "BIO_a839e90f": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1373.1
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1374.6
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1377.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1379.9
+   }
+  }
+ },
+ "CHEM_89a48510": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1381.3
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1382.9
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1385.0
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1387.4
+   }
+  }
+ },
+ "PHYS_770a6b25": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1389.7
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1392.8
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1397.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1404.5
+   }
+  }
+ },
+ "BIO_38757545": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1406.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1409.8
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1412.1
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1415.1
+   }
+  }
+ },
+ "BIO_0ca4c6ba": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1417.5
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1422.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1426.5
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1432.8
+   }
+  }
+ },
+ "CHEM_0d3bb50b": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1434.1
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1436.0
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1438.0
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1440.4
+   }
+  }
+ },
+ "CHEM_f9becdde": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1442.3
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1444.2
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1446.0
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1447.7
+   }
+  }
+ },
+ "PHYS_a35c067e": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1449.1
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1451.1
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1454.2
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1458.7
+   }
+  }
+ },
+ "CHEM_6f440851": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1462.3
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1468.1
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1473.5
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1479.0
+   }
+  }
+ },
+ "CHEM_48e13b39": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1481.8
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1487.3
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1490.4
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1493.8
+   }
+  }
+ },
+ "BIO_ee478474": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1495.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1497.5
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1500.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1508.1
+   }
+  }
+ },
+ "BIO_947f0224": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1511.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1517.4
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1522.9
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1525.7
+   }
+  }
+ },
+ "BIO_6b1f95c0": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1527.1
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1528.9
+   },
+   "C": {
+    "raw": "{ড}",
+    "pred": null,
+    "method": null,
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1534.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1537.8
+   }
+  }
+ },
+ "PHYS_4c4a83b5": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1540.2
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1545.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1553.8
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1564.1
+   }
+  }
+ },
+ "PHYS_f32286b8": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1564.8
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1566.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1571.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1574.0
+   }
+  }
+ },
+ "BIO_a76fd664": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1574.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1576.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1577.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1578.9
+   }
+  }
+ },
+ "PHYS_589fdeb7": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1579.9
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1581.7
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1583.2
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1584.8
+   }
+  }
+ },
+ "PHYS_713969ca": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1585.9
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1587.5
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1590.1
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1592.5
+   }
+  }
+ },
+ "BIO_7232b8da": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1594.0
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1599.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1601.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1605.2
+   }
+  }
+ },
+ "CHEM_51330e0a": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1607.2
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1614.1
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1621.5
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1625.9
+   }
+  }
+ },
+ "PHYS_5d0ef227": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1627.7
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1630.7
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1634.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1637.4
+   }
+  }
+ },
+ "CHEM_db7e6d34": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1639.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1644.9
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1648.5
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1654.4
+   }
+  }
+ },
+ "PHYS_f64f5089": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1657.5
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1663.4
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1668.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1673.1
+   }
+  }
+ },
+ "BIO_19174d53": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1675.3
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1677.6
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1679.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1682.6
+   }
+  }
+ },
+ "BIO_0a23e1ba": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1684.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1688.7
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1690.7
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1692.9
+   }
+  }
+ },
+ "BIO_2dd333ea": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1694.8
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1701.8
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1706.5
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1712.8
+   }
+  }
+ },
+ "CHEM_76c5ce91": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1714.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1720.5
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1723.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1725.0
+   }
+  }
+ },
+ "PHYS_d559a72a": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1727.6
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1733.0
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1741.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1745.6
+   }
+  }
+ },
+ "BIO_6c4c6016": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1747.5
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1749.2
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1751.1
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1758.2
+   }
+  }
+ },
+ "CHEM_b5cad581": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1761.3
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1767.3
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1774.9
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1777.8
+   }
+  }
+ },
+ "BIO_e1197b1e": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1779.6
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1785.0
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1791.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1798.9
+   }
+  }
+ },
+ "CHEM_02abea6b": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1801.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1806.2
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1807.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1809.6
+   }
+  }
+ },
+ "BIO_e03c5eda": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "(D)",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 3,
+    "finish": "stop",
+    "secs": 1811.1
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1812.7
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1814.7
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1817.3
+   }
+  }
+ },
+ "BIO_e847c7da": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1818.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1820.4
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1822.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1829.9
+   }
+  }
+ },
+ "PHYS_cdd82aad": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1832.0
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1833.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1836.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1840.5
+   }
+  }
+ },
+ "PHYS_d3231a10": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1841.8
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1843.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1846.0
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1849.4
+   }
+  }
+ },
+ "PHYS_d1c66440": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1851.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1852.8
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1854.7
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1856.9
+   }
+  }
+ },
+ "PHYS_6016dd74": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1858.7
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1861.2
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1863.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1865.7
+   }
+  }
+ },
+ "BIO_a3d5bacd": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1867.7
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1870.1
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1872.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1876.2
+   }
+  }
+ },
+ "PHYS_53cca413": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1878.0
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1880.4
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1883.9
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1889.4
+   }
+  }
+ },
+ "CHEM_ea7d6955": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1892.0
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1898.6
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1902.2
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1908.2
+   }
+  }
+ },
+ "CHEM_b6f36e3f": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1911.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1915.1
+   },
+   "C": {
+    "raw": "{ব}",
+    "pred": null,
+    "method": null,
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1918.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1920.7
+   }
+  }
+ },
+ "PHYS_3bbc110c": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1923.5
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1927.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1930.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1941.8
+   }
+  }
+ },
+ "BIO_b5402ad4": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1946.3
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1951.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1955.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1958.9
+   }
+  }
+ },
+ "CHEM_f5c67ca2": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1960.4
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1962.8
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1965.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1968.4
+   }
+  }
+ },
+ "CHEM_7337f220": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1970.8
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1973.4
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1975.9
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1978.2
+   }
+  }
+ },
+ "CHEM_4dd41713": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1980.4
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1982.3
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1984.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1986.4
+   }
+  }
+ },
+ "PHYS_f5f5a7f1": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1988.6
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1991.5
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1994.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 1998.7
+   }
+  }
+ },
+ "BIO_c75e3f6e": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2002.0
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2005.2
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2008.0
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2011.1
+   }
+  }
+ },
+ "BIO_524f49ce": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2013.3
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2016.2
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2019.5
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2022.1
+   }
+  }
+ },
+ "BIO_7ead6c79": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2024.0
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2026.4
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2031.1
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2036.5
+   }
+  }
+ },
+ "PHYS_2f6bcbec": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2039.5
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2042.4
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2045.9
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2052.5
+   }
+  }
+ },
+ "BIO_c723e65c": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "(D)",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 3,
+    "finish": "stop",
+    "secs": 2056.1
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2061.2
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2065.7
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2070.4
+   }
+  }
+ },
+ "BIO_2b141aa2": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2072.2
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2074.6
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2078.6
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2084.5
+   }
+  }
+ },
+ "PHYS_97b79908": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2087.4
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2091.8
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2098.0
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2104.8
+   }
+  }
+ },
+ "PHYS_32cf80eb": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2107.8
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2111.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2114.0
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2117.4
+   }
+  }
+ },
+ "BIO_f5c299dc": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2119.7
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2122.9
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2125.1
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2128.2
+   }
+  }
+ },
+ "PHYS_fe1c92e4": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2130.4
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2132.3
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2140.0
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2147.5
+   }
+  }
+ },
+ "BIO_2d0fe897": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2149.1
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2151.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2152.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2155.2
+   }
+  }
+ },
+ "BGS_de095fb7": {
+  "gt": "A",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2157.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2159.5
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2162.2
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2164.6
+   }
+  }
+ },
+ "CHEM_a7cb3ea4": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2166.4
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2168.8
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2173.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2178.6
+   }
+  }
+ },
+ "CHEM_62fb1c7e": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2181.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2184.5
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2187.9
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2193.8
+   }
+  }
+ },
+ "PHYS_34999b29": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2197.0
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2202.3
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2208.0
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2215.0
+   }
+  }
+ },
+ "BIO_35c0a3be": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2216.9
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2219.1
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2221.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2223.6
+   }
+  }
+ },
+ "CHEM_edfe2280": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2225.3
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2227.1
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2233.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2241.9
+   }
+  }
+ },
+ "PHYS_0d43d855": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2244.0
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2246.7
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2249.4
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2253.3
+   }
+  }
+ },
+ "BIO_4567f577": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2255.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2258.6
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2261.4
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2266.3
+   }
+  }
+ },
+ "PHYS_f2284fa5": {
+  "gt": "C",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2268.7
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2270.9
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2275.2
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2285.1
+   }
+  }
+ },
+ "BIO_b1df99ec": {
+  "gt": "C",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2288.9
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2294.6
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2299.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2303.5
+   }
+  }
+ },
+ "BGS_3bd7b634": {
+  "gt": "C",
+  "subject": "BGS",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2305.5
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2310.8
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2315.1
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2322.5
+   }
+  }
+ },
+ "BIO_e8e0b337": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2323.9
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2325.8
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2327.7
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2329.7
+   }
+  }
+ },
+ "CHEM_4c94f679": {
+  "gt": "D",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2331.4
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2336.1
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2341.0
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2348.1
+   }
+  }
+ },
+ "BIO_60d93d86": {
+  "gt": "D",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2350.0
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2352.0
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2353.9
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2355.9
+   }
+  }
+ },
+ "PHYS_73274ee1": {
+  "gt": "D",
+  "subject": "Physics",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2358.5
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2362.4
+   },
+   "C": {
+    "raw": "{D}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2366.3
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2368.7
+   }
+  }
+ },
+ "PHYS_668006b3": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "circuit",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2372.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2374.5
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2378.6
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2382.3
+   }
+  }
+ },
+ "PHYS_5e45d5ad": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2384.8
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2388.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2391.4
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2394.7
+   }
+  }
+ },
+ "PHYS_95cc9292": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2396.7
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2399.8
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2402.5
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2405.4
+   }
+  }
+ },
+ "PHYS_849d432b": {
+  "gt": "A",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2408.2
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2411.6
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2415.0
+   },
+   "D": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2418.7
+   }
+  }
+ },
+ "BIO_75deb81b": {
+  "gt": "A",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2422.1
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2426.8
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2429.0
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2431.2
+   }
+  }
+ },
+ "CHEM_483a4d8c": {
+  "gt": "A",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2432.7
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2435.0
+   },
+   "C": {
+    "raw": "{A}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2460.8
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2468.0
+   }
+  }
+ },
+ "CHEM_d579327f": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2469.7
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2471.8
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2474.8
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2478.9
+   }
+  }
+ },
+ "BIO_f0b77518": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2481.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2484.1
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2488.0
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2490.9
+   }
+  }
+ },
+ "PHYS_7335b047": {
+  "gt": "B",
+  "subject": "Physics",
+  "visual_type": "graph",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2493.2
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2495.9
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2500.3
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2505.2
+   }
+  }
+ },
+ "BIO_7e627a70": {
+  "gt": "B",
+  "subject": "Biology",
+  "visual_type": "photo",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2508.0
+   },
+   "B": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2510.6
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2513.2
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2516.1
+   }
+  }
+ },
+ "CHEM_86e0e8cb": {
+  "gt": "B",
+  "subject": "Chemistry",
+  "visual_type": "table",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2519.5
+   },
+   "B": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2522.2
+   },
+   "C": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2531.6
+   },
+   "D": {
+    "raw": "{ঘ}",
+    "pred": "D",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2545.3
+   }
+  }
+ },
+ "CHEM_d004cd5a": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "diagram",
+  "formats": {
+   "A": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2548.1
+   },
+   "B": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2554.8
+   },
+   "C": {
+    "raw": "{C}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2564.4
+   },
+   "D": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2574.4
+   }
+  }
+ },
+ "CHEM_0c944057": {
+  "gt": "C",
+  "subject": "Chemistry",
+  "visual_type": "formula",
+  "formats": {
+   "A": {
+    "raw": "{B}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2576.6
+   },
+   "B": {
+    "raw": "{গ}",
+    "pred": "C",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2580.1
+   },
+   "C": {
+    "raw": "{ক}",
+    "pred": "A",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2583.0
+   },
+   "D": {
+    "raw": "{খ}",
+    "pred": "B",
+    "method": "pattern(80)",
+    "ct": 4,
+    "finish": "stop",
+    "secs": 2585.4
+   }
+  }
+ }
+}

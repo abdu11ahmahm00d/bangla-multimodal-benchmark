@@ -26,6 +26,10 @@ CASES = [
     ('1', 'A'), ('2', 'B'), ('১', 'A'), ('২', 'B'), ('৩', 'C'), ('৪', 'D'),
     # --- markup
     ('\\boxed{B}', 'B'), ('\\textbf{খ}', 'B'),
+    # --- double curly braces (the Split-MM prompt's requested format)
+    ('{{C}}', 'C'), ('সঠিক উত্তর: {{A}}', 'A'),
+    ('প্রশ্নের উত্তর হলো: {{খ}}', 'B'), ('answer is {{ D }}', 'D'),
+    ('Pick {{B}}; {{Z}} is only an example', 'B'),
     # --- leading answer then explanation
     ('D, কারণ বক্ষপিঞ্জর সংকুচিত হয়।', 'D'),
     ('B - because the ribcage expands', 'B'),

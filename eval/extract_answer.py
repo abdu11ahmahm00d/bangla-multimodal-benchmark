@@ -30,6 +30,8 @@ OPT = 'ABCD'
 # Highest-trust patterns first. A labelled answer ("উত্তর: গ") beats a bare
 # letter, because a bare letter in a long explanation is usually incidental.
 _PATTERNS = [
+    # double curly braces: the format the Split-MM prompt asks for ({{C}})
+    (r'\{\{\s*([ক-হ1-4ABCD])\s*\}\}', 100),
     # explicit label, then the answer
     (r'(?:উত্তর|উত্তরঃ|উত্তর\s*:|উত্তর\s*[-:]\s*|উত্তর\s*হলো|উত্তর\s*হল)\s*[ঃ:\-]?\s*'
      r'[\(\[\{{<]?\s*([ক-হ1-4ABCD])\s*[\)\]\}}>]?\s*[\.\,\:\s]?$', 100),

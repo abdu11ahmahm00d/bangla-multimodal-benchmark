@@ -6,9 +6,10 @@ it measures whether a model's failures come from reading text, understanding
 the figure, or handling the two interleaved in one image.
 
   A  Text-only          question + options as plain text, NO image
-  B  Text-in-image-MM   question + options rendered as pixels, figure below
+  B  Text-in-image-MM   question + options rendered as pixels, NO figure
   C  Split-MM           question as text, figure as a separate file
-  D  Integrated-MM      question text wrapping AROUND the figure in one image
+  D  Integrated-MM      question text wrapping AROUND the figure in one image,
+                        figure at native source pixel width
 
 C is what we already store. This script generates A, B and D.
 
@@ -38,13 +39,15 @@ renders ক্ষ as one glyph. Do not rewrite this in PIL.
 """
 import json, os, sys, io, time, html, base64
 from collections import Counter
+from PIL import Image
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 from playwright.sync_api import sync_playwright
 
 ROOT = r'C:\Users\YourName\Documents\3rd_paper'
 MASTER = os.path.join(ROOT, r'pipeline\out\master.json')
-OUT = os.path.join(ROOT, 'formats')
+OUT = os.environ.get('FORMATS_OUT', os.path.join(ROOT, 'formats'))
+CONTENT_W = 1000 - 64  # body width 1000 minus 32px padding on each side
 FONT_LATIN = os.path.join(ROOT, r'fonts\NotoSans-Regular.ttf')
 FONT_BN = os.path.join(ROOT, r'fonts\NotoSansBengali-Regular.ttf')
 
@@ -89,12 +92,13 @@ ol{list-style:none}
 li{font-size:15.5px;margin:2px 0}
 .figwrap{text-align:center}
 .figwrap img{max-width:100%;height:auto}
-/* Integrated-MM only. The figure floats right and the question plus options
-   flow around it, so text and visual genuinely interleave in one image --
-   which is what makes this format harder and is the whole point of the
-   experiment. Splitting the text into its own column and clearing below the
-   figure would just be format B with different padding. */
-.interleaved .figwrap{float:right;width:42%;margin:0 0 12px 22px}
+/* Integrated-MM only. The figure floats right at its native source pixel
+   width and the question plus options flow around it, so text and visual
+   genuinely interleave in one image -- which is what makes this format
+   harder and is the whole point of the experiment. No width cap: shrinking
+   the figure would change what the model sees. */
+.interleaved .figwrap{float:right;margin:0 0 12px 22px}
+.interleaved .figwrap img{display:block;max-width:none;height:auto}
 """
 
 CHROME = os.path.expanduser(
@@ -133,14 +137,20 @@ def block(r):
             f'<ol class="opts">{items}</ol>')
 
 
-def img_tag(r):
+def img_tag(r, width=None, content_w=CONTENT_W):
     b64 = base64.b64encode(open(r['img'], 'rb').read()).decode()
+    if width is not None:
+        ml = 22 if width + 22 <= content_w else 0
+        return (f'<div class="figwrap" style="width:{width}px;margin-left:{ml}px">'
+                f'<img style="width:{width}px;max-width:none;height:auto" '
+                f'src="data:image/png;base64,{b64}"></div>')
     return (f'<div class="figwrap"><img src="data:image/png;base64,{b64}"></div>')
 
 
-def page(inner, cls=''):
+def page(inner, cls='', page_w=1000):
+    extra = '' if page_w == 1000 else f'body{{width:{page_w}px}}'
     return (f'<!DOCTYPE html><html lang="bn"><head><meta charset="utf-8">'
-            f'<style>{font_stack()}{STYLE}</style></head>'
+            f'<style>{font_stack()}{STYLE}{extra}</style></head>'
             f'<body class="{cls}">{HIDE_ANSWER}{inner}</body></html>')
 
 
@@ -160,6 +170,10 @@ def shoot(pg, doc, out, width=1000):
     pg.set_viewport_size({'width': width, 'height': max(80, min(h + 4, 4000))})
     pg.wait_for_timeout(20)
     pg.screenshot(path=out, full_page=True)
+    fig_w = pg.evaluate(
+        "(() => {const i=document.querySelector('img');"
+        " return i ? i.getBoundingClientRect().width : null})()")
+    return fig_w
 
 
 def text_only(r):
@@ -168,7 +182,18 @@ def text_only(r):
     return '\n'.join(lines) + '\n'
 
 
+def _load(name, default):
+    p = os.path.join(OUT, name)
+    if os.path.exists(p):
+        return json.load(open(p, encoding='utf-8'))
+    return default
+
+
 man, done = [], Counter()
+b_heights, d_widths, d_widened = [], [], []
+d_rendered = {w['id']: w['rendered_width']
+              for w in _load('D_figure_widths.json', [])}
+old_b = {x['id']: x for x in _load('B_heights.json', [])}
 t0 = time.time()
 with sync_playwright() as p:
     browser = launch(p)
@@ -184,24 +209,49 @@ with sync_playwright() as p:
                'ground_truth_bn': BAN[r['ground_truth']],
                'image_source': r['img']}
 
-        # D — Integrated-MM: text wraps around a floated figure. The figure must
-        # come FIRST in the DOM; a float only affects content after it, so
-        # putting it last just drops it below the text and this becomes
-        # format B with different padding.
+        # D — Integrated-MM: text wraps around a floated figure at native
+        # source pixel width. The figure must come FIRST in the DOM; a float
+        # only affects content after it, so putting it last just drops it below
+        # the text. A source wider than the content column is not resized: the
+        # page is widened to source_width + 64 + 260 so the figure keeps its
+        # native width and a 260px text column still wraps beside it. Widened
+        # ids are recorded in D_native_width_widened.json.
+        src_w = Image.open(r['img']).size[0]
         f = os.path.join(OUT, 'integrated_mm', rid + '.png')
+        page_w = src_w + 64 + 260 if src_w > CONTENT_W else 1000
+        if page_w != 1000:
+            d_widened.append({'id': rid, 'source_width': src_w,
+                              'page_width': page_w})
         if not os.path.exists(f):
-            shoot(page_, page(img_tag(r) + block(r), 'interleaved'), f)
+            rw = shoot(page_, page(img_tag(r, src_w, page_w - 64) + block(r),
+                                   'interleaved', page_w), f, width=page_w)
+        else:
+            rw = d_rendered.get(rid)
+        rw = float(rw) if rw is not None else float('nan')
+        d_rendered[rid] = rw
+        d_widths.append({'id': rid, 'source_width': src_w,
+                         'rendered_width': rw})
         row['integrated_mm'] = os.path.relpath(f, ROOT).replace('\\', '/')
         done['D'] += 1
 
-        # B — Text-in-image-MM: text as pixels, figure BELOW, strictly
-        # sequential. This is the control for D: same pixels, same font, but
-        # no interleave. Putting the figure first here would make B another
-        # interleave variant and quietly destroy the contrast the experiment
-        # depends on.
+        # B — Text-in-image-MM: question + options as pixels only, NO figure.
+        # Text only, no img_tag, no base64, no <img>.
         f = os.path.join(OUT, 'text_in_image_mm', rid + '.png')
         if not os.path.exists(f):
-            shoot(page_, page(block(r) + img_tag(r)), f)
+            shoot(page_, page(block(r)), f)
+            b_height = Image.open(f).size[1]
+            ref_h = shoot(page_, page(block(r)),
+                          os.path.join(OUT, '_b_ref_tmp.png'))
+            ref_h = Image.open(os.path.join(OUT, '_b_ref_tmp.png')).size[1]
+            try:
+                os.remove(os.path.join(OUT, '_b_ref_tmp.png'))
+            except OSError:
+                pass
+        else:
+            b_height = Image.open(f).size[1]
+            ref_h = old_b.get(rid, {}).get('text_only_height', b_height)
+        b_heights.append({'id': rid, 'b_height': b_height,
+                          'text_only_height': ref_h})
         row['text_in_image_mm'] = os.path.relpath(f, ROOT).replace('\\', '/')
         done['B'] += 1
 
@@ -221,11 +271,36 @@ with sync_playwright() as p:
                   flush=True)
             json.dump(man, open(os.path.join(OUT, 'manifest.json'), 'w',
                                 encoding='utf-8'), ensure_ascii=False, indent=1)
+            json.dump(b_heights, open(os.path.join(OUT, 'B_heights.json'), 'w',
+                                      encoding='utf-8'), indent=1)
+            json.dump(d_widths, open(os.path.join(OUT, 'D_figure_widths.json'),
+                                     'w', encoding='utf-8'), indent=1)
+            json.dump(d_widened, open(os.path.join(OUT, 'D_native_width_widened.json'),
+                                     'w', encoding='utf-8'), indent=1)
+            json.dump({'total': len(records), 'done': i, 'done_counts': dict(done),
+                       's_per_item': round(el / i, 3),
+                       'eta_min': round((len(records) - i) * el / i / 60, 1),
+                       'widened': len(d_widened),
+                       'timestamp': time.strftime('%Y-%m-%dT%H:%M:%S')},
+                      open(os.path.join(OUT, 'REBUILD_T001.json'), 'w',
+                           encoding='utf-8'), indent=1)
 
     browser.close()
 
 json.dump(man, open(os.path.join(OUT, 'manifest.json'), 'w', encoding='utf-8'),
           ensure_ascii=False, indent=1)
+json.dump(b_heights, open(os.path.join(OUT, 'B_heights.json'), 'w',
+                          encoding='utf-8'), indent=1)
+json.dump(d_widths, open(os.path.join(OUT, 'D_figure_widths.json'), 'w',
+                         encoding='utf-8'), indent=1)
+json.dump(d_widened, open(os.path.join(OUT, 'D_native_width_widened.json'), 'w',
+                         encoding='utf-8'), indent=1)
+json.dump({'total': len(records), 'done': len(records),
+           'done_counts': dict(done), 's_per_item': round((time.time()-t0)/len(records), 3),
+           'eta_min': 0.0, 'widened': len(d_widened),
+           'timestamp': time.strftime('%Y-%m-%dT%H:%M:%S')},
+          open(os.path.join(OUT, 'REBUILD_T001.json'), 'w', encoding='utf-8'),
+          indent=1)
 
 print(f'\ncomplete in {time.time()-t0:.0f}s')
 for k in 'ABD':

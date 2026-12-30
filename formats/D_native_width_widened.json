@@ -1,0 +1,877 @@
+[
+ {
+  "id": "BIO_39950d89",
+  "source_width": 985,
+  "page_width": 1309
+ },
+ {
+  "id": "BIO_e8d5dbde",
+  "source_width": 985,
+  "page_width": 1309
+ },
+ {
+  "id": "BIO_b2ec5092",
+  "source_width": 985,
+  "page_width": 1309
+ },
+ {
+  "id": "BIO_ce0b36f6",
+  "source_width": 985,
+  "page_width": 1309
+ },
+ {
+  "id": "BIO_3ec472ac",
+  "source_width": 985,
+  "page_width": 1309
+ },
+ {
+  "id": "BIO_821e77ce",
+  "source_width": 985,
+  "page_width": 1309
+ },
+ {
+  "id": "CHEM_356a178a",
+  "source_width": 1002,
+  "page_width": 1326
+ },
+ {
+  "id": "CHEM_d7bc77c9",
+  "source_width": 1002,
+  "page_width": 1326
+ },
+ {
+  "id": "CHEM_5de36dd4",
+  "source_width": 1002,
+  "page_width": 1326
+ },
+ {
+  "id": "CHEM_51f260e0",
+  "source_width": 1002,
+  "page_width": 1326
+ },
+ {
+  "id": "CHEM_6255e14c",
+  "source_width": 1002,
+  "page_width": 1326
+ },
+ {
+  "id": "CHEM_9cb53bc5",
+  "source_width": 1088,
+  "page_width": 1412
+ },
+ {
+  "id": "CHEM_48a391d7",
+  "source_width": 1088,
+  "page_width": 1412
+ },
+ {
+  "id": "CHEM_d1cba6db",
+  "source_width": 1088,
+  "page_width": 1412
+ },
+ {
+  "id": "CHEM_74858b2a",
+  "source_width": 1088,
+  "page_width": 1412
+ },
+ {
+  "id": "CHEM_b5cad581",
+  "source_width": 1088,
+  "page_width": 1412
+ },
+ {
+  "id": "CHEM_a7cb3ea4",
+  "source_width": 956,
+  "page_width": 1280
+ },
+ {
+  "id": "CHEM_ece88fd2",
+  "source_width": 956,
+  "page_width": 1280
+ },
+ {
+  "id": "CHEM_33f182f5",
+  "source_width": 956,
+  "page_width": 1280
+ },
+ {
+  "id": "CHEM_49acaf28",
+  "source_width": 956,
+  "page_width": 1280
+ },
+ {
+  "id": "CHEM_c1197f6d",
+  "source_width": 956,
+  "page_width": 1280
+ },
+ {
+  "id": "CHEM_13b238a0",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_f7a1d9a4",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_edfe2280",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_483a4d8c",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_cceea91a",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_b96a6f85",
+  "source_width": 1051,
+  "page_width": 1375
+ },
+ {
+  "id": "CHEM_ad691ad1",
+  "source_width": 1051,
+  "page_width": 1375
+ },
+ {
+  "id": "CHEM_28d476c9",
+  "source_width": 1051,
+  "page_width": 1375
+ },
+ {
+  "id": "CHEM_ad4f49d0",
+  "source_width": 1051,
+  "page_width": 1375
+ },
+ {
+  "id": "CHEM_a50f39c9",
+  "source_width": 1051,
+  "page_width": 1375
+ },
+ {
+  "id": "CHEM_6ff5d275",
+  "source_width": 959,
+  "page_width": 1283
+ },
+ {
+  "id": "CHEM_db483839",
+  "source_width": 959,
+  "page_width": 1283
+ },
+ {
+  "id": "CHEM_0bda6403",
+  "source_width": 959,
+  "page_width": 1283
+ },
+ {
+  "id": "CHEM_27ff70cd",
+  "source_width": 949,
+  "page_width": 1273
+ },
+ {
+  "id": "CHEM_f5c67ca2",
+  "source_width": 949,
+  "page_width": 1273
+ },
+ {
+  "id": "CHEM_63d18036",
+  "source_width": 949,
+  "page_width": 1273
+ },
+ {
+  "id": "CHEM_17d283f2",
+  "source_width": 994,
+  "page_width": 1318
+ },
+ {
+  "id": "CHEM_a2f65910",
+  "source_width": 994,
+  "page_width": 1318
+ },
+ {
+  "id": "CHEM_5fd76bf9",
+  "source_width": 994,
+  "page_width": 1318
+ },
+ {
+  "id": "CHEM_3ad242b1",
+  "source_width": 994,
+  "page_width": 1318
+ },
+ {
+  "id": "CHEM_e74655d1",
+  "source_width": 994,
+  "page_width": 1318
+ },
+ {
+  "id": "CHEM_93a9eefa",
+  "source_width": 1053,
+  "page_width": 1377
+ },
+ {
+  "id": "CHEM_9fcb2d43",
+  "source_width": 1053,
+  "page_width": 1377
+ },
+ {
+  "id": "CHEM_78015632",
+  "source_width": 1053,
+  "page_width": 1377
+ },
+ {
+  "id": "CHEM_d640b1f1",
+  "source_width": 1053,
+  "page_width": 1377
+ },
+ {
+  "id": "CHEM_8afa4e56",
+  "source_width": 1053,
+  "page_width": 1377
+ },
+ {
+  "id": "CHEM_25d8f33c",
+  "source_width": 1216,
+  "page_width": 1540
+ },
+ {
+  "id": "CHEM_45493762",
+  "source_width": 1216,
+  "page_width": 1540
+ },
+ {
+  "id": "CHEM_de9ea2b8",
+  "source_width": 1216,
+  "page_width": 1540
+ },
+ {
+  "id": "CHEM_819076c3",
+  "source_width": 1216,
+  "page_width": 1540
+ },
+ {
+  "id": "CHEM_00d887f3",
+  "source_width": 1216,
+  "page_width": 1540
+ },
+ {
+  "id": "CHEM_04bc56c8",
+  "source_width": 1216,
+  "page_width": 1540
+ },
+ {
+  "id": "CHEM_628704b1",
+  "source_width": 1216,
+  "page_width": 1540
+ },
+ {
+  "id": "CHEM_cabc320a",
+  "source_width": 1155,
+  "page_width": 1479
+ },
+ {
+  "id": "CHEM_29576133",
+  "source_width": 1155,
+  "page_width": 1479
+ },
+ {
+  "id": "CHEM_6b5a323b",
+  "source_width": 1155,
+  "page_width": 1479
+ },
+ {
+  "id": "CHEM_0d1ab1a4",
+  "source_width": 1155,
+  "page_width": 1479
+ },
+ {
+  "id": "CHEM_2669bef0",
+  "source_width": 1155,
+  "page_width": 1479
+ },
+ {
+  "id": "CHEM_a784a671",
+  "source_width": 1032,
+  "page_width": 1356
+ },
+ {
+  "id": "CHEM_5d39bc64",
+  "source_width": 1032,
+  "page_width": 1356
+ },
+ {
+  "id": "CHEM_df62099e",
+  "source_width": 1032,
+  "page_width": 1356
+ },
+ {
+  "id": "CHEM_d5299c61",
+  "source_width": 1074,
+  "page_width": 1398
+ },
+ {
+  "id": "CHEM_41a78455",
+  "source_width": 1074,
+  "page_width": 1398
+ },
+ {
+  "id": "CHEM_ed330621",
+  "source_width": 1074,
+  "page_width": 1398
+ },
+ {
+  "id": "CHEM_9d02f431",
+  "source_width": 1074,
+  "page_width": 1398
+ },
+ {
+  "id": "CHEM_8a79ec53",
+  "source_width": 1074,
+  "page_width": 1398
+ },
+ {
+  "id": "CHEM_3dff542c",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_36da4da1",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_ede3be1b",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_3255d2bf",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_026e0875",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_9bcf3a03",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_5163cf33",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_e93bb562",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_cbcb8789",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_224edb1a",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_cff33729",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_fc012534",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_63469f05",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_acbe8016",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_c9f322f3",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_62cc9bc6",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_5102f9b4",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_402f75c6",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_3382a98a",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_d577e7ae",
+  "source_width": 1220,
+  "page_width": 1544
+ },
+ {
+  "id": "CHEM_8ee88023",
+  "source_width": 958,
+  "page_width": 1282
+ },
+ {
+  "id": "CHEM_87692c05",
+  "source_width": 958,
+  "page_width": 1282
+ },
+ {
+  "id": "CHEM_e3286034",
+  "source_width": 958,
+  "page_width": 1282
+ },
+ {
+  "id": "CHEM_df74a6c0",
+  "source_width": 958,
+  "page_width": 1282
+ },
+ {
+  "id": "CHEM_7da35a4b",
+  "source_width": 958,
+  "page_width": 1282
+ },
+ {
+  "id": "CHEM_ed9c0c70",
+  "source_width": 958,
+  "page_width": 1282
+ },
+ {
+  "id": "CHEM_ac20c173",
+  "source_width": 958,
+  "page_width": 1282
+ },
+ {
+  "id": "CHEM_eb16e79f",
+  "source_width": 958,
+  "page_width": 1282
+ },
+ {
+  "id": "CHEM_0cfbfcc4",
+  "source_width": 958,
+  "page_width": 1282
+ },
+ {
+  "id": "CHEM_e8fd41ea",
+  "source_width": 958,
+  "page_width": 1282
+ },
+ {
+  "id": "CHEM_b0dc567a",
+  "source_width": 1056,
+  "page_width": 1380
+ },
+ {
+  "id": "CHEM_a52b945b",
+  "source_width": 1056,
+  "page_width": 1380
+ },
+ {
+  "id": "CHEM_14c46ff5",
+  "source_width": 1056,
+  "page_width": 1380
+ },
+ {
+  "id": "CHEM_23ed65cf",
+  "source_width": 1056,
+  "page_width": 1380
+ },
+ {
+  "id": "CHEM_55f2b3cb",
+  "source_width": 1056,
+  "page_width": 1380
+ },
+ {
+  "id": "CHEM_6d124a7b",
+  "source_width": 1056,
+  "page_width": 1380
+ },
+ {
+  "id": "CHEM_62fb1c7e",
+  "source_width": 1056,
+  "page_width": 1380
+ },
+ {
+  "id": "CHEM_b3cd737d",
+  "source_width": 1056,
+  "page_width": 1380
+ },
+ {
+  "id": "CHEM_0bdf7cc4",
+  "source_width": 1056,
+  "page_width": 1380
+ },
+ {
+  "id": "CHEM_32112c32",
+  "source_width": 1056,
+  "page_width": 1380
+ },
+ {
+  "id": "CHEM_d3ee2270",
+  "source_width": 1284,
+  "page_width": 1608
+ },
+ {
+  "id": "CHEM_680a3117",
+  "source_width": 1284,
+  "page_width": 1608
+ },
+ {
+  "id": "CHEM_6952c894",
+  "source_width": 1284,
+  "page_width": 1608
+ },
+ {
+  "id": "CHEM_71e00cf0",
+  "source_width": 1284,
+  "page_width": 1608
+ },
+ {
+  "id": "CHEM_96851951",
+  "source_width": 1284,
+  "page_width": 1608
+ },
+ {
+  "id": "CHEM_ec56477d",
+  "source_width": 1284,
+  "page_width": 1608
+ },
+ {
+  "id": "CHEM_1ea2df3d",
+  "source_width": 1284,
+  "page_width": 1608
+ },
+ {
+  "id": "CHEM_d7212121",
+  "source_width": 1006,
+  "page_width": 1330
+ },
+ {
+  "id": "CHEM_1405a562",
+  "source_width": 1006,
+  "page_width": 1330
+ },
+ {
+  "id": "CHEM_ebe138d8",
+  "source_width": 1006,
+  "page_width": 1330
+ },
+ {
+  "id": "CHEM_0a6046d6",
+  "source_width": 1006,
+  "page_width": 1330
+ },
+ {
+  "id": "CHEM_1be05668",
+  "source_width": 1006,
+  "page_width": 1330
+ },
+ {
+  "id": "CHEM_ea3a9b72",
+  "source_width": 1006,
+  "page_width": 1330
+ },
+ {
+  "id": "CHEM_a7431767",
+  "source_width": 1006,
+  "page_width": 1330
+ },
+ {
+  "id": "CHEM_dbb12512",
+  "source_width": 1006,
+  "page_width": 1330
+ },
+ {
+  "id": "CHEM_5c606e7c",
+  "source_width": 1006,
+  "page_width": 1330
+ },
+ {
+  "id": "CHEM_7e1e5c69",
+  "source_width": 1006,
+  "page_width": 1330
+ },
+ {
+  "id": "CHEM_e137c81f",
+  "source_width": 1170,
+  "page_width": 1494
+ },
+ {
+  "id": "CHEM_8a67f159",
+  "source_width": 1170,
+  "page_width": 1494
+ },
+ {
+  "id": "CHEM_076aaefe",
+  "source_width": 1170,
+  "page_width": 1494
+ },
+ {
+  "id": "CHEM_0f0cf1fd",
+  "source_width": 1170,
+  "page_width": 1494
+ },
+ {
+  "id": "CHEM_06caf3a8",
+  "source_width": 1170,
+  "page_width": 1494
+ },
+ {
+  "id": "CHEM_285c25d8",
+  "source_width": 1170,
+  "page_width": 1494
+ },
+ {
+  "id": "CHEM_d1691931",
+  "source_width": 1170,
+  "page_width": 1494
+ },
+ {
+  "id": "CHEM_86e0e8cb",
+  "source_width": 1170,
+  "page_width": 1494
+ },
+ {
+  "id": "CHEM_cb483098",
+  "source_width": 1170,
+  "page_width": 1494
+ },
+ {
+  "id": "CHEM_e04ea2c5",
+  "source_width": 1170,
+  "page_width": 1494
+ },
+ {
+  "id": "CHEM_1d707955",
+  "source_width": 942,
+  "page_width": 1266
+ },
+ {
+  "id": "CHEM_29530fa3",
+  "source_width": 942,
+  "page_width": 1266
+ },
+ {
+  "id": "CHEM_ce1f3d94",
+  "source_width": 942,
+  "page_width": 1266
+ },
+ {
+  "id": "CHEM_a36bf11f",
+  "source_width": 942,
+  "page_width": 1266
+ },
+ {
+  "id": "CHEM_aaab39d2",
+  "source_width": 942,
+  "page_width": 1266
+ },
+ {
+  "id": "CHEM_b5945192",
+  "source_width": 942,
+  "page_width": 1266
+ },
+ {
+  "id": "CHEM_84a6cabb",
+  "source_width": 942,
+  "page_width": 1266
+ },
+ {
+  "id": "CHEM_c8197f80",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_87c7e47a",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_1619fd77",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_c290896d",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_bfec3331",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_4b32e805",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_84c39830",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_44360ceb",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_fd29a669",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_cfad40a4",
+  "source_width": 1134,
+  "page_width": 1458
+ },
+ {
+  "id": "CHEM_72875a5d",
+  "source_width": 970,
+  "page_width": 1294
+ },
+ {
+  "id": "CHEM_6a5d6bb9",
+  "source_width": 970,
+  "page_width": 1294
+ },
+ {
+  "id": "CHEM_c6a981ab",
+  "source_width": 970,
+  "page_width": 1294
+ },
+ {
+  "id": "CHEM_5871e3b1",
+  "source_width": 1104,
+  "page_width": 1428
+ },
+ {
+  "id": "CHEM_6178c8c9",
+  "source_width": 1104,
+  "page_width": 1428
+ },
+ {
+  "id": "CHEM_18f160c7",
+  "source_width": 1130,
+  "page_width": 1454
+ },
+ {
+  "id": "CHEM_7445a3f2",
+  "source_width": 1130,
+  "page_width": 1454
+ },
+ {
+  "id": "CHEM_25881b91",
+  "source_width": 1130,
+  "page_width": 1454
+ },
+ {
+  "id": "CHEM_11e9ec41",
+  "source_width": 1130,
+  "page_width": 1454
+ },
+ {
+  "id": "CHEM_a2e47fc8",
+  "source_width": 1130,
+  "page_width": 1454
+ },
+ {
+  "id": "CHEM_3b61f6c3",
+  "source_width": 1060,
+  "page_width": 1384
+ },
+ {
+  "id": "CHEM_c2862d0a",
+  "source_width": 1060,
+  "page_width": 1384
+ },
+ {
+  "id": "CHEM_f508bfc1",
+  "source_width": 1060,
+  "page_width": 1384
+ },
+ {
+  "id": "CHEM_0f4aa4e3",
+  "source_width": 1060,
+  "page_width": 1384
+ },
+ {
+  "id": "CHEM_28efd77e",
+  "source_width": 1770,
+  "page_width": 2094
+ },
+ {
+  "id": "CHEM_0de55b44",
+  "source_width": 1770,
+  "page_width": 2094
+ },
+ {
+  "id": "CHEM_f40906b0",
+  "source_width": 1770,
+  "page_width": 2094
+ },
+ {
+  "id": "CHEM_6dd8f029",
+  "source_width": 1770,
+  "page_width": 2094
+ },
+ {
+  "id": "CHEM_1cdccdad",
+  "source_width": 946,
+  "page_width": 1270
+ },
+ {
+  "id": "CHEM_28ffeb92",
+  "source_width": 946,
+  "page_width": 1270
+ },
+ {
+  "id": "CHEM_8895ef4e",
+  "source_width": 946,
+  "page_width": 1270
+ },
+ {
+  "id": "CHEM_5865f152",
+  "source_width": 946,
+  "page_width": 1270
+ },
+ {
+  "id": "CHEM_5457c225",
+  "source_width": 946,
+  "page_width": 1270
+ },
+ {
+  "id": "CHEM_c8b0193c",
+  "source_width": 946,
+  "page_width": 1270
+ }
+]

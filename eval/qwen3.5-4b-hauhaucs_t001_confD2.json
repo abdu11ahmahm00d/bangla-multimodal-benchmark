@@ -1,0 +1,2002 @@
+{
+ "PHYS_64eb1d83": {
+  "pred": "D",
+  "conf": 0,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "০",
+  "ct": 3,
+  "finish": "stop",
+  "secs": 1.04
+ },
+ "CHEM_c55a2eea": {
+  "pred": "A",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.07
+ },
+ "BIO_3dbaf513": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.34
+ },
+ "PHYS_e04af0a9": {
+  "pred": "B",
+  "conf": 100,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.14
+ },
+ "PHYS_7320701d": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.12
+ },
+ "BIO_ad6acbd9": {
+  "pred": "D",
+  "conf": 0,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "০",
+  "ct": 3,
+  "finish": "stop",
+  "secs": 2.81
+ },
+ "PHYS_b2f7aa8d": {
+  "pred": "C",
+  "conf": 80,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.21
+ },
+ "CHEM_e00e8a8c": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.35
+ },
+ "BIO_823ed736": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.28
+ },
+ "CHEM_1b59fd25": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.04
+ },
+ "PHYS_3cc51c1b": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.67
+ },
+ "BIO_a000078f": {
+  "pred": "C",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.46
+ },
+ "CHEM_25d8f33c": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.3
+ },
+ "CHEM_d413e0b0": {
+  "pred": "D",
+  "conf": 95,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.88
+ },
+ "BIO_0ed3fe13": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.36
+ },
+ "CHEM_6ca2ccf8": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.21
+ },
+ "PHYS_3f821da6": {
+  "pred": "B",
+  "conf": 100,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.77
+ },
+ "BIO_bbece589": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.45
+ },
+ "CHEM_7f46d08f": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.9
+ },
+ "BIO_abb80858": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.79
+ },
+ "BIO_ab0d5e7f": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.58
+ },
+ "BIO_fee5dfb9": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.51
+ },
+ "PHYS_87dc03e3": {
+  "pred": "D",
+  "conf": 100,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.66
+ },
+ "BIO_68ee48f3": {
+  "pred": "D",
+  "conf": 95,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.24
+ },
+ "CHEM_434a8572": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.04
+ },
+ "PHYS_4a471c21": {
+  "pred": "A",
+  "conf": 75,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৭৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.98
+ },
+ "BIO_9ac3d836": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.15
+ },
+ "BIO_ab17bd9d": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.18
+ },
+ "PHYS_7bd314a4": {
+  "pred": "A",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.68
+ },
+ "PHYS_8c27284e": {
+  "pred": "A",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.07
+ },
+ "BIO_5787a7e8": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.68
+ },
+ "CHEM_076aaefe": {
+  "pred": "A",
+  "conf": 80,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 10.64
+ },
+ "PHYS_2e65764d": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.18
+ },
+ "CHEM_a20c4414": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.08
+ },
+ "PHYS_d867e4b0": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.65
+ },
+ "BIO_7ce7e2da": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.33
+ },
+ "CHEM_eb3fd60a": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.56
+ },
+ "PHYS_e237608e": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.35
+ },
+ "PHYS_d30e2189": {
+  "pred": "C",
+  "conf": 100,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.3
+ },
+ "PHYS_22b920d8": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.29
+ },
+ "BIO_f7d59a66": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.39
+ },
+ "CHEM_db483839": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.33
+ },
+ "BIO_710b4d4d": {
+  "pred": "D",
+  "conf": 99,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯৯",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.11
+ },
+ "BIO_184b05bb": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.41
+ },
+ "PHYS_3a2c0371": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.84
+ },
+ "BIO_99f29bf7": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.01
+ },
+ "CHEM_5fd17b70": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 10.23
+ },
+ "PHYS_ddf9e301": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.73
+ },
+ "PHYS_23bf668b": {
+  "pred": "A",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.0
+ },
+ "PHYS_968bda3d": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.86
+ },
+ "PHYS_21f2e967": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.22
+ },
+ "BIO_5271d37e": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.85
+ },
+ "PHYS_cac7efd0": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.06
+ },
+ "BIO_ebe21593": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.33
+ },
+ "PHYS_59ef7dd4": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.86
+ },
+ "PHYS_3fb79454": {
+  "pred": "B",
+  "conf": 100,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.52
+ },
+ "BIO_2052e86f": {
+  "pred": "A",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.56
+ },
+ "CHEM_322f21ac": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 8.23
+ },
+ "CHEM_356a178a": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.17
+ },
+ "CHEM_f131ae39": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.21
+ },
+ "PHYS_d1840bfc": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.48
+ },
+ "BIO_bf76d95b": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 7.53
+ },
+ "PHYS_41788bf0": {
+  "pred": "D",
+  "conf": 92,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯২",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.91
+ },
+ "BIO_478acc7d": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.74
+ },
+ "BIO_0ed7a63f": {
+  "pred": "D",
+  "conf": 95,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.62
+ },
+ "BIO_f0320be8": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.89
+ },
+ "BIO_3ef05f2b": {
+  "pred": "B",
+  "conf": 92,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯২",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.37
+ },
+ "PHYS_d35a969a": {
+  "pred": "C",
+  "conf": 100,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.6
+ },
+ "PHYS_b92a40d9": {
+  "pred": "D",
+  "conf": 0,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "০",
+  "ct": 3,
+  "finish": "stop",
+  "secs": 5.69
+ },
+ "PHYS_6cc8f55a": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.28
+ },
+ "PHYS_b5f3346a": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.24
+ },
+ "BGS_c809c00c": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.51
+ },
+ "BGS_69b47399": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.93
+ },
+ "CHEM_8a796a90": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.85
+ },
+ "PHYS_08fa40f4": {
+  "pred": "B",
+  "conf": 85,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.86
+ },
+ "PHYS_758565d3": {
+  "pred": "D",
+  "conf": 100,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.08
+ },
+ "BIO_7d4cbc7b": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.58
+ },
+ "BIO_09eaa46d": {
+  "pred": "A",
+  "conf": 97,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৭",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.58
+ },
+ "BIO_3a93cdec": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.3
+ },
+ "PHYS_bbe87d2d": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.78
+ },
+ "PHYS_cc99641c": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.2
+ },
+ "BIO_8caecc66": {
+  "pred": "C",
+  "conf": 95,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.29
+ },
+ "BIO_f75f8be1": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.21
+ },
+ "BIO_601a6b49": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.89
+ },
+ "CHEM_99341cb9": {
+  "pred": "D",
+  "conf": 100,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.58
+ },
+ "BIO_7ad44080": {
+  "pred": "D",
+  "conf": 95,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.3
+ },
+ "BIO_a63dca3e": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.57
+ },
+ "PHYS_680ed774": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.89
+ },
+ "BIO_2788dee2": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.04
+ },
+ "CHEM_2946817f": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.06
+ },
+ "PHYS_97d0afd4": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.33
+ },
+ "BIO_4cb57e90": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.27
+ },
+ "CHEM_285c25d8": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 13.43
+ },
+ "BIO_17867832": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.09
+ },
+ "CHEM_097a3a0d": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.58
+ },
+ "PHYS_c7802a80": {
+  "pred": "A",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.51
+ },
+ "BGS_5e55af63": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.67
+ },
+ "CHEM_d1cba6db": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.33
+ },
+ "CHEM_5688e2d0": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.38
+ },
+ "CHEM_ccc430fc": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.83
+ },
+ "PHYS_86aa5445": {
+  "pred": "C",
+  "conf": 100,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.48
+ },
+ "CHEM_25e7b133": {
+  "pred": "C",
+  "conf": 95,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.65
+ },
+ "BIO_242b2c27": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.41
+ },
+ "BIO_55d67a7e": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.47
+ },
+ "PHYS_25fc0cba": {
+  "pred": "D",
+  "conf": 100,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.03
+ },
+ "CHEM_0374bb61": {
+  "pred": "D",
+  "conf": 95,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.04
+ },
+ "BGS_a2e36734": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.86
+ },
+ "PHYS_69485c27": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.65
+ },
+ "CHEM_dbb12512": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 9.34
+ },
+ "CHEM_630e8893": {
+  "pred": "A",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.23
+ },
+ "PHYS_2984caea": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.04
+ },
+ "BIO_ded16c20": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.37
+ },
+ "PHYS_e8238502": {
+  "pred": "D",
+  "conf": 98,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৮",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.61
+ },
+ "BIO_a839e90f": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.75
+ },
+ "CHEM_89a48510": {
+  "pred": "A",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.97
+ },
+ "PHYS_770a6b25": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.46
+ },
+ "BIO_38757545": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.77
+ },
+ "BIO_0ca4c6ba": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.3
+ },
+ "CHEM_0d3bb50b": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.0
+ },
+ "CHEM_f9becdde": {
+  "pred": "A",
+  "conf": 80,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.12
+ },
+ "PHYS_a35c067e": {
+  "pred": "C",
+  "conf": 75,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৭৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 8.54
+ },
+ "CHEM_6f440851": {
+  "pred": "C",
+  "conf": 95,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.55
+ },
+ "CHEM_48e13b39": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.92
+ },
+ "BIO_ee478474": {
+  "pred": "D",
+  "conf": 100,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.12
+ },
+ "BIO_947f0224": {
+  "pred": "D",
+  "conf": 100,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 1.97
+ },
+ "BIO_6b1f95c0": {
+  "pred": "D",
+  "conf": 100,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.11
+ },
+ "PHYS_4c4a83b5": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.56
+ },
+ "PHYS_f32286b8": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 8.59
+ },
+ "BIO_a76fd664": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.78
+ },
+ "PHYS_589fdeb7": {
+  "pred": "C",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.26
+ },
+ "PHYS_713969ca": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.69
+ },
+ "BIO_7232b8da": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.88
+ },
+ "CHEM_51330e0a": {
+  "pred": "C",
+  "conf": 96,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৬",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.42
+ },
+ "PHYS_5d0ef227": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.85
+ },
+ "CHEM_db7e6d34": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 1.73
+ },
+ "PHYS_f64f5089": {
+  "pred": "B",
+  "conf": 100,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.29
+ },
+ "BIO_19174d53": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.99
+ },
+ "BIO_0a23e1ba": {
+  "pred": "A",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.5
+ },
+ "BIO_2dd333ea": {
+  "pred": "C",
+  "conf": 95,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.08
+ },
+ "CHEM_76c5ce91": {
+  "pred": "B",
+  "conf": 99,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯৯",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.67
+ },
+ "PHYS_d559a72a": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.17
+ },
+ "BIO_6c4c6016": {
+  "pred": "C",
+  "conf": 95,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.19
+ },
+ "CHEM_b5cad581": {
+  "pred": "C",
+  "conf": 100,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 4.31
+ },
+ "BIO_e1197b1e": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.96
+ },
+ "CHEM_02abea6b": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.98
+ },
+ "BIO_e03c5eda": {
+  "pred": "D",
+  "conf": 95,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.68
+ },
+ "BIO_e847c7da": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.37
+ },
+ "PHYS_cdd82aad": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.43
+ },
+ "PHYS_d3231a10": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.34
+ },
+ "PHYS_d1c66440": {
+  "pred": "A",
+  "conf": 80,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.65
+ },
+ "PHYS_6016dd74": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.82
+ },
+ "BIO_a3d5bacd": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.51
+ },
+ "PHYS_53cca413": {
+  "pred": "A",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.55
+ },
+ "CHEM_ea7d6955": {
+  "pred": "A",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.89
+ },
+ "CHEM_b6f36e3f": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.63
+ },
+ "PHYS_3bbc110c": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.15
+ },
+ "BIO_b5402ad4": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.49
+ },
+ "CHEM_f5c67ca2": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.52
+ },
+ "CHEM_7337f220": {
+  "pred": "C",
+  "conf": 100,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.3
+ },
+ "CHEM_4dd41713": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.33
+ },
+ "PHYS_f5f5a7f1": {
+  "pred": "B",
+  "conf": 100,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.5
+ },
+ "BIO_c75e3f6e": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.18
+ },
+ "BIO_524f49ce": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.85
+ },
+ "BIO_7ead6c79": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.37
+ },
+ "PHYS_2f6bcbec": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.61
+ },
+ "BIO_c723e65c": {
+  "pred": "A",
+  "conf": 95,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.74
+ },
+ "BIO_2b141aa2": {
+  "pred": "C",
+  "conf": 50,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৫০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 7.63
+ },
+ "PHYS_97b79908": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.22
+ },
+ "PHYS_32cf80eb": {
+  "pred": "D",
+  "conf": 99,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৯",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.74
+ },
+ "BIO_f5c299dc": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.2
+ },
+ "PHYS_fe1c92e4": {
+  "pred": "B",
+  "conf": 100,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.89
+ },
+ "BIO_2d0fe897": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.91
+ },
+ "BGS_de095fb7": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.49
+ },
+ "CHEM_a7cb3ea4": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.8
+ },
+ "CHEM_62fb1c7e": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.57
+ },
+ "PHYS_34999b29": {
+  "pred": "B",
+  "conf": 100,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 3.83
+ },
+ "BIO_35c0a3be": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.99
+ },
+ "CHEM_edfe2280": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 10.58
+ },
+ "PHYS_0d43d855": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.66
+ },
+ "BIO_4567f577": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.63
+ },
+ "PHYS_f2284fa5": {
+  "pred": "C",
+  "conf": 90,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.73
+ },
+ "BIO_b1df99ec": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.07
+ },
+ "BGS_3bd7b634": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.84
+ },
+ "BIO_e8e0b337": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.33
+ },
+ "CHEM_4c94f679": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.34
+ },
+ "BIO_60d93d86": {
+  "pred": "D",
+  "conf": 95,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.43
+ },
+ "PHYS_73274ee1": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "D",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.8
+ },
+ "PHYS_668006b3": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 6.12
+ },
+ "PHYS_5e45d5ad": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.86
+ },
+ "PHYS_95cc9292": {
+  "pred": "A",
+  "conf": 100,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "১০০",
+  "ct": 7,
+  "finish": "stop",
+  "secs": 2.83
+ },
+ "PHYS_849d432b": {
+  "pred": "A",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 3.57
+ },
+ "BIO_75deb81b": {
+  "pred": "B",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.91
+ },
+ "CHEM_483a4d8c": {
+  "pred": "D",
+  "conf": 90,
+  "gt": "A",
+  "stage2_letter": null,
+  "raw": "৯০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 11.49
+ },
+ "CHEM_d579327f": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.05
+ },
+ "BIO_f0b77518": {
+  "pred": "B",
+  "conf": 95,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.91
+ },
+ "PHYS_7335b047": {
+  "pred": "D",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.92
+ },
+ "BIO_7e627a70": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 5.81
+ },
+ "CHEM_86e0e8cb": {
+  "pred": "D",
+  "conf": 0,
+  "gt": "B",
+  "stage2_letter": null,
+  "raw": "০",
+  "ct": 3,
+  "finish": "stop",
+  "secs": 12.67
+ },
+ "CHEM_d004cd5a": {
+  "pred": "C",
+  "conf": 95,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৯৫",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 4.9
+ },
+ "CHEM_0c944057": {
+  "pred": "B",
+  "conf": 80,
+  "gt": "C",
+  "stage2_letter": null,
+  "raw": "৮০",
+  "ct": 5,
+  "finish": "stop",
+  "secs": 2.88
+ }
+}

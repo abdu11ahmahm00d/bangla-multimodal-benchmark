@@ -7,9 +7,9 @@ in a single image.
 | | Format | What the model receives | Files |
 |---|---|---|---|
 | **A** | Text-only | question + options as plain text, no image | `text_only/{id}.txt` |
-| **B** | Text-in-image-MM | question + options as **pixels**, figure below | `text_in_image_mm/{id}.png` |
+| **B** | Text-in-image-MM | question + options as pixels only, **no figure** | `text_in_image_mm/{id}.png` |
 | **C** | Split-MM | question as text, figure as a **separate file** | `pipeline/out/master.json` + the source image |
-| **D** | Integrated-MM | question text **wrapping around** the figure in one image | `integrated_mm/{id}.png` |
+| **D** | Integrated-MM | question text **wrapping around** the figure in one image, figure at **native source pixel width** | `integrated_mm/{id}.png` |
 
 All four cover the same **1,551** records. Split-MM is what we store; this
 directory holds A, B and D.
@@ -73,8 +73,8 @@ Resumable: existing files are skipped, and the manifest checkpoints every 100.
 
 | Path | Files | Size | Tracked |
 |---|---|---|---|
-| `integrated_mm/` | 1,551 | 89.2 MB | no — reproducible |
-| `text_in_image_mm/` | 1,551 | 130.8 MB | no — reproducible |
+| `integrated_mm/` | 1,551 | 133.1 MB | no — reproducible |
+| `text_in_image_mm/` | 1,551 | 16.5 MB | no — reproducible |
 | `text_only/` | 1,551 | 0.6 MB | yes |
 | `manifest.json` | — | 0.8 MB | yes |
 
@@ -92,6 +92,24 @@ Resumable: existing files are skipped, and the manifest checkpoints every 100.
   "text_only": "formats/text_only/BIO_2ef4bf6b.txt"
 }
 ```
+
+## T-001 rebuild
+
+All 1,551 records rebuilt after the T-001 format fixes (B has no figure; D uses
+native figure width).
+
+| Format | Files | Median PNG size |
+|---|---|---|
+| A `text_only/` | 1,551 `.txt` (kept, labels were already ক/খ/গ/ঘ) | 0.3 KB (text file) |
+| B `text_in_image_mm/` | 1,551 PNG | 10.2 KB |
+| D `integrated_mm/` | 1,551 PNG | 73.1 KB |
+
+D widened list: **175** figures are wider than the 936px content column. They
+are not resized: the page width is widened to `source_width + 64 + 260` so the
+figure keeps its native width and a 260px text column still wraps beside it.
+The ids and page widths are recorded in `D_native_width_widened.json`. All four
+gate checks in `verify_formats.py` pass, and `check_native_width.py` reports
+min(rendered/source) = 1.0000 over all 1,551 ids.
 
 ## Before evaluating
 
