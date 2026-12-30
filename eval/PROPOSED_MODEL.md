@@ -203,12 +203,44 @@ near 0.000. The adapter fits the 1,216 training items almost exactly and the
 validation curve turns down after the first epoch, so the best adapter is the
 epoch-0 one and the test evaluation used it.
 
-| System | n | Input | Accuracy | 95% CI | Extraction | vs majority |
-|---|---|---|---|---|---|---|
-| Majority class (A) | 200 | figure crop | 31.0% | — | — | — |
-| T-004 qwen C_BN | 200 | figure crop | **73.5%** | [67.0, 79.5] | 100% | +42.5 |
-| **T-012 QLoRA Qwen2.5-VL-3B** | 200 | figure crop | **73.5%** | [67.0, 79.5] | 100% | +42.5 |
-| T-004 qwen A_BN | 200 | page | 76.5% | — | 100% | +45.5 |
+**Size.** 2,063,958,016 parameters in the base model (2.06 B), of which
+29,933,568 (29.93 M, 1.45%) are trainable LoRA parameters; the other 2.03 B,
+including the whole vision tower, stay frozen. The saved adapter is 114.3 MB
+(`adapter_model.safetensors`); with the 10.9 MB tokenizer the adapter directory
+is 125.2 MB. The base model is 4.13 GB of bf16 weights on disk, loaded 4-bit NF4
+(~1.03 GB resident); the training plus evaluation job peaked at 5.18 GB of the
+T4's 16 GB.
+
+**Accuracy and classification metrics.** n = 200, four-way Bangla MCQ.
+Intervals are 10,000-resample percentile bootstraps, seed 20261005, recomputed
+per metric.
+
+| System | n | Input | Accuracy | 95% CI | Macro P | Macro R | Macro F1 | Extraction |
+|---|---|---|---|---|---|---|---|---|
+| Majority class (A) | 200 | figure crop | 31.0% | — | — | 31.0% | — | — |
+| T-004 qwen C_BN | 200 | figure crop | 73.5% | [67.5, 79.5] | 81.8% | 71.3% | 73.5% | 98% (196/200) |
+| **T-012 QLoRA Qwen2.5-VL-3B** | 200 | figure crop | **73.5%** | [67.0, 79.5] | 75.9% | **74.3%** | **73.9%** | **100%** |
+| T-004 qwen A_BN | 200 | page | 76.5% | [70.5, 82.0] | 81.5% | 75.0% | 76.6% | 100% |
+
+Macro F1 73.9% (95% CI [67.4, 79.7]); macro recall 74.3% ([68.0, 80.1]);
+weighted F1 73.6%. Micro F1 equals accuracy (73.5%) for single-label four-way
+scoring, so it adds nothing here. Parameter counts and compute are in
+`metrics.json`: 2.06 B total, 29.9 M trainable, 78 min, 5.18 GB peak VRAM.
+
+Per class, ours against the frozen C_BN record:
+
+| Class | n | Ours P | Ours R | Ours F1 | C_BN F1 |
+|---|---|---|---|---|---|
+| A | 62 | 88.4% | 61.3% | 72.4% | 75.0% |
+| B | 51 | 60.6% | 84.3% | 70.5% | 81.6% |
+| C | 48 | 74.0% | 77.1% | 75.5% | 64.9% |
+| D | 39 | 80.6% | 74.4% | 77.3% | 76.7% |
+
+Confusion matrix, rows = gold, columns = predicted A/B/C/D: A 38/14/7/3,
+B 2/43/5/1, C 2/6/37/3, D 1/8/1/29. The model over-predicts B (71 predictions
+against 51 gold items), which is where its precision drops, and under-predicts A
+(43 against 62), which is where its recall drops; macro recall is nevertheless
+3.0 points above C_BN's.
 
 Our model and C_BN land on the same accuracy from different per-item answers:
 both right 112, ours only 35, baseline only 35, both wrong 18. Paired difference
@@ -216,6 +248,17 @@ both right 112, ours only 35, baseline only 35, both wrong 18. Paired difference
 does not exclude zero. The tie is aggregate, not agreement: per-item agreement is
 59.5%. All 200 outputs were a single braced letter (only 4 distinct strings), so
 extraction is 100% and second-guesses none of the 53 errors.
+
+**Parser note on the baseline.** The frozen C_BN row has 4 unparsed replies, which
+is why its extraction is 98%, not 100%: `BIO_6b1f95c0` and `BIO_99f29bf7` answered
+`{ড}` (gold D), and `CHEM_b6f36e3f` and `PHYS_c7802a80` answered `{ব}` (gold B) —
+the Latin letters D and B written in Bangla script. `eval/extract_answer.py`
+maps only ক/খ/গ/ঘ, so `_canon` returns None for ড and ব. All four are correct
+answers, so mapping them gives C_BN 151/200 = 75.5% (macro F1 75.1%, macro recall
+73.6%, extraction 100%) and moves the paired difference to **-2.0 points, 95% CI
+[-10.0, +6.0]**. The canonical T-004 row above is left frozen pending an owner
+decision on that parser gap; both readings keep the two systems inside each
+other's interval, and the interval excludes nothing either way.
 
 Where the two systems differ, the fine-tune shifts errors between topics rather
 than removing them:
@@ -238,10 +281,10 @@ than removing them:
 | table | 38 | 73.7% | 71.1% | +2.6 |
 
 **Reading.** The fine-tune clears the majority floor and sits exactly on the
-qwen C_BN baseline, so it meets the pre-registered success threshold in §7
-(within 5 points of C_BN) without improving on it; it relocates errors (Biology
-and photo up, Chemistry and formula down). With 1,216 items against a
-29.9M-parameter adapter the model memorises the training set by epoch 1, so more
-capacity is not the lever — more data, or a cheaper adapter at lower effective
-capacity, would be. The comparison is reported as measured rather than tuned
-against the pilot.
+qwen C_BN baseline as frozen (-2.0 points if the four Bangla-script letters are
+mapped), so it meets the pre-registered success threshold in §7 (within 5 points
+of C_BN) without improving on it; it relocates errors (Biology and photo up,
+Chemistry and formula down). With 1,216 items against a 29.9M-parameter adapter
+the model memorises the training set by epoch 1, so more capacity is not the
+lever — more data, or a cheaper adapter at lower effective capacity, would be.
+The comparison is reported as measured rather than tuned against the pilot.

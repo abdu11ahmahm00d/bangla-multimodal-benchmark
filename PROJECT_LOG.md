@@ -663,7 +663,10 @@ vs 47.0%, mean confidence 77.0% vs 88.6%, ECE 46.0 vs 42.1 points.
   pilot: the prediction id set was asserted identical (200/200) and disjoint
   from train and val. No test item entered training or model selection.
 - Test accuracy **73.5% (147/200), 95% CI [67.0, 79.5]**, extraction 100%
-  (all 200 outputs a single braced letter, 4 distinct strings). Paired against
+  (all 200 outputs a single braced letter, 4 distinct strings). Macro F1 73.9%
+  (CI [67.4, 79.7]) and macro recall 74.3% (CI [68.0, 80.1]) against C_BN's
+  73.5% and 71.3%; weighted F1 73.6%. Model size 2.06 B parameters, 29.93 M
+  trainable, 114.3 MB adapter. Paired against
   qwen C_BN: **+0.00 points, 95% CI [-8.0, +8.0]**, not excluding zero. Per-item
   agreement 59.5% (both right 112, ours only 35, baseline only 35, both wrong
   18), so the tie is aggregate, not agreement.
