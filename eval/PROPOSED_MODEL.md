@@ -192,6 +192,14 @@ trainable parameters 29,933,568 of 2,063,958,016 (1.45%). Artifacts in
 three result files live in `eval/` (`qwen25vl3b_mcran_lora.json`,
 `qwen25vl3b_mcran_lora_scores.json`, `qwen25vl3b_mcran_lora_metrics.json`).
 
+**Published.** The adapter is a public model repo on Hugging Face:
+[`abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b`](https://huggingface.co/abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b)
+(verified anonymously: `private=false`, weights downloadable). It carries the
+adapter, the tokenizer and processor configs, a model card with the numbers in
+this section, aggregate metrics in `results/`, and `training/train_proposed.py`.
+Per-item predictions are deliberately not published: they would release the
+gold answer key for the pilot, which is the benchmark's held-out test set.
+
 **Split.** Train 1,216 / val 135 / test 200, carved from the 1,351 non-pilot
 items. The test set is the frozen T-004 pilot: the id set in the predictions was
 asserted identical to `eval/qwen3.5-4b-hauhaucs_t001.json` (200/200), and no

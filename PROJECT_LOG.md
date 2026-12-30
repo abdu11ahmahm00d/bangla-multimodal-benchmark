@@ -682,3 +682,9 @@ vs 47.0%, mean confidence 77.0% vs 88.6%, ECE 46.0 vs 42.1 points.
   guard, kernel metadata, README); artifacts in `kaggle/output/`. Runbook
   §16.8 added: queued kernels count against the 2-session cap, so a stray probe
   kernel can keep a real run QUEUED indefinitely.
+- Adapter published as a public Hugging Face model repo,
+  `abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b`, so it can be shared by link
+  instead of carried locally: adapter, tokenizer/processor configs, model card,
+  aggregate metrics, training script. Per-item predictions were left out on
+  purpose — publishing them would release the pilot's answer key, and that set
+  is the benchmark's held-out test data.
