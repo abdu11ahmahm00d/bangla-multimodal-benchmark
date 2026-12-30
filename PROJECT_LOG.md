@@ -466,3 +466,188 @@ Artefacts: `ocr/lfm3-vl-2b_ocr.json`, `ocr/lfm3-vl-2b_scores.json`,
 - Updated `README.md`, `ocr/OCR_TABLE.md`, `AGENTS.md`, `docs/CV_RAW_INFO.md` and
   `docs/methodology/methodology.html` for the new row and the 11-system/12-configuration
   count.
+
+## 2026-12-27 - English arm package, submission bundles, English-136 runbook
+
+Built `english_arm/` as a runnable replication of VMMU §4.4's Split-MM English ablation
+on the 136-item sample: paired Bangla vs English MCQ accuracy, same figure crops, no page
+renders, no Bengali font. Committed and pushed to `origin/main` at `72adb35` (only
+`english_arm/` was pushed; other untracked files left alone). The commit subject carries
+a UTF-8 BOM, cosmetic, not rewritten.
+
+- `english_arm/`: `PROTOCOL.md`, `README.md`, `build_data.py`, `run_split.py`, `score.py`,
+  `extract_answer.py`, `prompts/bn_split.txt`, `prompts/en_split.txt`,
+  `data/manifest.jsonl` (136 rows), `data/bn|en/<id>.txt` (272), `images/` (136 crops,
+  sha256-verified), `data/checks.json`.
+- Build checks pass: GT agreement 136/136, no empty question/option, all image hashes
+  match `data/ocr136/manifest.json`. Runner and scorer smoke-tested against a dead
+  endpoint (errors recorded per item, no overwrite of answered items).
+- Translator caveat carried in the package: EN text is `ocr/english_136.json`,
+  machine-translated by `gemini-2.5-flash` (120) and `gemini-3.1-flash-lite-preview` (16),
+  not human-verified. VMMU used o3 plus human checks; this is the one deliberate
+  deviation. Report the two-model split wherever EN numbers appear.
+- Regenerated `assets/ocr_metrics_submission.zip` (4,987 bytes, 12 files) with
+  numbers-only `metrics.json` (n + 8 metrics per reference; no descriptive fields,
+  README or manifest). Extracted to `assets/ocr_metrics_submission/` and verified zero
+  non-numeric values.
+- Built `assets/integrated_mm.zip`: 1,551 PNGs, 87.5 MB, extracts to
+  `integrated_mm/<id>.png` (Format D pages). Sent to Meem (`8801764277119`) with no text.
+- Fixed the WhatsApp bridge (`405 Client outdated`): updated `go.mau.fi/whatsmeow` to
+  `v0.0.0-20261208180039-2e604102efac` (client `2.3000.1054751086`), rebuilt and
+  restarted; existing `store/whatsapp.db` session reused, no QR. Backups
+  `whatsapp-bridge.exe.bak`, `go.mod.bak`, `go.sum.bak`.
+- Drafted four tentative paper titles (catchy main, technical subtitle) and an
+  unslopped abstract; `SPEC.md:62` and `SPEC.md:85` still point at nonexistent
+  `stale/ocr/OCR_TABLE.md` (canonical is `ocr/OCR_TABLE.md`).
+
+### How to run the English 136
+
+Local llama.cpp (one server on `VLM_PORT`, thinking off, temperature 0, `max_tokens` 256):
+
+```powershell
+py -X utf8 english_arm\build_data.py                       # (re)build + verify data
+$env:VLM_MODEL='qwen3.5-4b-hauhaucs'; $env:VLM_PORT='8085'
+py -X utf8 english_arm\run_split.py --arm both             # BN + EN, checkpointed/resumable
+py -X utf8 english_arm\score.py --run qwen3.5-4b-hauhaucs  # paired BN vs EN
+```
+
+Hosted (any OpenAI-compatible endpoint):
+
+```powershell
+$env:VLM_MODEL='<model-id>'; $env:VLM_BASE_URL='https://openrouter.ai/api/v1'
+$env:VLM_API_KEY='<key>'
+py -X utf8 english_arm\run_split.py --arm both
+py -X utf8 english_arm\score.py --run <VLM_RUN_NAME>
+```
+
+Options: `--arm bn|en|both`, `--limit N` (smoke), `--max-tokens`; `VLM_RUN_NAME`
+overrides the result stem, `VLM_THINKING=on` for a separate thinking arm. Outputs:
+`results/<run>_bn.json`, `results/<run>_en.json`. Scorer reports per-arm accuracy over
+all items (primary), extraction rate, truncation, Wilson 95% CI, paired delta EN − BN,
+and four flip counts. BN vs EN is paired; never compare EN Split-MM to any other format
+or OCR row. No model runs have been executed yet — only the package and smoke test.
+
+## 2026-12-29 - English arm closed, DeepSeek EN page OCR, metrics consolidated
+
+The English arm now covers every system that has a Bangla row: seven in the paired
+Split-MM contrast (Gemini 3.1 Flash Lite, Qwen3-VL-8B, Qwen3.5-4B, Nanonets-OCR2-3B,
+Gemma-4-E4B, LFM3-VL-2B, OvisOCR2) and four as EN page-input transcription (DeepSeek
+V4.1 Flash, dots.ocr, Tesseract `ben+eng`, RapidOCR). Bangla canonical files were not
+touched: `README.md`, `AGENTS.md` and `ocr/OCR_TABLE.md` stay Bangla-only, and the EN
+rows live only in `english_arm/RUN_REPORT_EN.md`.
+
+- DeepSeek V4.1 Flash, EN page (D) input, 136/136, no errors, no empty transcripts.
+  Full EN page reference: recall 91.8, F1 91.7, CER-seq 9.3, bagCER 4.3, WER 13.9,
+  BLEU 86.5, ANLS-W 86.9, ANLS-C 91.1. Figure-only reference on the same transcripts:
+  recall 72.4, F1 33.4, CER-seq 867.3, bagCER 13.8, WER 503.3, BLEU 16.8, ANLS-W 4.3,
+  ANLS-C 4.2. Question recall 99.4%; the figure-region recall is 72.4% and 102 of the
+  136 figures contain Bangla, so the lower second row is the untranslated figure script,
+  not misreading.
+- EN OCR list is now four systems against both references, eight rows
+  (`english_arm/RUN_REPORT_EN.md`). Page input is carried in the column and is not a
+  Split-MM row; figure crops are byte-identical across arms.
+- Consolidated `english_arm/metrics_en.json` and `english_arm/EN_METRICS.md`: seven
+  Split-MM rows and eight OCR rows, cross-checked against the run results with zero
+  mismatches. `english_arm/EN_METRICS.png` carries the same numbers as one poster.
+- Translator caveat stays on every EN surface: question and options are machine
+  translations (`gemini-2.5-flash` 120 items, `gemini-3.1-flash-lite-preview` 16), not
+  human-verified. Text inside figures stays Bangla in both arms. Majority baseline is
+  39.0%.
+- Built and sent `English_Arm_Full_Metrics_2026-12-29.zip` (1,045,569 bytes, 50 files:
+  report, metrics, poster, results JSON, code) to Meem at 15:19 BST, no caption. Run
+  logs, probes, prompt drafts and internal bookkeeping were excluded.
+- Delivery board #5 was not updated; all ten `T-00x` cards still read Todo since
+  2026-10-25.
+
+## 2026-12-30 - T-001 format fix and the forced A/B/C/D re-run
+
+T-001 changed the rendered pixels for formats B and D, so every stored A/B/C/D
+score on this repo became stale. Formats now in force:
+
+- **A text-only**: question and options as text, no image.
+- **B text-in-image-MM**: question and options rendered as pixels only, no figure.
+- **C split-MM**: question and options as text plus the source figure as a separate
+  image.
+- **D integrated-MM**: question and options as text wrapped around the figure at
+  its exact native source pixel width. Figures wider than the 936px content column
+  are drawn on a widened page (`source_width + 64 + 260`); 175 of 1,551 items use a
+  widened page. Every record has a D image and a non-null `integrated_mm` path.
+
+`formats/verify_formats.py` passes all four gates on all 1,551 records, including
+gate (b) D native width with no exemption list (min rendered/source = 1.0000).
+
+Re-run: qwen3.5-4b-hauhaucs Q4_K_M, llama.cpp llama-server on port 8085, flags
+`-ngl 99 -fa on -ctk q8_0 -ctv q8_0 -c 8192 -n 256 -np 1 --jinja --temp 0`,
+temp 0, thinking off, max_tokens 256, same fixed 200-item sample as the published
+run (key A62 B51 C48 D39; BGS 6, Biology 72, Chemistry 52, Physics 70).
+Artefacts: `eval/qwen3.5-4b-hauhaucs_t001.json`,
+`eval/qwen3.5-4b-hauhaucs_t001_scores.json`,
+`eval/qwen3.5-4b-hauhaucs_t001_repeat.json`, run card
+`eval/RUN_qwen3.5-4b_t001.md`. Published pre-T-001 files were not modified.
+
+| format | accuracy | extraction | acc\|parsed | mean tokens |
+|---|---|---|---|---|
+| A text-only | 76.5% | 100.0% | 76.5% | 4.0 |
+| B text-in-image | 46.0% | 100.0% | 46.0% | 4.0 |
+| C split-MM | 73.5% | 98.0% | 75.0% | 4.0 |
+| D integrated-MM | 47.0% | 100.0% | 47.0% | 4.0 |
+
+Paired vs C: A − C +3.0 [−2.4, +8.4] not resolved; B − C −27.5 [−36.4, −18.6]
+RESOLVED; D − C −26.5 [−35.6, −17.4] RESOLVED. Agreement A↔C 82.5%, B↔C 40.5%,
+D↔C 38.0%.
+
+Sanity gates: G0 PASS (200), G1 PASS (91.7%), G2 PASS (98.0% worst), G3 PASS
+(0.0%), G4 PASS (TVD 0.12), G5 PASS (100.0% on 12 items × 4 formats), G6 PASS
+(4 distinct). Verdict: ADMISSIBLE.
+
+Published pre-T-001 reference only (different B and D pixels, never merged):
+A 75.5%, B 45.5%, C 74.5%, D 48.5%.
+
+## 2026-12-30 - Position bias and confidence on the format-D run
+
+T-005 position bias, from `eval/qwen3.5-4b-hauhaucs_t001.json` (n=200,
+options in fixed source order; `eval/POSITION_BIAS.md`): every format rejects
+the uniform 25% letter share (A χ²=34.92 p=1.27e-07; B χ²=44.28 p=1.32e-09;
+C χ²=56.78 p=2.87e-12; D χ²=29.40 p=1.85e-06). Formats A, B and C favour
+letter A at 40.0%, 37.0% and 45.0% of items; format D favours B at 39.0%.
+Majority-label shares: A 40.0%, B 37.0%, C 45.0%, D 39.0%, all above the 31.0%
+true majority baseline. Accuracy by ground-truth letter D is 23/39 (59.0%) in
+each of the four formats independently (only 8 of those 39 are the same ids
+correct in all four, so the counts coincide, not the items). No shuffle run
+exists, so these are the unshuffled position-bias baselines only.
+
+T-006 confidence on format D, single call (contaminated; kept untouched in
+`eval/CONFIDENCE_D.md`): asking for the letter and a confidence percentage in
+the same call changed the answering process. Accuracy fell from 47.0% to 31.5%
+and only 75 of 200 letters matched the plain D run. Mean stated confidence
+77.0%, ECE 46.0 points, Brier 0.4169. This ECE is measured on a different
+answering process and is unusable as a calibration claim.
+
+T-006 two-stage confidence (`eval/confidence_d2.py`,
+`eval/qwen3.5-4b-hauhaucs_t001_confD2.json`, `eval/CONFIDENCE_D2.md`,
+`eval/confidence_ece.py d2`): stage 1 is the plain D letter (n=200, accuracy
+47.0%); stage 2 sends the same D page with that letter and asks only for a
+confidence percentage (temp 0, max_tokens 32, thinking off). 200/200 items
+scored, 0 unparseable confidence (none imputed), 0 stage-2 replies printed a
+letter (0 disagreed with stage 1). Mean stated confidence **88.6%** against
+**47.0%** accuracy: **overconfident by +41.6 points**; ECE 42.1 points; Brier
+0.4112. End pile-up reported as-is: 4 items said 0%, 21 said 100%; most
+answers sit at 80-100%. Single-call vs two-stage side by side: accuracy 31.5%
+vs 47.0%, mean confidence 77.0% vs 88.6%, ECE 46.0 vs 42.1 points.
+
+## 2026-12-30 - English formats rebuilt to T-001 parity
+
+- `formats_en/` rebuilt to T-001 parity: B renders text block only (no figure),
+  D renders the figure at native source pixel width with text wrapping, widened
+  pages for 15 sources wider than the content column (recorded in
+  `formats_en/D_native_width_widened_en.json`). Option labels stay Latin A/B/C/D.
+- 136 items rendered (A/B/D). `formats_en/verify_formats_en.py` exits 0
+  (OVERALL PASS): B no figure, D native width, no answer key, Latin labels.
+- `formats_en/FORMAT_AUDIT_EN.md` written (counts, widened ids, median PNG sizes,
+  commands).
+- EN page rows re-measured on new renders: Tesseract `ben+eng --psm 11`
+  (Recall 74.3 vs 71.2, F1 74.9 vs 72.6) and RapidOCR (Recall 58.4 vs 54.5,
+  F1 65.3 vs 61.9). Run/scores files: `ocr/*_en_page_t001_*`.
+  `ocr/PAGE_ROWS_EN_T001.md` written; DeepSeek V4.1 Flash and dots.ocr not
+  re-measured (DeepSeek needs a free-tier app session; dots.ocr weights gone).
+- Bangla side untouched (`ocr/PAGE_ROWS_T001.md` cited, not rewritten).

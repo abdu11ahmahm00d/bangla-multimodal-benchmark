@@ -1,0 +1,14 @@
+{
+  "figure_only_reference": {
+    "n": 136,
+    "recall": 76.6426,
+    "f1": 73.9577,
+    "cer_seq": 37.84,
+    "bag_cer": 20.607,
+    "wer": 54.0946,
+    "bleu": 57.2248,
+    "anls_w": 55.6499,
+    "anls_c": 60.2248
+  },
+  "full_page_reference": null
+}
