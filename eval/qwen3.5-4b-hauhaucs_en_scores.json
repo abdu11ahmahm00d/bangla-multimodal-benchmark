@@ -1,0 +1,26 @@
+{
+ "C_EN": {
+  "n": 200,
+  "accuracy_all": 87.5,
+  "extraction_rate": 97.5,
+  "accuracy_of_extracted": 89.74358974358974,
+  "n_extracted": 195,
+  "n_correct": 175,
+  "n_wrong_but_extracted": 20,
+  "methods": {
+   "pattern(80)": 195
+  }
+ },
+ "A_EN": {
+  "n": 200,
+  "accuracy_all": 83.0,
+  "extraction_rate": 100.0,
+  "accuracy_of_extracted": 83.0,
+  "n_extracted": 200,
+  "n_correct": 166,
+  "n_wrong_but_extracted": 34,
+  "methods": {
+   "pattern(80)": 200
+  }
+ }
+}
