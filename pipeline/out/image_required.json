@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "PHYS_64eb1d83",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে নির্দিষ্ট একটি চিত্র (a) এর দিকে নির্দেশ করা হয়েছে যা ছাড়া উত্তর দেওয়া সম্ভব নয়।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_c55a2eea",
+  "judge_label": "text-sufficient",
+  "judge_reason": "প্রশ্নটি থেকে স্পষ্ট বোঝা যায় এবং এর উত্তর টেক্সট থেকেই দেওয়া সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_3dbaf513",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'উপরের ধাপ' এবং 'নিচের ধাপ' এর মতো ভিজ্যুয়াল তথ্যের কথা বলা হয়েছে যা চিত্র ছাড়া বোঝা যায় না।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_e04af0a9",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'প্রদত্ত চিত্রে' উল্লেখ করা হয়েছে যা ছাড়া সমীকরণ নির্ধারণ করা সম্ভব নয়।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_7320701d",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে বিস্তার এবং বিচ্যুতির মান জানার জন্য কোনো গ্রাফ বা চিত্রের সাহায্য নেওয়া প্রয়োজন।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_ad6acbd9",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'চিত্রে প্রদর্শিত' নলাকার অঙ্গাণুটির কথা বলা হয়েছে যা চিত্র ছাড়া শনাক্ত করা সম্ভব নয়।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_b2f7aa8d",
+  "judge_label": "text-sufficient",
+  "judge_reason": "এটি একটি সাধারণ জ্ঞানভিত্তিক প্রশ্ন যা পাঠ্যবইয়ের তথ্য দিয়ে উত্তর দেওয়া সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_e00e8a8c",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'এই বিক্রিয়াটি' বলা হয়েছে যার আগের কোনো বিক্রিয়া বা চিত্রের প্রসঙ্গ টেক্সটে অনুপস্থিত।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_823ed736",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific 'flowchart' (প্রবাহচিত্র) which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_1b59fd25",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question can be answered based on general chemical knowledge of water molecules.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_3cc51c1b",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly asks for a value from a graph that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_a000078f",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific microscope diagram that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_25d8f33c",
+  "judge_label": "ambiguous",
+  "judge_reason": "The identity of element 'X' is not defined in the text, making it impossible to determine if a figure is needed or if it's missing context.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_d413e0b0",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to an 'upper figure' (উপরের চিত্র) which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_0ed3fe13",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific flowchart that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_6ca2ccf8",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The valency of carbon in methane is a standard chemical fact that does not require a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_3f821da6",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে নির্দিষ্ট ত্বরণ বের করার জন্য 'চিত্রে দেখানো' গ্রাফের সাহায্য নেওয়া আবশ্যক, যা টেক্সটে নেই।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_bbece589",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'চিত্রে কোষপ্রাচীরের গায়ে' উল্লেখ থাকায় চিত্র দেখা ছাড়া সঠিক উত্তর দেওয়া সম্ভব নয়।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_7f46d08f",
+  "judge_label": "image-required",
+  "judge_reason": "'X' মৌলটি কী তা জানার জন্য কোনো তথ্য বা চিত্র নেই, যা টেক্সটে অনুপস্থিত।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_abb80858",
+  "judge_label": "text-sufficient",
+  "judge_reason": "সংজ্ঞা থেকেই সরাসরি কবজা সন্ধি বা হিঞ্জ জয়েন্ট নির্ধারণ করা সম্ভব, কোনো চিত্রের প্রয়োজন নেই।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_ab0d5e7f",
+  "judge_label": "text-sufficient",
+  "judge_reason": "মৃত জীবদেহ ও বর্জ্য পদার্থ ভেঙে অজৈব বস্তুতে রূপান্তরকারী জীবের সংজ্ঞামূলক প্রশ্নটি টেক্সট থেকেই উত্তর করা সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_fee5dfb9",
+  "judge_label": "text-sufficient",
+  "judge_reason": "প্রয়োজনীয় মান ও গাণিতিক সূত্র টেক্সটেই দেওয়া আছে, তাই হিসাব করে উত্তর বের করা সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_87dc03e3",
+  "judge_label": "text-sufficient",
+  "judge_reason": "প্রথম ১০ সেকেন্ড ও পরবর্তী ১০ সেকেন্ডের অতিক্রান্ত দূরত্ব সরাসরি টেক্সটে দেওয়া আছে, তাই চিত্র ছাড়াই মোট দূরত্ব বের করা সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_68ee48f3",
+  "judge_label": "text-sufficient",
+  "judge_reason": "উদ্ভিদের পরাগায়ন সম্পর্কিত সাধারণ জ্ঞান থেকে এটি টেক্সট পড়েই উত্তর দেওয়া সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_434a8572",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to elements shown in an image which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_4a471c21",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific circuit diagram labeled (b) to identify the loop and voltage drops.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_9ac3d836",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify parts shown in a specific figure of the larynx.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_ab17bd9d",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to count trophic levels based on a specific flow chart provided in an image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_7bd314a4",
+  "judge_label": "text-sufficient",
+  "judge_reason": "This is a standard physics principle regarding the relationship between cross-sectional area and resistance that can be answered without a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_8c27284e",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks about the phase of points A and C on a wave shown in a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_5787a7e8",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific image of a red blood cell to ask about its pigment.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_076aaefe",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The oxidation state of Potassium in K2CO3 can be determined using standard chemical rules without any figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_2e65764d",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to energy sources shown in a figure which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_a20c4414",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question is a standard chemistry calculation that can be solved using the provided pH value.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_d867e4b0",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to interpret a graph that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_7ce7e2da",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify a structure shown in a figure which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_eb3fd60a",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to draw a conclusion based on a table that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_e237608e",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The relationship between force, area, and pressure is a standard physics principle that can be answered without a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_d30e2189",
+  "judge_label": "text-sufficient",
+  "judge_reason": "Newton's third law is a theoretical concept that can be answered without a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_22b920d8",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks for the acceleration in a specific part of a graph which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_f7d59a66",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to an image that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_db483839",
+  "judge_label": "ambiguous",
+  "judge_reason": "The question refers to 'these elements' without providing a list or image of them.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_710b4d4d",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for biological knowledge about the parts of a gynoecium which can be answered without an image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_184b05bb",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for a standard biological fact regarding ATP production in aerobic respiration.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_3a2c0371",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a graph that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_99f29bf7",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific image labeled 'ক' which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_5fd17b70",
+  "judge_label": "ambiguous",
+  "judge_reason": "The question refers to 'this group' without specifying which group or providing a periodic table.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_ddf9e301",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific circuit diagram and point D which are not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_23bf668b",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a 'picture' (ছবিতে) to describe the context of the work.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_968bda3d",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify a formula based on a provided image (চিত্রের সূত্রটি).",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_21f2e967",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks for information about a specific graph (প্রদত্ত গ্রাফের) which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_5271d37e",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify a part of a microscope shown in an image (চিত্রে প্রদর্শিত).",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_cac7efd0",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks for a value based on a specific table (ছক অনুযায়ী) which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_ebe21593",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question provides a biological description that can be answered based on general scientific knowledge.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_59ef7dd4",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question provides all necessary variables and context to identify the correct physical equation.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_3fb79454",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify a variable on the y-axis of a specific graph (প্রদত্ত গ্রাফে) which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_2052e86f",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to an animal shown in a figure which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_322f21ac",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific group of elements shown in a figure or table that is missing.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_356a178a",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify an experiment based on an image that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_f131ae39",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question provides all necessary numerical data to calculate the pH.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_d1840bfc",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks for data from a graph that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_bf76d95b",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify a system based on a figure that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_41788bf0",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a table of densities that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_478acc7d",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify a bone based on a figure that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_0ed7a63f",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question is a theoretical biological concept that can be answered based on general knowledge of cellular respiration.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_f0320be8",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a figure to identify the type of sexual reproduction.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_3ef05f2b",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question provides all necessary numerical data to calculate the surplus energy.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_d35a969a",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The definition of series combination in electric cells is a standard theoretical concept.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_b92a40d9",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to interpret a specific experiment shown in a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_6cc8f55a",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question provides the resistivity value and asks for conductivity, which is a direct mathematical calculation.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_b5f3346a",
+  "judge_label": "image-required",
+  "judge_reason": "The question requires observing a graph to determine the time period of the wave.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BGS_c809c00c",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify the content of a specific image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BGS_69b47399",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to options i, ii, and iii which are not provided in the text.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_8a796a90",
+  "judge_label": "text-sufficient",
+  "judge_reason": "This is a standard chemistry question about electrochemical processes that can be answered without an image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_08fa40f4",
+  "judge_label": "text-sufficient",
+  "judge_reason": "This is a theoretical physics question regarding mathematical approximation in binomial expansion.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_758565d3",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question provides all necessary numerical data to calculate the distance without needing to see the graph.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_7d4cbc7b",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly asks about an organelle shown in a figure which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_09eaa46d",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question provides the necessary data within the text itself to answer the query.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_3a93cdec",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific bacterium shown in a figure which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_bbe87d2d",
+  "judge_label": "text-sufficient",
+  "judge_reason": "This is a standard physics question about the ideal gas law (PV=nRT) which can be answered from theoretical knowledge.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_cc99641c",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a temperature-time graph (চিত্র -এর তাপমাত্রা–সময় লেখচিত্রে) which is not provided in the text.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_8caecc66",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly mentions the cell wall in the figure (চিত্রের কোষপ্রাচীর), which requires viewing the image to answer correctly.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_f75f8be1",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question can be answered using general biological knowledge about carbohydrate digestion without needing the referenced table.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_601a6b49",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a 'U'-shaped narrow tubule of the renal tubule shown in a figure (চিত্রে প্রদর্শিত), which is missing.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_99341cb9",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks about a specific reaction denoted by 'this reaction' (এই বিক্রিয়ায়) likely shown in an absent image or previous context.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_7ad44080",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks which nocturnal predatory bird known as nature's cleaner hunts at least 3 rats a day, which can be answered from biological knowledge (পেঁচা).",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_a63dca3e",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for the chemical structural unit of lactose and sucrose, which is a factual biochemical question answerable from text alone.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_680ed774",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to the fourth or final figure (চতুর্থ বা শেষ চিত্রে) to determine cell connection and terminal potential, which is missing.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_2788dee2",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a figure to identify a specific cell mass.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_2946817f",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The symbol 'c' in physics/chemistry constants is universally known as the speed of light.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_97d0afd4",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify the x-axis of a specific graph that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_4cb57e90",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks about a specific connective tissue shown in an image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_285c25d8",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The oxidation state of Hydrogen in Ammonia can be determined using standard chemical rules.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_17867832",
+  "judge_label": "text-sufficient",
+  "judge_reason": "This is a standard factual question about laboratory sterilization procedures.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_097a3a0d",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to 'this formula' which is not provided in the text.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_c7802a80",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to analyze a specific distance-time graph that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BGS_5e55af63",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'চিত্রে প্রদর্শিত' আলোকচিত্রগুলোর উল্লেখ রয়েছে যা না দেখলে উত্তর দেওয়া সম্ভব নয়।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_d1cba6db",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'উপরের টেবিলে' এর উল্লেখ রয়েছে, যা টেক্সটে অনুপস্থিত।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_5688e2d0",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'Y যৌগটি' বোঝাতে কোনো পূর্ববর্তী বিক্রিয়া বা চিত্রের প্রয়োজন রয়েছে।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_ccc430fc",
+  "judge_label": "text-sufficient",
+  "judge_reason": "প্রদত্ত [H⁺] এর মান থেকে সরাসরি pH এর সূত্র ব্যবহার করে মান বের করা সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_86aa5445",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'গ্রাফ অনুযায়ী' বলা হয়েছে যা দেখার জন্য গ্রাফ বা চিত্র প্রয়োজন।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_25e7b133",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'নিচের চিত্রটি' উল্লেখ করা হয়েছে যা দেখতে পাওয়া আবশ্যক।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_242b2c27",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'প্রদত্ত ছক অনুযায়ী' বলা হয়েছে যা টেক্সটে নেই।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_55d67a7e",
+  "judge_label": "text-sufficient",
+  "judge_reason": "এটি উদ্ভিদবিজ্ঞানের একটি সাধারণ তত্ত্বভিত্তিক প্রশ্ন যা টেক্সট থেকেই উত্তর দেওয়া সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_25fc0cba",
+  "judge_label": "text-sufficient",
+  "judge_reason": "কাজের মাত্রা নির্ণয়ের জন্য কোনো চিত্রের প্রয়োজন নেই, সূত্র থেকে এটি সরাসরি বের করা সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_0374bb61",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'নিচের চিহ্নটি' উল্লেখ করা হয়েছে যা দেখার জন্য একটি ছবি বা প্রতীক প্রয়োজন।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BGS_a2e36734",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নে 'ছকে উল্লিখিত' বলা হয়েছে, তাই ছক বা সারণি ছাড়া এটি সমাধান করা সম্ভব নয়।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_69485c27",
+  "judge_label": "image-required",
+  "judge_reason": "তড়িৎ প্রবাহের মান বের করার জন্য সার্কিটের চিত্র বা সংযোগের বিবরণ প্রয়োজন যা এখানে নেই।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_dbb12512",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'এই বিক্রিয়াটি' বলে একটি নির্দিষ্ট বিক্রিয়ার কথা বলা হয়েছে যা দেখতে না পারলে উত্তর দেওয়া যায় না।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_630e8893",
+  "judge_label": "ambiguous",
+  "judge_reason": "কোন সূত্রটির কথা বলা হয়েছে তা নির্দিষ্ট করা নেই, তবে সাধারণ জ্ঞানে উত্তর দেওয়া সম্ভব হলেও সূত্রের প্রসঙ্গ অনুপস্থিত।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_2984caea",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নে 'চিত্রে তরঙ্গটির' উল্লেখ রয়েছে, তাই চিত্র ছাড়া তরঙ্গদৈর্ঘ্য বলা সম্ভব নয়।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_ded16c20",
+  "judge_label": "text-sufficient",
+  "judge_reason": "প্রাণিবিজ্ঞানের সাধারণ জ্ঞান থেকে এই টিস্যুর নাম সরাসরি বলা সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_e8238502",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for the substance with the highest resistivity among the listed options, which is factual and requires no image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_a839e90f",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for the physiological role of bile in digestion, which can be answered purely from biological knowledge.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_89a48510",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks what the symbol nu represents in a scientific formula, which is standard textbook knowledge.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_770a6b25",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a graph ('গ্রাফে') to ask what the horizontal axis represents, which is missing.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_38757545",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for the percentage composition of plasma and blood cells in human blood, which is a factual biological question.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_0ca4c6ba",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a provided table ('প্রদত্ত সারণি অনুযায়ী') which is not present.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_0d3bb50b",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for the pH of aqueous hydrochloric acid, which can be answered based on chemical properties.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_f9becdde",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The molecular formula can be calculated directly from the given empirical formula and n value without any image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_a35c067e",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks about a general physical principle regarding phase changes which can be answered without a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_6f440851",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific symbol that is not provided in the text.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_48e13b39",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks about historical coinage metals which is a factual chemistry/history question.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_ee478474",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly asks about a structure shown in a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_947f0224",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for the stoichiometric coefficients of photosynthesis which is standard scientific knowledge.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_6b1f95c0",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific plant shown in figure 'ক'.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_4c4a83b5",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question describes a standard optics scenario that can be answered using the mirror formula or ray diagram rules.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_f32286b8",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks for a value from a specific circuit diagram (a) which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_a76fd664",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a figure to identify the correct sequence.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_589fdeb7",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for a mathematical substitution based on standard thermal expansion formulas.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_713969ca",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks for the frequency of a wave shown in a figure that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_7232b8da",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify features of a specific cell shown in a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_51330e0a",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for a standard chemical property value that can be answered from general knowledge.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_5d0ef227",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for a theoretical comparison of liquid expansion types.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_db7e6d34",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for a standard chemical fact about the water molecule.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_f64f5089",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific graph that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_19174d53",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for a biological fact regarding spindle fiber attachment which can be answered without a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_0a23e1ba",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a table (ছক) to determine the BMI category and risk.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_2dd333ea",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to describe an observation from a specific culture plate image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_76c5ce91",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The chemical property can be determined from the provided concentration value alone.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_d559a72a",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to read a value from a graph which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_6c4c6016",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify a nutrient deficiency based on the visual appearance of a leaf in a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_b5cad581",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a table that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_e1197b1e",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify a brain structure based on a provided figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_02abea6b",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks about the chemical structure of methane which can be answered without any figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_e03c5eda",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a figure ('চিত্রে প্রদর্শিত') which is missing.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_e847c7da",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question asks for the biological reason behind net ATP production in glycolysis, which is a theoretical fact answerable from text alone.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_cdd82aad",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a given figure ('প্রদত্ত চিত্রে') to find the voltage source.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_d3231a10",
+  "judge_label": "text-sufficient",
+  "judge_reason": "All necessary numerical values (V and R) are provided in the text to calculate the current I.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_d1c66440",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question is a standard physics problem about kinetic energy and velocity that can be solved using formulas without any figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_6016dd74",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a wave shown in a figure ('চিত্রে প্রদর্শিত') which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_a3d5bacd",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to specific visual indicators in an image ('চিত্রে অণুবীক্ষণ যন্ত্রের দৃষ্টিক্ষেত্রে লাল তীর দিয়ে নির্দেশিত') which is missing.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_53cca413",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a figure (চিত্র) to identify the measured quantities.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_ea7d6955",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to interpret a graph (লেখচিত্র) which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_b6f36e3f",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question provides all necessary information to calculate the molecular formula.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_3bbc110c",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to interpret a graph (গ্রাফ) which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_b5402ad4",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific tissue structure shown in a figure (চিত্রে প্রদর্শিত).",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_f5c67ca2",
+  "judge_label": "ambiguous",
+  "judge_reason": "The question refers to 'these elements' (এই মৌলগুলোকে) without providing a list or image of the elements.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_7337f220",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks about a reaction or state shown in an image (উপরের চিত্রে).",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_4dd41713",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question provides the concentration value needed to calculate the pH.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_f5f5a7f1",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a graph that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_c75e3f6e",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks about a specific pore shown in an image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_524f49ce",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific table (ছক) that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_7ead6c79",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks about a food pyramid shown in an image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_2f6bcbec",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The relationship between focal length and radius of curvature is a standard physics formula.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_c723e65c",
+  "judge_label": "text-sufficient",
+  "judge_reason": "This is a factual biological question about plant nutrient deficiency that can be answered without an image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_2b141aa2",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific table (ছক) that is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_97b79908",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The standard electrical potential of a ground point is a known scientific fact.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_32cf80eb",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a figure showing the direction of friction force.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_f5c299dc",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to a specific respiration process shown in a figure.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_fe1c92e4",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify a process based on a provided graph.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_2d0fe897",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question can be answered based on general biological knowledge about pollination.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BGS_de095fb7",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to an 'uddipak' (stimulus/description) which is missing.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_a7cb3ea4",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to identify an atomic model based on an image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_62fb1c7e",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The question provides all necessary numerical data to calculate the actual yield.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_34999b29",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks to interpret a specific position-time graph.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_35c0a3be",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to an organelle shown in a figure ('চিত্রে প্রদর্শিত অঙ্গাণুটির') which is missing.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_edfe2280",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The electronic configuration is explicitly given and can be matched with the element without any image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_0d43d855",
+  "judge_label": "image-required",
+  "judge_reason": "The question relies on a figure ('চিত্রে') to identify the force caused by pressure difference.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_4567f577",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The chemical equation and stoichiometric requirements for aerobic respiration of glucose are standard text-based knowledge.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_f2284fa5",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly requires data from a graph ('দেওয়া গ্রাফ অনুযায়ী') which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_b1df99ec",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to the pro-metaphase stage shown in a figure ('চিত্রে প্রদর্শিত') which is not visible.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BGS_3bd7b634",
+  "judge_label": "image-required",
+  "judge_reason": "The question refers to locations 'A' and 'B' in a table ('ছকের') which is not provided.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_e8e0b337",
+  "judge_label": "image-required",
+  "judge_reason": "The question requires counting food chains from an aquatic food web shown in a figure ('চিত্রে প্রদর্শিত') which is missing.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_4c94f679",
+  "judge_label": "text-sufficient",
+  "judge_reason": "ইথেন অণুর গঠন থেকে H-H বন্ধন সংখ্যা text থেকেই বলা সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_60d93d86",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'চিত্রে প্রদর্শিত পাতায়' বলা হয়েছে যা দেখার জন্য চিত্র আবশ্যক।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_73274ee1",
+  "judge_label": "text-sufficient",
+  "judge_reason": "গ্রামকে কেজিতে রূপান্তরের সাধারণ গাণিতিক সম্পর্ক text থেকেই নির্ণয় করা যায়।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_668006b3",
+  "judge_label": "text-sufficient",
+  "judge_reason": "শ্রেণি সমবায়ের তড়িৎ প্রবাহের বৈশিষ্ট্য তাত্ত্বিক জ্ঞান দিয়ে text থেকেই উত্তর দেওয়া সম্ভব।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_5e45d5ad",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে নির্দিষ্ট চিত্র বা দশার উল্লেখ রয়েছে যা না দেখলে উত্তর দেওয়া সম্ভব নয়।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_95cc9292",
+  "judge_label": "text-sufficient",
+  "judge_reason": "পরিবাহিতা ও আপেক্ষিক রোধের সম্পর্ক সম্পর্কিত তথ্য text থেকেই জানা যায়।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "PHYS_849d432b",
+  "judge_label": "image-required",
+  "judge_reason": "গ্রাফের তরঙ্গ সংখ্যা বলতে গ্রাফ দেখা আবশ্যক।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "BIO_75deb81b",
+  "judge_label": "image-required",
+  "judge_reason": "প্রশ্নটিতে 'চিত্রে প্রদর্শিত' উদ্ভিদ ও সম্পর্কের কথা বলা হয়েছে যা দেখার জন্য চিত্র প্রয়োজন।",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-2.5-flash"
+ },
+ {
+  "id": "CHEM_483a4d8c",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The electronic configuration of Chromium is a standard chemistry fact that can be determined without an image.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_d579327f",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The valency of carbon in methane is a standard chemical property that can be answered based on theoretical knowledge.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_f0b77518",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The particle of light absorbed by chlorophyll is a standard biological fact.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "PHYS_7335b047",
+  "judge_label": "image-required",
+  "judge_reason": "The question explicitly refers to a graph shown in an image to determine the acceleration value.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "BIO_7e627a70",
+  "judge_label": "image-required",
+  "judge_reason": "The question asks about a specific white blood cell shown in an image, which is necessary to identify the cell type.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_86e0e8cb",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The oxidation state of oxygen in hydrogen peroxide is a standard chemical calculation.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_d004cd5a",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The type of bonding in methane is a standard chemical fact.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ },
+ {
+  "id": "CHEM_0c944057",
+  "judge_label": "text-sufficient",
+  "judge_reason": "The molecular formula can be calculated mathematically from the empirical formula and the value of n.",
+  "human_label": null,
+  "human_reason": null,
+  "source": "gemini:gemini-3.1-flash-lite-preview"
+ }
+]
