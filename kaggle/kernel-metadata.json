@@ -1,0 +1,17 @@
+{
+  "id": "amaggle/bangla-mcq-t012-qlora",
+  "title": "bangla-mcq-t012-qlora",
+  "code_file": "train_proposed.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "amaggle/bangla-mcq-t012"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

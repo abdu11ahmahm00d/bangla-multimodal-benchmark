@@ -1,0 +1,11 @@
+# Built Kaggle payloads. bangla_mcq_t012/ holds copies of NCTB textbook figures
+# (same copyright status as "collected bangla data/", excluded at the root) plus
+# records.jsonl; ds_upload/ holds the same payload as one archive. Both are
+# reproducible with `python kaggle/build_dataset.py --zip`.
+bangla_mcq_t012/
+ds_upload/
+
+# Kernel outputs pulled back from Kaggle.
+output/
+
+__pycache__/
