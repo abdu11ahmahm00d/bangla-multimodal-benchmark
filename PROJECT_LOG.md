@@ -651,3 +651,31 @@ vs 47.0%, mean confidence 77.0% vs 88.6%, ECE 46.0 vs 42.1 points.
   `ocr/PAGE_ROWS_EN_T001.md` written; DeepSeek V4.1 Flash and dots.ocr not
   re-measured (DeepSeek needs a free-tier app session; dots.ocr weights gone).
 - Bangla side untouched (`ocr/PAGE_ROWS_T001.md` cited, not rewritten).
+
+## 2026-12-31 - T-012 proposed model trained on Kaggle T4
+
+- QLoRA on `Qwen/Qwen2.5-VL-3B-Instruct` (LoRA r=16, alpha=32, dropout 0.05 on
+  q,k,v,o + MLP, vision tower frozen, 4-bit NF4, AdamW 1e-4, seed 20261005),
+  trained on Kaggle T4 because the local 8 GB Pascal cannot hold the recipe
+  reliably. Kernel `amaggle/bangla-mcq-t012-qlora` v2 COMPLETE 01:43 Dhaka;
+  dataset `amaggle/bangla-mcq-t012` v2 private, 402 files.
+- Split train 1,216 / val 135 / test 200. The test set is the frozen T-004
+  pilot: the prediction id set was asserted identical (200/200) and disjoint
+  from train and val. No test item entered training or model selection.
+- Test accuracy **73.5% (147/200), 95% CI [67.0, 79.5]**, extraction 100%
+  (all 200 outputs a single braced letter, 4 distinct strings). Paired against
+  qwen C_BN: **+0.00 points, 95% CI [-8.0, +8.0]**, not excluding zero. Per-item
+  agreement 59.5% (both right 112, ours only 35, baseline only 35, both wrong
+  18), so the tie is aggregate, not agreement.
+- Compute: 78 min wall clock, 5.18 GB peak VRAM, 29,933,568 trainable of
+  2,063,958,016. Early stop after 2 epochs (val 80.74% then 78.52%); the adapter
+  fits the 1,216 training items almost exactly, so the best adapter is epoch 0
+  and more capacity is not the lever — more data is.
+- Error redistribution, not removal: Biology +13.9 and photo +10.5, Chemistry
+  -15.4 and formula -15.4 against C_BN. Clears the majority floor (31.0%) but
+  does not beat the baseline: a negative result on the T-012 "beat C_BN"
+  criterion, recorded rather than tuned against the pilot.
+- Bundle in `kaggle/` (builder, training script with a `TRAIN_MAX_SECONDS`
+  guard, kernel metadata, README); artifacts in `kaggle/output/`. Runbook
+  §16.8 added: queued kernels count against the 2-session cap, so a stray probe
+  kernel can keep a real run QUEUED indefinitely.

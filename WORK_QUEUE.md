@@ -10,12 +10,17 @@ No commits, no pushes, no changes to existing result files or `master.json`.
 - [x] 2. T-003 translation. Done; board closed.
 - [x] 3. T-007 English conditions. Done; board closed.
 - [x] 4. T-012 decision note. Done: `eval/PROPOSED_MODEL.md`.
-- [ ] 5. **T-012 training (Kaggle T4).** The local card is an 8 GB Pascal
-  GTX 1080 and the power was cut once; use Kaggle T4 16 GB instead. Freebuff is
-  preparing `kaggle/` (dataset builder, `train_proposed.py`, kernel metadata,
-  README). Next after credentials: push the private dataset and script kernel,
-  smoke-test 2 items, train on the 1,351 non-pilot items, evaluate the held-out
-  200 pilot. Save adapter/predictions/results and report accuracy, extraction,
-  CI, wall clock and GPU peak. Do not commit or push from Freebuff.
+- [x] 5. **T-012 training (Kaggle T4).** Done 2026-12-31 01:43 Dhaka. Dataset
+  `amaggle/bangla-mcq-t012` (v2, private, 402 files), kernel
+  `amaggle/bangla-mcq-t012-qlora` v2 COMPLETE. Train 1,216 / val 135 / test 200
+  (frozen T-004 pilot, verified disjoint). Test accuracy 73.5% (147/200,
+  95% CI [67.0, 79.5]), extraction 100%; paired vs qwen C_BN +0.00 points,
+  CI [-8.0, +8.0] — a tie, not a win. 78 min wall clock, 5.18 GB peak VRAM,
+  29.9M trainable parameters, early stop after 2 epochs. Artifacts in
+  `kaggle/output/`, write-up in `eval/PROPOSED_MODEL.md` §9 and
+  `tasks/scheduled/T-012.md`.
+
+Next: owner sign-off on the negative result, then it feeds the writing task.
+Board closure needs the T-012 issue (#11) moved to Done.
 
 Report back only: items done, items blocked, next item.

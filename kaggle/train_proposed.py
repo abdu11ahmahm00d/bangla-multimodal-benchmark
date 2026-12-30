@@ -7,7 +7,6 @@ predictions to /kaggle/working/.
 Self-contained: no local imports. Bootstraps missing Python packages on first run.
 """
 import argparse
-import glob
 import json
 import os
 import random
@@ -196,25 +195,63 @@ def set_seed(seed):
         torch.cuda.manual_seed_all(seed)
 
 
+def _find(name, data_dir=None, depth=3):
+    """Locate a filename under the dataset mount (or anywhere in /kaggle/input).
+
+    Kaggle's mount path is derived from the dataset title/slug and has changed
+    shape before, so search rather than assume it.
+    """
+    roots = []
+    for r in (data_dir, '/kaggle/input'):
+        if r and os.path.isdir(r) and r not in roots:
+            roots.append(r)
+    for root in roots:
+        base = root.rstrip(os.sep).count(os.sep)
+        for cur, dirs, files in os.walk(root):
+            if name in files:
+                return cur
+            if cur.count(os.sep) - base >= depth:
+                dirs[:] = []
+    return None
+
+
+def _dump_input_tree(limit=40):
+    root = '/kaggle/input'
+    if not os.path.isdir(root):
+        print('INPUT_TREE: %s does not exist' % root, flush=True)
+        return
+    n = 0
+    for cur, dirs, files in os.walk(root):
+        rel = os.path.relpath(cur, root)
+        print('INPUT_TREE dir=%s files=%d sample=%s'
+              % (rel, len(files), files[:3]), flush=True)
+        n += 1
+        if n >= limit:
+            print('INPUT_TREE truncated', flush=True)
+            break
+
+
 def ensure_data_dir(data_dir, out_dir):
     """Return a dir holding records.jsonl + images.
 
-    The dataset is uploaded as one archive (403 separate PNG blobs cost ~40 min
-    of HTTP round trips). Extract it once into the writable output dir.
+    Accepts the flat folder layout or the single-archive bundle (the archive
+    uploads ~100x faster than 403 separate blobs).
     """
-    if os.path.exists(os.path.join(data_dir, 'records.jsonl')):
-        return data_dir
-    zips = sorted(glob.glob(os.path.join(data_dir, '*.zip')))
-    if not zips:
-        raise SystemExit('no records.jsonl and no .zip under %s' % data_dir)
-    dest = os.path.join(out_dir, '_data')
-    if os.path.exists(os.path.join(dest, 'records.jsonl')):
+    hit = _find('records.jsonl', data_dir)
+    if hit:
+        return hit
+    zdir = _find('bangla_mcq_t012.zip', data_dir)
+    if zdir:
+        dest = os.path.join(out_dir, '_data')
+        if not os.path.exists(os.path.join(dest, 'records.jsonl')):
+            os.makedirs(dest, exist_ok=True)
+            with zipfile.ZipFile(os.path.join(zdir, 'bangla_mcq_t012.zip')) as zf:
+                zf.extractall(dest)
+            print('extracted archive from %s -> %s' % (zdir, dest), flush=True)
         return dest
-    os.makedirs(dest, exist_ok=True)
-    with zipfile.ZipFile(zips[0]) as zf:
-        zf.extractall(dest)
-    print('extracted %s -> %s' % (zips[0], dest), flush=True)
-    return dest
+    print('no records.jsonl and no bangla_mcq_t012.zip found', flush=True)
+    _dump_input_tree()
+    raise SystemExit('dataset not mounted: expected %s' % data_dir)
 
 
 def load_records(data_dir):

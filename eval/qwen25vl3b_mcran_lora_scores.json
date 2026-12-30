@@ -1,0 +1,12 @@
+{
+ "n": 200,
+ "accuracy_all": 73.5,
+ "extraction_rate": 100.0,
+ "accuracy_of_extracted": 73.5,
+ "n_extracted": 200,
+ "n_correct": 147,
+ "n_wrong_but_extracted": 53,
+ "methods": {
+  "pattern(80)": 200
+ }
+}

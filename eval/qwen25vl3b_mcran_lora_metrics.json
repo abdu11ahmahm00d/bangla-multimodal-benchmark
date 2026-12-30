@@ -1,0 +1,46 @@
+{
+ "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "train_size": 1216,
+ "val_size": 135,
+ "test_size": 200,
+ "best_val_acc": 80.74074074074075,
+ "test_accuracy_all": 73.5,
+ "test_extraction_rate": 100.0,
+ "trainable_params": 29933568,
+ "total_params": 2063958016,
+ "epochs_run": 2,
+ "history": [
+  {
+   "epoch": 0,
+   "train_loss": 0.11366016071232335,
+   "val_acc": 80.74074074074075,
+   "val_ext": 100.0,
+   "peak_gb": 5.034766674041748
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.04630490815324232,
+   "val_acc": 78.51851851851852,
+   "val_ext": 100.0,
+   "peak_gb": 5.181660175323486
+  }
+ ],
+ "wall_clock_sec": 4679.577568054199,
+ "wall_clock_guard_hit": false,
+ "peak_vram_gb": 5.181660175323486,
+ "seed": 20261005,
+ "lora": {
+  "r": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ]
+ }
+}

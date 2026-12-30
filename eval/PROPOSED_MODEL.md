@@ -175,3 +175,72 @@ validation, report a negative result and do not touch the pilot.
 - No edits to existing result files, tables, or `master.json`.
 - No live web verification (search unavailable); candidate facts are from the
   T-012 record checked 2026-12-30.
+
+## 9. Trained result (2026-12-31)
+
+The chosen architecture was trained and evaluated: QLoRA on
+`Qwen/Qwen2.5-VL-3B-Instruct`, LoRA r=16 / alpha=32 / dropout 0.05 on
+q,k,v,o + MLP projections, vision tower frozen, 4-bit NF4 weights, fp16 compute,
+AdamW lr 1e-4, 3 epochs requested with early-stop patience 1, seed 20261005.
+Bundle: `kaggle/` (builder, training script, metadata).
+
+**Run.** Kaggle T4, kernel `amaggle/bangla-mcq-t012-qlora` version 2, COMPLETE
+2026-12-31 01:43 Dhaka. Wall clock 4,680 s (78 min), peak VRAM 5.18 GB,
+trainable parameters 29,933,568 of 2,063,958,016 (1.45%). Artifacts in
+`kaggle/output/`: `metrics.json`, `qwen25vl3b_mcran_lora.json`,
+`qwen25vl3b_mcran_lora_scores.json`, adapter, checkpoint. Tracked copies of the
+three result files live in `eval/` (`qwen25vl3b_mcran_lora.json`,
+`qwen25vl3b_mcran_lora_scores.json`, `qwen25vl3b_mcran_lora_metrics.json`).
+
+**Split.** Train 1,216 / val 135 / test 200, carved from the 1,351 non-pilot
+items. The test set is the frozen T-004 pilot: the id set in the predictions was
+asserted identical to `eval/qwen3.5-4b-hauhaucs_t001.json` (200/200), and no
+overlap with train or val. No test item entered training or model selection.
+
+**Training.** Two epochs ran before early stopping. Val accuracy 80.74% after
+epoch 0, 78.52% after epoch 1; train loss 0.114 then 0.046 with individual steps
+near 0.000. The adapter fits the 1,216 training items almost exactly and the
+validation curve turns down after the first epoch, so the best adapter is the
+epoch-0 one and the test evaluation used it.
+
+| System | n | Input | Accuracy | 95% CI | Extraction | vs majority |
+|---|---|---|---|---|---|---|
+| Majority class (A) | 200 | figure crop | 31.0% | — | — | — |
+| T-004 qwen C_BN | 200 | figure crop | **73.5%** | [67.0, 79.5] | 100% | +42.5 |
+| **T-012 QLoRA Qwen2.5-VL-3B** | 200 | figure crop | **73.5%** | [67.0, 79.5] | 100% | +42.5 |
+| T-004 qwen A_BN | 200 | page | 76.5% | — | 100% | +45.5 |
+
+Our model and C_BN land on the same accuracy from different per-item answers:
+both right 112, ours only 35, baseline only 35, both wrong 18. Paired difference
+**+0.00 points, 95% CI [-8.0, +8.0]** (10,000 resamples, seed 20261005), which
+does not exclude zero. The tie is aggregate, not agreement: per-item agreement is
+59.5%. All 200 outputs were a single braced letter (only 4 distinct strings), so
+extraction is 100% and second-guesses none of the 53 errors.
+
+Where the two systems differ, the fine-tune shifts errors between topics rather
+than removing them:
+
+| Subject | n | Ours | C_BN | Δ |
+|---|---|---|---|---|
+| Biology | 72 | 90.3% | 76.4% | +13.9 |
+| Chemistry | 52 | 55.8% | 71.2% | -15.4 |
+| Physics | 70 | 71.4% | 74.3% | -2.9 |
+| BGS | 6 | 50.0% | 50.0% | 0.0 |
+
+| Visual type | n | Ours | C_BN | Δ |
+|---|---|---|---|---|
+| circuit | 10 | 90.0% | 100.0% | -10.0 |
+| diagram | 39 | 74.4% | 79.5% | -5.1 |
+| flowchart | 5 | 100.0% | 80.0% | +20.0 |
+| formula | 39 | 61.5% | 76.9% | -15.4 |
+| graph | 31 | 64.5% | 54.8% | +9.7 |
+| photo | 38 | 84.2% | 73.7% | +10.5 |
+| table | 38 | 73.7% | 71.1% | +2.6 |
+
+**Reading.** The fine-tune clears the majority floor but does not beat the
+general-purpose 4B baseline on the paired pilot; it relocates errors (Biology and
+photo up, Chemistry and formula down). With 1,216 items against a 29.9M-parameter
+adapter the model memorises the training set by epoch 1, so more capacity is not
+the lever — more data, or a cheaper adapter at lower effective capacity, would be.
+This is a negative result on the T-012 success criterion ("beat C_BN"), reported
+as such rather than tuned against the pilot.
