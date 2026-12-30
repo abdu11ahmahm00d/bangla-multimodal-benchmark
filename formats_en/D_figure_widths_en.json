@@ -1,0 +1,682 @@
+[
+ {
+  "id": "BGS_350b6fd1",
+  "source_width": 250,
+  "rendered_width": 250.0
+ },
+ {
+  "id": "BGS_a7fe4f76",
+  "source_width": 225,
+  "rendered_width": 225.0
+ },
+ {
+  "id": "BGS_de095fb7",
+  "source_width": 386,
+  "rendered_width": 386.0
+ },
+ {
+  "id": "BIO_0554c672",
+  "source_width": 459,
+  "rendered_width": 459.0
+ },
+ {
+  "id": "BIO_063c0779",
+  "source_width": 695,
+  "rendered_width": 695.0
+ },
+ {
+  "id": "BIO_066a2b17",
+  "source_width": 757,
+  "rendered_width": 757.0
+ },
+ {
+  "id": "BIO_09eaa46d",
+  "source_width": 777,
+  "rendered_width": 777.0
+ },
+ {
+  "id": "BIO_0a23e1ba",
+  "source_width": 516,
+  "rendered_width": 516.0
+ },
+ {
+  "id": "BIO_0dc9ed0b",
+  "source_width": 270,
+  "rendered_width": 270.0
+ },
+ {
+  "id": "BIO_0ed3fe13",
+  "source_width": 400,
+  "rendered_width": 400.0
+ },
+ {
+  "id": "BIO_0fe596e1",
+  "source_width": 583,
+  "rendered_width": 583.0
+ },
+ {
+  "id": "BIO_17867832",
+  "source_width": 417,
+  "rendered_width": 417.0
+ },
+ {
+  "id": "BIO_18fa1b33",
+  "source_width": 567,
+  "rendered_width": 567.0
+ },
+ {
+  "id": "BIO_20c2c908",
+  "source_width": 417,
+  "rendered_width": 417.0
+ },
+ {
+  "id": "BIO_233153d0",
+  "source_width": 433,
+  "rendered_width": 433.0
+ },
+ {
+  "id": "BIO_244d2b9f",
+  "source_width": 262,
+  "rendered_width": 262.0
+ },
+ {
+  "id": "BIO_25a5e8dc",
+  "source_width": 217,
+  "rendered_width": 217.0
+ },
+ {
+  "id": "BIO_3dbaf513",
+  "source_width": 485,
+  "rendered_width": 485.0
+ },
+ {
+  "id": "BIO_55d67a7e",
+  "source_width": 377,
+  "rendered_width": 377.0
+ },
+ {
+  "id": "BIO_55f40927",
+  "source_width": 386,
+  "rendered_width": 386.0
+ },
+ {
+  "id": "BIO_59001526",
+  "source_width": 450,
+  "rendered_width": 450.0
+ },
+ {
+  "id": "BIO_620bf839",
+  "source_width": 380,
+  "rendered_width": 380.0
+ },
+ {
+  "id": "BIO_658b9459",
+  "source_width": 599,
+  "rendered_width": 599.0
+ },
+ {
+  "id": "BIO_67ea30a1",
+  "source_width": 546,
+  "rendered_width": 546.0
+ },
+ {
+  "id": "BIO_68353e0b",
+  "source_width": 372,
+  "rendered_width": 372.0
+ },
+ {
+  "id": "BIO_69fe7738",
+  "source_width": 345,
+  "rendered_width": 345.0
+ },
+ {
+  "id": "BIO_728dadfd",
+  "source_width": 426,
+  "rendered_width": 426.0
+ },
+ {
+  "id": "BIO_78111d99",
+  "source_width": 386,
+  "rendered_width": 386.0
+ },
+ {
+  "id": "BIO_7982898c",
+  "source_width": 327,
+  "rendered_width": 327.0
+ },
+ {
+  "id": "BIO_7aedbb64",
+  "source_width": 756,
+  "rendered_width": 756.0
+ },
+ {
+  "id": "BIO_82a58281",
+  "source_width": 241,
+  "rendered_width": 241.0
+ },
+ {
+  "id": "BIO_8a5ebe56",
+  "source_width": 301,
+  "rendered_width": 301.0
+ },
+ {
+  "id": "BIO_8c5beef0",
+  "source_width": 878,
+  "rendered_width": 878.0
+ },
+ {
+  "id": "BIO_8dba8036",
+  "source_width": 352,
+  "rendered_width": 352.0
+ },
+ {
+  "id": "BIO_91925c7e",
+  "source_width": 353,
+  "rendered_width": 353.0
+ },
+ {
+  "id": "BIO_976b749a",
+  "source_width": 391,
+  "rendered_width": 391.0
+ },
+ {
+  "id": "BIO_9a404d86",
+  "source_width": 525,
+  "rendered_width": 525.0
+ },
+ {
+  "id": "BIO_9d49a3cc",
+  "source_width": 432,
+  "rendered_width": 432.0
+ },
+ {
+  "id": "BIO_9f49d7c0",
+  "source_width": 551,
+  "rendered_width": 551.0
+ },
+ {
+  "id": "BIO_a0a36f77",
+  "source_width": 232,
+  "rendered_width": 232.0
+ },
+ {
+  "id": "BIO_a59bdc05",
+  "source_width": 367,
+  "rendered_width": 367.0
+ },
+ {
+  "id": "BIO_a894f0d3",
+  "source_width": 331,
+  "rendered_width": 331.0
+ },
+ {
+  "id": "BIO_aab1970f",
+  "source_width": 364,
+  "rendered_width": 364.0
+ },
+ {
+  "id": "BIO_af0df358",
+  "source_width": 842,
+  "rendered_width": 842.0
+ },
+ {
+  "id": "BIO_b1df99ec",
+  "source_width": 475,
+  "rendered_width": 475.0
+ },
+ {
+  "id": "BIO_b5618117",
+  "source_width": 510,
+  "rendered_width": 510.0
+ },
+ {
+  "id": "BIO_be22f59f",
+  "source_width": 613,
+  "rendered_width": 613.0
+ },
+ {
+  "id": "BIO_bf76d95b",
+  "source_width": 800,
+  "rendered_width": 800.0
+ },
+ {
+  "id": "BIO_c4888244",
+  "source_width": 352,
+  "rendered_width": 352.0
+ },
+ {
+  "id": "BIO_ca1f9d32",
+  "source_width": 296,
+  "rendered_width": 296.0
+ },
+ {
+  "id": "BIO_d280433c",
+  "source_width": 567,
+  "rendered_width": 567.0
+ },
+ {
+  "id": "BIO_dd07dbc2",
+  "source_width": 523,
+  "rendered_width": 523.0
+ },
+ {
+  "id": "BIO_e59d9a4d",
+  "source_width": 465,
+  "rendered_width": 465.0
+ },
+ {
+  "id": "BIO_eaa6adac",
+  "source_width": 427,
+  "rendered_width": 427.0
+ },
+ {
+  "id": "BIO_f75f8be1",
+  "source_width": 771,
+  "rendered_width": 771.0
+ },
+ {
+  "id": "CHEM_006caaed",
+  "source_width": 546,
+  "rendered_width": 546.0
+ },
+ {
+  "id": "CHEM_0305595f",
+  "source_width": 166,
+  "rendered_width": 166.0
+ },
+ {
+  "id": "CHEM_06da92e5",
+  "source_width": 698,
+  "rendered_width": 698.0
+ },
+ {
+  "id": "CHEM_09f79e26",
+  "source_width": 634,
+  "rendered_width": 634.0
+ },
+ {
+  "id": "CHEM_0bda6403",
+  "source_width": 959,
+  "rendered_width": 959.0
+ },
+ {
+  "id": "CHEM_0cc950df",
+  "source_width": 774,
+  "rendered_width": 774.0
+ },
+ {
+  "id": "CHEM_11e9ec41",
+  "source_width": 1130,
+  "rendered_width": 1130.0
+ },
+ {
+  "id": "CHEM_14335d5a",
+  "source_width": 877,
+  "rendered_width": 877.0
+ },
+ {
+  "id": "CHEM_14c46ff5",
+  "source_width": 1056,
+  "rendered_width": 1056.0
+ },
+ {
+  "id": "CHEM_18b9ca9e",
+  "source_width": 934,
+  "rendered_width": 934.0
+ },
+ {
+  "id": "CHEM_19627669",
+  "source_width": 176,
+  "rendered_width": 176.0
+ },
+ {
+  "id": "CHEM_1c955992",
+  "source_width": 622,
+  "rendered_width": 622.0
+ },
+ {
+  "id": "CHEM_217df875",
+  "source_width": 612,
+  "rendered_width": 612.0
+ },
+ {
+  "id": "CHEM_2da066cd",
+  "source_width": 236,
+  "rendered_width": 236.0
+ },
+ {
+  "id": "CHEM_322f21ac",
+  "source_width": 144,
+  "rendered_width": 144.0
+ },
+ {
+  "id": "CHEM_33f182f5",
+  "source_width": 956,
+  "rendered_width": 956.0
+ },
+ {
+  "id": "CHEM_356a178a",
+  "source_width": 1002,
+  "rendered_width": 1002.0
+ },
+ {
+  "id": "CHEM_45fccc0c",
+  "source_width": 294,
+  "rendered_width": 294.0
+ },
+ {
+  "id": "CHEM_478e6ee5",
+  "source_width": 632,
+  "rendered_width": 632.0
+ },
+ {
+  "id": "CHEM_483a4d8c",
+  "source_width": 1134,
+  "rendered_width": 1134.0
+ },
+ {
+  "id": "CHEM_48e13b39",
+  "source_width": 165,
+  "rendered_width": 165.0
+ },
+ {
+  "id": "CHEM_50fff27c",
+  "source_width": 516,
+  "rendered_width": 516.0
+ },
+ {
+  "id": "CHEM_51330e0a",
+  "source_width": 814,
+  "rendered_width": 814.0
+ },
+ {
+  "id": "CHEM_52ea37c7",
+  "source_width": 766,
+  "rendered_width": 766.0
+ },
+ {
+  "id": "CHEM_5809d80d",
+  "source_width": 176,
+  "rendered_width": 176.0
+ },
+ {
+  "id": "CHEM_5a8f13a3",
+  "source_width": 382,
+  "rendered_width": 382.0
+ },
+ {
+  "id": "CHEM_62cc9bc6",
+  "source_width": 1220,
+  "rendered_width": 1220.0
+ },
+ {
+  "id": "CHEM_6a5d6bb9",
+  "source_width": 970,
+  "rendered_width": 970.0
+ },
+ {
+  "id": "CHEM_6ccf5827",
+  "source_width": 646,
+  "rendered_width": 646.0
+ },
+ {
+  "id": "CHEM_7424d0b1",
+  "source_width": 388,
+  "rendered_width": 388.0
+ },
+ {
+  "id": "CHEM_7f46d08f",
+  "source_width": 533,
+  "rendered_width": 533.0
+ },
+ {
+  "id": "CHEM_846c9fec",
+  "source_width": 672,
+  "rendered_width": 672.0
+ },
+ {
+  "id": "CHEM_86e0e8cb",
+  "source_width": 1170,
+  "rendered_width": 1170.0
+ },
+ {
+  "id": "CHEM_8859235d",
+  "source_width": 802,
+  "rendered_width": 802.0
+ },
+ {
+  "id": "CHEM_8afa4e56",
+  "source_width": 1053,
+  "rendered_width": 1053.0
+ },
+ {
+  "id": "CHEM_8d0767e9",
+  "source_width": 145,
+  "rendered_width": 145.0
+ },
+ {
+  "id": "CHEM_94332ba2",
+  "source_width": 452,
+  "rendered_width": 452.0
+ },
+ {
+  "id": "CHEM_a20c4414",
+  "source_width": 280,
+  "rendered_width": 280.0
+ },
+ {
+  "id": "CHEM_ad691ad1",
+  "source_width": 1051,
+  "rendered_width": 1051.0
+ },
+ {
+  "id": "CHEM_bfec3331",
+  "source_width": 1134,
+  "rendered_width": 1134.0
+ },
+ {
+  "id": "CHEM_ca10df22",
+  "source_width": 859,
+  "rendered_width": 859.0
+ },
+ {
+  "id": "CHEM_cc953d2c",
+  "source_width": 456,
+  "rendered_width": 456.0
+ },
+ {
+  "id": "CHEM_ce1f3d94",
+  "source_width": 942,
+  "rendered_width": 942.0
+ },
+ {
+  "id": "CHEM_d993e3c1",
+  "source_width": 898,
+  "rendered_width": 898.0
+ },
+ {
+  "id": "CHEM_dab90c00",
+  "source_width": 209,
+  "rendered_width": 209.0
+ },
+ {
+  "id": "CHEM_df74a6c0",
+  "source_width": 958,
+  "rendered_width": 958.0
+ },
+ {
+  "id": "CHEM_e9d808cc",
+  "source_width": 722,
+  "rendered_width": 722.0
+ },
+ {
+  "id": "CHEM_ea3a9b72",
+  "source_width": 1006,
+  "rendered_width": 1006.0
+ },
+ {
+  "id": "CHEM_f05f40b6",
+  "source_width": 716,
+  "rendered_width": 716.0
+ },
+ {
+  "id": "CHEM_f555ebe2",
+  "source_width": 192,
+  "rendered_width": 192.0
+ },
+ {
+  "id": "CHEM_fc711770",
+  "source_width": 126,
+  "rendered_width": 126.0
+ },
+ {
+  "id": "PHYS_0053e4ac",
+  "source_width": 273,
+  "rendered_width": 273.0
+ },
+ {
+  "id": "PHYS_04c29525",
+  "source_width": 264,
+  "rendered_width": 264.0
+ },
+ {
+  "id": "PHYS_04eb32aa",
+  "source_width": 151,
+  "rendered_width": 151.0
+ },
+ {
+  "id": "PHYS_0f23091b",
+  "source_width": 462,
+  "rendered_width": 462.0
+ },
+ {
+  "id": "PHYS_1e580e68",
+  "source_width": 426,
+  "rendered_width": 426.0
+ },
+ {
+  "id": "PHYS_22b920d8",
+  "source_width": 400,
+  "rendered_width": 400.0
+ },
+ {
+  "id": "PHYS_22f115e0",
+  "source_width": 306,
+  "rendered_width": 306.0
+ },
+ {
+  "id": "PHYS_36bd03d5",
+  "source_width": 162,
+  "rendered_width": 162.0
+ },
+ {
+  "id": "PHYS_389293c6",
+  "source_width": 463,
+  "rendered_width": 463.0
+ },
+ {
+  "id": "PHYS_3fb79454",
+  "source_width": 621,
+  "rendered_width": 621.0
+ },
+ {
+  "id": "PHYS_440399d2",
+  "source_width": 91,
+  "rendered_width": 91.0
+ },
+ {
+  "id": "PHYS_578e2467",
+  "source_width": 407,
+  "rendered_width": 407.0
+ },
+ {
+  "id": "PHYS_5e45d5ad",
+  "source_width": 615,
+  "rendered_width": 615.0
+ },
+ {
+  "id": "PHYS_610cd018",
+  "source_width": 453,
+  "rendered_width": 453.0
+ },
+ {
+  "id": "PHYS_64eb1d83",
+  "source_width": 217,
+  "rendered_width": 217.0
+ },
+ {
+  "id": "PHYS_713969ca",
+  "source_width": 351,
+  "rendered_width": 351.0
+ },
+ {
+  "id": "PHYS_758565d3",
+  "source_width": 633,
+  "rendered_width": 633.0
+ },
+ {
+  "id": "PHYS_770a6b25",
+  "source_width": 726,
+  "rendered_width": 726.0
+ },
+ {
+  "id": "PHYS_7a000a89",
+  "source_width": 112,
+  "rendered_width": 112.0
+ },
+ {
+  "id": "PHYS_8c0cc89b",
+  "source_width": 135,
+  "rendered_width": 135.0
+ },
+ {
+  "id": "PHYS_914cc433",
+  "source_width": 717,
+  "rendered_width": 717.0
+ },
+ {
+  "id": "PHYS_968bda3d",
+  "source_width": 115,
+  "rendered_width": 115.0
+ },
+ {
+  "id": "PHYS_9a270c10",
+  "source_width": 169,
+  "rendered_width": 169.0
+ },
+ {
+  "id": "PHYS_a052e9cd",
+  "source_width": 504,
+  "rendered_width": 504.0
+ },
+ {
+  "id": "PHYS_a8e3ee11",
+  "source_width": 262,
+  "rendered_width": 262.0
+ },
+ {
+  "id": "PHYS_b19380b6",
+  "source_width": 466,
+  "rendered_width": 466.0
+ },
+ {
+  "id": "PHYS_c3a9a44e",
+  "source_width": 160,
+  "rendered_width": 160.0
+ },
+ {
+  "id": "PHYS_c54908b6",
+  "source_width": 351,
+  "rendered_width": 351.0
+ },
+ {
+  "id": "PHYS_c588b606",
+  "source_width": 148,
+  "rendered_width": 148.0
+ },
+ {
+  "id": "PHYS_ed77ebc0",
+  "source_width": 184,
+  "rendered_width": 184.0
+ }
+]

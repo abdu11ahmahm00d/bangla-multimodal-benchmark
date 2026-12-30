@@ -1,0 +1,682 @@
+[
+ {
+  "id": "BGS_350b6fd1",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BGS_a7fe4f76",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BGS_de095fb7",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_0554c672",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_063c0779",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_066a2b17",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_09eaa46d",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_0a23e1ba",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_0dc9ed0b",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_0ed3fe13",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_0fe596e1",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_17867832",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_18fa1b33",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_20c2c908",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_233153d0",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_244d2b9f",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_25a5e8dc",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_3dbaf513",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_55d67a7e",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_55f40927",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_59001526",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_620bf839",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_658b9459",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_67ea30a1",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_68353e0b",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_69fe7738",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_728dadfd",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_78111d99",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_7982898c",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_7aedbb64",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_82a58281",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_8a5ebe56",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_8c5beef0",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_8dba8036",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_91925c7e",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_976b749a",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_9a404d86",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_9d49a3cc",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_9f49d7c0",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_a0a36f77",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_a59bdc05",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_a894f0d3",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_aab1970f",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_af0df358",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_b1df99ec",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_b5618117",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_be22f59f",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_bf76d95b",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_c4888244",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_ca1f9d32",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_d280433c",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "BIO_dd07dbc2",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_e59d9a4d",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_eaa6adac",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "BIO_f75f8be1",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "CHEM_006caaed",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_0305595f",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_06da92e5",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_09f79e26",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_0bda6403",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_0cc950df",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "CHEM_11e9ec41",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_14335d5a",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_14c46ff5",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_18b9ca9e",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_19627669",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_1c955992",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_217df875",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_2da066cd",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_322f21ac",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_33f182f5",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_356a178a",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_45fccc0c",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_478e6ee5",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_483a4d8c",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_48e13b39",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_50fff27c",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_51330e0a",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_52ea37c7",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_5809d80d",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_5a8f13a3",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_62cc9bc6",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_6a5d6bb9",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_6ccf5827",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_7424d0b1",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_7f46d08f",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_846c9fec",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_86e0e8cb",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_8859235d",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "CHEM_8afa4e56",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_8d0767e9",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_94332ba2",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_a20c4414",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_ad691ad1",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_bfec3331",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_ca10df22",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_cc953d2c",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_ce1f3d94",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_d993e3c1",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_dab90c00",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_df74a6c0",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_e9d808cc",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_ea3a9b72",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_f05f40b6",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_f555ebe2",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "CHEM_fc711770",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_0053e4ac",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_04c29525",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_04eb32aa",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_0f23091b",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_1e580e68",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_22b920d8",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_22f115e0",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_36bd03d5",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_389293c6",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_3fb79454",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_440399d2",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_578e2467",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_5e45d5ad",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_610cd018",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_64eb1d83",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_713969ca",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_758565d3",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "PHYS_770a6b25",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_7a000a89",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_8c0cc89b",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_914cc433",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_968bda3d",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_9a270c10",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_a052e9cd",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_a8e3ee11",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_b19380b6",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "PHYS_c3a9a44e",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_c54908b6",
+  "b_height": 232,
+  "text_only_height": 232
+ },
+ {
+  "id": "PHYS_c588b606",
+  "b_height": 204,
+  "text_only_height": 204
+ },
+ {
+  "id": "PHYS_ed77ebc0",
+  "b_height": 204,
+  "text_only_height": 204
+ }
+]

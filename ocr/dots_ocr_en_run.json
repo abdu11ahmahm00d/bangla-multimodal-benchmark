@@ -1,0 +1,954 @@
+{
+ "BGS_350b6fd1": {
+  "hyp": "What does the mentioned picture indicate?\n\nA. Jatiyo Smriti Soudho\n\nB. Jalokendriyo Shaheed Minar\n\nC. Prothom Shaheed Minar\n\nD. Suhrawardy Udyan",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.3,
+  "finish": "stop",
+  "ct": 52
+ },
+ "BGS_a7fe4f76": {
+  "hyp": "What is the important reason for human habitation on planet 'B'\ncompared to planet 'C'?\n\nA. Due to the percentage of nitrogen and oxygen being higher than other gases\n\nB. The percentage of carbon dioxide is unchanged\n\nC. The heat emitted from the sun is unbearable for humans\n\nD. The troposphere layer is located at the highest level",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 3.7,
+  "finish": "stop",
+  "ct": 75
+ },
+ "BGS_de095fb7": {
+  "hyp": "With which planet is the stimulus similar?\n\nA. Mercury\n\nB. Venus\n\nC. Earth\n\nD. Mars",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.8,
+  "finish": "stop",
+  "ct": 25
+ },
+ "BIO_0554c672": {
+  "hyp": "When the volume of the thoracic cavity increases during inhalation, what change occurs in the internal air pressure of the lungs, causing air to enter?\n\nA. The air pressure inside the lungs decreases compared to the atmospheric pressure\n\nB. The internal pressure of the lungs doubles compared to the outside\n\nC. The internal pressure remains unchanged\n\nD. The formation of a vacuum in the lungs stops",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.2,
+  "finish": "stop",
+  "ct": 80
+ },
+ "BIO_063c0779": {
+  "hyp": "In which of the following microorganisms does the given anaerobic\nrespiration process usually occur?\n\nA. In yeast and some anaerobic bacteria\n\nB. In advanced green plants\n\nC. In nerve cells of the human body\n\nD. In the liver of mammals",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.7,
+  "finish": "stop",
+  "ct": 57
+ },
+ "BIO_066a2b17": {
+  "hyp": "According to the chart, which principle must be followed when preparing a balanced diet for a pregnant or lactating mother?\n\nA. Increasing the amount of food rich in extra calories and protein compared to a normal woman\n\nB. Excluding all types of fatty foods\n\nC. Doubling the amount of salt in food\n\nD. Consuming only liquid food\n\n<table><thead><tr><th colspan=\"3\">পূর্ববিভক্ত পূর্বুষ</th><th colspan=\"3\">পূর্ববিভক্ত মাতী</th></tr><tr><th>খাবরসোদ মান</th><th>পরিশুদ্ধিমীন (গ্রাম)</th><th>মোটগুন্টি পরিশুদ্ধী (গ্রাম)</th><th>পরিশুদ্ধিমী (গ্রাম)</th><th>মোটগুন্টি পরিশুদ্ধী (গ্রাম)</th><th>পরিশুদ্ধী (গ্রাম)</th></tr></thead><tbody><tr><td>মিম/পর্ববর্তিটি</td><td>20</td><td>25</td><td>30</td><td>20</td><td>22.5</td><td>25</td></tr><tr><td>ফিম মাই/মাসেন</td><td>1টি 30</td><td>1টি 30</td><td>1টি 30</td><td>1টি 30</td><td>1টি 30</td><td>1টি 30</td></tr><tr><td>পাতায়ুক্ত শান্তি</td><td>40</td><td>40</td><td>40</td><td>100</td><td>100</td><td>150</td></tr><tr><td>গন্নানা সরকারি</td><td>60</td><td>70</td><td>80</td><td>40</td><td>40</td><td>100</td></tr><tr><td>আলু</td><td>50</td><td>60</td><td>80</td><td>50</td><td>50</td><td>60</td></tr><tr><td>দুর</td><td>150</td><td>200</td><td>250</td><td>100</td><td>150</td><td>200</td></tr><tr><td>হেতু/চরিত</td><td>45</td><td>50</td><td>70</td><td>25</td><td>30</td><td>45</td></tr><tr><td>ফিনি/পুড়ু</td><td>30</td><td>35</td><td>55</td><td>20</td><td>20</td><td>40</td></tr></tbody></table>",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 17.7,
+  "finish": "stop",
+  "ct": 841
+ },
+ "BIO_09eaa46d": {
+  "hyp": "According to the data in the table, despite vegetables (e.g., Water spinach 28 kcal, Malabar spinach 26 kcal, Cabbage 27 kcal) being low in calories, what is the reason for including them in a balanced diet daily?\n\nA. These make the body obese quickly\n\nB. These provide plenty of vitamins, mineral salts, and dietary fiber in low calories, keeping weight and blood pressure under control\n\nC. Because they do not contain any water\n\nD. These directly increase the level of fat in the blood\n\n<table><thead><tr><th>वास्तविकता नाम (100 वास्तव)</th><th>शक्ति (किस्लोज़कारिया)</th><th></th></tr></thead><tbody><tr><td>चाच</td><td>346</td><td>96</td></tr><tr><td>गम (गुडाच)</td><td>341</td><td>273</td></tr><tr><td>वेल्ला</td><td>360</td><td>111</td></tr><tr><td>मनुष्म</td><td>343</td><td>89</td></tr><tr><td>जानकर</td><td>48</td><td>114</td></tr><tr><td>जूनल बातू</td><td>97</td><td>173</td></tr><tr><td>कृषिमाक</td><td>28</td><td>109</td></tr><tr><td>पुष्पशास्त्र (पुष्ट)</td><td>26</td><td>194</td></tr><tr><td>बेल्नु</td><td>60</td><td>67</td></tr><tr><td>कुलकारिक</td><td>24</td><td>65</td></tr><tr><td>बौधकारिक</td><td>30</td><td>900</td></tr><tr><td>बल्कृष्टिक</td><td>27</td><td>900</td></tr><tr><td>बक्तरिट</td><td>26</td><td></td></tr></tbody></table>\n\n<table><thead><tr><th>वास्तविकता नाम (100 वास्तव)</th><th>शक्ति (किस्लोज़कारिया)</th></tr></thead><tbody><tr><td>मिस्त</td><td>96</td></tr><tr><td>छिल्प मास्त</td><td>273</td></tr><tr><td>काशना मास्त</td><td>111</td></tr><tr><td>डिजिट्ल</td><td>89</td></tr><tr><td>मनुष्म मास्त</td><td>114</td></tr><tr><td>विस्म</td><td>173</td></tr><tr><td>मुक्तिमार मास्त</td><td>109</td></tr><tr><td>वास्तिर मास्त</td><td>194</td></tr><tr><td>मनुष्म दुर्घ</td><td>67</td></tr><tr><td>मायार दुर्घ (मानुद्य)</td><td>65</td></tr><tr><td>मनुष्म दुर्वेर चित्र</td><td>900</td></tr><tr><td>बर्मार बेल्ल</td><td>900</td></tr></tbody></table>",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 21.0,
+  "finish": "stop",
+  "ct": 1011
+ },
+ "BIO_0a23e1ba": {
+  "hyp": "According to the table, if the BMI value is greater than 40, what is the\nmost serious risk and the necessary action for the patient?\n\nA. It indicates a normal value of good health\n\nB. Due to extreme obesity and high risk of death, it is essential to consult a doctor immediately\n\nC. The amount of food must be doubled\n\nD. Physical labor must be stopped completely\n\n<table><thead><tr><th>बिमानमात्रा मान</th><th>कृषिमय</th></tr></thead><tbody><tr><td>18.5-19.4 लट्टेच</td><td>शर्ताचे उज्जवल चरा, परिचालित आधारपालिक चरा उज्जवल बोर्डाचे राहे।</td></tr><tr><td>18.5-24.9</td><td>शुरूपाचार आधारमान मान।</td></tr><tr><td>25-29.9</td><td>शर्ताचे उज्जवल अर्थातिरिक्त, बायानम चरा अर्थातिरिक्त उज्जवल कमायाचे प्रजायेचन।</td></tr><tr><td>30-34.9</td><td>मोटो इत्वारा प्रतिस्ता चरा, परेशे योग्यतार्थ ओ बायानम चरा प्रजायेचन।</td></tr><tr><td>35-39.9</td><td>मोटो इत्वारा चित्ताचा स्तर, परिचालित आधारपालिक ओ बायानम चरा प्रजायेचन।</td></tr><tr><td>40 एवं उपरान</td><td>अर्थातिरिक्त मोटाचे, शुरूतार्किक आधारमान, जनकाचारेने परामर्शपरेश प्रजायेचन।</td></tr></tbody></table>",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 8.5,
+  "finish": "stop",
+  "ct": 633
+ },
+ "BIO_0dc9ed0b": {
+  "hyp": "Which of the following parts is used in the instrument shown in the figure to reflect and focus light on the object to be viewed?\n\nA. Clip\n\nB. Mirror\n\nC. Draw tube\n\nD. Handle",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.9,
+  "finish": "stop",
+  "ct": 44
+ },
+ "BIO_0ed3fe13": {
+  "hyp": "According to the flowchart shown in the figure, into which three main components has an ecosystem been divided?\n\nA. Only producers and consumers\n\nB. Water, air, and soil\n\nC. Abiotic components, physical components, and biotic components\n\nD. Herbivores and carnivores",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.3,
+  "finish": "stop",
+  "ct": 61
+ },
+ "BIO_0fe596e1": {
+  "hyp": "What are the two bones located on the thumb side and the little finger side of the human forearm, respectively?\n\nA. Tibia and Fibula\n\nB. Radius and Ulna\n\nC. Carpal and Metacarpal\n\nD. Femur and Patella",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 9.2,
+  "finish": "stop",
+  "ct": 57
+ },
+ "BIO_17867832": {
+  "hyp": "To completely sterilize the test tube and culture medium for tissue culture, at what standard temperature and pressure are they kept in an autoclave machine?\n\nA. 100° Celsius at normal pressure for 10 minutes\n\nB. 121° Celsius temperature and 15 pounds/square inch pressure for 20 minutes\n\nC. In cold air at 50° Celsius\n\nD. At 200° Celsius for 1 hour",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 10.9,
+  "finish": "stop",
+  "ct": 98
+ },
+ "BIO_18fa1b33": {
+  "hyp": "What are the outer gray-colored layer and the inner white-colored layer of the cerebrum called, respectively?\n\nA. Gray matter or cortex and White matter or medulla\n\nB. White matter and Gray matter\n\nC. Renal cortex and Pelvis\n\nD. Cell body and Axon",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.5,
+  "finish": "stop",
+  "ct": 61
+ },
+ "BIO_20c2c908": {
+  "hyp": "What is the name of the thin protective sac filled with liquid amniotic fluid in the mother's womb that protects the embryo from any external shock and injury?\n\nA. Pleura\n\nB. Amnion or Foetal membrane\n\nC. Pericardium\n\nD. Meninges",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.2,
+  "finish": "stop",
+  "ct": 61
+ },
+ "BIO_233153d0": {
+  "hyp": "In flowering plants, what is it called when two male gametes almost simultaneously unite, one with the egg cell and the other with the secondary nucleus?\n\nA. Single fertilization\n\nB. Self-pollination\n\nC. Asexual reproduction\n\nD. Double fertilization",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 8.4,
+  "finish": "stop",
+  "ct": 56
+ },
+ "BIO_244d2b9f": {
+  "hyp": "Through which large opening (Foramen) located at the back of the skull does the spinal cord enter the vertebral column from the brain?\n\nA. Synovial cavity\n\nB. Foramen magnum\n\nC. Renal sinus\n\nD. Pulmonary notch",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 10.8,
+  "finish": "stop",
+  "ct": 55
+ },
+ "BIO_25a5e8dc": {
+  "hyp": "Which blood vessel is seen entering the left atrium in the figure,\ncarrying oxygen-rich pure blood from the lungs?\n\nA. Pulmonary veins\n\nB. Superior vena cava\n\nC. Pulmonary artery\n\nD. Capillary duct",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.4,
+  "finish": "stop",
+  "ct": 51
+ },
+ "BIO_3dbaf513": {
+  "hyp": "What is this step-by-step method of classification (where an upper step is a larger set and a lower step is its subset) called?\n\nরাজ্য (Kingdom)\n\nপর্ব (Phylum) / বিভাগ (Division)\n\nশ্রেণি (Class)\n\nবর্গ (Order)\n\nগোড় (Family)\n\nগণ (Genus)\n\nপ্রজাত্তি (Species)",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.1,
+  "finish": "stop",
+  "ct": 100
+ },
+ "BIO_55d67a7e": {
+  "hyp": "After fertilization, what do the ovule inside the ovary and the entire ovary transform into, respectively?\n\nA. Ovule into fruit and ovary into seed\n\nB. Both transform into leaves\n\nC. The ovule gets destroyed\n\nD. Ovule into seed and ovary into fruit",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.7,
+  "finish": "stop",
+  "ct": 65
+ },
+ "BIO_55f40927": {
+  "hyp": "According to the textbook, what is the phenomenon of an increase in\nchromosome number in a cell during cell division called, for the origin\nof new species in the displayed natural selection process?\n\nA. Isolation\n\nB. Polyploidy\n\nC. Hybridization\n\nD. Mitosis division",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.7,
+  "finish": "stop",
+  "ct": 63
+ },
+ "BIO_59001526": {
+  "hyp": "In the food web diagram, which two different aquatic animals are shown by arrows to be directly supplied with food by the green producer component?\n\nA. Zooplankton and small fish\n\nB. Large fish and hawk\n\nC. Only hawk\n\nD. Only large fish",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.6,
+  "finish": "stop",
+  "ct": 56
+ },
+ "BIO_620bf839": {
+  "hyp": "Which beneficial bacteria lives inside the small nodules formed on the roots of the plant marked 'K' (Ka) in the figure?\n\nA. E. coli bacteria\n\nB. Rhizobium bacteria\n\nC. Vibrio cholerae\n\nD. Lactobacillus",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.3,
+  "finish": "stop",
+  "ct": 59
+ },
+ "BIO_658b9459": {
+  "hyp": "Which type of cell division does the process shown in the figure indicate?\n\nA. Amitosis\n\nB. Mitosis\n\nC. Meiosis\n\nD. Binary fission",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.1,
+  "finish": "stop",
+  "ct": 36
+ },
+ "BIO_67ea30a1": {
+  "hyp": "Which hormone secreted from the adrenal or suprarenal glands located on top of both kidneys helps to cope with mental and physical stress in emergency situations?\n\nA. Adrenalin (Adrenalin / Epinephrine)\n\nB. Thyroxine\n\nC. Glucagon\n\nD. Testosterone",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.3,
+  "finish": "stop",
+  "ct": 64
+ },
+ "BIO_68353e0b": {
+  "hyp": "What is the main function of hydrochloric acid (HCl) secreted from the gastric glands of the stomach wall shown in the figure?\n\nA. Directly converting food into an alkaline medium\n\nB. Absorbing fatty foods\n\nC. Promoting bone growth\n\nD. Destroying harmful germs coming with food and activating the pepsinogen enzyme",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 3.4,
+  "finish": "stop",
+  "ct": 76
+ },
+ "BIO_69fe7738": {
+  "hyp": "In the figure, after self-pollination of the F1 generation hybrid tall (Tt) plant, how many different types of genotypes are observed in the F2 generation offspring?\n\nA. Only 1 genotype\n\nB. 2 genotypes\n\nC. 3 different genotypes (TT, Tt and tt)\n\nD. 4 completely different genotypes",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 8.9,
+  "finish": "stop",
+  "ct": 77
+ },
+ "BIO_728dadfd": {
+  "hyp": "In step 'Ga' of the figure, during the strong contraction of the two ventricles (Ventricular Systole), through which two main arteries does blood exit the heart?\n\nA. Aorta (Aorta) and Pulmonary artery (Pulmonary artery)\n\nB. Superior vena cava and inferior vena cava\n\nC. Pulmonary vein and Aorta\n\nD. Only capillary network",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.2,
+  "finish": "stop",
+  "ct": 87
+ },
+ "BIO_78111d99": {
+  "hyp": "In the figure, around which spherical protein cluster is the DNA\nmolecule seen arranged deep within the chromatin network of the\nnucleus?\n\nA. Keratin protein\n\nB. Hemoglobin protein\n\nC. Albumin protein\n\nD. Histone protein (Histone protein)",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.3,
+  "finish": "stop",
+  "ct": 60
+ },
+ "BIO_7982898c": {
+  "hyp": "Among the components shown in the figure, which cell has two\nnarrow and pointed ends and allows water to pass through lateral\npaired pits?\n\nA. Tracheid (Tracheid)\n\nB. Vessel\n\nC. Xylem fiber\n\nD. Sieve tube",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.7,
+  "finish": "stop",
+  "ct": 58
+ },
+ "BIO_7aedbb64": {
+  "hyp": "In the Hatch and Slack cycle (C4 pathway), what is the name of the\nfirst stable substance and how many carbon atoms does it contain?\n\nA. 3-Phosphoglyceric acid (3-carbon)\n\nB. Glucose (6-carbon)\n\nC. Oxaloacetic acid (4-carbon OAA)\n\nD. Malic acid (5-carbon)",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.7,
+  "finish": "stop",
+  "ct": 81
+ },
+ "BIO_82a58281": {
+  "hyp": "Which elastic ligament firmly holds one bone with another bone,\npreventing displacement?\n\nA. Tendon\n\nB. Muscle fiber\n\nC. Ligament or bone ligament (Ligament)\n\nD. Rib cage",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.0,
+  "finish": "stop",
+  "ct": 45
+ },
+ "BIO_8a5ebe56": {
+  "hyp": "While swallowing food and water, which organ shown in the figure closes the posterior passage of the nasal cavity and prevents food from entering the nostrils?\n\nA. Vocal cord\n\nB. Alveolus\n\nC. Bronchus\n\nD. Uvula or soft palate (Soft palate / Uvula)\n\nচিত্র ৭.০৩: নাসাপথ ও গলবিল",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 9.0,
+  "finish": "stop",
+  "ct": 94
+ },
+ "BIO_8c5beef0": {
+  "hyp": "The middle lamella shown in the figure is primarily composed of which chemical substance?\n\nA. Cellulose and hemicellulose\n\nB. Lignin and suberin\n\nC. Pectin\n\nD. Chitin and peptidoglycan",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.4,
+  "finish": "stop",
+  "ct": 56
+ },
+ "BIO_8dba8036": {
+  "hyp": "What is the genotypic condition of the child 'severely affected (Thalassemia Major)' identified by the completely red human figure in the image?\n\nA. 'rr' condition with two defective recessive alleles\n\nB. Pure healthy 'RR' condition\n\nC. Latent carrier 'Rr' condition\n\nD. 'XY' condition with sex chromosomes",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.8,
+  "finish": "stop",
+  "ct": 78
+ },
+ "BIO_91925c7e": {
+  "hyp": "Of the synovial joint shown in the figure, the two ends of the bone are\ncovered by which smooth tissue?\n\nA. Muscle layer\n\nB. Liquid plasma\n\nC. Cartilage or articular cartilage (Cartilage)\n\nD. Hard enamel",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.6,
+  "finish": "stop",
+  "ct": 54
+ },
+ "BIO_976b749a": {
+  "hyp": "In the figure, which enzyme has been used to cut and separate the\nspecific base sequence of the plasmid and donor DNA like molecular\nscissors?\n\nA. DNA ligase\n\nB. DNA polymerase\n\nC. Restriction enzyme (Restriction enzyme)\n\nD. Helicase",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 12.2,
+  "finish": "stop",
+  "ct": 61
+ },
+ "BIO_9a404d86": {
+  "hyp": "When straightening a bent arm or elbow, what changes occur in the triceps and biceps muscles?\n\nA. Triceps contracts and biceps relaxes and extends\n\nB. Biceps contracts even more\n\nC. Both muscles contract simultaneously\n\nD. Both muscles become inactive",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.0,
+  "finish": "stop",
+  "ct": 57
+ },
+ "BIO_9d49a3cc": {
+  "hyp": "In the phylogenetic evolutionary tree shown in the figure, which two advanced classes are shown to have originated directly from the two branches above reptiles on the main stem of vertebrates?\n\nA. Fish and amphibians\n\nB. Sponges and Cnidaria\n\nC. Insects and spiders\n\nD. Birds (Aves) and Mammals (Mammalia)",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.0,
+  "finish": "stop",
+  "ct": 79
+ },
+ "BIO_9f49d7c0": {
+  "hyp": "From the collecting duct where urine is formed in the nephron,\nthrough which path is it finally expelled from the body?\n\nA. Collecting duct -> Renal pelvis -> Ureter -> Urinary bladder -> Urethra\n\nB. Collecting duct -> Liver -> Heart -> Lungs\n\nC. Collecting duct -> Esophagus -> Stomach -> Anus\n\nD. Collecting duct -> Blood vessel -> Brain",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.5,
+  "finish": "stop",
+  "ct": 90
+ },
+ "BIO_a0a36f77": {
+  "hyp": "What is the full scientific name of the AIDS (AIDS) disease caused by the virus shown in the figure?\n\nA. Acute Infection Disease System\n\nB. Auto Immune Disorder Syndrome\n\nC. Acquired Immune Deficiency Syndrome\n\nD. Active Immune Development Stage",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.3,
+  "finish": "stop",
+  "ct": 59
+ },
+ "BIO_a59bdc05": {
+  "hyp": "In the figure, according to the color code of the DNA ladder's double helix model, which blue (Blue) colored base is shown paired opposite the red (Red) colored base 'G'?\n\nA. Cytosine or C (Cytosine)\n\nB. Thymine (T)\n\nC. Adenine (A)\n\nD. Uracil (U)",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.8,
+  "finish": "stop",
+  "ct": 81
+ },
+ "BIO_a894f0d3": {
+  "hyp": "The parasitic plant marked 'K' (Ka) shown in the figure absorbs food by inserting which special sucking organ into the host plant's body?\n\nA. Haustorium (Haustorium)\n\nB. Rhizoid\n\nC. Root hair\n\nD. Tendril",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.4,
+  "finish": "stop",
+  "ct": 60
+ },
+ "BIO_aab1970f": {
+  "hyp": "What is the correct number and arrangement of permanent teeth in each jaw (upper or lower) of the human jaw shown in the figure?\n\nA. 16 teeth in each jaw, total 32 teeth (4 incisors, 2 canines, 4 premolars, and 6 molars)\n\nB. 10 teeth in each jaw, total 20 teeth\n\nC. 20 teeth in each jaw, total 40 teeth\n\nD. 8 teeth in each jaw, total 16 teeth",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.8,
+  "finish": "stop",
+  "ct": 111
+ },
+ "BIO_af0df358": {
+  "hyp": "What is the main health significance of having a layer of vegetables and fruits directly above the carbohydrate layer in the pyramid?\n\nA. To supply plenty of fat\n\nB. To supply adequate vitamins, mineral salts, and dietary fiber (roughage) for body metabolism and disease prevention\n\nC. To reduce the amount of water in the body\n\nD. To prevent blood clotting",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 3.0,
+  "finish": "stop",
+  "ct": 76
+ },
+ "BIO_b1df99ec": {
+  "hyp": "What is the condition of the nuclear membrane and nucleolus during the pro-metaphase stage shown in the figure?\n\nA. Remains completely intact and distinct\n\nB. Reforms anew\n\nC. Undergoes disintegration (remains in a nearly vanished state)\n\nD. Doubles in size",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.5,
+  "finish": "stop",
+  "ct": 64
+ },
+ "BIO_b5618117": {
+  "hyp": "Among the chromosomes shown next to the figure, if the centromere is located exactly in the middle, which English letter does the chromosome resemble?\n\nA. L shape (submetacentric)\n\nB. J shape (acrocentric)\n\nC. V shape (metacentric)\n\nD. I shape (telocentric)",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.7,
+  "finish": "stop",
+  "ct": 68
+ },
+ "BIO_be22f59f": {
+  "hyp": "Due to the presence of which organelle in the guard cells surrounding the stomata shown in the figure, can they produce food?\n\nA. Mitochondria\n\nB. Centriole\n\nC. Lysosome\n\nD. Chloroplast",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.3,
+  "finish": "stop",
+  "ct": 51
+ },
+ "BIO_bf76d95b": {
+  "hyp": "Excreting harmful nitrogenous waste products from the body is the function of which system shown in the figure?\n\nA. Digestive system\n\nB. Respiratory system\n\nC. Excretory system\n\nD. Integumentary system",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.2,
+  "finish": "stop",
+  "ct": 50
+ },
+ "BIO_c4888244": {
+  "hyp": "How many nuclei are arranged in total inside the mature embryo sac shown in the figure?\n\nA. 2 nuclei\n\nB. 4 nuclei\n\nC. 8 nuclei (4 from each pole, total 8)\n\nD. 16 nuclei",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.5,
+  "finish": "stop",
+  "ct": 52
+ },
+ "BIO_ca1f9d32": {
+  "hyp": "Due to which characteristic is the animal shown in the figure\nheterotrophic?\n\nA. Because they lack a cell wall\n\nB. Because they lack plastids\n\nC. Because they lack mitochondria\n\nD. Because they lack a nucleus",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.5,
+  "finish": "stop",
+  "ct": 51
+ },
+ "BIO_d280433c": {
+  "hyp": "Into how many lobes are the right lung and left lung of the human body divided respectively?\n\nA. The right lung is divided into 3 lobes and the left lung into 2 lobes\n\nB. The right lung is divided into 2 lobes and the left lung into 3 lobes\n\nC. Both lungs are divided into 4 lobes each\n\nD. Both lungs are a single indivisible lobe",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.0,
+  "finish": "stop",
+  "ct": 89
+ },
+ "BIO_dd07dbc2": {
+  "hyp": "Among the BMI physical profiles of the human body shown in the figure, which one is the ideal indicator for a long-term disease-free life?\n\nA. Underweight category (< 18.5)\n\nB. Normal weight category (18.5 - 24.9)\n\nC. Overweight category (25 - 29.9)\n\nD. Obesity category (> 30)",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.0,
+  "finish": "stop",
+  "ct": 83
+ },
+ "BIO_e59d9a4d": {
+  "hyp": "In Figure 2.02, the cell's shape is irregular/spherical, but in contrast, in Figure 2.01, the cell's shape is rectangular and fixed. What is the reason for this morphological difference in the cell?\n\nA. Animal cells lack a cell wall, so their shape is irregular; plant cells have a rigid cell wall, so their shape is fixed\n\nB. Plant cells lack centrioles, so their shape is fixed\n\nC. Animal cells have a large nucleus, so their shape is irregular\n\nD. Plant cells have more ribosomes, so their shape is fixed\n\nচিত্র ২.০১: উচিতকোরের প্রধান অল্লাহুমুহ\n\nচিত্র ২.০২: প্রাথিকোরের প্রধান অল্লাহুমুহ",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 10.8,
+  "finish": "stop",
+  "ct": 220
+ },
+ "BIO_eaa6adac": {
+  "hyp": "In the food chain 'Green plant -> Snail -> Frog -> Snake -> Peacock' shown in the figure, the reptile (Snake) is a consumer of which trophic level?\n\nA. Primary consumer\n\nB. Secondary consumer\n\nC. Tertiary consumer\n\nD. Producer",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.3,
+  "finish": "stop",
+  "ct": 60
+ },
+ "BIO_f75f8be1": {
+  "hyp": "## সারানি: শব্দরাব শেবিবিবাব\n\n<table><thead><tr><th>শব্দরা শেবি</th><th>পড়ন</th><th>উদ্ভাবরশ</th><th>উদ্দীন</th></tr></thead><tbody><tr><td>এক শব্দটা (Monsosaccharide)</td><td>একটিমন্সোমারবিশিশে শব্দটা</td><td>মুক্তোড়া</td><td>মধু, মন্দলোর রস</td></tr><tr><td>মি-শব্দটা (Disaccharide)</td><td>পুষ্ঠিটিমন্সোমারবিশিশে (ভাইমিতর) শব্দটা</td><td>মুক্তোড়া, ভালকোড়া</td><td>চিনি ও দুধ</td></tr><tr><td>বক্তু শব্দটা (Polysaccharide)</td><td>বক্তুমন্সোমারবিশিশে (প্লেমিতর) শব্দটা</td><td>স্বেকটসার, গ্রাইকোডেন</td><td>চান, আটা, আলু, সুদুজ শাক-সবর্ণা ইত্যাদী।</td></tr></tbody></table>\n\n* A. Lactose\n\n* B. Sucrose\n\n* C. Glucose (monosaccharide)\n\n* D. Glycogen",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 15.4,
+  "finish": "stop",
+  "ct": 483
+ },
+ "CHEM_006caaed": {
+  "hyp": "What is the role of oil in this process?\n\nA. To melt the ore\n\nB. To float the ore particles\n\nC. To dissolve the gangue\n\nD. To purify water\n\nচিত্র ১০.০: তেল ফেনা ভাসমান প্রণালি",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 10.6,
+  "finish": "stop",
+  "ct": 80
+ },
+ "CHEM_0305595f": {
+  "hyp": "What kind of substance's danger does the following symbol indicate?\n\nA. Toxic substance\n\nB. Irritant substance\n\nC. Health hazardous substance\n\nD. Explosive substance",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 3.6,
+  "finish": "stop",
+  "ct": 36
+ },
+ "CHEM_06da92e5": {
+  "hyp": "To prepare 250 mL of 0.1 M solution, what is the value of V in the\nformula $w = \\text{SVM}/1000$?\n\nA. 100.0\n\nB. 150.0\n\nC. 200.0\n\nD. 250.0\n\n$$ \\text{बरफ} \\\\ \\text{(कठिन)} $$\n\n$$ \\frac{+\\text{ताप}}{-\\text{ठान्डा}} $$\n\n$$ \\text{पानि} \\\\ \\text{(तरल)} $$\n\n$$ \\frac{+\\text{ताप}}{-\\text{ठान्डा}} $$\n\n$$ \\text{ग्यास} \\\\ \\text{(-ताप)} $$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.4,
+  "finish": "stop",
+  "ct": 184
+ },
+ "CHEM_09f79e26": {
+  "hyp": "What happens when NaOH(aq) is mixed with HCl(aq)?\n\n$$ \\mathrm{HCl(aq)} \\rightarrow \\mathrm{H}^+(aq) + \\mathrm{Cl}^-(aq) $$\n\nA. Neutralization reaction\n\nB. Oxidation reaction\n\nC. Decomposition reaction\n\nD. Addition reaction",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.9,
+  "finish": "stop",
+  "ct": 73
+ },
+ "CHEM_0bda6403": {
+  "hyp": "How many valence electrons do these elements usually have?\n\nA. 2\n\nB. 3\n\nC. 4\n\nD. 5",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.7,
+  "finish": "stop",
+  "ct": 32
+ },
+ "CHEM_0cc950df": {
+  "hyp": "Based on the experiment, the conclusions that can be drawn are—\n\n(i) Oxygen is essential for rusting (ii) Salt acts as a catalyst (iii)\nRusting does not occur only in the presence of oxygen Which of the\nfollowing is correct?\n\nA. i and ii\n\nB. ii and iii\n\nC. i and iii\n\nD. i, ii and iii",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.9,
+  "finish": "stop",
+  "ct": 78
+ },
+ "CHEM_11e9ec41": {
+  "hyp": "What is the temperature in the reaction for producing SO₃ from SO₂?\n\nA. 100°C\n\nB. 200°C\n\nC. 450°C\n\nD. 1000°C",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.7,
+  "finish": "stop",
+  "ct": 50
+ },
+ "CHEM_14335d5a": {
+  "hyp": "What is the above formula used to determine?\n\nA. Molecular mass\n\nB. Relative atomic mass\n\nC. Molar mass\n\nD. Mass number\n\nকোনো মৌলের আপেক্ষিক পারমাণ্ডবিক ভর হচ্ছে:\n\n$$ \\frac{\\text{মৌলের একটি পরমারুর ভর}}{\\text{একটি কার্বন 12 আইসেটোপের পারমাণ্ডবিক ভরের } \\frac{1}{12} \\text{ অংশ}} $$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.8,
+  "finish": "stop",
+  "ct": 171
+ },
+ "CHEM_14c46ff5": {
+  "hyp": "If the theoretical yield in a reaction is 10 g and the actual yield is 8 g,\nwhat is the percentage yield?\n\n$$ \\text{উৎপাদের শতকরা পরিমাণ} = \\frac{\\text{বিক্রয়া হওয়ার পরে প্লাস্ট ক্যাকুড উৎপাদের পরিমাণ} \\times 100}{\\text{রাসায়নিক বিক্রয়াশ সমীকরণ যেকে হিসাবকুড উৎপাদের পরিমাণ}} $$\n\nA. 0.6\n\nB. 0.7\n\nC. 0.8\n\nD. 0.9",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 11.4,
+  "finish": "stop",
+  "ct": 213
+ },
+ "CHEM_18b9ca9e": {
+  "hyp": "Which is the cathode in the figure?\n\nA. Carbon rod\n\nB. Carbon pot lining\n\nC. Copper wire\n\nD. Glass container",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.9,
+  "finish": "stop",
+  "ct": 31
+ },
+ "CHEM_19627669": {
+  "hyp": "What can be determined using this formula?\n\n$$n = \\frac{w}{M}$$\n\nA. Volume\n\nB. Number of moles\n\nC. Concentration\n\nD. Temperature",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.7,
+  "finish": "stop",
+  "ct": 41
+ },
+ "CHEM_1c955992": {
+  "hyp": "What is the historical significance of this reaction?\n\nA. First synthesis of organic compounds from inorganic\n\nB. First synthesis of inorganic compounds from organic\n\nC. First oxidation-reduction reaction\n\nD. First neutralization reaction",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 3.1,
+  "finish": "stop",
+  "ct": 47
+ },
+ "CHEM_217df875": {
+  "hyp": "What is the color of ammonia gas?\n\nA. White\n\nB. Colorless\n\nC. Blue\n\nD. Green",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.6,
+  "finish": "stop",
+  "ct": 26
+ },
+ "CHEM_2da066cd": {
+  "hyp": "How many grams of NaOH are required to prepare 1 L 0.5 M NaOH\nsolution? (M of NaOH = 40)\n\n$$\nw = \\frac{SVM}{1000}\n$$\n\nA. 10 g\n\nB. 20 g\n\nC. 30 g\n\nD. 40 g",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.2,
+  "finish": "stop",
+  "ct": 79
+ },
+ "CHEM_322f21ac": {
+  "hyp": "What is the number of valence electrons of the elements in this\ngroup?\n\nA. 7\n\nB. 6\n\nC. 5\n\nD. 4",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 21.5,
+  "finish": "stop",
+  "ct": 37
+ },
+ "CHEM_33f182f5": {
+  "hyp": "According to Bohr's model, in which energy level does an electron\nhave less energy?\n\nA. n=1\n\nB. n=2\n\nC. n=3\n\nD. Equal in all levels",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.9,
+  "finish": "stop",
+  "ct": 45
+ },
+ "CHEM_356a178a": {
+  "hyp": "Which experiment does the above image indicate?\n\nA. Diffusion of solids\n\nB. Diffusion of liquids\n\nC. Diffusion of gases\n\nD. Effusion",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.8,
+  "finish": "stop",
+  "ct": 35
+ },
+ "CHEM_45fccc0c": {
+  "hyp": "What is the neutron number of Na?\n\nA. 11.0\n\nB. 12.0\n\nC. 23.0\n\nD. 34.0",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.5,
+  "finish": "stop",
+  "ct": 41
+ },
+ "CHEM_478e6ee5": {
+  "hyp": "What is used in this process?\n\nA. Oil\n\nB. Magnet\n\nC. Acid\n\nD. Base",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.3,
+  "finish": "stop",
+  "ct": 24
+ },
+ "CHEM_483a4d8c": {
+  "hyp": "What is the exception in the electron configuration of Cr (Z=24)?\n\n<table><thead><tr><th>प्रारम्भिक स़ब्धा</th><th>मौल</th><th>K</th><th>L</th><th>M</th><th>N</th></tr></thead><tbody><tr><td>1</td><td>H</td><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td>He</td><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td>Li</td><td>2</td><td>1</td><td></td><td></td></tr><tr><td>4</td><td>Be</td><td>2</td><td>2</td><td></td><td></td></tr><tr><td>5</td><td>B</td><td>2</td><td>3</td><td></td><td></td></tr><tr><td>6</td><td>C</td><td>2</td><td>4</td><td></td><td></td></tr><tr><td>7</td><td>N</td><td>2</td><td>5</td><td></td><td></td></tr><tr><td>8</td><td>O</td><td>2</td><td>6</td><td></td><td></td></tr><tr><td>9</td><td>F</td><td>2</td><td>7</td><td></td><td></td></tr><tr><td>10</td><td>Ne</td><td>2</td><td>8</td><td></td><td></td></tr><tr><td>11</td><td>Na</td><td>2</td><td>8</td><td>1</td><td></td></tr><tr><td>12</td><td>Mg</td><td>2</td><td>8</td><td>2</td><td></td></tr><tr><td>13</td><td>Al</td><td>2</td><td>8</td><td>3</td><td></td></tr><tr><td>14</td><td>Si</td><td>2</td><td>8</td><td>4</td><td></td></tr><tr><td>15</td><td>P</td><td>2</td><td>8</td><td>5</td><td></td></tr></tbody></table>\n\n<table><thead><tr><th>प्रारम्भिक स़ब्धा</th><th>मौल</th><th>K</th><th>L</th><th>M</th><th>N</th></tr></thead><tbody><tr><td>16</td><td>5</td><td>2</td><td>8</td><td>6</td><td></td></tr><tr><td>17</td><td>Cl</td><td>2</td><td>8</td><td>7</td><td></td></tr><tr><td>18</td><td>Ar</td><td>2</td><td>8</td><td>8</td><td></td></tr><tr><td>19</td><td>K</td><td>2</td><td>8</td><td>8</td><td>1</td></tr><tr><td>20</td><td>Ca</td><td>2</td><td>8</td><td>8</td><td>2</td></tr><tr><td>21</td><td>Sc</td><td>2</td><td>8</td><td>9</td><td>2</td></tr><tr><td>22</td><td>Ti</td><td>2</td><td>8</td><td>10</td><td>2</td></tr><tr><td>23</td><td>V</td><td>2</td><td>8</td><td>11</td><td>2</td></tr><tr><td>24</td><td>Cr</td><td>2</td><td>8</td><td>13</td><td>1</td></tr><tr><td>25</td><td>Mn</td><td>2</td><td>8</td><td>13</td><td>2</td></tr><tr><td>26</td><td>Fe</td><td>2</td><td>8</td><td>14</td><td>2</td></tr><tr><td>27</td><td>Co</td><td>2</td><td>8</td><td>15</td><td>2</td></tr><tr><td>28</td><td>Ni</td><td>2</td><td>8</td><td>16</td><td>2</td></tr><tr><td>29</td><td>Cu</td><td>2</td><td>8</td><td>18</td><td>1</td></tr><tr><td>30</td><td>Zn</td><td>2</td><td>8</td><td>18</td><td>2</td></tr></tbody></table>\n\nA. 13 electrons in M shell, 1 in N shell\n\nB. 12 in M shell, 2 in N shell\n\nC. 14 in M shell, 2 in N shell\n\nD. 13 in M shell, 2 in N shell",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 24.3,
+  "finish": "stop",
+  "ct": 1371
+ },
+ "CHEM_48e13b39": {
+  "hyp": "Which elements of this group were used for making coins in ancient times?\n\nA. Cu and Ag\n\nB. Ag and Au\n\nC. Cu, Ag and Au\n\nD. Only Au",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.8,
+  "finish": "stop",
+  "ct": 40
+ },
+ "CHEM_50fff27c": {
+  "hyp": "What is the role of coke in a blast furnace?\n\nA. Fuel and reducing agent\n\nB. Only fuel\n\nC. Only reducing agent\n\nD. Lowering the melting point\n\nচিত্র ১০.০৯: বাত্য চুল্লিতে আয়রন নিষ্কাশন",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 15.3,
+  "finish": "stop",
+  "ct": 87
+ },
+ "CHEM_51330e0a": {
+  "hyp": "What is the difference in bond energy between C-C and C=C?\n\nA. 271 kJ/mol\n\nB. 344 kJ/mol\n\nC. 615 kJ/mol\n\nD. 96 kJ/mol\n\nटेबिल ८.०१ः बन्धन एवं बन्धन शत्ति\n\n<table><thead><tr><th>बन्धन</th><th>बन्धन शत्ति<br>(किलोजूल/मोल)</th></tr></thead><tbody><tr><td>C-H</td><td>414</td></tr><tr><td>C-Cl</td><td>326</td></tr><tr><td>C-C</td><td>344</td></tr><tr><td>C=C</td><td>615</td></tr><tr><td>N≡N</td><td>946</td></tr><tr><td>Br-Br</td><td>193</td></tr><tr><td>O-O</td><td>143</td></tr><tr><td>H-Cl</td><td>431</td></tr><tr><td>H-I</td><td>299</td></tr><tr><td>C=O</td><td>724</td></tr></tbody></table>\n\n<table><thead><tr><th>बन्धन</th><th>बन्धन शत्ति<br>(किलोजूल/मोल)</th></tr></thead><tbody><tr><td>N-H</td><td>391</td></tr><tr><td>O-H</td><td>464</td></tr><tr><td>O=O</td><td>498</td></tr><tr><td>C≡C</td><td>812</td></tr><tr><td>Cl-Cl</td><td>244</td></tr><tr><td>I-I</td><td>151</td></tr><tr><td>H-H</td><td>436</td></tr><tr><td>H-Br</td><td>366</td></tr><tr><td>H-F</td><td>563</td></tr><tr><td>C-O</td><td>350</td></tr></tbody></table>",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 17.7,
+  "finish": "stop",
+  "ct": 578
+ },
+ "CHEM_52ea37c7": {
+  "hyp": "Which gas is produced at the anode in the figure above?\n\nA. Hydrogen\n\nB. Chlorine\n\nC. Oxygen\n\nD. Nitrogen\n\nচিত্র ৮.০৫: সোডিয়াম ক্লোরাইড দ্রবণের তড়িৎ বিশ্লেষণ",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 9.4,
+  "finish": "stop",
+  "ct": 93
+ },
+ "CHEM_5809d80d": {
+  "hyp": "Under which condition is this formula applicable?\n\n$$n = \\frac{V}{22.4}$$\n\nA. At normal temperature and pressure\n\nB. At STP (0°C and 1 atm)\n\nC. At high pressure\n\nD. At low temperature",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.1,
+  "finish": "stop",
+  "ct": 57
+ },
+ "CHEM_5a8f13a3": {
+  "hyp": "If the empirical formula of a compound is HO and the molecular mass is 34, what is n? (Mass of HO = 17)\n\n$$ \\therefore n = \\frac{\\text{যৌগের আণগবিক ভর}}{\\text{স্থূল সংকেতের ভর}} $$\n\nA. 1.0\n\nB. 2.0\n\nC. 3.0\n\nD. 4.0",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.9,
+  "finish": "stop",
+  "ct": 112
+ },
+ "CHEM_62cc9bc6": {
+  "hyp": "What is the percentage composition of Na in NaOH? (Na=23, O=16, H=1)\n\n$$ \\text{कोनो यौगे एकटी यौगेर शक्तकरा संग्युति} = \\frac{\\text{यौगेर पश्चमतिक अधी शक्त पश्चमसूर सम्झा} \\times 100\\%}{\\text{यौगेर अर्थनीक अधी}} $$\n\nA. 0.4\n\nB. 0.575\n\nC. 0.23\n\nD. 0.6",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.6,
+  "finish": "stop",
+  "ct": 178
+ },
+ "CHEM_6a5d6bb9": {
+  "hyp": "What is the total bond energy (B2) of the products?\n\nA. 1900 kJ/mol\n\nB. 1999 kJ/mol\n\nC. 1568 kJ/mol\n\nD. 431 kJ/mol\n\n$$ \\mathrm{CH_4} + \\mathrm{Cl_2} \\rightarrow \\mathrm{CH_3Cl} + \\mathrm{HCl} \\quad \\text{बिक्रियार बिक्रिया तापेंर प्रतिवर्तन (ΔH) हिसाब करो।} $$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.3,
+  "finish": "stop",
+  "ct": 144
+ },
+ "CHEM_6ccf5827": {
+  "hyp": "Which one is reduced in this reaction?\n\n$$Mg + H_2SO_4 \\rightarrow MgSO_4 + H_2\\uparrow$$\n\nA. Mg\n\nB. H\n\nC. S\n\nD. O",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 3.7,
+  "finish": "stop",
+  "ct": 50
+ },
+ "CHEM_7424d0b1": {
+  "hyp": "What must be done to prepare a concentrated solution?\n\nA. More solvent must be added\n\nB. More solute must be added\n\nC. Less solute must be added\n\nD. Heat must be applied\n\nচিত্র ৬.০১: লঘু দ্রবণ এবং গাঢ় দ্রবণ",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 9.0,
+  "finish": "stop",
+  "ct": 88
+ },
+ "CHEM_7f46d08f": {
+  "hyp": "What is the relative atomic mass of element 'X'?\n\nA. 148.0\n\nB. 150.0\n\nC. 152.0\n\nD. 153.0\n\n<table><thead><tr><th>আইসোটোপ</th><th>পর্যাশ্ততার শতকরা<br>পরিমাণ</th></tr></thead><tbody><tr><td>146X</td><td>25</td></tr><tr><td>154X</td><td>75</td></tr></tbody></table>\n\nএখানে X প্রতীকী অর্থে, প্রচলিত কোনো মৌলের প্রতীক নয়",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 8.4,
+  "finish": "stop",
+  "ct": 209
+ },
+ "CHEM_846c9fec": {
+  "hyp": "Which experiment does the above image indicate?\n\nA. Determination of boiling point of liquid\n\nB. Determination of melting point of solid\n\nC. Diffusion of gas\n\nD. Diffusion of liquid\n\nচিত্র ২.০.৬: ইউরিয়ার গলনাঙ্ক নির্ণয়",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.6,
+  "finish": "stop",
+  "ct": 86
+ },
+ "CHEM_86e0e8cb": {
+  "hyp": "What is the oxidation number of O in H2O2?\n\nA. -2\n\nB. -1\n\nC. 0\n\nD. 1\n\n<table><thead><tr><th>जारम संख्या निर्मम</th><th>बौरेन संकेत</th><th>बौरेन जारम संख्या</th></tr></thead><tbody><tr><td>धातुसमुचेन जारम संख्या शम्भाक एवर अधातुसमुचेन जारेन संख्या शम्भाक देह छुम्युः</td><td>NaCl</td><td>Na = -1<br>Cl = -1</td></tr><tr><td>निरवेक्ष निरमेन बा निर्मुः बौरेन जारम संख्या दूर्युः</td><td>Fe, H<sub>2</sub></td><td>Fe = 0<br>H = 0</td></tr><tr><td>निरवेक्ष बौरेन निरमेनसमुचेन बोट जारम संख्या दूर्युः</td><td>H<sub>2</sub>O</td><td>H = +1<br>O = -2<br>बोट = 0</td></tr><tr><td>आधानिनारिन्दे आजने परमात्रसमुचेन बोट जारम संख्या आधान संख्ये निरम देह छुम्युः</td><td>SO<sub>3</sub><sup>2-</sup>, NH<sub>3</sub></td><td>SO<sub>3</sub><sup>2-</sup> = -2<br>NH<sub>3</sub><sup>+</sup> = +1</td></tr><tr><td>बौरेन द्रक्त धातुसमुचेन जारम संख्या +1 देह।</td><td>KCl, K<sub>2</sub>CO<sub>3</sub></td><td>K = +1</td></tr><tr><td>बौरेन मुरक्तार धातुसमुचेन जारम संख्या +2 देह।</td><td>CaO, MgSO<sub>4</sub></td><td>Ca = +2<br>Mg = +2</td></tr><tr><td>धातुन द्वारात्मित आधारेन जारम संख्या -1 देह।</td><td>MgCl<sub>2</sub>, LiCl</td><td>Cl = -1</td></tr><tr><td>अर्थकार बौरेन इहाजेनेन जारम संख्या +1 किसु धारन इहाजेनेत जारम संख्या -1 देह।</td><td>NH<sub>3</sub>, LiAlH<sub>4</sub></td><td>NH = +1<br>H = -1</td></tr><tr><td>अर्थकार बौरेन (अज्ञात्मेच) अर्थकारेन जारम संख्या -2 किसु धारा, अज्ञात्मित अर्थकारेन जारम संख्या -1 देह एवर सूर्यार-अज्ञात्मित अर्थकारेन जारम संख्या - 1/2।</td><td>K<sub>2</sub>O, CaO<br>K<sub>2</sub>O<sub>2</sub>, H<sub>2</sub>O<sub>2</sub></td><td>O = -2<br>O = -1<br>O = -1/2</td></tr></tbody></table>\n\n<sup>1</sup>निर्धित बौरेन निरमेनसमुचेन जारम संख्या",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 27.3,
+  "finish": "stop",
+  "ct": 1176
+ },
+ "CHEM_8859235d": {
+  "hyp": "Compound 'X' in the stimulus— (i) undergoes addition reaction (ii) is used in plastic manufacturing (iii) is less reactive than Y Which of the following is correct?\n\nA. i and ii\n\nB. ii and iii\n\nC. i and iii\n\nD. i, ii and iii",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.8,
+  "finish": "stop",
+  "ct": 65
+ },
+ "CHEM_8afa4e56": {
+  "hyp": "What type of change is this for Cl?\n\nCl(-1)(s²s²s²p²s³s³p⁵) + e⁻ → Cl(-1)(s²s²s²p²s³s³p⁶)\n\nA. Oxidation\n\nB. Reduction\n\nC. Neutralization\n\nD. Combustion",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.5,
+  "finish": "stop",
+  "ct": 75
+ },
+ "CHEM_8d0767e9": {
+  "hyp": "What is the common name for the elements in this group?\n\nA. Alkali metals\n\nB. Alkaline earth metals\n\nC. Halogens\n\nD. Transition metals",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 16.2,
+  "finish": "stop",
+  "ct": 38
+ },
+ "CHEM_94332ba2": {
+  "hyp": "How many electrons does each H atom gain in an H₂ molecule?\n\nA. 0\n\nB. 1\n\nC. 2\n\nD. 3",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.5,
+  "finish": "stop",
+  "ct": 35
+ },
+ "CHEM_a20c4414": {
+  "hyp": "If pH = 2, what is [H⁺]?\n\n$$ \\text{pH} = -\\log[H^+] $$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.6,
+  "finish": "stop",
+  "ct": 30
+ },
+ "CHEM_ad691ad1": {
+  "hyp": "How many total electrons can be in the n=3 energy level?\n\nA. 8.0\n\nB. 18.0\n\nC. 32.0\n\nD. 2.0\n\nतेबिल ०.०८ : शिक्षणे इलेक्ट्रन दिनास (n = 1) खेते 4 पर्यन्त\n\n<table><thead><tr><th>n</th><th>शिक्षणे अनुशील १-९८</th><th>अनुशील अवधिगमें</th><th>शिक्षणे अनुशील</th><th>शिक्षणे अनुशील</th></tr><tr><th></th><th>उल्लिखित</th><th>उल्लिखित</th><th>उल्लिखित</th><th>उल्लिखित</th></tr><tr><th></th><th>मान</th><th>मान</th><th>मान</th><th>मान</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>5</td><td>15</td><td>2</td></tr><tr><td rowspan=\"3\">2</td><td>0</td><td>s</td><td>2s</td><td>2</td></tr><tr><td>1</td><td>p</td><td>2p</td><td>6</td></tr><tr><td>0</td><td>s</td><td>3s</td><td>2</td></tr><tr><td rowspan=\"3\">3</td><td>1</td><td>p</td><td>3p</td><td>6</td></tr><tr><td>2</td><td>d</td><td>3d</td><td>10</td></tr><tr><td>0</td><td>s</td><td>4s</td><td>2</td></tr><tr><td rowspan=\"3\">4</td><td>1</td><td>p</td><td>4p</td><td>6</td></tr><tr><td>2</td><td>d</td><td>4d</td><td>10</td></tr><tr><td>3</td><td>f</td><td>4f</td><td>14</td></tr></tbody></table>\n\n<table><thead><tr><th>शिक्षणे अनुशील</th><th>उल्लिखित</th><th>उल्लिखित</th><th>उल्लिखित</th><th>उल्लिखित</th></tr></thead><tbody><tr><td>2</td><td>6</td><td>8</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td>2</td><td>6</td></tr><tr><td></td><td></td><td></td><td></td><td>18</td></tr><tr><td></td><td></td><td></td><td></td><td>14</td></tr><tr><td></td><td></td><td></td><td></td><td>32</td></tr></tbody></table>",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 23.5,
+  "finish": "stop",
+  "ct": 853
+ },
+ "CHEM_bfec3331": {
+  "hyp": "If the value of ΔH is negative, what type of reaction is it?\n\n$$ \\Delta H = \\text{উইপাসমুহের মোট অভ্যন্তরীণ শত্তি (H_2)} - \\text{নির্ধারকসমুহের মোট অভ্যন্তরীণ শত্তি (H_2)} $$\n\nA. Endothermic\n\nB. Exothermic\n\nC. Both\n\nD. None of these",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.8,
+  "finish": "stop",
+  "ct": 135
+ },
+ "CHEM_ca10df22": {
+  "hyp": "In which state does the substance take the shape of the container in the above figure?\n\nA. Solid\n\nB. Liquid\n\nC. Gaseous\n\nD. Solid and gaseous",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.6,
+  "finish": "stop",
+  "ct": 40
+ },
+ "CHEM_cc953d2c": {
+  "hyp": "Why does an aqueous solution of NaCl conduct electricity?\n\nA. It is a covalent compound\n\nB. It is an ionic compound and dissociates into ions\n\nC. It is insoluble in water\n\nD. It donates electrons\n\nচিত্র ৫.১২: খাদ্য লবণ (NaCl) এর\nজলীয় দ্রবণে বিদ্যুৎ পরিবহণ",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 20.2,
+  "finish": "stop",
+  "ct": 116
+ },
+ "CHEM_ce1f3d94": {
+  "hyp": "What does 5H2O indicate in CuSO4·5H2O?\n\n$$ \\mathrm{CuSO_4} + \\mathrm{5H_2O} \\rightarrow \\mathrm{CuSO_4·5H_2O} $$\n\n(পেন্টো হাইচেড়েট কোপার সালকেট)\n\nA. 5 hydrogen atoms\n\nB. 5 oxygen atoms\n\nC. 5 water molecules (water of crystallization)\n\nD. 5 hydroxide groups",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.3,
+  "finish": "stop",
+  "ct": 125
+ },
+ "CHEM_d993e3c1": {
+  "hyp": "What type of reaction is the above reaction?\n\n$$ \\frac{2}{1}\\text{H} + \\frac{3}{1}\\text{H} \\longrightarrow \\frac{4}{2}\\text{He} + \\frac{1}{0}\\text{n} + \\underline{\\hspace{2cm}} \\Rightarrow \\text{He} $$\n\nA. Nuclear fission\n\nB. Nuclear fusion\n\nC. Chemical reaction\n\nD. Neutralization reaction",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.5,
+  "finish": "stop",
+  "ct": 99
+ },
+ "CHEM_dab90c00": {
+  "hyp": "The formula establishes a relationship between which two\nquantities?\n\n$h\\nu = \\frac{hc}{\\lambda}$\n\nA. Mass and energy\n\nB. Frequency and wavelength\n\nC. Velocity and acceleration\n\nD. Pressure and volume",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.2,
+  "finish": "stop",
+  "ct": 50
+ },
+ "CHEM_df74a6c0": {
+  "hyp": "Which is the balanced equation for the reaction of Mg and O₂?\n\nA. $Mg + O_2 \\rightarrow MgO$\n\nB. $2Mg + O_2 \\rightarrow 2MgO$\n\nC. $Mg + 2O_2 \\rightarrow MgO_2$\n\nD. $2Mg + 2O_2 \\rightarrow 2MgO$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 9.4,
+  "finish": "stop",
+  "ct": 86
+ },
+ "CHEM_e9d808cc": {
+  "hyp": "In this process, in which vessel is crude petroleum heated?\n\nA. Furnace\n\nB. Fractional distillation tower\n\nC. Cold condenser\n\nD. Reflux column\n\nচিত্র ১১.০১: পেট্রেলিয়ামের আর্থিক পাতন",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.8,
+  "finish": "stop",
+  "ct": 83
+ },
+ "CHEM_ea3a9b72": {
+  "hyp": "What temperature is required for this reaction?\n\n$$ \\mathrm{N_2 (g)} + \\mathrm{3H_2 (g)} \\rightleftharpoons \\mathrm{Fe} $$\n\n$$ 200-250 \\text{ atm} $$\n\n$$ 450^{\\circ}\\mathrm{C}-550^{\\circ}\\mathrm{C} $$\n\nA. 100°C-200°C\n\nB. 300°C-400°C\n\nC. 450°C-550°C\n\nD. 600°C-700°C",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.4,
+  "finish": "stop",
+  "ct": 137
+ },
+ "CHEM_f05f40b6": {
+  "hyp": "What generally happens in a polymerization reaction?\n\nA. Numerous monomers combine to form a polymer\n\nB. The polymer breaks down into monomers\n\nC. Monomers act as catalysts\n\nD. Polymers act as solvents",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.8,
+  "finish": "stop",
+  "ct": 50
+ },
+ "CHEM_f555ebe2": {
+  "hyp": "What is the mass number of Chromium?\n\nA. 24\n\nB. 52\n\nC. 28\n\nD. 76\n\n24\n\n52\n\nCr\n\nChromium\n\nक्रोमियाम",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.8,
+  "finish": "stop",
+  "ct": 53
+ },
+ "CHEM_fc711770": {
+  "hyp": "To which group do the elements in the above figure belong?\n\nA. Group-1\n\nB. Group-2\n\nC. Group-17\n\nD. Group-18\n\nF\n\nFluorine\n\nক্লারিন\n\n17\n\n35.5 Cl\n\nCholorine\n\nক্লারিন\n\n35 80\n\nBr\n\nBromine\n\nব্রোমিন\n\n53 127\n\nI\n\nIodine\n\nআয়োডিন\n\n85 210\n\nAt\n\nAstatine\n\nঅ্যাস্টাটিন\n\n117 294\n\nTs\n\nTennessine\n\nটেনেসিন",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 18.6,
+  "finish": "stop",
+  "ct": 166
+ },
+ "PHYS_0053e4ac": {
+  "hyp": "The concept of obtaining different voltages by connecting cells in\nvarious arrangements is part of which chapter of physics?\n\nA. Current Electricity\n\nB. Static Electricity\n\nC. Modern Physics\n\nD. Waves and Sound",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.9,
+  "finish": "stop",
+  "ct": 45
+ },
+ "PHYS_04c29525": {
+  "hyp": "Why is the sound of an electric bell not heard if all the air inside the jar is removed?\n\nA. Due to the absence of a medium (like air) for sound propagation.\n\nB. Because the bell is broken.\n\nC. Because the electricity is gone.\n\nD. Because the temperature has dropped excessively.",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 12.3,
+  "finish": "stop",
+  "ct": 64
+ },
+ "PHYS_04eb32aa": {
+  "hyp": "What is the dimension of power from the given formula?\n\nA. [ML²T⁻³]\n\nB. [MLT⁻²]\n\nC. [ML²T⁻²]\n\nD. [ML⁻¹T⁻²]\n\n$$P = \\frac{W}{t}$$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.2,
+  "finish": "stop",
+  "ct": 60
+ },
+ "PHYS_0f23091b": {
+  "hyp": "What are the values of the two resistors R_1 and R_2 connected in parallel in the circuit diagram?\n\nA. R_1 = 3 Ω and R_2 = 6 Ω\n\nB. R_1 = 2 Ω and R_2 = 4 Ω\n\nC. R_1 = 5 Ω and R_2 = 10 Ω\n\nD. All resistors are equal.",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 3.1,
+  "finish": "stop",
+  "ct": 95
+ },
+ "PHYS_1e580e68": {
+  "hyp": "In the given figure, what is the distance in meters from the sound source (S) to the wall?\n\nA. 18 m\n\nB. 30 m\n\nC. 1200 m\n\nD. 332 m",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.6,
+  "finish": "stop",
+  "ct": 54
+ },
+ "PHYS_22b920d8": {
+  "hyp": "What is the acceleration of the object in part B of the graph?\n\nA. Positive\n\nB. Negative\n\nC. Zero\n\nD. Infinite",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.8,
+  "finish": "stop",
+  "ct": 31
+ },
+ "PHYS_22f115e0": {
+  "hyp": "According to the table, what is the density of water?\n\nটেবিল৫.০১: বিভিন্ন পদার্থের ঘনত্ত\n\n<table><thead><tr><td>পদার্থ</td><td>ঘনত্ত (gm/cc)</td></tr></thead><tbody><tr><td>বাতাস</td><td>0.00127</td></tr><tr><td>কর্ক</td><td>0.25</td></tr><tr><td>কাঠ</td><td>0.4 - 0.5</td></tr><tr><td>মানবদেহ</td><td>0.995</td></tr><tr><td>পানি</td><td>1.00</td></tr><tr><td>কাচ</td><td>2.60</td></tr><tr><td>লোহা</td><td>7.80</td></tr><tr><td>পারদ</td><td>13.6</td></tr><tr><td>সোনা</td><td>19.30</td></tr></tbody></table>\n\nA. 0.25 g/cm³\n\nB. 0.995 g/cm³\n\nC. 1.00 g/cm³\n\nD. 2.60 g/cm³",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.2,
+  "finish": "stop",
+  "ct": 347
+ },
+ "PHYS_36bd03d5": {
+  "hyp": "In the equation, what does the symbol 'p' (rho) indicate?\n\nA. Resistivity\n\nB. Density\n\nC. Conductivity\n\nD. Potential difference\n\n$$R = \\rho \\frac{L}{A}$$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.0,
+  "finish": "stop",
+  "ct": 50
+ },
+ "PHYS_389293c6": {
+  "hyp": "At constant temperature, what is the relationship between gas\npressure (P) and volume (V)?\n\nA. Proportional\n\nB. Inversely proportional\n\nC. Equal\n\nD. Proportional to the square\n\nচিত্র৪.১২: আব্দুল বাড়াসে চাপ গ্রন্থোপ করেন বাড়াস সঙ্কুচিত হয়।",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.0,
+  "finish": "stop",
+  "ct": 121
+ },
+ "PHYS_3fb79454": {
+  "hyp": "In the given graph, which quantity does the y-axis (Vertical axis) indicate?\n\nA. Time\n\nB. Temperature\n\nC. Heat\n\nD. Pressure",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.9,
+  "finish": "stop",
+  "ct": 34
+ },
+ "PHYS_440399d2": {
+  "hyp": "Which is the correct formula for determining the magnification of the image?\n\n$$m = \\frac{l'}{l}$$\n\nA. m=l'/l\n\nB. m=l+l'\n\nC. m=l/l'\n\nD. m=l-l'",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.8,
+  "finish": "stop",
+  "ct": 53
+ },
+ "PHYS_578e2467": {
+  "hyp": "From the graph, which conclusion is correct?\n\nA. If height increases, atmospheric pressure increases\n\nB. If height increases, atmospheric pressure decreases\n\nC. There is no relationship between height and pressure\n\nD. If height increases, pressure remains unchanged\n\nচিত্র ৫.০: উচ্চতার সাথে বাতাসের চাপ কমে যায়",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.4,
+  "finish": "stop",
+  "ct": 99
+ },
+ "PHYS_5e45d5ad": {
+  "hyp": "What do the various phases (0 to 9) in the figure represent in sequence?\n\nA. States at different moments of a complete oscillation\n\nB. Change in temperature\n\nC. Refraction of sound waves\n\nD. Electric current",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.8,
+  "finish": "stop",
+  "ct": 50
+ },
+ "PHYS_610cd018": {
+  "hyp": "According to the table, what is the resistivity of graphite?\n\n<table><thead><tr><th>পদার্থ</th><th>আপেক্ষিক রোধ (Ω m)</th></tr></thead><tbody><tr><td>রুপা</td><td>1.59 × 10<sup>-8</sup></td></tr><tr><td>তামা</td><td>1.68 × 10<sup>-8</sup></td></tr><tr><td>সোনা</td><td>2.44 × 10<sup>-8</sup></td></tr><tr><td>গ্রাফাইট</td><td>2.50 × 10<sup>-6</sup></td></tr><tr><td>হীরা</td><td>1.00 × 10<sup>12</sup></td></tr><tr><td>বাতাস</td><td>1.30 × 10<sup>16</sup></td></tr></tbody></table>\n\nA. 2.50 × 10<sup>-6</sup> Ω m\n\nB. 1.59 × 10<sup>-8</sup> Ω m\n\nC. 1.00 × 10<sup>12</sup> Ω m\n\nD. 1.30 × 10<sup>{16}</sup> Ω m",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 15.1,
+  "finish": "stop",
+  "ct": 354
+ },
+ "PHYS_64eb1d83": {
+  "hyp": "What is the electric potential of the terminal indicated in figure (a)?\n\nA. +1.5 V\n\nB. -1.5 V\n\nC. 0 V\n\nD. 3.0 V",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.9,
+  "finish": "stop",
+  "ct": 45
+ },
+ "PHYS_713969ca": {
+  "hyp": "What will be the frequency (Frequency, f) of this wave?\n\nA. 0.5 Hz\n\nB. 1.0 Hz\n\nC. 2.0 Hz\n\nD. 5.0 Hz",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 1.4,
+  "finish": "stop",
+  "ct": 47
+ },
+ "PHYS_758565d3": {
+  "hyp": "In a velocity-time graph of an object, the velocity increased linearly from 0 to 200 m/s during the time 0–10 s. How much distance will the object cover during this time?\n\nA. 500m\n\nB. 1000m\n\nC. 1500m\n\nD. 2000m",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 6.9,
+  "finish": "stop",
+  "ct": 81
+ },
+ "PHYS_770a6b25": {
+  "hyp": "Which quantity does the horizontal axis represent in the graph?\n\nA. Pressure\n\nB. Depth\n\nC. Temperature\n\nD. Density",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.0,
+  "finish": "stop",
+  "ct": 28
+ },
+ "PHYS_7a000a89": {
+  "hyp": "Which is the correct relationship among wave velocity, frequency, and wavelength?\n\n$v = f\\lambda$\n\nA. $v=f\\lambda$\n\nB. $v=\\lambda/f$\n\nC. $v=f/\\lambda$\n\nD. $v=f+\\lambda$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.3,
+  "finish": "stop",
+  "ct": 54
+ },
+ "PHYS_8c0cc89b": {
+  "hyp": "According to the formula of pressure, if the same force is applied, in\nwhich case will the pressure be the highest?\n\n$$P = \\frac{F}{A}$$\n\nA. If force is applied on a large area\n\nB. If force is applied on a small area\n\nC. If the area remains unchanged\n\nD. If the force is zero",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.6,
+  "finish": "stop",
+  "ct": 76
+ },
+ "PHYS_914cc433": {
+  "hyp": "What is the main reason for the formation of multiple images when a\ncandle is placed between two mirrors in the figure?\n\nA. Absorption of light\n\nB. Repeated reflection of light\n\nC. Refraction of light\n\nD. Dispersion of light",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 2.9,
+  "finish": "stop",
+  "ct": 55
+ },
+ "PHYS_968bda3d": {
+  "hyp": "What kind of law is shown in the figure?\n\nA. Static friction\n\nB. Kinetic friction\n\nC. Rolling friction\n\nD. Fluid friction\n\n$$f_s = \\mu_s N$$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.2,
+  "finish": "stop",
+  "ct": 42
+ },
+ "PHYS_9a270c10": {
+  "hyp": "If the mass and temperature of a specific gas remain constant, what\nwill be the value of PV?\n\nPV = nRT\n\nA. Constant\n\nB. Zero\n\nC. Infinite\n\nD. Variable",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.2,
+  "finish": "stop",
+  "ct": 43
+ },
+ "PHYS_a052e9cd": {
+  "hyp": "In the given figure, which symbol is used to indicate the wavelength with the propagation of sound waves?\n\nA. λ (Lambda)\n\nB. μ (Mu)\n\nC. ν (Nu)\n\nD. π (Pi)",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.3,
+  "finish": "stop",
+  "ct": 46
+ },
+ "PHYS_a8e3ee11": {
+  "hyp": "A force of 10N is applied for 10s on a stationary object of mass 10kg.\n\nWhat is the kinetic energy of the object after 20s?\n\n$$T = \\frac{1}{2}mv^2$$\n\nA. 250J\n\nB. 500J\n\nC. 750J\n\nD. 1000J",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.9,
+  "finish": "stop",
+  "ct": 88
+ },
+ "PHYS_b19380b6": {
+  "hyp": "In the figure, which one is correct for the pressure P2 on the lower surface and P1 on the upper surface of the submerged object?\n\nA. P1>P2\n\nB. P1=P2\n\nC. P2>P1\n\nD. Both pressures are zero",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.7,
+  "finish": "stop",
+  "ct": 58
+ },
+ "PHYS_c3a9a44e": {
+  "hyp": "What does point B indicate in the figure?\n\nA. Real expansion\n\nB. Lowering of the liquid level due to the expansion of the container\n\nC. Evaporation point\n\nD. Constant temperature point",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 7.9,
+  "finish": "stop",
+  "ct": 43
+ },
+ "PHYS_c54908b6": {
+  "hyp": "In the figure, what is the correct relationship between the angle of incidence $|\\theta_{i}|$ and the angle of reflection $|\\theta_{r}|$?\n\nA. $|\\theta_{i}| > |\\theta_{r}|$\n\nB. $|\\theta_{i}| < |\\theta_{r}|$\n\nC. $|\\theta_{i}| = |\\theta_{r}|$\n\nD. $|\\theta_{i}| + |\\theta_{r}| = 90^{\\circ} \\circ \\text{circ}$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 9.1,
+  "finish": "stop",
+  "ct": 110
+ },
+ "PHYS_c588b606": {
+  "hyp": "How is the conductivity of pure conductive materials (such as silver or copper) compared to ordinary insulators?\n\nA. Is much higher\n\nB. Is much lower\n\nC. Is zero\n\nD. Remains the same\n\n$$ \\sigma = \\frac{1}{\\rho} $$",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 5.6,
+  "finish": "stop",
+  "ct": 61
+ },
+ "PHYS_ed77ebc0": {
+  "hyp": "Which is the correct relationship between the volume expansion coefficient (γ) and the linear expansion coefficient (α)?\n\n$$ \\gamma = 3\\alpha $$\n\nA. γ = α\n\nB. γ = 2α\n\nC. γ = 3α\n\nD. γ = α/3",
+  "model": "dots.ocr Q4_K_M (local, llama.cpp CUDA)",
+  "secs": 4.0,
+  "finish": "stop",
+  "ct": 62
+ }
+}
