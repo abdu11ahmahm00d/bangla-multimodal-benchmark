@@ -1,0 +1,2402 @@
+{
+ "PHYS_64eb1d83": {
+  "question_en": "What is the electric potential of the terminal indicated in figure (a)?",
+  "options_en": {
+   "A": "+1.5 V",
+   "B": "-1.5 V",
+   "C": "0 V",
+   "D": "3.0 V"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:12.341909+00:00",
+  "source_sha256": "19478eb3b2642657c36e5aa40d4714d5bc7fc7ccb557307eedf9b901f0c4f0db"
+ },
+ "CHEM_c55a2eea": {
+  "question_en": "What is mainly used in salt harvesting?",
+  "options_en": {
+   "A": "Solar heat",
+   "B": "Electricity",
+   "C": "Magnet",
+   "D": "Acid"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:12.341909+00:00",
+  "source_sha256": "6440208e028f56d073b584b36326a00861dc913a6294f851cc0fd85dd5b72741"
+ },
+ "BIO_3dbaf513": {
+  "question_en": "What is this hierarchical step method (the upper step is a large set and the lower step is its subset) called?",
+  "options_en": {
+   "A": "Nested Hierarchy",
+   "B": "Binomial nomenclature method",
+   "C": "Binary classification",
+   "D": "Taxonomic key"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:12.341909+00:00",
+  "source_sha256": "4bbba16ad1a7144489784c8ca1da6a69b19913b868250dcee7e5edadb2e51194"
+ },
+ "PHYS_e04af0a9": {
+  "question_en": "In the given figure, which equation shows the relationship between conductivity and resistivity?",
+  "options_en": {
+   "A": "σ = 1 / ρ",
+   "B": "σ = ρ",
+   "C": "σ = ρ / L",
+   "D": "σ = R / A"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:12.341909+00:00",
+  "source_sha256": "76ac1e4986d28b87e69e3954e1a9df0fe6da197aa81c76b05f6e036b7ffef989"
+ },
+ "PHYS_7320701d": {
+  "question_en": "What is the minimum or negative amplitude of the instantaneous displacement?",
+  "options_en": {
+   "A": "-0.2 m",
+   "B": "-1.0 m",
+   "C": "0 m",
+   "D": "-2.0 m"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:12.341909+00:00",
+  "source_sha256": "1039646af4a2ad8b0aa10a87e817954c6643b5fcec5a6ed174364bbda6f7bec1"
+ },
+ "BIO_ad6acbd9": {
+  "question_en": "What is the name of the cylindrical organelle shown in the figure, which helps in cell division?",
+  "options_en": {
+   "A": "Centriole",
+   "B": "Ribosome",
+   "C": "Chromosome",
+   "D": "Lysosome"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:12.341909+00:00",
+  "source_sha256": "80e910b049ac438e500e3f1b355ea87dd56384f0340dc31722c4e9cfe1dbedc0"
+ },
+ "PHYS_b2f7aa8d": {
+  "question_en": "What are materials with very low resistivity (such as silver, copper) generally called?",
+  "options_en": {
+   "A": "Conductor",
+   "B": "Semiconductor",
+   "C": "Insulator or non-conductor",
+   "D": "Radioactive material"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:12.341909+00:00",
+  "source_sha256": "36a874173185f8f0df5b4f0e7da4c9c4e788570101cb67900320444cbe5cb302"
+ },
+ "CHEM_e00e8a8c": {
+  "question_en": "Where does this reaction occur?",
+  "options_en": {
+   "A": "Nuclear power plant",
+   "B": "Sun",
+   "C": "Thermal power plant",
+   "D": "Hydroelectric power plant"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:12.341909+00:00",
+  "source_sha256": "ac44c616bc273c1e39bab7802aa2de6e9f3b602c0078da47d630c697bff2eafb"
+ },
+ "BIO_823ed736": {
+  "question_en": "In the abiotic component branch of the flowchart, decomposed parts of organisms and humus are shown as part of which component?",
+  "options_en": {
+   "A": "Inorganic substances",
+   "B": "Organic substances",
+   "C": "Physical components",
+   "D": "Producers"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:17.366935+00:00",
+  "source_sha256": "3f50880e782df0e0bf790019677dfe65d40c22125a8dfc4d576c5c2e679b2d7b"
+ },
+ "CHEM_1b59fd25": {
+  "question_en": "How many electron pairs of oxygen participate in bonding in a water molecule?",
+  "options_en": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:17.366935+00:00",
+  "source_sha256": "4e54ef5a4b8579fa3d98ecb79fafd6f7381b47eb251645e6deeeda3b0b44fa09"
+ },
+ "PHYS_3cc51c1b": {
+  "question_en": "In the figure, three graphs are shown: distance-time, velocity-time, and acceleration-time. What is the value of acceleration in the acceleration-time graph?",
+  "options_en": {
+   "A": "1m/s²",
+   "B": "2m/s²",
+   "C": "4m/s²",
+   "D": "10m/s²"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:17.366935+00:00",
+  "source_sha256": "4e497b4c8ff52ae3cdba4425d7c0ce5dfc3b5527f603db7f10e6e5478f6f890e"
+ },
+ "BIO_a000078f": {
+  "question_en": "What is the base on which the entire simple microscope shown in the figure stands called?",
+  "options_en": {
+   "A": "Arm",
+   "B": "Foot or Base",
+   "C": "Stage",
+   "D": "Eyepiece"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:17.366935+00:00",
+  "source_sha256": "9a058c07cc1fa7be2beb7237efc08d6c50e0c985ab00f30e6cb598e74c95fbcb"
+ },
+ "CHEM_25d8f33c": {
+  "question_en": "To which period of the periodic table does element 'X' belong?",
+  "options_en": {
+   "A": "3rd",
+   "B": "4th",
+   "C": "5th",
+   "D": "6th"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:17.366935+00:00",
+  "source_sha256": "1fd8dd6a40b9d56730ae24583c96167a8bb713efa7b9c346411ba0cfffa249a7"
+ },
+ "CHEM_d413e0b0": {
+  "question_en": "According to the figure above, in which state do the particles of matter move the fastest?",
+  "options_en": {
+   "A": "Solid",
+   "B": "Liquid",
+   "C": "Gaseous",
+   "D": "Solid and liquid"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:17.367954+00:00",
+  "source_sha256": "5ae5019bf4420c742de4d56a2e1712d78dd043af011dcf2e0c5b570bea0913e2"
+ },
+ "BIO_0ed3fe13": {
+  "question_en": "According to the flowchart shown in the figure, into which three main components is an ecosystem divided?",
+  "options_en": {
+   "A": "Only producers and consumers",
+   "B": "Water, air, and soil",
+   "C": "Abiotic components, physical components, and biotic components",
+   "D": "Herbivores and carnivores"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:17.367954+00:00",
+  "source_sha256": "1c1a8c0c60a621ad6753e67157de7f04d57a983fa6823b66f267c96e16d420d5"
+ },
+ "CHEM_6ca2ccf8": {
+  "question_en": "What is the valency of carbon in a methane molecule?",
+  "options_en": {
+   "A": "2.0",
+   "B": "3.0",
+   "C": "4.0",
+   "D": "5.0"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:17.367954+00:00",
+  "source_sha256": "31885c9cf94456569fd5493dcd8f6410436f3703d1d13801aafb721cdfa24167"
+ },
+ "PHYS_3f821da6": {
+  "question_en": "What is the acceleration of the object according to the acceleration-time graph shown in the figure?",
+  "options_en": {
+   "A": "0m/s²",
+   "B": "1m/s²",
+   "C": "2m/s²",
+   "D": "4m/s²"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:20.123494+00:00",
+  "source_sha256": "2e30bfbc4cbcd4a9353a8f9e7518b133a2cd977f4e8177eb422d12634443b9a6"
+ },
+ "BIO_bbece589": {
+  "question_en": "The small pore pathways (plasmodesmata) located on the cell wall shown in the figure mainly control the movement of which substances?",
+  "options_en": {
+   "A": "Only protein and nucleic acid",
+   "B": "Only oxygen and nitrogen",
+   "C": "Water and mineral salts",
+   "D": "Cellulose of the cell wall"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:20.123494+00:00",
+  "source_sha256": "9a4b411dfb1b1c8e992a3bc441aaa61a1452560fd3a502749a01e060fe14f9bb"
+ },
+ "CHEM_7f46d08f": {
+  "question_en": "What is the relative atomic mass of the element 'X'?",
+  "options_en": {
+   "A": "148.0",
+   "B": "150.0",
+   "C": "152.0",
+   "D": "153.0"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:20.123494+00:00",
+  "source_sha256": "e9cd89537e11502caab5f8100d0a062c004092a96e7216196e7c957faa2436f4"
+ },
+ "BIO_abb80858": {
+  "question_en": "What is the joint called that is like a door hinge and can only be folded in one direction on a specific plane?",
+  "options_en": {
+   "A": "Ball and socket joint",
+   "B": "Saddle joint",
+   "C": "Gliding joint",
+   "D": "Hinge joint"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:20.123494+00:00",
+  "source_sha256": "e62519c49224e67fb10c2ed591dd1c5a88f66ee05cf013c58dd42ce5feab87cc"
+ },
+ "BIO_ab0d5e7f": {
+  "question_en": "What name is given to the biotic component in the chart that breaks down dead organisms and waste materials and converts them into inorganic substances in the environment?",
+  "options_en": {
+   "A": "Producer",
+   "B": "Herbivorous consumer",
+   "C": "Physical component",
+   "D": "Decomposer"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:20.123494+00:00",
+  "source_sha256": "2d31fa5d2c8d430e017fe25625329e19654858c02e880235ec14fae9400fd8f2"
+ },
+ "BIO_fee5dfb9": {
+  "question_en": "A woman with a height of 1.6 meters has a weight of 77 kg (BMI 30.08). To reach the maximum normal standard of good health (BMI 24.9), how many kg of weight does she need to lose?",
+  "options_en": {
+   "A": "About 5 kg",
+   "B": "About 8.5 kg",
+   "C": "About 20 kg",
+   "D": "About 13.25 kg [77 - (24.9 × 2.56)]"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:20.123494+00:00",
+  "source_sha256": "dd3173cd765a29848d9081128efb0023603225f2ef16209835c470748bbf91da"
+ },
+ "PHYS_87dc03e3": {
+  "question_en": "According to the figure, the object travels 1000 m in the first 10 seconds and 2000 m in the next 10 seconds. Then what is the total distance traveled?",
+  "options_en": {
+   "A": "2000m",
+   "B": "2500m",
+   "C": "3500m",
+   "D": "3000m"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:20.123494+00:00",
+  "source_sha256": "2baecb440fc9680f19ceeeb1874424370308ad44912a7cee9ffd91783519326b"
+ },
+ "BIO_68ee48f3": {
+  "question_en": "In which of the following plants' flowers does entomophily (insect pollination) occur through insects?",
+  "options_en": {
+   "A": "Rice and wheat",
+   "B": "Hydrilla and Vallisneria",
+   "C": "Kadam and Simul",
+   "D": "China rose, pumpkin and mustard"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:20.123494+00:00",
+  "source_sha256": "85f6b6517beeaaf3732376cbe3c33388d54b2dcde90ad75f43c01ed00c8fc662"
+ },
+ "CHEM_434a8572": {
+  "question_en": "To which group do the elements in the above figure belong?",
+  "options_en": {
+   "A": "Group-1",
+   "B": "Group-17",
+   "C": "Group-18",
+   "D": "Group-2"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:22.573999+00:00",
+  "source_sha256": "f219092f6609758993447f091d1ee12f6df194e96e11851cd0b6834c7ab1a1fe"
+ },
+ "PHYS_4a471c21": {
+  "question_en": "If the potential drops in the parts of the main loop in figure (b) are V_1, V_2 and V_3 respectively, what will their sum be equal to?",
+  "options_en": {
+   "A": "Equal to the total voltage of the source or battery (6 V)",
+   "B": "Zero",
+   "C": "Equal to the voltage of the first resistor only",
+   "D": "Infinite"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:22.573999+00:00",
+  "source_sha256": "f9dfbd9557028f6c1e7664a4e88454500ae0267d28a83bc822aca81feed3df92"
+ },
+ "BIO_9ac3d836": {
+  "question_en": "Through the vibration of which two muscular fibers located inside the larynx shown in the figure do humans produce speech and sounds?",
+  "options_en": {
+   "A": "Vocal cords",
+   "B": "Auditory nerve",
+   "C": "Cilia",
+   "D": "Taste buds"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:22.573999+00:00",
+  "source_sha256": "83b0bfcb6d9ceaad183b94ba6ad2ead7f198167c5b312b5e83c81950da61bdb7"
+ },
+ "BIO_ab17bd9d": {
+  "question_en": "Into how many trophic levels is the 'consumer' part among the biotic components shown to be arranged in the flowchart?",
+  "options_en": {
+   "A": "4 levels (1st level herbivores, 2nd level carnivores, 3rd level consumers and top consumers)",
+   "B": "2 levels",
+   "C": "3 levels",
+   "D": "5 levels"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:22.573999+00:00",
+  "source_sha256": "69bd6046c4556fa5e48ea666c7e533e396bc827df8c3cf4f1356d392fe48d82c"
+ },
+ "PHYS_7bd314a4": {
+  "question_en": "What change occurs in the resistance (R) of a conductor when its cross-sectional area (A) increases?",
+  "options_en": {
+   "A": "Resistance decreases (inversely proportional to area)",
+   "B": "Resistance increases",
+   "C": "No change occurs",
+   "D": "Resistance becomes zero"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:22.573999+00:00",
+  "source_sha256": "333993bf35c2d79bb5fb771147eb2a2d420eb27c09ff08b7bf7145bc26aa01f3"
+ },
+ "PHYS_8c27284e": {
+  "question_en": "What is the phase relationship between points A and C in the wave shown in the figure?",
+  "options_en": {
+   "A": "In phase",
+   "B": "Out of phase",
+   "C": "None of these",
+   "D": "Always changing"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:22.573999+00:00",
+  "source_sha256": "975a5fd24507882eff6f3e6670eaf15d121450e4bba9d3e8914312fd97cebc00"
+ },
+ "BIO_5787a7e8": {
+  "question_en": "Which pigment is responsible for the red color of the red blood cells (RBC) shown in the figure?",
+  "options_en": {
+   "A": "Hemoglobin",
+   "B": "Bilirubin",
+   "C": "Melanin",
+   "D": "Chlorophyll"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:22.573999+00:00",
+  "source_sha256": "b9037ecac2093e4cb1ac894515e0dba1e51742964decc71eea4c5cb50e57b657"
+ },
+ "CHEM_076aaefe": {
+  "question_en": "What is the oxidation number of K in K2CO3?",
+  "options_en": {
+   "A": "1",
+   "B": "2",
+   "C": "-1",
+   "D": "0"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:22.573999+00:00",
+  "source_sha256": "70fbb09d9ba77a3d2ce55b4494e814bbeead6637c995bf69e2b3f7b0490cff27"
+ },
+ "PHYS_2e65764d": {
+  "question_en": "Which of the energy sources shown in the image is a renewable energy source?",
+  "options_en": {
+   "A": "Coal",
+   "B": "Solar energy",
+   "C": "Natural gas",
+   "D": "Oil"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:25.248026+00:00",
+  "source_sha256": "45efba5d2a978937f5497c6d7cd1be94fe7c645ebafda6145a9a250159ed3346"
+ },
+ "CHEM_a20c4414": {
+  "question_en": "What is [H⁺] when pH = 2?",
+  "options_en": {
+   "A": "10⁻¹ M",
+   "B": "10⁻² M",
+   "C": "10⁻³ M",
+   "D": "10⁻⁴ M"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:25.249023+00:00",
+  "source_sha256": "c7d1c2487232203ab5b01aa333836045bfd1b29b83e665c9f836b80ceac35a16"
+ },
+ "PHYS_d867e4b0": {
+  "question_en": "According to the graph shown in Figure A, to which wavelength of light is the human eye most sensitive?",
+  "options_en": {
+   "A": "400 nm",
+   "B": "550 nm",
+   "C": "700 nm",
+   "D": "100 nm"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:25.249023+00:00",
+  "source_sha256": "53911c038ac225f0cc98468956b3ee51bc3c402f13fa1511744945a17e7c22ed"
+ },
+ "BIO_7ce7e2da": {
+  "question_en": "What is the small-sized primary vessel of xylem shown in the figure called?",
+  "options_en": {
+   "A": "Metaxylem",
+   "B": "Protoxylem",
+   "C": "Sieve tube",
+   "D": "Companion cell"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:25.249023+00:00",
+  "source_sha256": "707ad9de9e2a50adb7bf50688d2ddb5c55411055ee6ec2499024c23ff2f5ba1f"
+ },
+ "CHEM_eb3fd60a": {
+  "question_en": "According to the table above, which of the following conclusions is correct?",
+  "options_en": {
+   "A": "Heat is released when ammonium chloride is dissolved in water",
+   "B": "Heat is absorbed when ammonium chloride is dissolved in water",
+   "C": "There is no change in temperature even if the amount of ammonium chloride increases",
+   "D": "Ammonium chloride is insoluble in water"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:25.249023+00:00",
+  "source_sha256": "9f3d3d90b31b4789958f8845a99cab070a83441aa93b7e086529677e7cd9e6ea"
+ },
+ "PHYS_e237608e": {
+  "question_en": "How does pressure change when the same force is applied and the area decreases?",
+  "options_en": {
+   "A": "Pressure decreases",
+   "B": "Pressure remains unchanged",
+   "C": "Pressure increases",
+   "D": "Pressure becomes zero"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:25.249023+00:00",
+  "source_sha256": "1cf06a30cb07f5e6904dfeac5ecaf3c24306154f075e5079a3ced04b14eeb8d1"
+ },
+ "PHYS_d30e2189": {
+  "question_en": "According to Newton's third law, which relationship between action and reaction force is correct?",
+  "options_en": {
+   "A": "Magnitude equal, direction same",
+   "B": "Magnitude unequal, direction opposite",
+   "C": "Magnitude equal, direction opposite",
+   "D": "Both force direction and magnitude are zero"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:25.249023+00:00",
+  "source_sha256": "c9c2e729a3f427d8dd67073591dc8e502b6cc3a97f6d57886a44abc58ac8cbb9"
+ },
+ "PHYS_22b920d8": {
+  "question_en": "What is the acceleration of the object in part B of the graph?",
+  "options_en": {
+   "A": "Positive",
+   "B": "Negative",
+   "C": "Zero",
+   "D": "Infinite"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:25.249023+00:00",
+  "source_sha256": "565373373a78c17c6cdbe0e22eb86db1ce2cbfb8da4204a1017ef5484b8acd7b"
+ },
+ "BIO_f7d59a66": {
+  "question_en": "To which kingdom does the organism shown in the figure belong?",
+  "options_en": {
+   "A": "Plantae",
+   "B": "Fungi",
+   "C": "Animalia",
+   "D": "Protista"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:27.443205+00:00",
+  "source_sha256": "dd8562bfdcd9bb647bd7de10a38cb61daf704ec4cc66a7537e1f421265655562"
+ },
+ "CHEM_db483839": {
+  "question_en": "What are these elements called?",
+  "options_en": {
+   "A": "Halogen",
+   "B": "Noble gas",
+   "C": "Lanthanide",
+   "D": "Actinide"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:27.443205+00:00",
+  "source_sha256": "60db727a2b2d664483f3e220e03eb15408e5cdaec15bc95e959dd329ed9f0931"
+ },
+ "BIO_710b4d4d": {
+  "question_en": "What are the three parts of the central essential whorl of a flower, the 'Gynoecium', from bottom to top respectively?",
+  "options_en": {
+   "A": "Stigma, anther and calyx",
+   "B": "Thalamus, filament and corolla",
+   "C": "Ovule, petal and tube",
+   "D": "Ovary, style and stigma"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:27.443205+00:00",
+  "source_sha256": "f5a36977186932ee12c73a7fce981ea6559df5c80cac5281b79096262aeb1fbe"
+ },
+ "BIO_184b05bb": {
+  "question_en": "According to the given chemical equation of aerobic respiration, how many ATPs in total are produced by the complete oxidation of 1 molecule of glucose?",
+  "options_en": {
+   "A": "2 ATP",
+   "B": "4 ATP",
+   "C": "24 ATP",
+   "D": "38 ATP (approximately 686 kilocalories/mole)"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:27.443205+00:00",
+  "source_sha256": "5978b684c6539ed6cee77ee92f446df2d43deff0e47cec0a069ae1fcaefa5c44"
+ },
+ "PHYS_3a2c0371": {
+  "question_en": "According to the graph, what is the approximate water pressure at a depth of 5 km?",
+  "options_en": {
+   "A": "100 atm",
+   "B": "200 atm",
+   "C": "400 atm",
+   "D": "500 atm"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:27.443205+00:00",
+  "source_sha256": "293e2b4ca881df04ad70b00bc96d21ea03419490229fbdc04aa11db711216272"
+ },
+ "BIO_99f29bf7": {
+  "question_en": "What is the main reason behind the stoma being completely open in picture 'A'?",
+  "options_en": {
+   "A": "Due to the guard cells drying up and shrinking",
+   "B": "Due to increased transpiration in the dark night",
+   "C": "Due to air humidity becoming zero",
+   "D": "Due to water entering the guard cells in daylight and pulling the inner thin wall, opening the pore"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:27.443205+00:00",
+  "source_sha256": "503198240db294baac3d41a3195d32d3ec72c39242cbd0dc4eff2ded6bbdfd67"
+ },
+ "CHEM_5fd17b70": {
+  "question_en": "What is the common name of the elements in this group?",
+  "options_en": {
+   "A": "Alkali metals",
+   "B": "Halogen",
+   "C": "Alkaline earth metals",
+   "D": "Noble gas"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:27.443205+00:00",
+  "source_sha256": "62d659210122388c31abb415ff9ab06eb0c50472aea9bf542619d31722f16c1d"
+ },
+ "PHYS_ddf9e301": {
+  "question_en": "What is considered the electric potential of the Ground symbol given at point D of the circuit?",
+  "options_en": {
+   "A": "0 volts (Reference Ground)",
+   "B": "2 volts",
+   "C": "1 volt",
+   "D": "-2 volts"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:27.443205+00:00",
+  "source_sha256": "a048e1c0dcbfad015f33d92c06e45799fda7c14ba3f8ea7bf09963db64028e83"
+ },
+ "PHYS_23bf668b": {
+  "question_en": "What is the advantage of using a smaller area while performing the same type of work in the picture?",
+  "options_en": {
+   "A": "Pressure increases",
+   "B": "Pressure decreases",
+   "C": "Pressure remains unchanged",
+   "D": "Force becomes zero"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:29.925317+00:00",
+  "source_sha256": "b042d3fa1d338cb499765220c1329002dc791f6bc8894058b5127971f6555670"
+ },
+ "PHYS_968bda3d": {
+  "question_en": "Whose law is represented by the formula in the figure?",
+  "options_en": {
+   "A": "Static friction",
+   "B": "Kinetic friction",
+   "C": "Rolling friction",
+   "D": "Fluid friction"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:29.925317+00:00",
+  "source_sha256": "72f493499ab719e67be4640c44408442c8f1210ccaabda2fe97f57868631454d"
+ },
+ "PHYS_21f2e967": {
+  "question_en": "Which quantity and in which unit is measured along the y-axis of the given graph?",
+  "options_en": {
+   "A": "Displacement or position (m)",
+   "B": "Time (s)",
+   "C": "Velocity (m/s)",
+   "D": "Acceleration (m/s^2)"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:29.926836+00:00",
+  "source_sha256": "098364e23f8f91f5af7ae36ffbf2d9eb24a120e71f060ee81e2ffe1d46c4a5a7"
+ },
+ "BIO_5271d37e": {
+  "question_en": "What is the platform of the microscope shown in the figure, where the glass slide is placed and secured with clips, called?",
+  "options_en": {
+   "A": "Stage (Stage)",
+   "B": "Tube",
+   "C": "Adjustment screw",
+   "D": "Pillar"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:29.926836+00:00",
+  "source_sha256": "d6c58dddc32a874c119cbbc112cfd9b90221a565582cba39322240fba5c3e3cc"
+ },
+ "PHYS_cac7efd0": {
+  "question_en": "According to the table, what is the value of the resistivity of diamond?",
+  "options_en": {
+   "A": "1.00 × 10^12 Ω m",
+   "B": "1.30 × 10^{16} Ω m",
+   "C": "2.50 × 10^-6 Ω m",
+   "D": "2.44 × 10^-8 Ω m"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:29.926836+00:00",
+  "source_sha256": "97de80ef9e150b56def55f646dad8b318e3e359232502885958dd94fba703ba6"
+ },
+ "BIO_ebe21593": {
+  "question_en": "What is the name of the gland located in the chest or neck region that is developed in childhood but shrinks with age?",
+  "options_en": {
+   "A": "Pancreas",
+   "B": "Thymus gland (Thymus gland)",
+   "C": "Pituitary",
+   "D": "Ovary"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:29.926836+00:00",
+  "source_sha256": "eee3797ccf66cef518512b06e7de596b86576a2933d93b5a22103c30a5e15fd9"
+ },
+ "PHYS_59ef7dd4": {
+  "question_en": "If the initial temperature of a cube is T1 and volume is V1, which of the following is the equation for the changed volume V2 at temperature T2?",
+  "options_en": {
+   "A": "V2 = V1[1 + α(T2 - T1)]^3",
+   "B": "V2 = V1 + γV1(T2 - T1)",
+   "C": "V2 = V1[1 + β(T2 - T1)]",
+   "D": "V2 = V1[1 + γ(T2 - T1)]^2"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:29.926836+00:00",
+  "source_sha256": "b36c14171e06a62bfbe0975ec6ab27291fbd611be14ccce8151c9fcaebd6cb0f"
+ },
+ "PHYS_3fb79454": {
+  "question_en": "Which quantity does the y-axis (Vertical axis) represent in the given graph?",
+  "options_en": {
+   "A": "Time",
+   "B": "Temperature",
+   "C": "Heat",
+   "D": "Pressure"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:29.926836+00:00",
+  "source_sha256": "438b3d013dbc92dffe19cd57b5a7fb551f3e5f0a9de194c95e367bd050cd96c9"
+ },
+ "BIO_2052e86f": {
+  "question_en": "According to textbook information, if the animal shown in the figure becomes extinct from the environment, which severe disaster might occur in nature?",
+  "options_en": {
+   "A": "All plants will be destroyed",
+   "B": "The stability of the ecosystem will be destroyed due to the spread of germs and epidemics from decomposing dead bodies",
+   "C": "The water in the pond will dry up",
+   "D": "The amount of nitrogen in the soil will become zero"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:32.259237+00:00",
+  "source_sha256": "e13411f3f72b91e1e2a125bd44e43107c1f9946d4e5d425549e5afc7370919b8"
+ },
+ "CHEM_322f21ac": {
+  "question_en": "What is the number of valence electrons for the elements of this group?",
+  "options_en": {
+   "A": "7",
+   "B": "6",
+   "C": "5",
+   "D": "4"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:32.259237+00:00",
+  "source_sha256": "c22c45b8e4ac7461c380e0a97ded473d5e7fdac86532e32c74a45af5b1f66ddb"
+ },
+ "CHEM_356a178a": {
+  "question_en": "Which experiment is indicated by the above figure?",
+  "options_en": {
+   "A": "Diffusion in solids",
+   "B": "Diffusion in liquids",
+   "C": "Diffusion in gases",
+   "D": "Effusion"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:32.259237+00:00",
+  "source_sha256": "1ff4d92c6f23c6492514e7edf6fa13eb6c8af1737a95d1a791d4b405d4b8204a"
+ },
+ "CHEM_f131ae39": {
+  "question_en": "If [H⁺] = 10⁻³ M, what is the pH?",
+  "options_en": {
+   "A": "1.0",
+   "B": "2.0",
+   "C": "3.0",
+   "D": "4.0"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:32.259237+00:00",
+  "source_sha256": "18f7564f0e7bce8e73d61978a87582457ab220f984aefb9f94d83ca2bee594c4"
+ },
+ "PHYS_d1840bfc": {
+  "question_en": "What is the velocity of the object from 10 seconds to 20 seconds in the first graph of the figure?",
+  "options_en": {
+   "A": "100m/s",
+   "B": "150m/s",
+   "C": "200m/s",
+   "D": "300m/s"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:32.259237+00:00",
+  "source_sha256": "a6621986a6e8c3ff5777250bcab379f260b6e07c284beaa643dcd7aa446f6523"
+ },
+ "BIO_bf76d95b": {
+  "question_en": "Excreting harmful nitrogenous waste products from the body is the function of which system shown in the figure?",
+  "options_en": {
+   "A": "Digestive system",
+   "B": "Respiratory system",
+   "C": "Excretory system",
+   "D": "Integumentary system"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:32.259237+00:00",
+  "source_sha256": "33f4b0470ea656c82ea0aa6200ce2433eca543330c364fd850172c08649c6e23"
+ },
+ "PHYS_41788bf0": {
+  "question_en": "According to the table, which of the following substances has the highest density?",
+  "options_en": {
+   "A": "Iron",
+   "B": "Mercury",
+   "C": "Gold",
+   "D": "Glass"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:32.259237+00:00",
+  "source_sha256": "67ad1421dbc372665c3a6ff80c361ff920e9055623a31efad0f5c31052a7c64b"
+ },
+ "BIO_478acc7d": {
+  "question_en": "What is the name of the flat, sword- or dagger-like bone located right in the middle of the ribcage shown in the figure?",
+  "options_en": {
+   "A": "Rib",
+   "B": "Clavicle",
+   "C": "Scapula",
+   "D": "Sternum"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:32.259237+00:00",
+  "source_sha256": "d565ddb9decde87aeadba14348b83715c4f46a5cdb2b689c4a6c2ad491881cbb"
+ },
+ "BIO_0ed7a63f": {
+  "question_en": "What is the reason why the amount of energy produced in anaerobic respiration is extremely low (only 56 kcal/mol) compared to aerobic respiration?",
+  "options_en": {
+   "A": "Because water is not produced in it",
+   "B": "Because no enzymes participate in it",
+   "C": "Because the reaction occurs in the presence of light",
+   "D": "Because glucose is not completely oxidized but partially oxidized"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:34.607483+00:00",
+  "source_sha256": "8e70869b11cb0740746bf586ef739744e73a3f79c97b2078cef9517119e3fd99"
+ },
+ "BIO_f0320be8": {
+  "question_en": "What is the sexual reproduction method of the plant shown in the figure called?",
+  "options_en": {
+   "A": "Isogamous",
+   "B": "Conjugation",
+   "C": "Parthenogenesis",
+   "D": "Anisogamous"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:34.607483+00:00",
+  "source_sha256": "66a19b0a70be40b156618ac3aae781a38a73b33c67e667614294275b69cb3bb3"
+ },
+ "BIO_3ef05f2b": {
+  "question_en": "The BMR of a lightly active student (multiplier 1.375) is 1200 kcal. If he consumes 1800 kcal of food daily, how much surplus calorie will remain in his body daily?",
+  "options_en": {
+   "A": "50 kcal",
+   "B": "100 kcal",
+   "C": "200 kcal will be in deficit",
+   "D": "150 kcal will be surplus which will accumulate as fat"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:34.607483+00:00",
+  "source_sha256": "11e72b178e0ba17ba98b3eb027bdf43ea8b0d1dc90bf2a0933010d9586621c00"
+ },
+ "PHYS_d35a969a": {
+  "question_en": "What is the rule for creating a series combination of electric cells?",
+  "options_en": {
+   "A": "Connecting the positive terminal of one cell to the negative terminal of another",
+   "B": "Connecting all positive terminals to a single point",
+   "C": "Connecting all negative terminals to a single point",
+   "D": "Keeping the cells separate"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:34.607483+00:00",
+  "source_sha256": "db6f9fd34a7e8e8be4c54fa8684a886a7839068a1c33ae4cad400e649c91a219"
+ },
+ "PHYS_b92a40d9": {
+  "question_en": "What does this famous experiment of hanging a wire over a block of ice and suspending a weight below indicate?",
+  "options_en": {
+   "A": "Melting point and Regelation",
+   "B": "Vaporization and boiling",
+   "C": "Thermal expansion",
+   "D": "Heat transfer"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:34.607483+00:00",
+  "source_sha256": "afe1ac349f2dcb4013e6146f7c8a2bb40039950fa1c35fb390ba36478942559c"
+ },
+ "PHYS_6cc8f55a": {
+  "question_en": "If the resistivity of a material is 2 × 10^-8 Ω·m, what will be its conductivity?",
+  "options_en": {
+   "A": "5 × 10^7 S/m",
+   "B": "2 × 10^-8 S/m",
+   "C": "0.5 × 10^-7 S/m",
+   "D": "2 × 10^8 S/m"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:34.607483+00:00",
+  "source_sha256": "bd1ddb7bbdfeceb6602463f47e8622cbac5e8453b30fbb0063abf70f93e8252a"
+ },
+ "PHYS_b5f3346a": {
+  "question_en": "Observe the graph and determine the time period (T) of the wave.",
+  "options_en": {
+   "A": "2 s",
+   "B": "1 s",
+   "C": "4 s",
+   "D": "0.5 s"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:34.607483+00:00",
+  "source_sha256": "432523b490e800076c78c903c5a7b7e5c16c7b7b62ee9505e2a0c9c29e89e173"
+ },
+ "BGS_c809c00c": {
+  "question_en": "What is reflected in the figure (picture)?",
+  "options_en": {
+   "A": "Participation of women in the 1971 Liberation War and dummy rifle training",
+   "B": "Participation of women in the 1952 Language Movement",
+   "C": "Six-point movement of 1966",
+   "D": "Participation of women in a procession during the 1971 Liberation War"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:34.607483+00:00",
+  "source_sha256": "7f4435a17c36a834eb1b8ab9c59ab2ac4e05b838e314935035b893d2a0e2e248"
+ },
+ "BGS_69b47399": {
+  "question_en": "Which of the following is correct?",
+  "options_en": {
+   "A": "iii",
+   "B": "i and ii",
+   "C": "i and iii",
+   "D": "i, ii, and iii"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:50.110341+00:00",
+  "source_sha256": "55acd6e066428dc159fafaa566b595661cc547b313ecd924676fb4e44b592549"
+ },
+ "CHEM_8a796a90": {
+  "question_en": "What happens to Ag at the anode?",
+  "options_en": {
+   "A": "Reduction",
+   "B": "Oxidation",
+   "C": "Neutralization",
+   "D": "Dissociation"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:50.110341+00:00",
+  "source_sha256": "5c2bd9c48122b419b4a882cae3638f72d8f31e153bb670f7ab4786c38be0d827"
+ },
+ "PHYS_08fa40f4": {
+  "question_en": "What is the reason for ignoring higher powers like α^2 and α^3 during binomial expansion?",
+  "options_en": {
+   "A": "Their values are very large",
+   "B": "Since the value of α is extremely small, their values are negligible",
+   "C": "These are added for the convenience of calculation",
+   "D": "These have no physical significance"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:50.110341+00:00",
+  "source_sha256": "dd0e4f6017e006b7929baedc72d1abf1c3d55ed7487999996f35d122b81581d1"
+ },
+ "PHYS_758565d3": {
+  "question_en": "In a velocity-time graph of an object, the velocity increases linearly from 0 to 200 m/s in the time interval 0-10 s. What distance will the object cover during this time?",
+  "options_en": {
+   "A": "500m",
+   "B": "1000m",
+   "C": "1500m",
+   "D": "2000m"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:50.110341+00:00",
+  "source_sha256": "6f2cecec2c5d887632f4228deadad39d4c111399814c36afdab95a15b1acb975"
+ },
+ "BIO_7d4cbc7b": {
+  "question_en": "What is the main function of the organelle shown in the figure?",
+  "options_en": {
+   "A": "Producing energy in the cell",
+   "B": "Secreting various substances and hormones",
+   "C": "Carrying hereditary traits",
+   "D": "Regulating water absorption of the cell"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:50.110341+00:00",
+  "source_sha256": "877796130f6c9e6347a5c1360198b6210830cd66bc13dc4322753141457fc1da"
+ },
+ "BIO_09eaa46d": {
+  "question_en": "According to the information in the table, what is the reason for keeping vegetables (e.g., Kalmishak 28 kcal, Puishak 26 kcal, Cabbage 27 kcal) in a balanced diet daily despite them being low in calories?",
+  "options_en": {
+   "A": "They make the body obese quickly",
+   "B": "They provide plenty of vitamins, mineral salts, and dietary fiber with low calories, keeping weight and blood pressure under control",
+   "C": "Because they do not contain any water",
+   "D": "They directly increase the level of fat in the blood"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:50.111339+00:00",
+  "source_sha256": "c45ccdbd2f035f93233754faae9de0af43f85ec5bd87e31b2c95db4140cd1b59"
+ },
+ "BIO_3a93cdec": {
+  "question_en": "Which of the following is absent in the bacterial cell shown in the figure?",
+  "options_en": {
+   "A": "Cell wall",
+   "B": "Chromatin material",
+   "C": "Nuclear membrane",
+   "D": "Ribosome"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:50.111339+00:00",
+  "source_sha256": "675213335d5087eebda9e384b7aa59259cb8cd6a66d8cbb90f27b01dbaf35d64"
+ },
+ "PHYS_bbe87d2d": {
+  "question_en": "In the ideal gas equation, the product of pressure (P) and volume (V) is proportional to what?",
+  "options_en": {
+   "A": "Only pressure",
+   "B": "Only temperature",
+   "C": "The product of the number of moles and absolute temperature",
+   "D": "The density of the gas"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:55:50.111339+00:00",
+  "source_sha256": "97ad41143ee7bade791bc879d2622908d64a1d333b498fdc64a9bf156f25ec36"
+ },
+ "PHYS_cc99641c": {
+  "question_en": "What happens during the stage indicated by the horizontal part of the temperature-time graph in the figure?",
+  "options_en": {
+   "A": "Temperature continuously increases",
+   "B": "Temperature continuously decreases",
+   "C": "Temperature remains unchanged even though heat is supplied",
+   "D": "The object completely turns into gas"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:52.993113+00:00",
+  "source_sha256": "d0c8b5a0296af7300d7adf4d8c1ff529620385a03670fc3653fdf7027de63c45"
+ },
+ "BIO_8caecc66": {
+  "question_en": "According to the textbook, which of the following statements regarding the cell wall in the figure is correct?",
+  "options_en": {
+   "A": "Cell wall is an important component of animal cells.",
+   "B": "Bacterial cell wall is made of cellulose and lignin.",
+   "C": "Secondary wall is formed by the deposition of more chemical substances inside the primary wall.",
+   "D": "Fungal cell wall does not contain any chitin or peptidoglycan."
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:52.993113+00:00",
+  "source_sha256": "25caf8c549d74825151a4cfc77f385ac48b47d8d7d14c24057e08fed402a7b16"
+ },
+ "BIO_f75f8be1": {
+  "question_en": "Analyzing the given carbohydrate classification chart, into which simple carbohydrate must disaccharides and polysaccharides be converted to become absorbable in the human digestive system?",
+  "options_en": {
+   "A": "Lactose",
+   "B": "Sucrose",
+   "C": "Glucose (monosaccharide)",
+   "D": "Glycogen"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:52.993113+00:00",
+  "source_sha256": "dd9002fb1e0da90a09a4ad9e7985c315b79b0960ec870e43b29646bb132b5d43"
+ },
+ "BIO_601a6b49": {
+  "question_en": "What is the 'U'-shaped intermediate narrow tubule of the renal tubule of the nephron shown in the figure called?",
+  "options_en": {
+   "A": "Proximal convoluted tubule",
+   "B": "Distal convoluted tubule",
+   "C": "Collecting duct",
+   "D": "Henle's loop"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:52.993113+00:00",
+  "source_sha256": "50201bbbfec713d9e18af88088da27d3057bab560ab65b48d52b649dfb6fd3b2"
+ },
+ "CHEM_99341cb9": {
+  "question_en": "How many HCl molecules are produced in this reaction?",
+  "options_en": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:52.993113+00:00",
+  "source_sha256": "a8744feb27f7ded0c3ed80b5e9dbf01c88d4a9258833144ca178554456ae39e6"
+ },
+ "BIO_7ad44080": {
+  "question_en": "Among the predatory birds known as the cleaners of nature, which nocturnal bird of prey hunts at least 3 rats a day to maintain environmental balance?",
+  "options_en": {
+   "A": "Sparrow",
+   "B": "Oriental magpie-robin",
+   "C": "Cuckoo",
+   "D": "Owl"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:52.993113+00:00",
+  "source_sha256": "1c795560a08d84c0cdaf07287175c52be9f11f8cf316b18f81dc4c3c110b376f"
+ },
+ "BIO_a63dca3e": {
+  "question_en": "What is the chemical structural unit of the disaccharide lactose present in milk and sucrose present in sugar?",
+  "options_en": {
+   "A": "Polymer of numerous monomers",
+   "B": "Chain of amino acids",
+   "C": "Fatty acid and glycerol",
+   "D": "Dimer consisting of two monomers (monosaccharides) each"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:52.993113+00:00",
+  "source_sha256": "374983905c10f1c062819452b845189e814eceee835e54202aab4af6d1fc1c16"
+ },
+ "PHYS_680ed774": {
+  "question_en": "How are the cells connected in the fourth or final figure, and what potential does it indicate at the terminal?",
+  "options_en": {
+   "A": "-3 V",
+   "B": "+3 V",
+   "C": "0 V",
+   "D": "-1.5 V"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:52.993113+00:00",
+  "source_sha256": "e0e35997c4a0f2d3cad0f5461da1de054d88d925af8e7768377c2f0c8cd1daa7"
+ },
+ "BIO_2788dee2": {
+  "question_en": "What is the disorganized and undeveloped cell mass created by continuous mitotic division after placing the sample tissue in the nutrient medium of a petri dish labeled in the figure?",
+  "options_en": {
+   "A": "Callus",
+   "B": "Zygote",
+   "C": "Plasmid",
+   "D": "Nodule"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:55.301463+00:00",
+  "source_sha256": "8b40f54388b67fc513af81d153e7c444bcabe704f6b3570e9a0b9f18648e7f25"
+ },
+ "CHEM_2946817f": {
+  "question_en": "What is the value of c in the formula?",
+  "options_en": {
+   "A": "3×10 8 m/s",
+   "B": "6.626×10 −34 J⋅s",
+   "C": "3×10 8 m/s 2",
+   "D": "6.023×10 23"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:55.301463+00:00",
+  "source_sha256": "d17e06784a260906d281a297e2eaf14d0199c9dfc73d8d24315276851cc671ce"
+ },
+ "PHYS_97d0afd4": {
+  "question_en": "Which quantity does the x-axis (Horizontal axis) indicate in the given graph?",
+  "options_en": {
+   "A": "Time",
+   "B": "Temperature",
+   "C": "Volume",
+   "D": "Density"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:55.301463+00:00",
+  "source_sha256": "63356f85702b07b4b0742d82c882519b9401b414dfb7faf3bf71a47357b0eea1"
+ },
+ "BIO_4cb57e90": {
+  "question_en": "Which of the following is one of the main characteristics of the connective tissue shown in the figure?",
+  "options_en": {
+   "A": "The amount of matrix is very high but the number of cells is relatively low",
+   "B": "There is no matrix",
+   "C": "Cells are always in a contracted state",
+   "D": "All cells are dead and hard"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:55.301463+00:00",
+  "source_sha256": "5af9d7611fa50436295a7f31d74de83c93556674ba919f180d6ecd2f9689b81b"
+ },
+ "CHEM_285c25d8": {
+  "question_en": "What is the oxidation number of H in NH3?",
+  "options_en": {
+   "A": "1",
+   "B": "-1",
+   "C": "0",
+   "D": "2"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:55.301463+00:00",
+  "source_sha256": "0f6f2c4c36a54e5d4fd9ce0bf38231d4f1d38a8bec60d1b6a74f44cbdc2dabb2"
+ },
+ "BIO_17867832": {
+  "question_en": "What ideal temperature and pressure are maintained in an autoclave machine to completely sterilize the tissue culture test tube and nutrient medium?",
+  "options_en": {
+   "A": "100° Celsius at normal pressure for 10 minutes",
+   "B": "121° Celsius temperature and 15 pounds/square inch pressure for 20 minutes",
+   "C": "In cold air at 50° Celsius",
+   "D": "At 200° Celsius for 1 hour"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:55.301463+00:00",
+  "source_sha256": "4a392d48513d187cea3adcb8691e3183f1e840f8c5649c1f20e48a40ee7e834f"
+ },
+ "CHEM_097a3a0d": {
+  "question_en": "What does this Bohr's formula explain?",
+  "options_en": {
+   "A": "Electron energy",
+   "B": "Angular momentum of electron",
+   "C": "Size of the nucleus",
+   "D": "Number of protons"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:55.301463+00:00",
+  "source_sha256": "bed3c805d8334ce62105348854c6c58e95e10dfa148c4e39b8c2e3ff2a15b3b0"
+ },
+ "PHYS_c7802a80": {
+  "question_en": "The distance-time graph of the figure is increasing with time and is a curve. Which quantity can be directly determined from this graph?",
+  "options_en": {
+   "A": "Mass",
+   "B": "Velocity",
+   "C": "Force",
+   "D": "Pressure"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:55:55.301463+00:00",
+  "source_sha256": "7eaf7941e438c030da22afdfcbed1db36c52f8d6e5edb954dfc6e1dc1e90af0c"
+ },
+ "BGS_5e55af63": {
+  "question_en": "What major transformation has occurred in the modern family structure as a result of the social changes depicted in the images 'Expansion of Women's Education' and 'Working Women'?",
+  "options_en": {
+   "A": "Nuclear families have broken down and ancient joint families have expanded",
+   "B": "Joint families have broken down to create small nuclear families and joint partnership in child-rearing has been created",
+   "C": "Women's decision-making power in the family structure has decreased",
+   "D": "Mutual social responsibility of children towards parents has completely disappeared"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:01.469084+00:00",
+  "source_sha256": "1f05e8571c5461a472740a5bb3ac4c4030fe195fdfd2b131b44c8c587baf76fe"
+ },
+ "CHEM_d1cba6db": {
+  "question_en": "Which is the abbreviated representation of He in the table above?",
+  "options_en": {
+   "A": "¹₁H",
+   "B": "⁴₂He",
+   "C": "²₁H",
+   "D": "⁴₁He"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:01.469084+00:00",
+  "source_sha256": "6173ebaac536c8eb8db9cea0dd8b66efb7c401dece1963683c2c5afa33239f5b"
+ },
+ "CHEM_5688e2d0": {
+  "question_en": "What is the name of compound Y?",
+  "options_en": {
+   "A": "1,1-dibromopropane",
+   "B": "2,2-dibromopropane",
+   "C": "1,1,2,2-tetrabromopropane",
+   "D": "1,2-dibromopropene"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:01.469084+00:00",
+  "source_sha256": "c2aae1b1154b83905cd0dd6571db365d456e62b8d6fcf9055c7b949d83570098"
+ },
+ "CHEM_ccc430fc": {
+  "question_en": "If [H⁺] = 10⁻⁵ M, what is the pH?",
+  "options_en": {
+   "A": "3.0",
+   "B": "4.0",
+   "C": "5.0",
+   "D": "6.0"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:01.469084+00:00",
+  "source_sha256": "a16621e8beeeaa44298d13acd55107e48c002c1b9c1884eb356b386f10f8987c"
+ },
+ "PHYS_86aa5445": {
+  "question_en": "According to the graph, at what degree Celsius is the boiling point of water indicated?",
+  "options_en": {
+   "A": "0 °C",
+   "B": "50 °C",
+   "C": "100 °C",
+   "D": "80 °C"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:01.469084+00:00",
+  "source_sha256": "e3b56173c8a0d3406b2a08b4d5d303d4ae3951643cc22c6aa045ba7e1acb2009"
+ },
+ "CHEM_25e7b133": {
+  "question_en": "What type of safety equipment is the image below?",
+  "options_en": {
+   "A": "Apron",
+   "B": "Hand gloves",
+   "C": "Safety goggles",
+   "D": "Mask"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:01.469084+00:00",
+  "source_sha256": "fb65ea84d4143851e3e05e1626e7488735a0011549bc9f9f43a442fd9cdb74f8"
+ },
+ "BIO_242b2c27": {
+  "question_en": "According to the given table, what portion of the total 6 molecules of CO2 released in aerobic respiration is produced in the Krebs cycle?",
+  "options_en": {
+   "A": "One-third (1/3 part)",
+   "B": "Half (1/2 part)",
+   "C": "Two-thirds (2/3 part)",
+   "D": "Entire part"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:01.469084+00:00",
+  "source_sha256": "9f21ca25791be5374a30489580e29c105e6df715e30e7160c114f3519e99bd26"
+ },
+ "BIO_55d67a7e": {
+  "question_en": "After fertilization, what do the ovule inside the ovary and the entire ovary transform into respectively?",
+  "options_en": {
+   "A": "Ovule into fruit and ovary into seed",
+   "B": "Both transform into leaves",
+   "C": "The ovule gets destroyed",
+   "D": "The ovule transforms into seed and the ovary into fruit"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:01.469084+00:00",
+  "source_sha256": "ddb196678785c70b8a8015adf0ad062de4f61603c5d1a87e543ff79cd0a65f33"
+ },
+ "PHYS_25fc0cba": {
+  "question_en": "Which is the dimension of work from the given formula?",
+  "options_en": {
+   "A": "[MLT⁻¹]",
+   "B": "[ML⁻¹T⁻²]",
+   "C": "[ML²T⁻¹]",
+   "D": "[ML²T⁻²]"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:06.620923+00:00",
+  "source_sha256": "2af295e14404164ee0b7faef2241535578542feb871ebbcbe3ea249cd1bf2d09"
+ },
+ "CHEM_0374bb61": {
+  "question_en": "What type of substance hazard does the symbol below indicate?",
+  "options_en": {
+   "A": "Radioactive substance",
+   "B": "Toxic substance",
+   "C": "Corrosive substance",
+   "D": "Environmentally hazardous substance"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:06.620923+00:00",
+  "source_sha256": "d9eeca7a13d2101d81784be3b8d0c74cffd871a1f3f09e8d6d639874366b284e"
+ },
+ "BGS_a2e36734": {
+  "question_en": "Determine the difference in local time between Mexico and the Willing Islands mentioned in the table.",
+  "options_en": {
+   "A": "4.5 hours",
+   "B": "2.5 hours",
+   "C": "4 hours",
+   "D": "2 hours"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:06.620923+00:00",
+  "source_sha256": "d21c60dc56cfe6599d35f63d6e5274155be21d703317f51b2e785e41e551335c"
+ },
+ "PHYS_69485c27": {
+  "question_en": "What is the value of the total electric current I supplied from the source?",
+  "options_en": {
+   "A": "1 A (I_1 + I_2 = 2/3 + 1/3)",
+   "B": "0.5 A",
+   "C": "2 A",
+   "D": "3 A"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:06.620923+00:00",
+  "source_sha256": "0e2ec64e285e63f8f982391c98e522bef62e35e9a5e97d0268ce98f8f40802cb"
+ },
+ "CHEM_dbb12512": {
+  "question_en": "Is this reaction exothermic or endothermic?",
+  "options_en": {
+   "A": "Exothermic",
+   "B": "Endothermic",
+   "C": "Both",
+   "D": "None"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:06.620923+00:00",
+  "source_sha256": "dc73b3f347059e222878fc97c13fe9436faeedc50cdfe4d0e35dc09a0cc347c9"
+ },
+ "CHEM_630e8893": {
+  "question_en": "What does 22.4 indicate in the formula?",
+  "options_en": {
+   "A": "Volume of 1 mole of gas (at STP)",
+   "B": "Avogadro's number",
+   "C": "Mass in grams",
+   "D": "Pressure"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:06.620923+00:00",
+  "source_sha256": "a256b415d3dc365f50a206b82576e12bfcd6a4a238d8a188395c8f2eb422fcf2"
+ },
+ "PHYS_2984caea": {
+  "question_en": "What is the length of one full wavelength of the wave in the figure?",
+  "options_en": {
+   "A": "1 m",
+   "B": "2 m",
+   "C": "3 m",
+   "D": "4 m"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:06.621938+00:00",
+  "source_sha256": "aec5eac304244b1e9580aa3a963efcec5efdfd0f0170e866994b00314910e698"
+ },
+ "BIO_ded16c20": {
+  "question_en": "What is the stratified tissue called whose number of layers can change within a few minutes?",
+  "options_en": {
+   "A": "Transitional epithelial tissue",
+   "B": "Pseudo-stratified tissue",
+   "C": "Simple epithelial tissue",
+   "D": "Glandular tissue"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:06.621938+00:00",
+  "source_sha256": "aba80dd8ac809e7ef4471386ff1a604248d916117dab877230420e4ecb072e88"
+ },
+ "PHYS_e8238502": {
+  "question_en": "Among the listed substances, which one has the highest electrical resistivity?",
+  "options_en": {
+   "A": "Air",
+   "B": "Diamond",
+   "C": "Graphite",
+   "D": "Gold"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:12.138094+00:00",
+  "source_sha256": "69184ecf54e98f7d0db0516b57bba4f98f49bef07fa4ccd972d2ce9e0148cb7d"
+ },
+ "BIO_a839e90f": {
+  "question_en": "Why is bile, produced in the liver (the largest gland of the human body), essential for digestion despite containing no digestive enzymes?",
+  "options_en": {
+   "A": "Bile directly converts carbohydrates into gas",
+   "B": "Bile makes the acidic food bolus from the stomach alkaline and bile salts convert fats into tiny droplets like soap foam (emulsification)",
+   "C": "Bile converts protein into blood",
+   "D": "Bile completely stops water absorption"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:12.138094+00:00",
+  "source_sha256": "78a359560174baab623d82c04da9e4357037ceb585785c7cd2a67584775d76b3"
+ },
+ "CHEM_89a48510": {
+  "question_en": "What does ν represent in the formula?",
+  "options_en": {
+   "A": "Wavelength",
+   "B": "Frequency",
+   "C": "Velocity of light",
+   "D": "Planck's constant"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:12.138094+00:00",
+  "source_sha256": "5397146414bd73f2b6b664e8ac1cabec0c68a41a0bfeeae9f1aae53059251dde"
+ },
+ "PHYS_770a6b25": {
+  "question_en": "Which quantity does the horizontal axis represent in the graph?",
+  "options_en": {
+   "A": "Pressure",
+   "B": "Depth",
+   "C": "Temperature",
+   "D": "Density"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:12.138094+00:00",
+  "source_sha256": "e8aecb6ef02b8a27f66efb9fcf8957982459e92212648298b078ac231c63a2fd"
+ },
+ "BIO_38757545": {
+  "question_en": "What percentage of the total blood volume is plasma and what percentage is blood cells?",
+  "options_en": {
+   "A": "Plasma 45% and blood cells 55%",
+   "B": "Plasma 55% and blood cells 45%",
+   "C": "Plasma 50% and blood cells 50%",
+   "D": "Plasma 90% and blood cells 10%"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:12.138094+00:00",
+  "source_sha256": "3376625da057e4c7387f6294ce6980c2facf71463ebbc89a0c4d7bc2336f1382"
+ },
+ "BIO_0ca4c6ba": {
+  "question_en": "According to the given table, which blood group has both 'A' and 'B' antigens present on the red blood cells but no antibodies in the plasma?",
+  "options_en": {
+   "A": "Blood group 'O'",
+   "B": "Blood group 'AB'",
+   "C": "Blood group 'A'",
+   "D": "Blood group 'B'"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:12.138094+00:00",
+  "source_sha256": "7402882b1e6cde36676ce3d26ab57c7699112ddeb5b85c85dd705fee8c2b877c"
+ },
+ "CHEM_0d3bb50b": {
+  "question_en": "What is the pH of HCl(aq)?",
+  "options_en": {
+   "A": "7.0",
+   "B": "Greater than 7",
+   "C": "Less than 7",
+   "D": "14.0"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:12.139129+00:00",
+  "source_sha256": "3c732268ced89794cf843a4cda59e892955290de371c39f03519267c27a8224f"
+ },
+ "CHEM_f9becdde": {
+  "question_en": "If the empirical formula is CH2O and n = 6, what is the molecular formula?",
+  "options_en": {
+   "A": "C2H4O2",
+   "B": "C3H6O3",
+   "C": "C6H12O6",
+   "D": "C4H8O4"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:12.139129+00:00",
+  "source_sha256": "d8c4611c4d67638f81758551f3ddae78086064c999b68805c0e47f0d71160379"
+ },
+ "PHYS_a35c067e": {
+  "question_en": "What happens to the temperature despite applying heat in a flat region during a wildfire or melting ice?",
+  "options_en": {
+   "A": "Temperature increases rapidly",
+   "B": "Temperature decreases",
+   "C": "Temperature remains unchanged or constant",
+   "D": "First increases then decreases"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:14.775565+00:00",
+  "source_sha256": "aeb36b4128e22f30f8eb5c09b3d150563eeb35877808483125552e027152fe6c"
+ },
+ "CHEM_6f440851": {
+  "question_en": "What type of chemical hazard does the symbol below indicate?",
+  "options_en": {
+   "A": "Irritant substance",
+   "B": "Toxic substance",
+   "C": "Health hazard substance",
+   "D": "Flammable substance"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:14.775565+00:00",
+  "source_sha256": "a034c1161a371868bc8709cba99b99303bedd363925e6f353df6c7c426da6076"
+ },
+ "CHEM_48e13b39": {
+  "question_en": "In ancient times, which elements of this group were used to make coins?",
+  "options_en": {
+   "A": "Cu and Ag",
+   "B": "Ag and Au",
+   "C": "Cu, Ag and Au",
+   "D": "Only Au"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:14.775565+00:00",
+  "source_sha256": "21f4fd3dc2728995a7e183d8b4cd521932692c94763ffa029ca63a17d347bbfe"
+ },
+ "BIO_ee478474": {
+  "question_en": "Which component chain is shown forming the outer main backbone of the two antiparallel strands of the DNA helix in the figure?",
+  "options_en": {
+   "A": "Only with protein molecules",
+   "B": "With hydrogen bonds",
+   "C": "With lipid bilayer",
+   "D": "Chain of alternating phosphate and deoxyribose sugar (Sugar-Phosphate backbone)"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:14.775565+00:00",
+  "source_sha256": "86ab4d3ade36dea0ac6a8e59f151af3ded88bc90cff8d609fd49c46f6ca521e4"
+ },
+ "BIO_947f0224": {
+  "question_en": "In the given overall equation of photosynthesis, how many molecules of water (H2O) and how many molecules of carbon dioxide (CO2) are required to produce 1 molecule of glucose?",
+  "options_en": {
+   "A": "6 molecules of CO2 and 6 molecules of H2O",
+   "B": "12 molecules of CO2 and 6 molecules of H2O",
+   "C": "1 molecule of CO2 and 6 molecules of H2O",
+   "D": "6 molecules of CO2 and 12 molecules of H2O"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:14.775565+00:00",
+  "source_sha256": "1655126f28de02e887dc092d7a83830cf9ab9efb7e1eca9f87a9d1f2b831fe2b"
+ },
+ "BIO_6b1f95c0": {
+  "question_en": "How does the epiphytic plant shown in picture 'A' absorb necessary water vapor and nutrients from the air?",
+  "options_en": {
+   "A": "By digging holes in tree wood and eating sap",
+   "B": "By sending long roots underground",
+   "C": "By hunting and eating insects",
+   "D": "By absorbing moisture from the air with the help of special aerial roots (Velamen)"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:14.775565+00:00",
+  "source_sha256": "978c207db159dcb7486e473371738283f12ea735f5a983b76581d9570d203328"
+ },
+ "PHYS_4c4a83b5": {
+  "question_en": "What is the nature of the image formed when an object is placed between the focus (F) and the pole (P) in a concave mirror?",
+  "options_en": {
+   "A": "Real, inverted and diminished",
+   "B": "Virtual, inverted and diminished",
+   "C": "Real, erect and enlarged",
+   "D": "Virtual, erect and magnified"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:14.775565+00:00",
+  "source_sha256": "8ba346eb36360563f37487dbb105b1434391640c0e1a7a8ddb66761a18c82a87"
+ },
+ "PHYS_f32286b8": {
+  "question_en": "What is the total voltage of the source used in the circuit of given figure (a)?",
+  "options_en": {
+   "A": "3 V",
+   "B": "6 V",
+   "C": "1.5 V",
+   "D": "30 V"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:14.775565+00:00",
+  "source_sha256": "7f84bdbe6eaad4435f2cc7967bfb5bd1d7d5341ea2fac979858f1eb959094033"
+ },
+ "BIO_a76fd664": {
+  "question_en": "Which of the following correctly shows the inward path of water movement from the soil through the root hair to the xylem vessel in the figure?",
+  "options_en": {
+   "A": "Root hair -> Epidermis -> Cortex -> Endodermis (Casparian strip) -> Pericycle -> Xylem vessel",
+   "B": "Xylem -> Cortex -> Root hair -> Soil",
+   "C": "Root hair -> Xylem -> Cortex -> Skin",
+   "D": "Pericycle -> Root hair -> Cortex -> Xylem"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:16.796457+00:00",
+  "source_sha256": "e326f412e42a1817af268e882088ed0fb8534ab1e557181f48232d70c71aa2ae"
+ },
+ "PHYS_589fdeb7": {
+  "question_en": "Which of the following can be written in place of L1^3 in the equation V2 = L1^3 + 3αL1^3(T2 - T1)?",
+  "options_en": {
+   "A": "V1",
+   "B": "β",
+   "C": "γ",
+   "D": "V2"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:16.796457+00:00",
+  "source_sha256": "f906a9b85dc92c79253f5ace6493b691a5f45fe67da5c269ee424de0e6c775b5"
+ },
+ "PHYS_713969ca": {
+  "question_en": "What will be the frequency (Frequency, f) of this wave?",
+  "options_en": {
+   "A": "0.5 Hz",
+   "B": "1.0 Hz",
+   "C": "2.0 Hz",
+   "D": "5.0 Hz"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:16.796457+00:00",
+  "source_sha256": "374c7ee56d6a3d4d4d35f7f82fee490e9f81d43eb360f1ab7c74c29c87bb295d"
+ },
+ "BIO_7232b8da": {
+  "question_en": "Based on which of the following characteristics does the figure indicate a plant cell?",
+  "options_en": {
+   "A": "Presence of cell wall and chloroplast",
+   "B": "Presence of centriole and Golgi body",
+   "C": "Presence of nucleus and mitochondrion",
+   "D": "Presence of plasma membrane and ribosome"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:16.796457+00:00",
+  "source_sha256": "9ed551508c414f09bc32b7c9442abfcb8ca9691ffa8597a3934fbb8bc3ab16be"
+ },
+ "CHEM_51330e0a": {
+  "question_en": "What is the difference in bond energy between C-C and C=C?",
+  "options_en": {
+   "A": "271 kJ/mol",
+   "B": "344 kJ/mol",
+   "C": "615 kJ/mol",
+   "D": "96 kJ/mol"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:16.796457+00:00",
+  "source_sha256": "d40ec34f935b5befc08851752393dcce7da3cbcc7a4571bf3a7aed6861690d0f"
+ },
+ "PHYS_5d0ef227": {
+  "question_en": "In the case of liquids, which expansion value is always greater?",
+  "options_en": {
+   "A": "Apparent expansion",
+   "B": "Real expansion",
+   "C": "Vessel expansion",
+   "D": "All are equal"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:16.796457+00:00",
+  "source_sha256": "5014deb5f64c5b15e6b65ec3f9ff17bfff374cf07bef057739c48b62658dd34e"
+ },
+ "CHEM_db7e6d34": {
+  "question_en": "What is the valency of oxygen in a water molecule?",
+  "options_en": {
+   "A": "1.0",
+   "B": "2.0",
+   "C": "3.0",
+   "D": "4.0"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:16.796457+00:00",
+  "source_sha256": "421b99f5b122294ddddbad91eb2bb54e8be2c2018e9de1ca04098de38361cbef"
+ },
+ "PHYS_f64f5089": {
+  "question_en": "At which temperature does the first horizontal line (Flat line) of the graph indicate the state after ice melts into water?",
+  "options_en": {
+   "A": "-10 °C",
+   "B": "0 °C",
+   "C": "50 °C",
+   "D": "100 °C"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:16.796457+00:00",
+  "source_sha256": "9df1a9f440b59a98f706487d4b48ecd049a5d3071ff7703766f66f9742ca162f"
+ },
+ "BIO_19174d53": {
+  "question_en": "At which part of the chromosome do the microtubules of the spindle apparatus directly attach during cell division?",
+  "options_en": {
+   "A": "At the ends of the chromosome",
+   "B": "Kinetochore",
+   "C": "At the terminal end of the chromatid",
+   "D": "Satellite"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:18.977649+00:00",
+  "source_sha256": "53a7f5234b3bd634c9ada6f00c383861650052deec4eada378fcdfd36c8cc6ab"
+ },
+ "BIO_0a23e1ba": {
+  "question_en": "According to the chart, if the BMI value is greater than 40, what is the most severe risk and necessary action for the patient?",
+  "options_en": {
+   "A": "It indicates a normal value of good health",
+   "B": "Due to extreme obesity and high mortality risk, immediate consultation with a physician is essential",
+   "C": "The amount of food must be doubled",
+   "D": "Physical labor must be completely stopped"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:18.978647+00:00",
+  "source_sha256": "e121fc42c09bc811eb873d40685fecd4d1d5e6ea87bbdba2697781dea8446219"
+ },
+ "BIO_2dd333ea": {
+  "question_en": "What is observed to happen to the surrounding bacteria under the influence of the chemical secreted by the large round fungus in the culture plate shown in the image?",
+  "options_en": {
+   "A": "The reproduction of bacteria has doubled",
+   "B": "The fungus has turned into food for the bacteria",
+   "C": "The growth of bacteria around the fungus has been completely inhibited or destroyed",
+   "D": "Both have grown equally without any effect"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:18.978647+00:00",
+  "source_sha256": "a9b6118e5ad1a7e9973e37b10659e3834e11896bcdb19782e48c5aa328ae9ffb"
+ },
+ "CHEM_76c5ce91": {
+  "question_en": "If [H⁺] = 10⁻⁷ M, what type of solution is it?",
+  "options_en": {
+   "A": "Acidic",
+   "B": "Basic",
+   "C": "Neutral",
+   "D": "Strong base"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:18.978647+00:00",
+  "source_sha256": "d8f8b4faea524d8d45eaab2c19fce0101092b68e7725e1cd51d4c6576f88b64e"
+ },
+ "PHYS_d559a72a": {
+  "question_en": "If the depth of sea water is 4 km, approximately what is the water pressure according to the graph?",
+  "options_en": {
+   "A": "100 atm",
+   "B": "200 atm",
+   "C": "400 atm",
+   "D": "500 atm"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:18.978647+00:00",
+  "source_sha256": "77b389934a1317d93709718c48726d454d562616ea5ce154798a9f91a6c596b6"
+ },
+ "BIO_6c4c6016": {
+  "question_en": "Due to the deficiency of which nutrient element is chlorosis or yellow coloration observed in the leaf shown in the image?",
+  "options_en": {
+   "A": "Phosphorus",
+   "B": "Potassium",
+   "C": "Nitrogen (N)",
+   "D": "Calcium"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:18.978647+00:00",
+  "source_sha256": "6c20333cbe7c04d9720b05491fa18faba179a2d9dd1433e4b44b3bf0bd135381"
+ },
+ "CHEM_b5cad581": {
+  "question_en": "What is the similarity between H and He in the table above?",
+  "options_en": {
+   "A": "Both have the same mass number",
+   "B": "Both have the same number of protons",
+   "C": "The number of electrons in both is equal to the number of protons",
+   "D": "Both have the same number of neutrons"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:18.978647+00:00",
+  "source_sha256": "c78dcc7dfc19dc871b2292fcecebadf2071f4466cf2d7afaeb3662f59906745b"
+ },
+ "BIO_e1197b1e": {
+  "question_en": "What is the name of the oval-shaped part located beneath the cerebrum that acts as a relay station and sends sensory signals?",
+  "options_en": {
+   "A": "Medulla oblongata",
+   "B": "Pons",
+   "C": "Spinal cord",
+   "D": "Thalamus"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:18.978647+00:00",
+  "source_sha256": "eb83d987ffe2f44a040e617de491420a23fa2ab0eccfd8dcc754862d6d149630"
+ },
+ "CHEM_02abea6b": {
+  "question_en": "How many hydrogen bonds does carbon form with in a methane molecule?",
+  "options_en": {
+   "A": "1",
+   "B": "2",
+   "C": "3",
+   "D": "4"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:21.387012+00:00",
+  "source_sha256": "f1ecd57b58a57b96e281879d9659e604052d36ca5a3263201859b019cfb737f2"
+ },
+ "BIO_e03c5eda": {
+  "question_en": "What negative impact does the nitrogen deficiency-induced chlorosis process shown in the figure have on the physical growth of plants?",
+  "options_en": {
+   "A": "The stem of the plant suddenly becomes extremely thick",
+   "B": "The transpiration rate of the plant increases abnormally",
+   "C": "The plant bears excessive flowers and fruits",
+   "D": "Cell growth and cell division decrease, reducing the overall growth of the plant"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:21.387559+00:00",
+  "source_sha256": "3f3dca12be1c929308e1f74baaeeb3492286fd4aba70e483e1fd68d5027c50cb"
+ },
+ "BIO_e847c7da": {
+  "question_en": "What is the reason why the net production is 2 molecules of ATP despite 4 molecules of ATP being produced during the glycolysis phase shown in the table?",
+  "options_en": {
+   "A": "2 molecules of ATP enter the mitochondria and are destroyed",
+   "B": "2 molecules of ATP are converted into carbon dioxide",
+   "C": "The enzymes absorb an additional 2 molecules of ATP",
+   "D": "2 molecules of ATP are expended as energy in the initial reactions of glucose breakdown"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:21.387559+00:00",
+  "source_sha256": "ed72ff8bcaea56101dc3ccd8537735f99c47ddcc47ca272d7e076f08425f5ed3"
+ },
+ "PHYS_cdd82aad": {
+  "question_en": "What is the total voltage of the source used in the parallel combination circuit shown in the given figure?",
+  "options_en": {
+   "A": "2 V",
+   "B": "3 V",
+   "C": "6 V",
+   "D": "1.5 V"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:21.387559+00:00",
+  "source_sha256": "c089023298f56ba8119217636a3c548c98c0036ff244bcd5eddaf4fbfac16413"
+ },
+ "PHYS_d3231a10": {
+  "question_en": "If the potential V = 12 V and resistance R = 4 Ω in a circuit, what will be the electric current I?",
+  "options_en": {
+   "A": "3 A",
+   "B": "48 A",
+   "C": "16 A",
+   "D": "0.33 A"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:21.387559+00:00",
+  "source_sha256": "b2b1ffc5651e31aeec48d6f8db1f10438ce26a54297704245b279bff4b8eb642"
+ },
+ "PHYS_d1c66440": {
+  "question_en": "If the mass of an object is kept constant and its velocity is doubled, how many times will its kinetic energy become?",
+  "options_en": {
+   "A": "4 times",
+   "B": "2 times",
+   "C": "8 times",
+   "D": "Half"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:21.387559+00:00",
+  "source_sha256": "08a593d66bff6dccb261b3a81db8ec605214cf08640aef979073993cf94ef15e"
+ },
+ "PHYS_6016dd74": {
+  "question_en": "What is the maximum amplitude of the wave shown in the figure?",
+  "options_en": {
+   "A": "0.1 m",
+   "B": "0.2 m",
+   "C": "1 m",
+   "D": "2 m"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:21.387559+00:00",
+  "source_sha256": "084d4b905cdbf987a34f8feb2461218158885c85e6fe0e7f398874160d4faf65"
+ },
+ "BIO_a3d5bacd": {
+  "question_en": "Which blood cells are indicated by the vast number of spherical cells pointed out by the red arrow in the field of view of the microscope in the figure?",
+  "options_en": {
+   "A": "Red Blood Cells (RBC)",
+   "B": "White blood cells",
+   "C": "Platelets",
+   "D": "Bacteria colony"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:21.387559+00:00",
+  "source_sha256": "a60159a24521b5ddcc64cceb0392509657eb5a857e3b6492805a65de07509594"
+ },
+ "PHYS_53cca413": {
+  "question_en": "Which quantities are measured to create the table while an object rolls down in the experiment shown in the figure?",
+  "options_en": {
+   "A": "Distance, height and time",
+   "B": "Mass, pressure and volume",
+   "C": "Force, mass and pressure",
+   "D": "Temperature, mass and time"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:23.591538+00:00",
+  "source_sha256": "260312bde2a5c006febd011a4db42a296dd7299c46a2b422e2a68b6e62d089d4"
+ },
+ "CHEM_ea7d6955": {
+  "question_en": "How does the concentration of the reactant change with time according to the graph below?",
+  "options_en": {
+   "A": "Increases",
+   "B": "Decreases",
+   "C": "Remains constant",
+   "D": "First increases then decreases"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:23.591538+00:00",
+  "source_sha256": "7e795f8b70f8c7a6362272583788c98aeacdc9119101e68053059521667d4ec7"
+ },
+ "CHEM_b6f36e3f": {
+  "question_en": "What is the molecular formula if the empirical formula is NO2 and n = 2?",
+  "options_en": {
+   "A": "NO2",
+   "B": "N2O4",
+   "C": "N2O5",
+   "D": "NO"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:23.591538+00:00",
+  "source_sha256": "3249893d9a9d2854a47a378e4993c79daa1c025110b992a07de95b9a0495c36f"
+ },
+ "PHYS_3bbc110c": {
+  "question_en": "How does the pressure change according to the graph when depth is increased from 1 km to 2 km?",
+  "options_en": {
+   "A": "Pressure decreases",
+   "B": "Pressure increases",
+   "C": "Pressure remains unchanged",
+   "D": "Pressure becomes zero"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:23.591538+00:00",
+  "source_sha256": "62fb144757fdf26c53e3696295913534445832e05b3a238a60a510e2da295196"
+ },
+ "BIO_b5402ad4": {
+  "question_en": "What are the fine hair-like structures at the apex of the tissue shown in the figure located on the wall of the trachea called?",
+  "options_en": {
+   "A": "Flagella",
+   "B": "Cilia (Cilia)",
+   "C": "Pseudopodia",
+   "D": "Villi"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:23.591538+00:00",
+  "source_sha256": "bf828050a37dac25019ac802888b3c3f997ae4922a67e766a8579ea2e03add34"
+ },
+ "CHEM_f5c67ca2": {
+  "question_en": "What are these elements called?",
+  "options_en": {
+   "A": "Lanthanides",
+   "B": "Actinides",
+   "C": "Halogens",
+   "D": "Inert gas"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:23.591538+00:00",
+  "source_sha256": "0ef549724c2d25c64b9bef3a26cd667924b5ba15abbfbca681863859c3d32e07"
+ },
+ "CHEM_7337f220": {
+  "question_en": "What does HCl produce in the above figure?",
+  "options_en": {
+   "A": "Only H⁺",
+   "B": "Only Cl⁻",
+   "C": "H⁺ and Cl⁻",
+   "D": "H₂ and Cl₂"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:23.591538+00:00",
+  "source_sha256": "96a0de42d9ded5fd485f1ef31d885a09b76b15e6fd36013b4d404c19a402d866"
+ },
+ "CHEM_4dd41713": {
+  "question_en": "What is the pH if [H⁺] = 0.001 M?",
+  "options_en": {
+   "A": "1.0",
+   "B": "2.0",
+   "C": "3.0",
+   "D": "4.0"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:23.591538+00:00",
+  "source_sha256": "a941c1873ac8fc60ceb1aa1b2795cc1606b0790b352723546c31ef74b8380326"
+ },
+ "PHYS_f5f5a7f1": {
+  "question_en": "At which temperature does the second horizontal line of the graph indicate the boiling point or evaporation of the liquid?",
+  "options_en": {
+   "A": "0 °C",
+   "B": "50 °C",
+   "C": "100 °C",
+   "D": "110 °C"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:29.095551+00:00",
+  "source_sha256": "c9eda54995059a91c50a32d4c19c2468b6c0dfead624f08a4036087d6c55a833"
+ },
+ "BIO_c75e3f6e": {
+  "question_en": "Approximately what percentage of the total water released from the body of a terrestrial plant through the transpiration process escapes as vapor through the pores shown in the figure?",
+  "options_en": {
+   "A": "10% to 20%",
+   "B": "50%",
+   "C": "90% to 95%",
+   "D": "1% to 2%"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:29.095551+00:00",
+  "source_sha256": "2d279507f58ceffcf4c27a1a25395a629fa7546409ce31921bc5f5c51ec5612a"
+ },
+ "BIO_524f49ce": {
+  "question_en": "If a person's BMI value is 37.5, according to the criteria in the given table, which health risk level are they in?",
+  "options_en": {
+   "A": "Ideal healthy weight (18.5 - 24.9)",
+   "B": "Overweight (25 - 29.9)",
+   "C": "Obesity class II (35 - 39.9)",
+   "D": "Morbid obesity (> 40)"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:29.095551+00:00",
+  "source_sha256": "770f7ab1dc9138040d8684a2f4f10691f155a3729eb1f9d4793ba007fc9fa0a2"
+ },
+ "BIO_7ead6c79": {
+  "question_en": "Which food group is placed in the lowest wide layer of the ideal food pyramid shown in the figure?",
+  "options_en": {
+   "A": "Fats or oils group",
+   "B": "Protein group",
+   "C": "Vitamin and mineral group",
+   "D": "Carbohydrate group (rice, bread, potato, etc.)"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:29.095551+00:00",
+  "source_sha256": "a2a996be2f1416106b81810d5a7d8097057d206f36d58bfa1b9717c0681854b0"
+ },
+ "PHYS_2f6bcbec": {
+  "question_en": "Which is the correct relationship between the focal length f and the radius of curvature r of a spherical mirror?",
+  "options_en": {
+   "A": "f=r",
+   "B": "f=2r",
+   "C": "f=2/r",
+   "D": "f=r/2"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:29.095551+00:00",
+  "source_sha256": "470ed2343bf779a33f4d56a81b008128a3e1093d570e4c0b5a0ab7357397afd4"
+ },
+ "BIO_c723e65c": {
+  "question_en": "What happens to the axillary and terminal buds of a plant due to potassium deficiency?",
+  "options_en": {
+   "A": "The buds bloom rapidly",
+   "B": "The buds double in size",
+   "C": "Excess wax accumulates on the buds",
+   "D": "The terminal and lateral buds dry up and die"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:29.095551+00:00",
+  "source_sha256": "63fb46376265e32e7359a6563cd2e71ff09ba0113da48f434d5fbb568fad0787"
+ },
+ "BIO_2b141aa2": {
+  "question_en": "In the given balanced diet table, which food component has the highest daily intake recommended for hardworking men and women?",
+  "options_en": {
+   "A": "Sugar and jaggery",
+   "B": "Oil and fat",
+   "C": "Vegetables and milk",
+   "D": "Cereals (e.g., rice, flour, or potato)"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:29.095551+00:00",
+  "source_sha256": "82971c7c60a83feffb42bde374d0e77ab979fcb24384b619b7899de6449685d7"
+ },
+ "PHYS_97b79908": {
+  "question_en": "What is considered the ideal electric potential of a ground or earth-connected point in a circuit?",
+  "options_en": {
+   "A": "0 Volt (0 V)",
+   "B": "+1.5 Volts",
+   "C": "-1.5 Volts",
+   "D": "Infinite"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:29.095551+00:00",
+  "source_sha256": "90588ad8401cae2ff0db1ca35d299df0c6f52b735e4704734a98c9ae540f6101"
+ },
+ "PHYS_32cf80eb": {
+  "question_en": "In which direction does the friction force F of the ground act on a person's foot while walking in the figure?",
+  "options_en": {
+   "A": "Forward",
+   "B": "Backward",
+   "C": "Upwards",
+   "D": "Downwards"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:31.483576+00:00",
+  "source_sha256": "a055382ab1cd0e921bb3f34b520a252a7c54182081cada55bafca4ad966d0059"
+ },
+ "BIO_f5c299dc": {
+  "question_en": "In which part of plants is the rate of respiration described in the figure seen to be the highest?",
+  "options_en": {
+   "A": "Growing region (e.g., germinated seeds, shoot and root apexes, and buds)",
+   "B": "In the bark of mature stems",
+   "C": "In dead wood",
+   "D": "In the hard outer coat of seeds"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:31.483576+00:00",
+  "source_sha256": "2ff5f78f7f3952c58bc4d6f08d5a915bbbd1f380f781a20a5da1b029a385203e"
+ },
+ "PHYS_fe1c92e4": {
+  "question_en": "Which process's thermal change does this graph primarily show?",
+  "options_en": {
+   "A": "Thermal graph of conversion from ice to vapor",
+   "B": "Compression graph of Boyle's law",
+   "C": "Expansion graph of Charles's law",
+   "D": "Graph of electric current"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:31.483576+00:00",
+  "source_sha256": "05d2596aae1869505d5b298c85c9459381182a48b219057245efbbc23b08024a"
+ },
+ "BIO_2d0fe897": {
+  "question_en": "In which of the following plants is pollination carried out by animals like birds and bats?",
+  "options_en": {
+   "A": "Kadam, Shimul and Kachu",
+   "B": "Paddy and grass",
+   "C": "Hydrilla",
+   "D": "Mustard"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:31.484623+00:00",
+  "source_sha256": "7f0e30be12297d7d984a2d18d1ca66360489d106475b25263f5c9b7ef4f43c25"
+ },
+ "BGS_de095fb7": {
+  "question_en": "The stimulus is similar to which planet?",
+  "options_en": {
+   "A": "Mercury",
+   "B": "Venus",
+   "C": "Earth",
+   "D": "Mars"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:31.484623+00:00",
+  "source_sha256": "6e45e6659b846b18e60eb61b99e539ad5d47efc44eb3de0b692f45e53e515762"
+ },
+ "CHEM_a7cb3ea4": {
+  "question_en": "Whose atomic model is shown in the figure above?",
+  "options_en": {
+   "A": "Rutherford",
+   "B": "Bohr",
+   "C": "Dalton",
+   "D": "Thomson"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:31.484623+00:00",
+  "source_sha256": "7a7a9e3da9971d19d84f39e0c239aca76c367ce1ea3e14416adae4d5b143f155"
+ },
+ "CHEM_62fb1c7e": {
+  "question_en": "If the percentage yield is 50% and the theoretical yield is 30 g, what is the actual yield?",
+  "options_en": {
+   "A": "10 g",
+   "B": "15 g",
+   "C": "20 g",
+   "D": "25 g"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:31.484623+00:00",
+  "source_sha256": "f65dded31c54f92720cf633bdc6d41e4196118d6c3d2013136cd41086297dd90"
+ },
+ "PHYS_34999b29": {
+  "question_en": "What happens to the object between time t₁ and t₂ in the first position-time graph of the figure?",
+  "options_en": {
+   "A": "The object remains stationary",
+   "B": "Position changes",
+   "C": "The position of the object does not change",
+   "D": "The object stops suddenly"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:31.484623+00:00",
+  "source_sha256": "3c193a26ee72da1b04a6350553008a009176a42ad306cf7458b472630c24452d"
+ },
+ "BIO_35c0a3be": {
+  "question_en": "What is one of the main functions of the organelle shown in the figure during cell division?",
+  "options_en": {
+   "A": "Destroying the cell wall",
+   "B": "Participating in the formation of aster rays and spindle apparatus",
+   "C": "Producing carbohydrate food",
+   "D": "Stopping DNA replication"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:33.783554+00:00",
+  "source_sha256": "9f07614b8ac6c275eff3b43782ad7e8e122b36dad2e0f314af96e790dfccee9f"
+ },
+ "CHEM_edfe2280": {
+  "question_en": "Which of the following elements has the electronic configuration 2, 8, 8, 2?",
+  "options_en": {
+   "A": "K",
+   "B": "Ca",
+   "C": "Sc",
+   "D": "Ti"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:33.783554+00:00",
+  "source_sha256": "c1967dce4f5a644d7d21f9d12540ea595d87e6f329329aa85c1122c3820d30b4"
+ },
+ "PHYS_0d43d855": {
+  "question_en": "Which force is created due to the difference in fluid pressure shown in the figure?",
+  "options_en": {
+   "A": "Frictional force",
+   "B": "Gravitational force",
+   "C": "Buoyant force",
+   "D": "Magnetic force"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:33.783554+00:00",
+  "source_sha256": "1ac6ebaac6377caa9cd60ac4b159117089f0fc397c3ccd5a18c38f5dd5ded3c8"
+ },
+ "BIO_4567f577": {
+  "question_en": "How many molecules of oxygen (O2) are required for the oxidation of 1 molecule of glucose in the given aerobic respiration equation?",
+  "options_en": {
+   "A": "2 molecules",
+   "B": "12 molecules",
+   "C": "6 molecules",
+   "D": "38 molecules"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:33.783554+00:00",
+  "source_sha256": "32d9388e9abe684147f92aca7760da42d78cf47a0606dc8018ecf6d3024b90a4"
+ },
+ "PHYS_f2284fa5": {
+  "question_en": "According to the given graph, if the depth of the sea is 3 km, what is the pressure approximately?",
+  "options_en": {
+   "A": "100atm",
+   "B": "200atm",
+   "C": "300atm",
+   "D": "500atm"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:33.783554+00:00",
+  "source_sha256": "04d2d1737985c50151684fa0312b574ec36b9efc2b7b630a94b25e41e73f181b"
+ },
+ "BIO_b1df99ec": {
+  "question_en": "What is the condition of the nuclear membrane and nucleolus in the pro-metaphase stage shown in the figure?",
+  "options_en": {
+   "A": "Completely intact and distinct",
+   "B": "Formed newly again",
+   "C": "Undergoing disappearance (in a vanishing state)",
+   "D": "Increased to double in size"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:33.783554+00:00",
+  "source_sha256": "6c2251aed78b13c6d71000e4e94c861e52901b1c0e3e02bb0e49dedcc6d0ff85"
+ },
+ "BGS_3bd7b634": {
+  "question_en": "If the local time at place 'A' in the table is 7:00 AM, what will be the local time at the place marked 'B'?",
+  "options_en": {
+   "A": "11 hours 16 minutes",
+   "B": "10 hours 26 minutes",
+   "C": "10 hours 16 minutes",
+   "D": "12 hours 26 minutes"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:33.783554+00:00",
+  "source_sha256": "b48454718da316a8e2ddb9d26797cc63b6bbf3c37aab4d05d3ab1c71754fcd7a"
+ },
+ "BIO_e8e0b337": {
+  "question_en": "How many separate food chains starting from the producer algae in the aquatic food web shown in the figure are interconnected to form the food web?",
+  "options_en": {
+   "A": "2 food chains",
+   "B": "3 food chains",
+   "C": "10 food chains",
+   "D": "A total of 5 food chains"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:33.783554+00:00",
+  "source_sha256": "11049a06a04431641da02f5fd638bfea2b22e65ce13fdec98dc8e82319eb312c"
+ },
+ "CHEM_4c94f679": {
+  "question_en": "How many total H–H bonds are there in an ethane molecule?",
+  "options_en": {
+   "A": "0",
+   "B": "1",
+   "C": "5",
+   "D": "6"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:41.848427+00:00",
+  "source_sha256": "707d75287c5f9a8f8ac538109dd019acfb87f096779d48fa17ef5981aa1c9eb0"
+ },
+ "BIO_60d93d86": {
+  "question_en": "Due to a severe phosphorus deficiency, what special color do the leaves shown in the figure acquire?",
+  "options_en": {
+   "A": "Completely white",
+   "B": "Bright yellow",
+   "C": "Vibrant red",
+   "D": "Dark purple shade"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:41.848427+00:00",
+  "source_sha256": "c12f982ef2a4df8cbf880b0a3ecbd54a6a1117be64c9f9491f35c3ec82247d54"
+ },
+ "PHYS_73274ee1": {
+  "question_en": "If the mass of an object is found to be m grams using a rubber band spring balance, which is the correct relation to express it in kilograms?",
+  "options_en": {
+   "A": "M = m+ 1000 kg",
+   "B": "M = m - 1000 kg",
+   "C": "M = m * 1000 kg",
+   "D": "M = m / 1000 kg"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:41.848427+00:00",
+  "source_sha256": "a349145e146353f59d61d56a50bd089f3bf756bdc39b2afda5c688c78b18e5a3"
+ },
+ "PHYS_668006b3": {
+  "question_en": "What is the value of the electric current flowing through resistors connected in a series combination?",
+  "options_en": {
+   "A": "The same current flows through all resistors",
+   "B": "Different currents go through different resistors",
+   "C": "Current becomes zero",
+   "D": "Current is present only in the first resistor"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:41.848427+00:00",
+  "source_sha256": "28691355e283dc8a36aa95ff2601bd92e47d3707ffe4dfea099936b68f81d11a"
+ },
+ "PHYS_5e45d5ad": {
+  "question_en": "What do the various phases (0 to 9) shown in the figure sequentially represent?",
+  "options_en": {
+   "A": "States of various moments of a complete oscillation",
+   "B": "Change in temperature",
+   "C": "Refraction of sound waves",
+   "D": "Electric current"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:41.848427+00:00",
+  "source_sha256": "80e79008695ba0d75fa24f78bd0dd3a4628165e88bc038df7fb0f1e0aca30062"
+ },
+ "PHYS_95cc9292": {
+  "question_en": "In electrical engineering and physics, the concept of conductivity is considered as the reciprocal quantity of what?",
+  "options_en": {
+   "A": "Resistivity",
+   "B": "Resistance",
+   "C": "Potential difference",
+   "D": "Electric charge"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:41.848427+00:00",
+  "source_sha256": "bb91cb328c41464c83fc258f02d0f1a0887418f2bad7a1fe6821f7e98e9ef79f"
+ },
+ "PHYS_849d432b": {
+  "question_en": "How many total complete cycles are shown in the graph?",
+  "options_en": {
+   "A": "About 2.5",
+   "B": "1",
+   "C": "5",
+   "D": "10"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:41.848427+00:00",
+  "source_sha256": "2b4b423bf54a534ac1381a9c504fbb8b3a7f24e6ae670173a53e2dcd710ede7d"
+ },
+ "BIO_75deb81b": {
+  "question_en": "What is the relationship between the plant marked 'Ka' located on the branch of the large tree shown in the figure and the host tree called?",
+  "options_en": {
+   "A": "Commensalism",
+   "B": "Mutualism",
+   "C": "Parasitism or absorption",
+   "D": "Antibiosis"
+  },
+  "translator_model": "gemini-2.5-flash",
+  "translated_at": "2026-12-30T09:56:41.848427+00:00",
+  "source_sha256": "deb8f3d10b766ec19d654ff1f77c5d72f7eba1a24092d248370604c232fe177b"
+ },
+ "CHEM_483a4d8c": {
+  "question_en": "What is the anomaly in the electron configuration of Cr (Z=24)?",
+  "options_en": {
+   "A": "13 electrons in M shell, 1 in N shell",
+   "B": "12 electrons in M shell, 2 in N shell",
+   "C": "14 electrons in M shell, 2 in N shell",
+   "D": "13 electrons in M shell, 2 in N shell"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:47.356665+00:00",
+  "source_sha256": "d60709ced47881a5068b4a2e8a54c819988a547db09d1582b6241ca84d9b7328"
+ },
+ "CHEM_d579327f": {
+  "question_en": "According to the octet rule, what is the valency of carbon in a methane molecule?",
+  "options_en": {
+   "A": "2.0",
+   "B": "4.0",
+   "C": "6.0",
+   "D": "8.0"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:47.356665+00:00",
+  "source_sha256": "3123fd62103b48184549574f2ec1f1409ae8d6e7ee3f69eaf23a7e6b49b9cf80"
+ },
+ "BIO_f0b77518": {
+  "question_en": "Which particle of sunlight is absorbed by the chlorophyll molecule in the photophosphorylation process?",
+  "options_en": {
+   "A": "Electron",
+   "B": "Photon",
+   "C": "Proton",
+   "D": "Neutron"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:47.356665+00:00",
+  "source_sha256": "93f170fa80d69f4e746209a27f684e70731bba60b3f6866664a3fa11f8f6716a"
+ },
+ "PHYS_7335b047": {
+  "question_en": "What is the value of the object's acceleration shown in the graph below?",
+  "options_en": {
+   "A": "1m/s²",
+   "B": "2m/s²",
+   "C": "4m/s²",
+   "D": "10m/s²"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:47.356665+00:00",
+  "source_sha256": "ef55575a22df21ce82def9d7256573c2df1410bbdaa3fd0960580242f8274dc5"
+ },
+ "BIO_7e627a70": {
+  "question_en": "What is the main biological function of the white blood cell (WBC) shown in the figure?",
+  "options_en": {
+   "A": "Digesting food",
+   "B": "Preventing disease by destroying germs through phagocytosis",
+   "C": "Absorbing carbon dioxide",
+   "D": "Increasing bone density"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:47.356665+00:00",
+  "source_sha256": "b16d7b77cead341648faa6a1c5c41dec07e17337e502064970b7cdd1c8cabebf"
+ },
+ "CHEM_86e0e8cb": {
+  "question_en": "What is the oxidation number of O in H2O2?",
+  "options_en": {
+   "A": "-2",
+   "B": "-1",
+   "C": "0",
+   "D": "1"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:47.356665+00:00",
+  "source_sha256": "df1447e96210e4fa275c5949ff9e3ffca7f86a1a64cd267039d9faac1eebefa4"
+ },
+ "CHEM_d004cd5a": {
+  "question_en": "What type of bond exists in a methane molecule?",
+  "options_en": {
+   "A": "Ionic bond",
+   "B": "Metallic bond",
+   "C": "Covalent bond",
+   "D": "Hydrogen bond"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:47.356665+00:00",
+  "source_sha256": "16610062bcc03436452e8c062b0cb2057f3e47bb1e20c025ea683dfdf4f3531a"
+ },
+ "CHEM_0c944057": {
+  "question_en": "If the empirical formula is C2H5 and n = 2, what is the molecular formula?",
+  "options_en": {
+   "A": "C2H5",
+   "B": "C3H7",
+   "C": "C4H10",
+   "D": "C5H12"
+  },
+  "translator_model": "gemini-3.1-flash-lite-preview",
+  "translated_at": "2026-12-30T09:56:47.356665+00:00",
+  "source_sha256": "3c29d5a25a299c9c4653671fa9ed333efc3e33959e632939eff1db2e1e9a25c2"
+ }
+}
