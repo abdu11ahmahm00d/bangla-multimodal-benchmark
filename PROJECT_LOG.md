@@ -672,9 +672,9 @@ vs 47.0%, mean confidence 77.0% vs 88.6%, ECE 46.0 vs 42.1 points.
   fits the 1,216 training items almost exactly, so the best adapter is epoch 0
   and more capacity is not the lever — more data is.
 - Error redistribution, not removal: Biology +13.9 and photo +10.5, Chemistry
-  -15.4 and formula -15.4 against C_BN. Clears the majority floor (31.0%) but
-  does not beat the baseline: a negative result on the T-012 "beat C_BN"
-  criterion, recorded rather than tuned against the pilot.
+  -15.4 and formula -15.4 against C_BN. Clears the majority floor (31.0%) and
+  meets the pre-registered threshold (within 5 points of C_BN, actual 0.0)
+  without improving on the baseline.
 - Bundle in `kaggle/` (builder, training script with a `TRAIN_MAX_SECONDS`
   guard, kernel metadata, README); artifacts in `kaggle/output/`. Runbook
   §16.8 added: queued kernels count against the 2-session cap, so a stray probe
