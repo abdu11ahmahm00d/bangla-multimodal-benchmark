@@ -1,0 +1,1101 @@
+{
+ "meta": {
+  "model": "nanonets-ocr2-3b",
+  "arm": "en",
+  "base_url": "http://127.0.0.1:8085/v1",
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "thinking": false,
+  "prompt_file": "prompts/en_split.txt"
+ },
+ "items": {
+  "BGS_350b6fd1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "BGS_a7fe4f76": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "BGS_de095fb7": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_0554c672": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.5
+  },
+  "BIO_063c0779": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "BIO_066a2b17": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.3
+  },
+  "BIO_09eaa46d": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.3
+  },
+  "BIO_0a23e1ba": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "BIO_0dc9ed0b": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.5
+  },
+  "BIO_0ed3fe13": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "BIO_0fe596e1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "BIO_17867832": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "BIO_18fa1b33": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "BIO_20c2c908": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "BIO_233153d0": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.3
+  },
+  "BIO_244d2b9f": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.9
+  },
+  "BIO_25a5e8dc": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.1
+  },
+  "BIO_3dbaf513": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) Nested Hierarchy",
+   "ct": 6,
+   "finish": "stop",
+   "secs": 7.0
+  },
+  "BIO_55d67a7e": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.8
+  },
+  "BIO_55f40927": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "BIO_59001526": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_620bf839": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_658b9459": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "BIO_67ea30a1": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.5
+  },
+  "BIO_68353e0b": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "BIO_69fe7738": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "BIO_728dadfd": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "BIO_78111d99": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "BIO_7982898c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "BIO_7aedbb64": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.5
+  },
+  "BIO_82a58281": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "BIO_8a5ebe56": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.3
+  },
+  "BIO_8c5beef0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.7
+  },
+  "BIO_8dba8036": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.0
+  },
+  "BIO_91925c7e": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.4
+  },
+  "BIO_976b749a": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.8
+  },
+  "BIO_9a404d86": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "BIO_9d49a3cc": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "BIO_9f49d7c0": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "BIO_a0a36f77": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "BIO_a59bdc05": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.3
+  },
+  "BIO_a894f0d3": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "BIO_aab1970f": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.0
+  },
+  "BIO_af0df358": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 12.3
+  },
+  "BIO_b1df99ec": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_b5618117": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "BIO_be22f59f": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.2
+  },
+  "BIO_bf76d95b": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 19.1
+  },
+  "BIO_c4888244": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "BIO_ca1f9d32": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "BIO_d280433c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "BIO_dd07dbc2": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "BIO_e59d9a4d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "BIO_eaa6adac": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "BIO_f75f8be1": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "CHEM_006caaed": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "CHEM_0305595f": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "CHEM_06da92e5": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "CHEM_09f79e26": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "CHEM_0bda6403": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "CHEM_0cc950df": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "CHEM_11e9ec41": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.4
+  },
+  "CHEM_14335d5a": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.1
+  },
+  "CHEM_14c46ff5": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "CHEM_18b9ca9e": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.9
+  },
+  "CHEM_19627669": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "CHEM_1c955992": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "CHEM_217df875": {
+   "pred": null,
+   "method": null,
+   "raw": "(B) Colorless",
+   "ct": 5,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "CHEM_2da066cd": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "CHEM_322f21ac": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "CHEM_33f182f5": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.9
+  },
+  "CHEM_356a178a": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.0
+  },
+  "CHEM_45fccc0c": {
+   "pred": null,
+   "method": null,
+   "raw": "{{23}}Na",
+   "ct": 6,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "CHEM_478e6ee5": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "CHEM_483a4d8c": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 16.9
+  },
+  "CHEM_48e13b39": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.5
+  },
+  "CHEM_50fff27c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.4
+  },
+  "CHEM_51330e0a": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.0
+  },
+  "CHEM_52ea37c7": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.9
+  },
+  "CHEM_5809d80d": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "CHEM_5a8f13a3": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "CHEM_62cc9bc6": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "CHEM_6a5d6bb9": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "CHEM_6ccf5827": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "CHEM_7424d0b1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.8
+  },
+  "CHEM_7f46d08f": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.4
+  },
+  "CHEM_846c9fec": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 14.6
+  },
+  "CHEM_86e0e8cb": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 12.8
+  },
+  "CHEM_8859235d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "CHEM_8afa4e56": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "CHEM_8d0767e9": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "CHEM_94332ba2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "CHEM_a20c4414": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "CHEM_ad691ad1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.0
+  },
+  "CHEM_bfec3331": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "CHEM_ca10df22": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.5
+  },
+  "CHEM_cc953d2c": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 8.1
+  },
+  "CHEM_ce1f3d94": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.7
+  },
+  "CHEM_d993e3c1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "CHEM_dab90c00": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "CHEM_df74a6c0": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.1
+  },
+  "CHEM_e9d808cc": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) furnace",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.8
+  },
+  "CHEM_ea3a9b72": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "CHEM_f05f40b6": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "CHEM_f555ebe2": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "CHEM_fc711770": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "PHYS_0053e4ac": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "PHYS_04c29525": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "PHYS_04eb32aa": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "PHYS_0f23091b": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "PHYS_1e580e68": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "PHYS_22b920d8": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "PHYS_22f115e0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.1
+  },
+  "PHYS_36bd03d5": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "PHYS_389293c6": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.1
+  },
+  "PHYS_3fb79454": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "PHYS_440399d2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.1
+  },
+  "PHYS_578e2467": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.4
+  },
+  "PHYS_5e45d5ad": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "PHYS_610cd018": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "PHYS_64eb1d83": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.5
+  },
+  "PHYS_713969ca": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "PHYS_758565d3": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "PHYS_770a6b25": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.4
+  },
+  "PHYS_7a000a89": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "PHYS_8c0cc89b": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "PHYS_914cc433": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.9
+  },
+  "PHYS_968bda3d": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "PHYS_9a270c10": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "PHYS_a052e9cd": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "PHYS_a8e3ee11": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "PHYS_b19380b6": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.0
+  },
+  "PHYS_c3a9a44e": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "PHYS_c54908b6": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "PHYS_c588b606": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "PHYS_ed77ebc0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.8
+  }
+ }
+}

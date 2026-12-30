@@ -42,6 +42,7 @@ BASE_URL = os.environ.get("VLM_BASE_URL") or (
 API_KEY = os.environ.get("VLM_API_KEY") or os.environ.get("OPENAI_API_KEY") or ""
 LOCAL = "127.0.0.1" in BASE_URL or "localhost" in BASE_URL
 TIMEOUT = 300
+SLEEP = float(os.environ.get("VLM_SLEEP", "0"))  # optional throttle (hosted rate limits)
 
 PROMPTS = {
     "bn": (HERE / "prompts" / "bn_split.txt").read_text(encoding="utf-8"),
@@ -131,6 +132,8 @@ def run_arm(arm, rows, max_tokens):
                                        ensure_ascii=False, indent=1), encoding="utf-8")
         done += 1
         rec = run[qid]
+        if SLEEP > 0:
+            time.sleep(SLEEP)
         print("  [%s] %s gt=%s pred=%s (%s)" %
               (arm, qid, row["ground_truth"], rec["pred"] or "-", rec["finish"]),
               flush=True)

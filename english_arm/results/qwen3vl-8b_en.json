@@ -1,0 +1,1101 @@
+{
+ "meta": {
+  "model": "qwen3vl-8b",
+  "arm": "en",
+  "base_url": "http://127.0.0.1:8085/v1",
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "thinking": false,
+  "prompt_file": "prompts/en_split.txt"
+ },
+ "items": {
+  "BGS_350b6fd1": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.9
+  },
+  "BGS_a7fe4f76": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.9
+  },
+  "BGS_de095fb7": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.5
+  },
+  "BIO_0554c672": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 15.0
+  },
+  "BIO_063c0779": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The image shows the biochemical reaction for anaerobic respiration (specifically, alcoholic fermentation) in yeast and some anaerobic bacteria. The reaction is:\n\nGlucose → Ethanol + Carbon Dioxide + Energy (56 kcal/mole)\n\nThis process is known as alcoholic fermentation and is carried out by yeast (a fungus) and certain bacteria under anaerobic conditions. It does not occur in advanced green plants (which typically perform aerobic respiration or photosynthesis), nerve cells (which require aerobic respiration), or the liver of mammals (which primarily use aerobic respiration).\n\nTherefore, the correct answer is:\n\n{{A}}",
+   "ct": 128,
+   "finish": "stop",
+   "secs": 11.4
+  },
+  "BIO_066a2b17": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 67.5
+  },
+  "BIO_09eaa46d": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 59.2
+  },
+  "BIO_0a23e1ba": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.1
+  },
+  "BIO_0dc9ed0b": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 8.2
+  },
+  "BIO_0ed3fe13": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 7.0
+  },
+  "BIO_0fe596e1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 21.8
+  },
+  "BIO_17867832": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.6
+  },
+  "BIO_18fa1b33": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.8
+  },
+  "BIO_20c2c908": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.7
+  },
+  "BIO_233153d0": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 12.3
+  },
+  "BIO_244d2b9f": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.1
+  },
+  "BIO_25a5e8dc": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "BIO_3dbaf513": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.6
+  },
+  "BIO_55d67a7e": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.0
+  },
+  "BIO_55f40927": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.3
+  },
+  "BIO_59001526": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.8
+  },
+  "BIO_620bf839": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.1
+  },
+  "BIO_658b9459": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 12.3
+  },
+  "BIO_67ea30a1": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 14.8
+  },
+  "BIO_68353e0b": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.8
+  },
+  "BIO_69fe7738": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The question asks for the number of different genotypes observed in the F2 generation after self-pollination of the F1 hybrid tall plant (Tt).\n\nFrom the Punnett square shown in the image for the F2 generation:\n\n- The cross is Tt × Tt.\n- The possible offspring genotypes are:\n  - TT (top-left)\n  - Tt (top-right and bottom-left)\n  - tt (bottom-right)\n\nAlthough Tt appears twice in the Punnett square, it represents the same genotype. So, the distinct genotypes are:\n1. TT\n2. Tt\n3. tt\n\nTherefore, there are 3 different genotypes in the F2 generation.\n\nThe correct answer is (C) 3 different genotypes (TT, Tt and tt).\n\n{{C}}",
+   "ct": 167,
+   "finish": "stop",
+   "secs": 13.2
+  },
+  "BIO_728dadfd": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 7.5
+  },
+  "BIO_78111d99": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.2
+  },
+  "BIO_7982898c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.3
+  },
+  "BIO_7aedbb64": {
+   "pred": null,
+   "method": null,
+   "raw": "The image depicts the C4 pathway, also known as the Hatch-Slack cycle. This pathway is used by certain plants (C4 plants) to fix carbon dioxide more efficiently, especially in hot, dry environments. The cycle involves two main stages:\n\n1.  **Initial Carbon Fixation (in mesophyll cells):** CO₂ is fixed into a 4-carbon compound, oxaloacetic acid (OAA), using the enzyme PEP carboxylase. This is the first stable product of the C4 pathway.\n2.  **Transport and Decarboxylation (in bundle sheath cells):** The 4-carbon compound is transported to bundle sheath cells, where it is decarboxylated to release CO₂, which then enters the Calvin cycle.\n\nThe question asks for the **first stable substance** in the Hatch-Slack cycle and the number of carbon atoms it contains.\n\n- The first stable product is **oxaloacetic acid (OAA)**, which is a **4-carbon** compound.\n- This is distinct from the Calvin cycle, where the first stable product is 3-phosphoglyceric acid (3-carbon).\n\nLooking at the options:\n- (A) 3-Ph",
+   "ct": 256,
+   "finish": "length",
+   "secs": 30.4
+  },
+  "BIO_82a58281": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "BIO_8a5ebe56": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 7.9
+  },
+  "BIO_8c5beef0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 28.5
+  },
+  "BIO_8dba8036": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.7
+  },
+  "BIO_91925c7e": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.8
+  },
+  "BIO_976b749a": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 15.2
+  },
+  "BIO_9a404d86": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.3
+  },
+  "BIO_9d49a3cc": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 13.9
+  },
+  "BIO_9f49d7c0": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 11.1
+  },
+  "BIO_a0a36f77": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "BIO_a59bdc05": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 7.2
+  },
+  "BIO_a894f0d3": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.9
+  },
+  "BIO_aab1970f": {
+   "pred": null,
+   "method": null,
+   "raw": "The image shows a diagram of the human dentition, with labels in Bengali. The labels identify different types of teeth:\n\n- কর্ন দাঁত (Korn Dant) = Canines\n- হেন দাঁত (Hen Dant) = Incisors\n- অ্যাপেরশ (Aperesh) = Premolars (likely a mislabeling or transliteration; the correct term for premolars is \"premolar\" or \"premolar teeth\")\n- পেক্স দাঁত (Peksh Dant) = Molars\n- অ্যাক্সেল দাঁত (Aksel Dant) = Third molars (wisdom teeth)\n\nThe diagram shows the upper and lower jaws. In the upper jaw, we can count:\n\n- 2 incisors (front)\n- 2 canines (next to incisors)\n- 4 premolars (between canines and molars)\n- 4 molars (including the wisdom teeth at the back)\n\nSimilarly, the lower jaw has:\n\n- 2 incisors\n- 2 canines\n- 4 premolars",
+   "ct": 256,
+   "finish": "length",
+   "secs": 16.5
+  },
+  "BIO_af0df358": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 45.6
+  },
+  "BIO_b1df99ec": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.8
+  },
+  "BIO_b5618117": {
+   "pred": null,
+   "method": null,
+   "raw": "The question asks which English letter a chromosome resembles when its centromere is located exactly in the middle.\n\nLet’s analyze the options:\n\n- **(A) L shape (submetacentric)**: A submetacentric chromosome has the centromere slightly off-center, not exactly in the middle. It resembles an \"L\" shape because one arm is longer than the other.\n\n- **(B) J shape (acrocentric)**: An acrocentric chromosome has the centromere very close to one end, making one arm extremely short. It resembles a \"J\" shape.\n\n- **(C) V shape (metacentric)**: A metacentric chromosome has the centromere located exactly in the middle, so the two arms are approximately equal in length. This shape resembles a \"V\" when viewed from the side, with the centromere at the apex.\n\n- **(D) I shape (telocentric)**: A telocentric chromosome has the centromere at the very end, resembling an \"I\" shape.\n\nThe key phrase is: **“if the centromere is located exactly in the middle”**. This describes a **metacentric** chromosome.\n\nTherefore, the correct answer is:",
+   "ct": 256,
+   "finish": "length",
+   "secs": 15.9
+  },
+  "BIO_be22f59f": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 14.8
+  },
+  "BIO_bf76d95b": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 56.2
+  },
+  "BIO_c4888244": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.6
+  },
+  "BIO_ca1f9d32": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.1
+  },
+  "BIO_d280433c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 19.1
+  },
+  "BIO_dd07dbc2": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.8
+  },
+  "BIO_e59d9a4d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 25.8
+  },
+  "BIO_eaa6adac": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "In the given food chain:  \n**Green plant → Snail → Frog → Snake → Peacock**\n\n- The **Green plant** is the **producer** (first trophic level).\n- The **Snail** eats the plant → **Primary consumer** (second trophic level).\n- The **Frog** eats the snail → **Secondary consumer** (third trophic level).\n- The **Snake** eats the frog → **Tertiary consumer** (fourth trophic level).\n- The **Peacock** eats the snake → **Quaternary consumer** (fifth trophic level).\n\nThe question asks: *The reptile (Snake) is a consumer of which trophic level?*\n\nSince the snake eats the frog (which is the secondary consumer), the snake is the **tertiary consumer**.\n\nTherefore, the correct answer is:\n\n{{C}}",
+   "ct": 185,
+   "finish": "stop",
+   "secs": 13.7
+  },
+  "BIO_f75f8be1": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 20.8
+  },
+  "CHEM_006caaed": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 18.2
+  },
+  "CHEM_0305595f": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "CHEM_06da92e5": {
+   "pred": null,
+   "method": null,
+   "raw": "The question asks for the value of V in the formula $ w = \\frac{SVM}{1000} $ to prepare 250 mL of 0.1 M solution.\n\nFirst, let's understand the formula. The formula $ w = \\frac{SVM}{1000} $ is used to calculate the mass (w) of a solute needed to prepare a solution. Here:\n- $ w $ is the mass of solute in grams.\n- $ S $ is the strength or concentration in grams per liter (g/L).\n- $ V $ is the volume of solution in milliliters (mL).\n- $ M $ is the molar mass of the solute in grams per mole (g/mol).\n\nHowever, the question is not asking for the mass of solute. It is asking for the value of $ V $ in the formula, given that we want to prepare 250 mL of 0.1 M solution.\n\nIn the formula $ w = \\frac{SVM}{1000} $, $ V $ represents the volume of the solution in milliliters. Since we are preparing 250 mL of solution, the value of $ V $ must be",
+   "ct": 256,
+   "finish": "length",
+   "secs": 18.6
+  },
+  "CHEM_09f79e26": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.6
+  },
+  "CHEM_0bda6403": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 16.9
+  },
+  "CHEM_0cc950df": {
+   "pred": null,
+   "method": null,
+   "raw": "Looking at the experiment shown in the image, we have four test tubes:\n\n1.  **Test Tube 1:** Iron nail in dry air (with CaCl₂ to absorb moisture). No rusting is observed.\n2.  **Test Tube 2:** Iron nail in dry air (without CaCl₂). No rusting is observed.\n3.  **Test Tube 3:** Iron nail in moist air (with oxygen present). Rusting is observed.\n4.  **Test Tube 4:** Iron nail in air that has been replaced with nitrogen (which excludes oxygen). No rusting is observed.\n\nLet's evaluate each conclusion:\n\n-   **(i) Oxygen is essential for rusting:** This is supported by Test Tube 3 (rusted) and Test Tube 4 (no rusting, no oxygen). The presence of oxygen in Test Tube 3 and its absence in Test Tube 4 leads to the conclusion that oxygen is necessary for rusting.\n\n-   **(ii) Salt acts as a catalyst:** The image does not show any salt being added to the test tubes. Test Tube 1 has CaCl₂, which is a desiccant (drying agent), not a salt that acts as a catalyst. There is no experiment",
+   "ct": 256,
+   "finish": "length",
+   "secs": 28.9
+  },
+  "CHEM_11e9ec41": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 50.5
+  },
+  "CHEM_14335d5a": {
+   "pred": null,
+   "method": null,
+   "raw": "The formula shown in the image is:\n\n$$\n\\frac{\\text{Mass of one mole of a substance}}{\\frac{1}{12} \\times \\text{Mass of one atom of carbon-12}}\n$$\n\nThis is the definition of **molar mass**.\n\n- **Molar mass** is the mass of one mole of a substance, expressed in grams per mole (g/mol).\n- The definition given in the image is the standard definition of molar mass: the mass of one mole of a substance divided by 1/12th the mass of a carbon-12 atom.\n\nLet's briefly consider the other options:\n\n- **(A) Molecular mass**: This is the mass of a single molecule, usually in atomic mass units (u). It is not defined by this formula.\n- **(B) Relative atomic mass**: This is the weighted average mass of atoms of an element relative to 1/12th the mass of a carbon-12 atom. While related, this formula defines molar mass, not relative atomic mass.\n- **(D) Mass number**: This is the total number of protons and neutrons in an atom's nucleus. It is a whole number and not calculated using this formula",
+   "ct": 256,
+   "finish": "length",
+   "secs": 34.0
+  },
+  "CHEM_14c46ff5": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The formula for percentage yield is:\n\nPercentage Yield = (Actual Yield / Theoretical Yield) × 100\n\nGiven:\n- Theoretical Yield = 10 g\n- Actual Yield = 8 g\n\nSubstitute the values into the formula:\n\nPercentage Yield = (8 g / 10 g) × 100 = 0.8 × 100 = 80%\n\nThe question asks for the percentage yield, but the options are given as decimals (0.6, 0.7, 0.8, 0.9). These decimals likely represent the percentage yield divided by 100, i.e., they are the decimal form of the percentage.\n\nSo, 80% as a decimal is 0.8.\n\nLooking at the options:\n(A) 0.6\n(B) 0.7\n(C) 0.8\n(D) 0.9\n\nThe correct choice is (C) 0.8.\n\n{{C}}",
+   "ct": 209,
+   "finish": "stop",
+   "secs": 15.3
+  },
+  "CHEM_18b9ca9e": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 46.6
+  },
+  "CHEM_19627669": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The formula given is:\n\n**n = w / M**\n\nWhere:\n- **n** typically represents the **number of moles**.\n- **w** represents the **mass** (in grams).\n- **M** represents the **molar mass** (in g/mol).\n\nThis is the standard formula to calculate the **number of moles** of a substance when you know its mass and molar mass.\n\nTherefore, the correct answer is:\n\n{{B}}",
+   "ct": 95,
+   "finish": "stop",
+   "secs": 4.8
+  },
+  "CHEM_1c955992": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.5
+  },
+  "CHEM_217df875": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 27.0
+  },
+  "CHEM_2da066cd": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "To find the grams of NaOH required to prepare 1 L of 0.5 M NaOH solution, we use the formula:\n\n**Mass (g) = Molarity (mol/L) × Volume (L) × Molar Mass (g/mol)**\n\nGiven:\n- Molarity (M) = 0.5 mol/L\n- Volume (V) = 1 L\n- Molar Mass of NaOH = 40 g/mol\n\nSo,\n\nMass = 0.5 mol/L × 1 L × 40 g/mol = 20 g\n\nAlternatively, using the formula provided in the image:  \n**w = (SVM)/1000**\n\nWhere:\n- S = strength (molarity) = 0.5\n- V = volume in mL = 1000 (since 1 L = 1000 mL)\n- M = molar mass = 40\n\nw = (0.5 × 1000 × 40) / 1000 = 20 g\n\nTherefore, the correct answer is 20 grams.\n\n{{B}}",
+   "ct": 239,
+   "finish": "stop",
+   "secs": 10.0
+  },
+  "CHEM_322f21ac": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 12.4
+  },
+  "CHEM_33f182f5": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 43.4
+  },
+  "CHEM_356a178a": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 28.7
+  },
+  "CHEM_45fccc0c": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The image shows the isotope notation for sodium: $^{23}_{11}\\text{Na}$.\n\n- The number **23** is the **mass number** (A), which is the total number of protons and neutrons.\n- The number **11** is the **atomic number** (Z), which is the number of protons.\n\nTo find the **neutron number (N)**, we use the formula:\n$$\nN = A - Z\n$$\n\nSubstituting the values:\n$$\nN = 23 - 11 = 12\n$$\n\nTherefore, the neutron number of this sodium isotope is 12.\n\nThe correct answer is {{B}}.",
+   "ct": 149,
+   "finish": "stop",
+   "secs": 9.3
+  },
+  "CHEM_478e6ee5": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 30.4
+  },
+  "CHEM_483a4d8c": {
+   "pred": "D",
+   "method": "pattern(90)",
+   "raw": "Looking at the provided table, we need to find the electron configuration for Chromium (Cr), which has an atomic number (Z) of 24.\n\nIn the right-hand table, we can find the row for Cr (atomic number 24). The table shows the electron distribution in the shells K, L, M, and N.\n\nFor Cr:\n- K shell: 2 electrons\n- L shell: 8 electrons\n- M shell: 13 electrons\n- N shell: 1 electron\n\nThe question asks for the exception in the electron configuration of Cr. The options are given in terms of electrons in the M and N shells.\n\n- Option (A): 13 electrons in M shell, 1 in N shell → This matches the table.\n- Option (B): 12 in M shell, 2 in N shell → This does not match.\n- Option (C): 14 in M shell, 2 in N shell → This does not match.\n- Option (D): 13 in M shell, 2 in N shell → This does not match.\n\nThe table clearly shows that Cr has 13 electrons in the M shell and 1 electron in the N shell. This is an exception because the",
+   "ct": 256,
+   "finish": "length",
+   "secs": 128.9
+  },
+  "CHEM_48e13b39": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.7
+  },
+  "CHEM_50fff27c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 27.0
+  },
+  "CHEM_51330e0a": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "To find the difference in bond energy between C-C and C=C, we need to:\n\n1. Identify the bond energy for C-C from the table.\n2. Identify the bond energy for C=C from the table.\n3. Subtract the smaller value from the larger value.\n\nFrom the table:\n- Bond energy of C-C = 344 kJ/mol\n- Bond energy of C=C = 615 kJ/mol\n\nNow, calculate the difference:\n615 kJ/mol - 344 kJ/mol = 271 kJ/mol\n\nThis matches option (A).\n\n{{A}}",
+   "ct": 128,
+   "finish": "stop",
+   "secs": 53.6
+  },
+  "CHEM_52ea37c7": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 33.3
+  },
+  "CHEM_5809d80d": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "CHEM_5a8f13a3": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The formula given is:\n\n$$ n = \\frac{\\text{যৌগের আণবিক ভর}}{\\text{স্থূল সংকেতের ভর}} $$\n\nThis translates to:\n\n$$ n = \\frac{\\text{Molecular mass of the compound}}{\\text{Mass of the empirical formula}} $$\n\nWe are given:\n\n- Molecular mass of the compound = 34\n- Mass of the empirical formula (HO) = 17\n\nSo,\n\n$$ n = \\frac{34}{17} = 2.0 $$\n\nTherefore, the correct answer is:\n\n{{B}}",
+   "ct": 144,
+   "finish": "stop",
+   "secs": 9.1
+  },
+  "CHEM_62cc9bc6": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "To find the percentage composition of Na in NaOH, we use the formula provided:\n\nPercentage composition = (Molar mass of element × Number of atoms of element in formula) / (Molar mass of compound) × 100%\n\nGiven:\n- Atomic mass of Na = 23\n- Atomic mass of O = 16\n- Atomic mass of H = 1\n\nMolar mass of NaOH = 23 + 16 + 1 = 40\n\nNumber of Na atoms in NaOH = 1\n\nPercentage of Na = (23 × 1) / 40 × 100% = 2300 / 40 = 57.5%\n\nSo, the percentage composition of Na in NaOH is 57.5%, which is 0.575 in decimal form.\n\nLooking at the options:\n(A) 0.4\n(B) 0.575\n(C) 0.23\n(D) 0.6\n\nThe correct answer is (B) 0.575.\n\n{{B}}",
+   "ct": 234,
+   "finish": "stop",
+   "secs": 21.7
+  },
+  "CHEM_6a5d6bb9": {
+   "pred": null,
+   "method": null,
+   "raw": "The question asks for the total bond energy (B2) of the products in the reaction:\n\nCH₄ + Cl₂ → CH₃Cl + HCl\n\nBond energy (B2) refers to the sum of the bond energies of all bonds in the product molecules.\n\nThe products are:\n1. CH₃Cl (chloromethane)\n2. HCl (hydrogen chloride)\n\nLet’s break down the bonds in each product:\n\n**In CH₃Cl:**\n- 3 C-H bonds\n- 1 C-Cl bond\n\n**In HCl:**\n- 1 H-Cl bond\n\nNow, we need the bond energies for these bonds. While the image is not visible, standard bond energies are typically used in such problems. Common values are:\n\n- C-H bond energy: ~413 kJ/mol\n- C-Cl bond energy: ~339 kJ/mol\n- H-Cl bond energy: ~431 kJ/mol\n\nLet’s calculate the total bond energy for the products:\n\n**For CH₃Cl:**\n- 3 × C-H = 3 × 413 = 1239 kJ/mol\n- 1 × C-Cl =",
+   "ct": 256,
+   "finish": "length",
+   "secs": 14.7
+  },
+  "CHEM_6ccf5827": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "To determine which species is reduced, we need to identify the change in oxidation states.\n\nThe reaction is:\n**Mg + H₂SO₄ → MgSO₄ + H₂↑**\n\nLet’s analyze the oxidation states:\n\n- **Mg (elemental)**: Oxidation state = 0\n- **In H₂SO₄**: H = +1, S = +6, O = -2\n- **In MgSO₄**: Mg = +2, S = +6, O = -2\n- **In H₂ (elemental hydrogen gas)**: Oxidation state = 0\n\nNow, track the changes:\n\n- **Mg**: From 0 → +2 → **oxidized** (loses electrons)\n- **H**: From +1 (in H₂SO₄) → 0 (in H₂) → **reduced** (gains electrons)\n\nReduction is defined as a decrease in oxidation state (gain of electrons). Hydrogen goes from +1 to 0, so it is reduced.\n\nTherefore, the correct answer is:\n\n{{B}}",
+   "ct": 231,
+   "finish": "stop",
+   "secs": 15.2
+  },
+  "CHEM_7424d0b1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 25.5
+  },
+  "CHEM_7f46d08f": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "To find the relative atomic mass of element X, we need to calculate the weighted average of the isotopic masses based on their percent abundances.\n\nFrom the table:\n- Isotope 146X has a mass of 146 and an abundance of 25% (or 0.25).\n- Isotope 154X has a mass of 154 and an abundance of 75% (or 0.75).\n\nThe formula for the relative atomic mass is:\nRelative Atomic Mass = (mass of isotope 1 × abundance of isotope 1) + (mass of isotope 2 × abundance of isotope 2)\n\nPlugging in the values:\nRelative Atomic Mass = (146 × 0.25) + (154 × 0.75)\n\nLet's calculate:\n146 × 0.25 = 36.5\n154 × 0.75 = 115.5\n\nAdding them together:\n36.5 + 115.5 = 152.0\n\nTherefore, the relative atomic mass of element X is 152.0.\n\n{{C}}",
+   "ct": 255,
+   "finish": "stop",
+   "secs": 29.7
+  },
+  "CHEM_846c9fec": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 59.6
+  },
+  "CHEM_86e0e8cb": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 137.2
+  },
+  "CHEM_8859235d": {
+   "pred": "B",
+   "method": "pattern(90)",
+   "raw": "The given reaction sequence is:\n\nCH₃–C≡CH (propyne) →[Br₂] X →[Br₂] Y\n\nStep 1: Propyne (CH₃–C≡CH) reacts with Br₂. Alkynes undergo addition reactions with halogens. The first addition of Br₂ to propyne gives a trans-dibromoalkene (X). So, X is CH₃–CBr=CHBr (trans-2,3-dibromopropene).\n\nStep 2: X (trans-2,3-dibromopropene) reacts with another molecule of Br₂. This is a second addition reaction, which gives a tetrahalide: CH₃–CBr₂–CHBr₂ (2,3-dibromobutane? Wait, let's check the carbon count).\n\nActually, propyne has 3 carbons. After first addition: CH₃–CBr=CHBr — still 3 carbons. After second addition: CH₃–CBr₂–CHBr₂ — still 3 carbons. So Y is CH₃–CBr₂–CHBr₂.\n\nNow, let’s evaluate the statements:\n\n(i) X",
+   "ct": 256,
+   "finish": "length",
+   "secs": 13.9
+  },
+  "CHEM_8afa4e56": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 7.4
+  },
+  "CHEM_8d0767e9": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 12.3
+  },
+  "CHEM_94332ba2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The image shows the formation of an H₂ molecule from two hydrogen atoms: H· + ·H → H·H.\n\nEach hydrogen atom (H·) has one electron. In the H₂ molecule (H·H), the two atoms share their electrons to form a covalent bond. This means each hydrogen atom is sharing its single electron with the other hydrogen atom, rather than gaining an additional electron.\n\nIn covalent bonding, atoms do not gain or lose electrons; they share them. So, each hydrogen atom does not gain any electrons — it shares its electron.\n\nTherefore, the correct answer is:\n\n{{A}}",
+   "ct": 128,
+   "finish": "stop",
+   "secs": 7.5
+  },
+  "CHEM_a20c4414": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The formula for pH is given as:\n\npH = -log[H⁺]\n\nWe are told that pH = 2.\n\nSo,\n\n2 = -log[H⁺]\n\nMultiply both sides by -1:\n\n-2 = log[H⁺]\n\nNow, rewrite in exponential form:\n\n[H⁺] = 10⁻² M\n\nTherefore, the correct answer is:\n\n{{B}}",
+   "ct": 77,
+   "finish": "stop",
+   "secs": 4.6
+  },
+  "CHEM_ad691ad1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 68.1
+  },
+  "CHEM_bfec3331": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The given formula is:  \nΔH = Σ (enthalpy of products) - Σ (enthalpy of reactants)  \n\nIn the context of the question, it's implied that ΔH represents the change in enthalpy for a reaction.  \n\n- If ΔH is **negative**, it means the enthalpy of the products is **less than** the enthalpy of the reactants.  \n- This implies that **heat is released** by the system to the surroundings.  \n- Such reactions are called **exothermic reactions**.  \n\n- If ΔH is **positive**, heat is absorbed (endothermic).  \n\nThe question asks: \"If the value of ΔH is negative, what type of reaction is it?\"  \nThe correct answer is **Exothermic**.\n\nLooking at the options:  \n(A) Endothermic  \n(B) Exothermic  \n(C) Both  \n(D) None of these  \n\nThe correct choice is (B).\n\n{{B}}",
+   "ct": 203,
+   "finish": "stop",
+   "secs": 19.1
+  },
+  "CHEM_ca10df22": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The image shows three states of matter:\n\n1.  **First container (left):** A solid block. It has a fixed shape and volume. It does not take the shape of the container.\n2.  **Second container (middle):** A liquid. It takes the shape of the bottom of the container but maintains a fixed volume. It does not fill the entire container.\n3.  **Third container (right):** A gas. The particles are spread out and fill the entire container, taking its shape and volume.\n\nThe question asks: \"In which state does the substance take the shape of the container?\"\n\n- Solids do not take the shape of the container.\n- Liquids take the shape of the bottom of the container (not the entire container).\n- Gases take the shape of the entire container.\n\nTherefore, the correct answer is the gaseous state.\n\n{{C}}",
+   "ct": 182,
+   "finish": "stop",
+   "secs": 32.1
+  },
+  "CHEM_cc953d2c": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 37.8
+  },
+  "CHEM_ce1f3d94": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 15.0
+  },
+  "CHEM_d993e3c1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.1
+  },
+  "CHEM_dab90c00": {
+   "pred": null,
+   "method": null,
+   "raw": "The given formula is:\n\n$$ h\\nu = \\frac{hc}{\\lambda} $$\n\nThis is the equation for the energy of a photon, where:\n\n- $ h $ is Planck’s constant,\n- $ \\nu $ (nu) is the frequency of the photon,\n- $ c $ is the speed of light,\n- $ \\lambda $ is the wavelength of the photon.\n\nThe equation can be rearranged to show that energy $ E $ is proportional to frequency $ \\nu $: $ E = h\\nu $.\n\nThe equation also shows that energy $ E $ is inversely proportional to wavelength $ \\lambda $: $ E = \\frac{hc}{\\lambda} $.\n\nTherefore, the formula establishes a relationship between **energy** and **frequency** (or energy and wavelength).\n\nLooking at the options:\n\n(A) Mass and energy — This is related by $ E = mc^2 $, not this formula.\n\n(B) Frequency and wavelength — This is related by $ c = \\lambda \\nu $, which is not directly what this formula expresses. The formula expresses energy in terms of frequency or wavelength.\n\n(C) Velocity and acceleration — Not related.\n\n(D) Pressure and volume — Not related.\n\nThe formula $ h\\nu = \\",
+   "ct": 256,
+   "finish": "length",
+   "secs": 11.7
+  },
+  "CHEM_df74a6c0": {
+   "pred": "D",
+   "method": "pattern(85)",
+   "raw": "Looking at the image provided, it shows a reaction between magnesium (Mg) and oxygen (O₂) to form magnesium oxide (MgO).\n\nIn the left box (reactants):\n- There are 4 magnesium atoms (Mg).\n- There are 4 oxygen molecules (O₂), which means 8 oxygen atoms.\n\nIn the right box (products):\n- There are 4 magnesium oxide molecules (MgO), which means 4 magnesium atoms and 4 oxygen atoms.\n\nThis indicates that 4 magnesium atoms react with 4 oxygen atoms (from 2 O₂ molecules) to produce 4 MgO molecules.\n\nThe balanced chemical equation must have the same number of atoms of each element on both sides.\n\nLet's check the options:\n\n(A) Mg + O₂ → MgO\n- Left: 1 Mg, 2 O\n- Right: 1 Mg, 1 O\n- Not balanced.\n\n(B) 2Mg + O₂ → 2MgO\n- Left: 2 Mg, 2 O\n- Right: 2 Mg, 2 O\n- Balanced.\n\n(C) Mg + 2O₂ → MgO₂\n- Left: 1 Mg, 4 O\n- Right",
+   "ct": 256,
+   "finish": "length",
+   "secs": 58.1
+  },
+  "CHEM_e9d808cc": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 62.2
+  },
+  "CHEM_ea3a9b72": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 18.9
+  },
+  "CHEM_f05f40b6": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.4
+  },
+  "CHEM_f555ebe2": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.8
+  },
+  "CHEM_fc711770": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.5
+  },
+  "PHYS_0053e4ac": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "PHYS_04c29525": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.8
+  },
+  "PHYS_04eb32aa": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The formula given is:\n\n$$ P = \\frac{W}{t} $$\n\nThis represents power as work (W) divided by time (t).\n\nWe need to find the dimensional formula of power.\n\nFirst, recall the dimensional formula for work (W). Work is force times distance:\n\n$$ W = F \\cdot d $$\n\nThe dimensional formula for force (F) is $[MLT^{-2}]$ (from Newton's second law: $F = ma$, and $[m] = [M]$, $[a] = [LT^{-2}]$).\n\nThe dimensional formula for distance (d) is $[L]$.\n\nSo, dimensional formula for work:\n\n$$ [W] = [F][d] = [MLT^{-2}][L] = [ML^2T^{-2}] $$\n\nNow, time (t) has dimensional formula $[T]$.\n\nTherefore, power $P = \\frac{W}{t}$ has dimensional formula:\n\n$$ [P] = \\frac{[ML^2T^{-2}]}{[T]} = [ML^2T^{-3}] $$\n\nThis matches option (A).\n\n{{A}}",
+   "ct": 243,
+   "finish": "stop",
+   "secs": 9.3
+  },
+  "PHYS_0f23091b": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Looking at the circuit diagram provided:\n\n- There is a 2 V battery connected between points A and D.\n- Points A, B, C, D, E, F are labeled.\n- Resistor R₁ is shown with a value of 3 Ω, connected between points B and E.\n- Resistor R₂ is shown with a value of 6 Ω, connected between points C and F.\n- The diagram shows these two resistors connected in parallel between the same two points (B and E for R₁, and C and F for R₂, but since B and C are connected to the same node A, and E and F are connected to the same node D, they are in parallel).\n\nThe values are explicitly labeled in the diagram:\n- R₁ = 3 Ω\n- R₂ = 6 Ω\n\nThis matches option (A).\n\n{{A}}",
+   "ct": 183,
+   "finish": "stop",
+   "secs": 14.9
+  },
+  "PHYS_1e580e68": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The problem asks for the distance from the sound source (S) to the wall, given that the source is 18 m from the wall, and the sound frequency is 1200 Hz at 30°C.\n\nHowever, the question is asking for the distance from the sound source to the wall, and the diagram clearly shows that this distance is 18 m.\n\nLooking at the options:\n(A) 18 m\n(B) 30 m\n(C) 1200 m\n(D) 332 m\n\nOption (A) 18 m is directly given in the diagram.\n\nThe other information (frequency 1200 Hz, temperature 30°C) might be a red herring or intended for a different question, such as calculating the speed of sound or wavelength, but the question specifically asks for the distance from the sound source to the wall, which is explicitly labeled as 18 m in the diagram.\n\nTherefore, the correct answer is:\n\n{{A}}",
+   "ct": 210,
+   "finish": "stop",
+   "secs": 17.9
+  },
+  "PHYS_22b920d8": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The graph shows velocity (v) versus time (t). Acceleration is the slope of the velocity-time graph.\n\n- In part A, the slope is positive, so acceleration is positive.\n- In part B, the graph is a horizontal line, meaning velocity is constant. The slope of a horizontal line is zero. Therefore, acceleration is zero.\n- In part C, the slope is positive, so acceleration is positive.\n- In part D, the slope is negative, so acceleration is negative.\n\nThe question asks for the acceleration in part B. Since part B has a constant velocity (horizontal line), the acceleration is zero.\n\n{{C}}",
+   "ct": 130,
+   "finish": "stop",
+   "secs": 16.3
+  },
+  "PHYS_22f115e0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 11.7
+  },
+  "PHYS_36bd03d5": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "PHYS_389293c6": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The image shows a piston in a cylinder with gas inside. In the left diagram, the gas has volume $V_0$. In the right diagram, a weight is placed on the piston, compressing the gas, which reduces its volume to $V$ (where $V < V_0$). The text below the image is in Bengali and translates to: \"Figure 12: When pressure is applied to a gas, its volume decreases.\"\n\nThis illustrates Boyle's Law, which states that at constant temperature, the pressure of a given mass of gas is inversely proportional to its volume. As pressure increases (due to the weight), volume decreases, and vice versa.\n\nTherefore, the correct relationship is inversely proportional.\n\n{{B}}",
+   "ct": 152,
+   "finish": "stop",
+   "secs": 16.9
+  },
+  "PHYS_3fb79454": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 22.1
+  },
+  "PHYS_440399d2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "PHYS_578e2467": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 14.5
+  },
+  "PHYS_5e45d5ad": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 17.2
+  },
+  "PHYS_610cd018": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Looking at the table provided:\n\n- The row for \"গ্রাফাইট\" (Graphite) has a resistivity value of $2.50 \\times 10^{-6} \\ \\Omega \\cdot \\text{m}$.\n\nThis matches option (A).\n\n{{A}}",
+   "ct": 64,
+   "finish": "stop",
+   "secs": 12.3
+  },
+  "PHYS_64eb1d83": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The figure shows two terminals, labeled (a) and (b). Terminal (a) is marked with \"+1.5 V\" and is connected to a ground symbol (a horizontal line with a vertical line below it, representing 0 V). The question asks for the electric potential of the terminal indicated in figure (a).\n\nSince the terminal in figure (a) is explicitly labeled \"+1.5 V\", its electric potential is +1.5 V.\n\nTherefore, the correct answer is:\n\n{{A}}",
+   "ct": 104,
+   "finish": "stop",
+   "secs": 6.4
+  },
+  "PHYS_713969ca": {
+   "pred": null,
+   "method": null,
+   "raw": "To determine the frequency of the wave, we need to analyze the graph provided.\n\nThe graph shows displacement (y-axis) versus distance (x-axis, in meters). This is a snapshot of the wave at a particular moment in time, showing its spatial pattern.\n\n**Step 1: Determine the wavelength (λ).**\n\nThe wavelength is the distance between two consecutive identical points on the wave, such as from one crest to the next crest, or one trough to the next trough.\n\nLooking at the graph:\n- The first crest is at x = 0.5 m (approximately, since the first peak is halfway between 0 and 1).\n- The next crest is at x = 2.5 m.\n- The next crest is at x = 4.5 m (but the graph ends at 4, so we can see the pattern).\n\nActually, looking more carefully:\n- The first peak is at x = 0.5 m.\n- The second peak is at x = 2.5 m.\n- The third peak is at x = 4.5 m, but the graph only goes to x=4.\n\nThe distance between the first and second peak is 2.0 m (2.5 - 0.5). The",
+   "ct": 256,
+   "finish": "length",
+   "secs": 15.4
+  },
+  "PHYS_758565d3": {
+   "pred": null,
+   "method": null,
+   "raw": "The question asks for the distance covered by an object whose velocity increases linearly from 0 to 200 m/s over 10 seconds.\n\nIn a velocity-time graph, the distance covered is equal to the area under the curve.\n\nSince the velocity increases linearly from 0 to 200 m/s over 10 seconds, the graph is a straight line from (0,0) to (10, 200). This forms a right triangle.\n\nThe area of a triangle is given by:\nArea = (1/2) × base × height\n\nHere:\n- Base = time interval = 10 s\n- Height = maximum velocity = 200 m/s\n\nSo, distance = (1/2) × 10 s × 200 m/s = 5 × 200 = 1000 m.\n\nAlternatively, we can think of it as the average velocity multiplied by time:\nAverage velocity = (initial velocity + final velocity) / 2 = (0 + 200) / 2 = 100 m/s\nDistance = average velocity × time = 100 m/s × 10 s = 1000 m",
+   "ct": 256,
+   "finish": "length",
+   "secs": 34.5
+  },
+  "PHYS_770a6b25": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Looking at the graph provided:\n\n- The vertical axis (y-axis) is labeled \"পানির চাপ (atm)\", which translates to \"Water Pressure (atm)\".\n- The horizontal axis (x-axis) is labeled \"গভীরতা (km)\", which translates to \"Depth (km)\".\n\nTherefore, the horizontal axis represents Depth.\n\n{{B}}",
+   "ct": 83,
+   "finish": "stop",
+   "secs": 50.9
+  },
+  "PHYS_7a000a89": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "PHYS_8c0cc89b": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "PHYS_914cc433": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 14.4
+  },
+  "PHYS_968bda3d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "PHYS_9a270c10": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "PHYS_a052e9cd": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 13.6
+  },
+  "PHYS_a8e3ee11": {
+   "pred": null,
+   "method": null,
+   "raw": "We are given:\n\n- Force, $F = 10 \\, \\text{N}$\n- Time duration of force application, $t = 10 \\, \\text{s}$\n- Mass of object, $m = 10 \\, \\text{kg}$\n- The object is initially stationary (so initial velocity $u = 0$)\n- We are to find the kinetic energy after **20 seconds**.\n\n---\n\n**Step 1: Find acceleration**\n\nUsing Newton’s second law:\n\n$$\nF = ma \\Rightarrow a = \\frac{F}{m} = \\frac{10}{10} = 1 \\, \\text{m/s}^2\n$$\n\n---\n\n**Step 2: Find velocity after 10 seconds**\n\nSince the force is applied for 10 seconds, the object accelerates for 10 seconds.\n\nUsing $v = u + at$:\n\n$$\nv = 0 + (1)(10) = 10 \\, \\text{m/s}\n$$\n\n---\n\n**Step 3: Kinetic energy after 10 seconds**\n\n$$\nKE = \\frac{1}{2}mv^2 = \\frac{1}{2",
+   "ct": 256,
+   "finish": "length",
+   "secs": 19.8
+  },
+  "PHYS_b19380b6": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 22.3
+  },
+  "PHYS_c3a9a44e": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "The image shows a thermometer with labels in Bengali. The label \"সুবু ব্রাক্তা\" (subbu braktā) likely refers to the bulb or reservoir at the bottom of the thermometer, and \"পারদ\" (pārada) refers to mercury. This is a mercury thermometer.\n\nPoint B is located at the bottom of the thermometer, at the level of the mercury reservoir (bulb). In a thermometer, the bulb is where the temperature-sensitive liquid (mercury) is contained. The mercury expands or contracts in response to temperature changes, and this expansion is measured by the rise or fall of the mercury column in the narrow tube.\n\nThe question asks what point B indicates. Given that point B is at the base of the thermometer, it is the point where the mercury is stored and where the temperature measurement begins. This is the reference point for the thermometer's scale.\n\nLooking at the options:\n(A) Real expansion — This is not a standard term for a point on a thermometer.\n(B) Lowering of the liquid level due to the expansion of the container — This is not accurate; the container (glass) expands, but the mercury expands more, causing the level to rise.\n(C",
+   "ct": 256,
+   "finish": "length",
+   "secs": 12.6
+  },
+  "PHYS_c54908b6": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The image shows a diagram illustrating the law of reflection. The angle of incidence, denoted as $\\theta_i$, is the angle between the incident ray and the normal to the surface. The angle of reflection, denoted as $\\theta_r$, is the angle between the reflected ray and the normal.\n\nAccording to the **law of reflection**, the angle of incidence is equal to the angle of reflection. This is a fundamental principle in optics.\n\nIn the diagram, both angles are shown with respect to the normal (the line perpendicular to the surface at the point of incidence), and they are labeled as $\\theta_i$ and $\\theta_r$. The diagram visually confirms that these two angles are equal.\n\nTherefore, the correct relationship is:\n\n{{C}}",
+   "ct": 150,
+   "finish": "stop",
+   "secs": 17.2
+  },
+  "PHYS_c588b606": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.1
+  },
+  "PHYS_ed77ebc0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.5
+  }
+ }
+}

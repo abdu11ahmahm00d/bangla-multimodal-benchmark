@@ -1,0 +1,1101 @@
+{
+ "meta": {
+  "model": "ovisocr2",
+  "arm": "en",
+  "base_url": "http://127.0.0.1:8085/v1",
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "thinking": false,
+  "prompt_file": "prompts/en_split.txt"
+ },
+ "items": {
+  "BGS_350b6fd1": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) Jatiyo Smriti Soudho\n\n(B) Jalokendriyo Shaheed Minar\n\n(C) Prothom Shaheed Minar\n\n(D) Suhrawardy Udyan\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.\n\n<img src=\"images/bbox_0_0_999_999.jpg\" />",
+   "ct": 100,
+   "finish": "stop",
+   "secs": 6.4
+  },
+  "BGS_a7fe4f76": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_316_11_765_999.jpg\" />\n\nA\n\nB\n\nC",
+   "ct": 31,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "BGS_de095fb7": {
+   "pred": null,
+   "method": null,
+   "raw": "বান: 81600 কি,\n\nসুত দ্বাধা 0.7\n\nকোমি কি,\n\nসুতম এই\n\n<img src=\"images/bbox_116_100_846_496.jpg\" />",
+   "ct": 66,
+   "finish": "stop",
+   "secs": 3.4
+  },
+  "BIO_0554c672": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_102_0_495_999.jpg\" />\n\n<img src=\"images/bbox_532_0_907_999.jpg\" />\n\nB\n\n(1)\n\n(2)\n\n(3)\n\n(4)\n\n(5)\n\n(6)\n\n(7)\n\n(8)\n\n(9)\n\n(10)\n\n(11)\n\n(12)\n\n(13)\n\n(14)\n\n(15)\n\n(16)\n\n(17)\n\n(18)\n\n(19)\n\n(20)\n\n(21)\n\n(22)\n\n(23)\n\n(24)\n\n(25)\n\n(26)\n\n(27)\n\n(28)\n\n(29)\n\n(30)\n\n(31)\n\n(32)\n\n(33)\n\n(34)\n\n(35)\n\n(36)\n\n(37)\n\n(38)\n\n(39)\n\n(40)\n\n(41)\n\n(42)\n\n(43)",
+   "ct": 256,
+   "finish": "length",
+   "secs": 17.2
+  },
+  "BIO_063c0779": {
+   "pred": null,
+   "method": null,
+   "raw": "$C_{6}H_{12}O_{6}$  $\\xrightarrow{Enjolism}$  $2C_{2}H_{5}OH + 2CO_{2} +$  $S_{1}$ (56 k Cal / Mole)\n\n生\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイラ\n\nイ",
+   "ct": 256,
+   "finish": "length",
+   "secs": 10.2
+  },
+  "BIO_066a2b17": {
+   "pred": null,
+   "method": null,
+   "raw": "<table border=1><tr><td colspan=\"4\">পুর্বয়ক পুর্সু</td><td colspan=\"3\">পুর্বয়ক নারী</td></tr><tr><td>থানশনের নাম</td><td>পারিগ্রমহীন (গ্রাম)</td><td>মোটমুটি পারিগ্রমী (গ্রাম)</td><td>পারিগ্রমী (গ্রাম)</td><td>পারিগ্রমহীন (গ্রাম)</td><td>মোটমুটি পারিগ্রমী (গ্রাম)</td><td>পারিগ্রমী (গ্রাম)</td></tr><tr><td>শিম/বরবতি</td><td>20</td><td>25</td><td>30</td><td>20</td><td>22.5</td><td>25</td></tr><tr><td>ডমমাহ/মাহস</td><td>1টি30</td><td>1টি30</td><td>",
+   "ct": 256,
+   "finish": "length",
+   "secs": 8.0
+  },
+  "BIO_09eaa46d": {
+   "pred": null,
+   "method": null,
+   "raw": "<table border=1><tr><td>丈牙滴梅的 100 100</td><td>100 100</td></tr><tr><td>100</td><td>346</td></tr><tr><td>100</td><td>341</td></tr><tr><td>100</td><td>360</td></tr><tr><td>100</td><td>343</td></tr><tr><td>100</td><td>48</td></tr><tr><td>100</td><td>97</td></tr><tr><td>100</td><td>28</td></tr><tr><td>100</td><td>26</td></tr><tr><td>100</td><td>60</td></tr><tr><td>100</td><td>24</td></tr><tr><td>100</td><td>30</td></tr><tr><td>",
+   "ct": 256,
+   "finish": "length",
+   "secs": 6.9
+  },
+  "BIO_0a23e1ba": {
+   "pred": null,
+   "method": null,
+   "raw": "<table border=1><tr><td>宾宾宾宾</td><td>宾宾宾</td></tr><tr><td>18.5-25.5</td><td>宾宾宾</td></tr><tr><td>18.5-24.9</td><td>宾宾宾</td></tr><tr><td>25-29.9</td><td>宾宾宾</td></tr><tr><td>30-34.9</td><td>宾宾宾</td></tr><tr><td>35-39.9</td><td>宾宾宾</td></tr><tr><td>40 此</td><td>宾宾宾</td></tr></table>\n\n<table border=1><tr><td>宾宾宾</td><td>宾宾宾</td></tr><tr><td>18.5-25.5</td><td>宾宾宾</td></tr><tr><td>18.5-24.9</td><td>宾宾宾</td></tr><tr><td>2",
+   "ct": 256,
+   "finish": "length",
+   "secs": 9.6
+  },
+  "BIO_0dc9ed0b": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_0_10_999_940.jpg\" />\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.",
+   "ct": 59,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "BIO_0ed3fe13": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_17_102_964_950.jpg\" />\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL\n\nM\n\nN\n\nO\n\nP\n\nQ\n\nR\n\nS\n\nT\n\nU\n\nV\n\nW\n\nX\n\nY\n\nZ\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL\n\nM\n\nN\n\nO\n\nP\n\nQ\n\nR\n\nS\n\nT\n\nU\n\nV\n\nW\n\nX\n\nY\n\nZ\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL\n\nM\n\nN\n\nO\n\nP\n\nQ\n\nR\n\nS\n\nT\n\nU\n\nV\n\nW\n\nX\n\nY\n\nZ\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL\n\nM\n\nN\n\nO\n\nP\n\nQ\n\nR\n\nS\n\nT\n\nU\n\nV\n\nW\n\nX\n\nY\n\nZ\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL",
+   "ct": 256,
+   "finish": "length",
+   "secs": 7.6
+  },
+  "BIO_0fe596e1": {
+   "pred": null,
+   "method": null,
+   "raw": "What are the two bones located on the thumb side and the little finger side of the human forearm, respectively?\n\n(A) Tibia and Fibula\n\n(B) Radius and Ulna\n\n(C) Carpal and Metacarpal\n\n(D) Femur and Patella\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.\n\n<img src=\"images/bbox_55_31_945_991.jpg\" />",
+   "ct": 117,
+   "finish": "stop",
+   "secs": 4.1
+  },
+  "BIO_17867832": {
+   "pred": null,
+   "method": null,
+   "raw": "To completely sterilize the test tube and culture medium for tissue culture, at what standard temperature and pressure are they kept in an autoclave machine?\n\n(A) 100° Celsius at normal pressure for 10 minutes\n\n(B) 121° Celsius temperature and 15 pounds/square inch pressure for 20 minutes\n\n(C) In cold air at 50° Celsius\n\n(D) At 200° Celsius for 1 hour\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.\n\n<img src=\"images/bbox_37_46_916_960.jpg\" />\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nस",
+   "ct": 256,
+   "finish": "length",
+   "secs": 7.7
+  },
+  "BIO_18fa1b33": {
+   "pred": null,
+   "method": null,
+   "raw": "Kary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nKary\n\nK",
+   "ct": 256,
+   "finish": "length",
+   "secs": 6.6
+  },
+  "BIO_20c2c908": {
+   "pred": null,
+   "method": null,
+   "raw": "What is the name of the thin protective sac filled with liquid amniotic fluid in the mother's womb that protects the embryo from any external shock and injury?\n\n(A) Pleura\n\n(B) Amnion or Foetal membrane\n\n(C) Pericardium\n\n(D) Meninges\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}\n\n<img src=\"images/bbox_16_116_475_776.jpg\" />\n\n<img src=\"images/bbox_491_116_761_916.jpg\" />\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-",
+   "ct": 256,
+   "finish": "length",
+   "secs": 16.7
+  },
+  "BIO_233153d0": {
+   "pred": null,
+   "method": null,
+   "raw": "In flowering plants, what is it called when two male gametes almost simultaneously unite, one with the egg cell and the other with the secondary nucleus?\n\n(A) Single fertilization\n\n(B) Self-pollination\n\n(C) Asexual reproduction\n\n(D) Double fertilization\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.\n\n<img src=\"images/bbox_50_21_932_975.jpg\" />",
+   "ct": 116,
+   "finish": "stop",
+   "secs": 11.2
+  },
+  "BIO_244d2b9f": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_17_10_895_980.jpg\" />\n\nM\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB\n\nB",
+   "ct": 256,
+   "finish": "length",
+   "secs": 8.4
+  },
+  "BIO_25a5e8dc": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_0_0_999_866.jpg\" />\n\nwhich blood vessel is seen entering the left atrium in the figure, carrying oxygen-rich pure blood from the lungs?\n\n(A) Pulmonary veins\n\n(B) Superior vena cava\n\n(C) Pulmonary artery\n\n(D) Capillary duct\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.",
+   "ct": 108,
+   "finish": "stop",
+   "secs": 3.5
+  },
+  "BIO_3dbaf513": {
+   "pred": null,
+   "method": null,
+   "raw": "RAJIA (Kingdom)\n\nপব (Phylum)/বিজা (Division)\n\nপ্রা (Class)\n\nবু (Order)\n\nগাচ (Family)\n\nগা (Genus)\n\nপ্রজা (Species)",
+   "ct": 54,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "BIO_55d67a7e": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_16_111_932_999.jpg\" />\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL\n\nM\n\nN\n\nO\n\nP\n\nQ\n\nR\n\nS\n\nT\n\nU\n\nV\n\nW\n\nX\n\nY\n\nZ\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL\n\nM\n\nN\n\nO\n\nP\n\nQ\n\nR\n\nS\n\nT\n\nU\n\nV\n\nW\n\nX\n\nY\n\nZ\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL\n\nM\n\nN\n\nO\n\nP\n\nQ\n\nR\n\nS\n\nT\n\nU\n\nV\n\nW\n\nX\n\nY\n\nZ\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL\n\nM\n\nN\n\nO\n\nP\n\nQ\n\nR\n\nS\n\nT\n\nU\n\nV\n\nW\n\nX\n\nY\n\nZ\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL",
+   "ct": 256,
+   "finish": "length",
+   "secs": 11.2
+  },
+  "BIO_55f40927": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_47_111_268_944.jpg\" />\n\n<img src=\"images/bbox_316_111_537_944.jpg\" />\n\n<img src=\"images/bbox_584_111_805_944.jpg\" />\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.\n\nThe image is too blurry to recognize any text content.",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.8
+  },
+  "BIO_59001526": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) Zooplankton and small fish\n\n(B) Large fish and hawk\n\n(C) Only hawk\n\n(D) Only large fish\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}\n\n<img src=\"images/bbox_96_131_916_900.jpg\" />\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir\n\nçevir",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.0
+  },
+  "BIO_620bf839": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_117_0_516_875.jpg\" />\n\n(1)\n\n(2)\n\n<img src=\"images/bbox_556_361_895_875.jpg\" />\n\n(3)\n\n(4)",
+   "ct": 66,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_658b9459": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) Amitosis\n\n(B) Mitosis\n\n(C) Meiosis\n\n(D) Binary fission\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}\n\n<img src=\"images/bbox_66_0_805_999\" />\n\n(n)\n\n(n)\n\n(n)\n\n(n)\n\n(n)\n\n(n)\n\n(n)\n\n(n)",
+   "ct": 102,
+   "finish": "stop",
+   "secs": 3.9
+  },
+  "BIO_67ea30a1": {
+   "pred": null,
+   "method": null,
+   "raw": "HIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nHIS\n\nH",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.7
+  },
+  "BIO_68353e0b": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_11_75_925_975.jpg\" />\n\n(1)\n\n(2)\n\n(3)\n\n(4)\n\n(5)\n\n(6)\n\n(7)\n\n(8)\n\n(9)\n\n(10)\n\n(11)\n\n(12)\n\n(13)\n\n(14)\n\n(15)\n\n(16)\n\n(17)\n\n(18)\n\n(19)\n\n(20)\n\n(21)\n\n(22)\n\n(23)\n\n(24)\n\n(25)\n\n(26)\n\n(27)\n\n(28)\n\n(29)\n\n(30)\n\n(31)\n\n(32)\n\n(33)\n\n(34)\n\n(35)\n\n(36)\n\n(37)\n\n(38)\n\n(39)\n\n(40)\n\n(41)\n\n(42)\n\n(43)\n\n(44)\n\n(45)\n\n(46)\n\n(47)\n\n(48)\n\n(",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.3
+  },
+  "BIO_69fe7738": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_66_111553553555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.6
+  },
+  "BIO_728dadfd": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "In step 'Ga' of the figure, during the strong contraction of the two ventricles (Ventricular Systole), through which two main arteries does blood exit the heart?\n\n(A) Aorta (Aorta) and Pulmonary artery (Pulmonary artery)\n\n(B) Superior vena cava and inferior vena cava\n\n(C) Pulmonary vein and Aorta\n\n(D) Only capillary network\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}\n\n<img src=\"images/bbox_117_31_445_435.jpg\" />\n\n(1) 1\n\n<img src=\"images/bbox_476_31_825_435.jpg\" />\n\n(1) 1\n\n<img src=\"images/bbox_127_516_445_935.jpg\" />\n\n(1)\n\n<img src=\"images/bbox_476_516_825_935.jpg\" />\n\n(1)\n\n(1)",
+   "ct": 248,
+   "finish": "stop",
+   "secs": 5.1
+  },
+  "BIO_78111d99": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_100_41_916_999.jpg\" />\n\nDNA",
+   "ct": 27,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_7982898c": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "(A) Tracheid (Tracheid)\n\n(B) Vessel\n\n(C) Xylem fiber\n\n(D) Sieve tube\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.\n\n<img src=\"images/bbox_46_16_616_846.jpg\" />\n\n(D)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)\n\n(C)",
+   "ct": 256,
+   "finish": "length",
+   "secs": 3.9
+  },
+  "BIO_7aedbb64": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "生\n\n(1)\n\n(2)\n\n(3)\n\n(4)\n\n(5)\n\n(6)\n\n(7)\n\n(8)\n\n(9)\n\n(10)\n\n(11)\n\n(12)\n\n(13)\n\n(14)\n\n(15)\n\n(16)\n\n(17)\n\n(18)\n\n(19)\n\n(20)\n\n(21)\n\n(22)\n\n(23)\n\n(24)\n\n(25)\n\n(26)\n\n(27)\n\n(28)\n\n(29)\n\n(30)\n\n(31)\n\n(32)\n\n(33)\n\n(34)\n\n(35)\n\n(36)\n\n(37)\n\n(38)\n\n(39)\n\n(40)\n\n(41)\n\n(42)\n\n(43)\n\n(44)\n\n(45)\n\n(46)\n\n(47)\n\n(48)\n\n(49)\n\n(50)\n\n(51)\n\n(52)\n\n(53",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.7
+  },
+  "BIO_82a58281": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_10_100_955_796.jpg\" />\n\nشعور ۱۰: ۱۰: ۱۰: ۱۰\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش\n\nملاش",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.6
+  },
+  "BIO_8a5ebe56": {
+   "pred": "B",
+   "method": "pattern(45)",
+   "raw": "<img src=\"images/bbox_17_71_955_816.jpg\" />\n\nতিব 9,0: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২: ২:",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.4
+  },
+  "BIO_8c5beef0": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "(A)\n\n(1)\n\n(2)\n\n(3)\n\n(4)\n\n(5)\n\n(6)\n\n(7)\n\n(8)\n\n(9)\n\n(10)\n\n(11)\n\n(12)\n\n(13)\n\n(14)\n\n(15)\n\n(16)\n\n(17)\n\n(18)\n\n(19)\n\n(20)\n\n(21)\n\n(22)\n\n(23)\n\n(24)\n\n(25)\n\n(26)\n\n(27)\n\n(28)\n\n(29)\n\n(30)\n\n(31)\n\n(32)\n\n(33)\n\n(34)\n\n(35)\n\n(36)\n\n(37)\n\n(38)\n\n(39)\n\n(40)\n\n(41)\n\n(42)\n\n(43)\n\n(44)\n\n(45)\n\n(46)\n\n(47)\n\n(48)\n\n(49)\n\n(50)\n\n(51)\n\n(52)\n\n(5",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.1
+  },
+  "BIO_8dba8036": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "(A) 'rr' condition with two defective recessive alleles\n\n(B) Pure healthy 'RR' condition\n\n(C) Latent carrier 'Rr' condition\n\n(D) 'XY' condition with sex chromosomes\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}\n\n<img src=\"images/bbox_216_0_765_875.jpg\" />\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1",
+   "ct": 256,
+   "finish": "length",
+   "secs": 7.2
+  },
+  "BIO_91925c7e": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) Muscle layer\n\n(B) Liquid plasma\n\n(C) Cartilage or articular cartilage (Cartilage)\n\n(D) Hard enamel\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.\n\n<img src=\"images/bbox_102_0_916_940.jpg\" />\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-",
+   "ct": 256,
+   "finish": "length",
+   "secs": 6.7
+  },
+  "BIO_976b749a": {
+   "pred": null,
+   "method": null,
+   "raw": "E. coli\n\nDNA-1\n\nDNA-2\n\nDNA-3\n\nDNA-4\n\nDNA-5\n\nDNA-6\n\nDNA-7\n\nDNA-8\n\nDNA-9\n\nDNA-10\n\nDNA-11\n\nDNA-12\n\nDNA-13\n\nDNA-14\n\nDNA-15\n\nDNA-16\n\nDNA-17\n\nDNA-18\n\nDNA-19\n\nDNA-20\n\nDNA-21\n\nDNA-22\n\nDNA-23\n\nDNA-24\n\nDNA-25\n\nDNA-26\n\nDNA-27\n\nDNA-28\n\nDNA-29\n\nDNA-30\n\nDNA-31\n\nDNA-32\n\nDNA-33\n\nDNA-34\n\nDNA-35\n\nDNA-36\n\nDNA-37\n\nDNA-38\n\nDNA-39\n\nDNA-40\n\nDNA-41\n\nDNA-42\n\nDNA-43\n\nDNA-44\n\nDNA-45\n\nDNA-46\n\nDNA-47\n\nDNA-48\n\nDNA-49\n\nDNA-50\n\nDNA-51\n\nDNA-52\n\nDNA",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.6
+  },
+  "BIO_9a404d86": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_127_11_475_896.jpg\" />\n\nব্যাডসমস পোপ\n\nব্যাডসমস পোপ\n\n<img src=\"images/bbox_532_117_850_940.jpg\" />\n\nব্যাডসমস পোপ\n\nব্যাডসমস পোপ",
+   "ct": 91,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "BIO_9d49a3cc": {
+   "pred": "B",
+   "method": "pattern(90)",
+   "raw": "In the phylogenetic evolutionary tree shown in the figure, which two advanced classes are shown to have originated directly from the two branches above reptiles on the main stem of vertebrates?\n\n(A) Fish and amphibians\n\n(B) Sponges and Cnidaria\n\n(C) Insects and spiders\n\n(D) Birds (Aves) and Mammals (Mammalia)\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}\n\n<img src=\"images/bbox_66_56_932_999.jpg\" />\n\nसहस्रमेव",
+   "ct": 145,
+   "finish": "stop",
+   "secs": 3.6
+  },
+  "BIO_9f49d7c0": {
+   "pred": null,
+   "method": null,
+   "raw": "from the collecting duct where urine is formed in the nephron, through which path is it finally expelled from the body?\n\n(A) Collecting duct -> Renal pelvis -> Ureter -> Urinary bladder -> Urethra\n\n(B) Collecting duct -> Liver -> Heart -> Lungs\n\n(C) Collecting duct -> Esophagus -> Stomach -> Anus\n\n(D) Collecting duct -> Blood vessel -> Brain\n\nfrom the collecting duct where urine is formed in the nephron, through which path is it finally expelled from the body?\n\n(A) Collecting duct -> Renal pelvis -> Ureter -> Urinary bladder -> Urethra\n\n(B) Collecting duct -> Liver -> Heart -> Lungs\n\n(C) Collecting duct -> Esophagus -> Stomach -> Anus\n\n(D) Collecting duct -> Blood vessel -> Brain\n\nfrom the collecting duct where urine is formed in the nephron, through which path is it finally expelled from the body?\n\n(A) Collecting duct -> Renal pelvis -> Ureter -> Urinary bladder -> Urethra\n\n(B) Collecting duct -> Liver -> Heart -> Lungs\n\n(C) Collecting duct -> Esophagus -> Stomach ->",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.3
+  },
+  "BIO_a0a36f77": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) Acute Infection Disease System\n\n(B) Auto Immune Disorder Syndrome\n\n(C) Acquired Immune Deficiency Syndrome\n\n(D) Active Immune Development Stage\n\n<img src=\"images/bbox_10_146_916_891.jpg\" />\n\nGP 120\n\nGP 41\n\nRNA\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG\n\nG",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.4
+  },
+  "BIO_a59bdc05": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_41_100_516_966.jpg\" />\n\n<img src=\"images/bbox_532_37_963_999.jpg\" />\n\nA\n\nT\n\nC\n\nG",
+   "ct": 58,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "BIO_a894f0d3": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_17_0_510_999.jpg\" />\n\n<img src=\"images/bbox_532_0_955_999.jpg\" />",
+   "ct": 47,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "BIO_aab1970f": {
+   "pred": null,
+   "method": null,
+   "raw": "Kerin\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل\n\nپل",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.5
+  },
+  "BIO_af0df358": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_57_56_930_975.jpg\" />\n\nআমিস দুপ\n\nসকর দুপ",
+   "ct": 39,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "BIO_b1df99ec": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_37_111_510_875.jpg\" />\n\nউন্নিদনকোম\n\n<img src=\"images/bbox_532_111_911_750.jpg\" />\n\nআরপিকোম",
+   "ct": 67,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "BIO_b5618117": {
+   "pred": "A",
+   "method": "pattern(75)",
+   "raw": "<img src=\"images/bbox_31_0_766_999.jpg\" />\n\nA - V আকুত\n\n- L আকুত\n\n- J আকুত\n\n- 1 আকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকুত\n\nআকু",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.3
+  },
+  "BIO_be22f59f": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_56_100_946_966.jpg\" />\n\nپلزن\n\nپار\n\nشک\n\nپلزن\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار\n\nپار",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.2
+  },
+  "BIO_bf76d95b": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_41_46_291_451.jpg\" />\n\nপরিপকত্ব\n\n<img src=\"images/bbox_356_46_601_451.jpg\" />\n\nধুসনত্ব\n\n<img src=\"images/bbox_661_40_875_447.jpg\" />\n\nদুকত্ব\n\n<img src=\"images/bbox_51_537_309_941.jpg\" />\n\nRECHN\n\n<img src=\"images/bbox_319_537_507_941.jpg\" />\n\nমুসুত্ব\n\n<img src=\"images/bbox_571_627_964_919.jpg\" />\n\nআরত্বকর গাঠ\n\n<img src=\"images/bbox_571_627_964_919.jpg\" />\n\nআরত্বকর গাঠ",
+   "ct": 228,
+   "finish": "stop",
+   "secs": 6.1
+  },
+  "BIO_c4888244": {
+   "pred": null,
+   "method": null,
+   "raw": "How many nuclei are arranged in total inside the mature embryo sac shown in the figure?\n\n(A) 2 nuclei\n\n(B) 4 nuclei\n\n(C) 8 nuclei (4 from each pole, total 8)\n\n(D) 16 nuclei\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.\n\n<img src=\"images/bbox_117_111_846_916.jpg\" />\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nसहस्रमेव\n\nस",
+   "ct": 256,
+   "finish": "length",
+   "secs": 6.3
+  },
+  "BIO_ca1f9d32": {
+   "pred": "D",
+   "method": "pattern(75)",
+   "raw": "Due to which characteristic is the animal shown in the figure heterotrophic?\n\n(A) Because they lack a cell wall\n\n(B) Because they lack plastids\n\n(C) Because they lack mitochondria\n\n(D) Because they lack a nucleus\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.",
+   "ct": 85,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "BIO_d280433c": {
+   "pred": null,
+   "method": null,
+   "raw": "হেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাইতে হেইতে হেইতে\n\nহেলাই",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.3
+  },
+  "BIO_dd07dbc2": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "## BHI MANS HANDEW\n\n<img src=\"images/bbox_41_241_490_816.jpg\" />\n\n(1)\n\n(2)\n\n(3)\n\n(4)\n\n(5)\n\n(6)\n\n(7)\n\n(8)\n\n(9)\n\n(10)\n\n(11)\n\n(12)\n\n(13)\n\n(14)\n\n(15)\n\n(16)\n\n(17)\n\n(18)\n\n(19)\n\n(20)\n\n(21)\n\n(22)\n\n(23)\n\n(24)\n\n(25)\n\n(26)\n\n(27)\n\n(28)\n\n(29)\n\n(30)\n\n(31)\n\n(32)\n\n(33)\n\n(34)\n\n(35)\n\n(36)\n\n(37)\n\n(38)\n\n(39)\n\n(40)\n\n(41)\n\n(42)\n\n(43)\n\n(44)\n\n(45)\n\n(46)",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.5
+  },
+  "BIO_e59d9a4d": {
+   "pred": null,
+   "method": null,
+   "raw": "In Figure 2.02, the cell's shape is irregular/spherical, but in contrast, in Figure 2.01, the cell's shape is rectangular and fixed. What is the reason for this morphological difference in the cell?\n\n(A) Animal cells lack a cell wall, so their shape is irregular; plant cells have a rigid cell wall, so their shape is fixed\n\n(B) Plant cells lack centrioles, so their shape is fixed\n\n(C) Animal cells have a large nucleus, so their shape is irregular\n\n(D) Plant cells have more ribosomes, so their shape is fixed\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}\n\n<img src=\"images/bbox_86_11_932_466.jpg\" />\n\nচিচ 2.02: উন্নোদকোরে প্রথম অ্যাপসুতু\n\n<img src=\"images/bbox_149_521_860_925.jpg\" />\n\nচিচ 2.02: প্রলিটোকোরে প্রথম অ",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.4
+  },
+  "BIO_eaa6adac": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_76_11_970_999.jpg\" />\n\nA\n\nB\n\nC\n\nD\n\nE\n\nF\n\nG\n\nH\n\nI\n\nJ\n\nK\n\nL\n\nM\n\nN\n\nO\n\nP\n\nQ\n\nR\n\nS\n\nT\n\nU\n\nV\n\nW\n\nX\n\nY\n\nZ\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\n\n7\n\n8\n\n9\n\n10\n\n11\n\n12\n\n13\n\n14\n\n15\n\n16\n\n17\n\n18\n\n19\n\n20\n\n21\n\n22\n\n23\n\n24\n\n25\n\n26\n\n27\n\n28\n\n29\n\n30\n\n31\n\n32\n\n33\n\n34\n\n35\n\n36\n\n37\n\n38\n\n39\n\n40\n\n41\n\n42\n\n43\n\n44\n\n45\n\n46\n\n47\n\n48\n\n49\n\n50\n\n51\n\n52\n\n53\n\n54\n\n55\n\n56\n\n57\n\n58\n\n59\n\n60\n\n61\n\n62\n\n63",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.5
+  },
+  "BIO_f75f8be1": {
+   "pred": null,
+   "method": null,
+   "raw": "সরবি : শকরার প্রপিবিশা\n\n<table border=1><tr><td>shkra</td><td>gptn</td><td>uddareh</td><td>udg</td></tr><tr><td>এক shkra (Mono-saccharide)</td><td>একট মলোমার বি生িট shkra</td><td>生别</td><td>生, 生, 生</td></tr><tr><td>迪-shkra (Disaccharide)</td><td>দুইট মলোমার বি生িট (ভাইমার) shkra</td><td>生别, 生, 生</td><td>生, 生, 生</td></tr><tr><td>生, shkra (Polysaccharide)</td><td>生, 生, 生, 生, 生, 生, 生, 生, 生, 生, 生, 生, 生, 生, 生, 生,",
+   "ct": 256,
+   "finish": "length",
+   "secs": 6.0
+  },
+  "CHEM_006caaed": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_121_56_846_681.jpg\" />\n\nট্রি 50.0:ট: তelল ফেলা ভাসমান প্রণালি",
+   "ct": 51,
+   "finish": "stop",
+   "secs": 1.5
+  },
+  "CHEM_0305595f": {
+   "pred": null,
+   "method": null,
+   "raw": "##  $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$\n\n $^{*}$",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.3
+  },
+  "CHEM_06da92e5": {
+   "pred": null,
+   "method": null,
+   "raw": "বরফ\n\n(কিতি)\n\n+তাপ\n\n(তুলা)\n\nপাতি\n\n(তরল)\n\n+তাপ\n\n(তুলা)\n\nগোস\n\n(-তাপ)\n\n(-তাপ)",
+   "ct": 54,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "CHEM_09f79e26": {
+   "pred": null,
+   "method": null,
+   "raw": "$\\text{HCl(aq)} \\longrightarrow \\text{H}^+(\\text{aq}) + \\text{Cl}^-(\\text{aq})$",
+   "ct": 36,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "CHEM_0bda6403": {
+   "pred": null,
+   "method": null,
+   "raw": "<table border=1><tr><td>57</td><td>139</td><td>58</td><td>140</td><td>59</td><td>141</td><td>60</td><td>144</td><td>61</td><td>145</td><td>62</td><td>150</td><td>63</td><td>152</td></tr><tr><td colspan=\"2\">La</td><td colspan=\"2\">Ce</td><td colspan=\"2\">Pr</td><td colspan=\"2\">Nd</td><td colspan=\"2\">Pm</td><td colspan=\"2\">Sm</td><td colspan=\"2\">Eu</td></tr><tr><td colspan=\"2\">Lanthanum</td><td colspan=\"2\">Cerium</td><td colspan=\"2\">Praseodymium</td><td colspan=\"2\">Neodymium</td><td colspan=\"2\">Promethium</td><td colspan=\"2\">Samarium</td><td colspan=\"2\">",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.0
+  },
+  "CHEM_0cc950df": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_62_61_247_940.jpg\" />\n\n<img src=\"images/bbox_286_61_495_940.jpg\" />\n\n<img src=\"images/bbox_514_61_701_940.jpg\" />\n\n<img src=\"images/bbox_754_61_955_940.jpg\" />",
+   "ct": 99,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "CHEM_11e9ec41": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_52_46_956_825.jpg\" />\n\nচিচ ৩০.১৩: সপশ পদ্বতিতে সালফুডারিক এসিড (H₂SO₄) প্রসুতি",
+   "ct": 70,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "CHEM_14335d5a": {
+   "pred": null,
+   "method": null,
+   "raw": "কোনে মোলের আপোমিক পারমাতবিক ভর হেছে:\n\nমোলের একটি পারমাতবিক ভর\n\nএকটি卡র্ন 12 আইসোটোপের পারমাতবিক ভয়ের  $\\frac{1}{12}$ অংশ",
+   "ct": 75,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "CHEM_14c46ff5": {
+   "pred": null,
+   "method": null,
+   "raw": "উৎপাদের শতকরা পারিমাণ =  $\\frac{বিরেয় হওয়ায় পোর প্রথম প্রকুত উৎপাদের পারিমাণ \\times 100}{রাসনীয়নিক বিরেয়মের সমীকরণ where it is available উৎপাদের পারিমাণ}$",
+   "ct": 84,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "CHEM_18b9ca9e": {
+   "pred": null,
+   "method": null,
+   "raw": "which is the cathode in the figure?\n\n(A) Carbon rod\n\n(B) Carbon pot lining\n\n(C) Copper wire\n\n(D) Glass container\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}\n\n<img src=\"images/bbox_41_66_941_819.jpg\" />\n\nচিচ ১০.০০: ততুং বিবোষপের পদার্থিত্তে আলুমিনিয়ম মতুং নিফাশন",
+   "ct": 138,
+   "finish": "stop",
+   "secs": 4.5
+  },
+  "CHEM_19627669": {
+   "pred": null,
+   "method": null,
+   "raw": "$n = \\frac{w}{M}$",
+   "ct": 10,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_1c955992": {
+   "pred": null,
+   "method": null,
+   "raw": "$NH_{4}CNO$\n\n $\\xrightarrow{ 可 }$\n\n $H_{2}N-CO-NH_{2}$",
+   "ct": 32,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "CHEM_217df875": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_57_14_955_816.jpg\" />\n\nচিচ 22.08: পুরিফগালে আমোনিয়া গ্যালের প্রসুতি",
+   "ct": 54,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "CHEM_2da066cd": {
+   "pred": null,
+   "method": null,
+   "raw": "$w = \\frac{SVM}{1000}$",
+   "ct": 15,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "CHEM_322f21ac": {
+   "pred": null,
+   "method": null,
+   "raw": "8 16\n\nO\n\nOxygen\n\nঅবুস্কেন\n\n16 32\n\nS\n\nSulfur\n\nসালফর\n\n34 79\n\nSe\n\nSelenium\n\nসেলেনিমম\n\n52 128\n\nTe\n\nTellurium\n\nটোলুনিমম\n\n84 209\n\nPo\n\nPolonium\n\nপোলনিমম\n\n116 293\n\nLv\n\nLivermorium\n\nলভারমেরিমম",
+   "ct": 118,
+   "finish": "stop",
+   "secs": 2.9
+  },
+  "CHEM_33f182f5": {
+   "pred": null,
+   "method": null,
+   "raw": "n=2\n\nn=1\n\nn=2\n\nশিষ্টা\n\nশিষ্টা নিশত হতে\n\nহাংকর চাশুদ্র\n\nশিষ্টাশুদ্র\n\nশিষ্টা শোবিত হতে\n\nn=1\n\nn=2\n\nchir 3.03: বোরের পরমাতু মডল",
+   "ct": 87,
+   "finish": "stop",
+   "secs": 3.0
+  },
+  "CHEM_356a178a": {
+   "pred": null,
+   "method": null,
+   "raw": "NH₄Cl 400 400\n\nHCl 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 400\n\nNH₄OH 400 40",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.4
+  },
+  "CHEM_45fccc0c": {
+   "pred": null,
+   "method": null,
+   "raw": "##  $^{23}_{11}Na$",
+   "ct": 13,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_478e6ee5": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "5\n\n5\n\n1\n\n<img src=\"images/bbox_17_46_990_831.jpg\" />\n\nCT10.06: টোকারি পুthকিরণ",
+   "ct": 49,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "CHEM_483a4d8c": {
+   "pred": null,
+   "method": null,
+   "raw": "<table border=1><tr><td>পারম্যাণবিক সমীতি</td><td>মোল</td><td>K</td><td>L</td><td>M</td><td>N</td></tr><tr><td>1</td><td>H</td><td>1</td><td></td><td></td><td></td></tr><tr><td>2</td><td>He</td><td>2</td><td></td><td></td><td></td></tr><tr><td>3</td><td>Li</td><td>2</td><td>1</td><td></td><td></td></tr><tr><td>4</td><td>Be</td><td>2</td><td>2</td><td></td><td></td></tr><tr><td>5</td><td>B</td><td>2</td><td>3</td><td></td><td></td></tr><tr><td>6</td><td>C</td><td>2</td><td>4</td><td></td><td",
+   "ct": 256,
+   "finish": "length",
+   "secs": 7.4
+  },
+  "CHEM_48e13b39": {
+   "pred": null,
+   "method": null,
+   "raw": "29 63.5\n\nCu\n\nCopper\n\nকপার\n\n47 108\n\nAg\n\nSilver\n\nসিলভার\n\n79 197\n\nAu\n\nGold\n\nগোত\n\n111 272\n\nRg\n\nRoentgenium\n\nরনটজেনium",
+   "ct": 72,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "CHEM_50fff27c": {
+   "pred": null,
+   "method": null,
+   "raw": "সোহর\n\nবাকরিক,\n\nকোক,\n\nহুলাপবর\n\nইসপ্তের\n\nআবরন\n\nআসিসহ\n\nইট\n\nপরম বানু\n\nপরম বানু\n\nগালা\n\nমায়রন\n\nগালা\n\nমাতুমল\n\nচিচ 20.05: বাতা হুলাতে আয়রন নিশকশন",
+   "ct": 104,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "CHEM_51330e0a": {
+   "pred": null,
+   "method": null,
+   "raw": "টেকিł  8.0: বন্ধন এবং বন্ধন শক্তি\n\n<table border=1><tr><td>বন্ধন</td><td>বন্ধন শক্তি(ফলোজুল/মোল)</td></tr><tr><td>C-H</td><td>414</td></tr><tr><td>C-Cl</td><td>326</td></tr><tr><td>C-C</td><td>344</td></tr><tr><td>C=C</td><td>615</td></tr><tr><td>N≡N</td><td>946</td></tr><tr><td>Br-Br</td><td>193</td></tr><tr><td>O-O</td><td>143</td></tr><tr><td>H-Cl</td><td>431</td></tr><tr><td>H-I</td><td>299</td></tr><tr><td>C=O</td><td>724</td></tr></table>\n\n<table border=1><tr><td>",
+   "ct": 256,
+   "finish": "length",
+   "secs": 6.2
+  },
+  "CHEM_52ea37c7": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_31_31_951_760.jpg\" />\n\nচিচ ১.○: সোডিয়েম ক্রোরেইড দ্ববের তড়ুণ বিবেশণ",
+   "ct": 57,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "CHEM_5809d80d": {
+   "pred": null,
+   "method": null,
+   "raw": "$n = \\frac{V}{22.4}$",
+   "ct": 13,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_5a8f13a3": {
+   "pred": null,
+   "method": null,
+   "raw": "n =  $\\frac{মোগের অপনবিক ভর}{সংস্লেস সংকোতের ভর}$",
+   "ct": 33,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "CHEM_62cc9bc6": {
+   "pred": null,
+   "method": null,
+   "raw": "কোনে যোগে একটি মোলের শতকরা সময়েতে =  $\\frac{মোলের PERMAণবিক ভর \\times PERMAণবিক সময়েতে \\times 100}{মোগের আপবিক ভর}$ %",
+   "ct": 64,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "CHEM_6a5d6bb9": {
+   "pred": null,
+   "method": null,
+   "raw": "$CH_{4} + Cl_{2} \\rightarrow CH_{3}Cl + HCl$ বিকtyয়র বিকtyয়া তাপের পরিবর্তন (ΔH) হ斯ব করো!",
+   "ct": 49,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "CHEM_6ccf5827": {
+   "pred": null,
+   "method": null,
+   "raw": "Mg + H_{2}SO_{4} \\xrightarrow{\\quad} MgSO_{4} + H_{2}\\uparrow",
+   "ct": 30,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "CHEM_7424d0b1": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_17_37_940_800.jpg\" />\n\nলিভ দ্রবণ\n\nগাচ দ্রবণ\n\nচিচ ৥.○১: লুই দ্রবণ এবর গাচ দ্রবণ",
+   "ct": 68,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "CHEM_7f46d08f": {
+   "pred": null,
+   "method": null,
+   "raw": "<table border=1><tr><td>আইসোটোপ</td><td>পব্যবতাতর শতকরা\nপারিমাণ</td></tr><tr><td>$^{146}X$</td><td>25</td></tr><tr><td>$^{154}X$</td><td>75</td></tr></table>\n\nএখানে X প্রতীকীয় অথ, প্রচলিত\nকোলা মোলের প্রতীক নয়",
+   "ct": 120,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "CHEM_846c9fec": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_107_61_961_786.jpg\" />\n\nচিব 2.06: ইউরিয়ের গলনাংক নির্ণয়",
+   "ct": 49,
+   "finish": "stop",
+   "secs": 2.9
+  },
+  "CHEM_86e0e8cb": {
+   "pred": null,
+   "method": null,
+   "raw": "টېবিল 9.0.0: বিবিম যোগে পরমাতুর জরন সম্ধা\n\n<table><tr><td>জরন সম্ধাৰ নিয়ম</td><td>যোগের সম্ধেত</td><td>মোল ও জরন সম্ধা</td></tr><tr><td>ধাটুসমুয়েহ জরন সম্ধা ধANAজুক এবং অধাটুসমুয়েহ জরন সম্ধা ধANAজুক হয়।</td><td>NaCl</td><td>Na = +1<br>Cl = -1</td></tr><tr><td>নিরপমক পরমাতু বা মুস্ফ মোলের জরন সম্ধা শুন্য হয়।</td><td>Fe, H2</td><td>Fe = 0<br>H = 0</td></tr><tr><td>নিরপমক যোগে পরমাতুসমুয়েহ মোট",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.7
+  },
+  "CHEM_8859235d": {
+   "pred": null,
+   "method": null,
+   "raw": "비밀마:\n\n$\\text{CH}_3\\text{-C}\\equiv\\text{CH}$\n\n $\\text{Br}_2$\n\nX\n\n $\\text{Br}_2$\n\nY",
+   "ct": 43,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "CHEM_8afa4e56": {
+   "pred": null,
+   "method": null,
+   "raw": "$\\text{Cl}^- (1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^5) + \\text{e}^- \\longrightarrow \\text{Cl}^- (1\\text{s}^2 2\\text{s}^2 2\\text{p}^6 3\\text{s}^2 3\\text{p}^6)$",
+   "ct": 108,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "CHEM_8d0767e9": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "4\n\n9\n\n## Be\n\nBeryllium\n\nbeverilium\n\n12\n\n24\n\n## Mg\n\nMagnesium\n\nম্যাগনেসিয়ার\n\n20\n\n40\n\n## Ca\n\nCalcium\n\nকালপনসিয়ার\n\n38\n\n88\n\n## Sr\n\nStrontium\n\nসুদ্রাণসিয়ার\n\n56\n\n137\n\n## Ba\n\nBarium\n\nbeverium\n\n88\n\n226\n\n## Ra\n\nRadium\n\nbeverium",
+   "ct": 114,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "CHEM_94332ba2": {
+   "pred": null,
+   "method": null,
+   "raw": "H· + ·H  $\\longrightarrow$ H·H",
+   "ct": 13,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "CHEM_a20c4414": {
+   "pred": null,
+   "method": null,
+   "raw": "pH = -log[H⁺]",
+   "ct": 10,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_ad691ad1": {
+   "pred": null,
+   "method": null,
+   "raw": "টোবল ০.○৮: শবজতের ইলকুডন বিন্যস (n = 1 থেকে 4 পথত)\n\n<table border=1><tr><td>শবজতর n</td><td>শবজতর অনুয়ার উপশবজতর 1-এর মান</td><td>1 অনুয়ার অরবিটালের নাম</td><td>অরবিটালের প্রতীয়</td><td>অরবিটালে ম্যাট ইলকুডন সমীলা 2(2l + 1)</td><td>শবজতের ম্যাট ইলকুডন সমীলা 2n2</td></tr><tr><td>1</td><td>0</td><td>s</td><td>1s</td><td>2</td><td>2</td></tr><tr><td rowspan=\"2\">2</td><td>0</td><td>s</td><td>2s</td><td>2</td><td rowspan=\"",
+   "ct": 256,
+   "finish": "length",
+   "secs": 6.4
+  },
+  "CHEM_bfec3331": {
+   "pred": null,
+   "method": null,
+   "raw": "$\\Delta H = \\text{উপ্তাদসমুয়ের মোট অভতরীণ শক্তি (H}_2\\text{) - বিকরকসমুয়ের মোট অভতরীণ শক্তি (H}_1\\text{)}$",
+   "ct": 66,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "CHEM_ca10df22": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_20_150_317_999.jpg\" />\n\n<img src=\"images/bbox_346_150_648_999.jpg\" />\n\n<img src=\"images/bbox_677_150_977_999.jpg\" />",
+   "ct": 77,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "CHEM_cc953d2c": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_96_41_932_706.jpg\" />\n\nচিচ ১.১২: খাদু লবণ (NaCl) এর\n\nজলীয় দ্রবণe বিদুত পরিরবণ",
+   "ct": 67,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "CHEM_ce1f3d94": {
+   "pred": null,
+   "method": null,
+   "raw": "$CuSO_{4} + 5H_{2}O$\n\n $\\rightarrow$\n\n $CuSO_{4}.5H_{2}O$\n\n(পেটো হাইডোট কপার সালফট)",
+   "ct": 53,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "CHEM_d993e3c1": {
+   "pred": null,
+   "method": null,
+   "raw": "$^{2}_{1}H + ^{3}_{1}H \\longrightarrow ^{4}_{2}He + ^{1}_{0}n +$\n\n$\\text{thou}$",
+   "ct": 42,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "CHEM_dab90c00": {
+   "pred": null,
+   "method": null,
+   "raw": "$h\\nu = \\frac{hc}{\\lambda}$",
+   "ct": 13,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_df74a6c0": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_91_81_921_639.jpg\" />\n\nMg\n\nম্যাগনেসিয়ার\n\nপরম্যাণ\n\nO\n\nঅব্রিজেন\n\nঅবু\n\nMg\n\nম্যাগনেসিয়ার অব্রিজড\n\nঅবু\n\nচিচ ৥.○২: এখানে ম্যাগনেসিয়ার ধাত লিমিটিং বিক্রয়ক",
+   "ct": 110,
+   "finish": "stop",
+   "secs": 4.2
+  },
+  "CHEM_e9d808cc": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_0_16_975_886.jpg\" />\n\nপেড্রিয়ার মায়\n\nগ্যাসোলান (পেড্রাল)\n\nন্যাপা\n\nকিরোলা\n\nভিজেল তে\n\nতব্রিফিং তে\n\nপ্যারফিন মোম\n\nঅবলমি তে\n\nবিজম (পিচ)\n\nচিচ 11.01: পোড্রিলামের অথিক পতন",
+   "ct": 124,
+   "finish": "stop",
+   "secs": 5.0
+  },
+  "CHEM_ea3a9b72": {
+   "pred": null,
+   "method": null,
+   "raw": "$N_{2}(g)$\n\nনাইগ্রোজ\n\n+\n\n$3H_{2}(g)$\n\nহইগ্রোজ\n\nFe\n\n200-250 atm\n\n$450^{\\circ}C-550^{\\circ}C$\n\n$2NH_{3}(g)$\n\nআমোমিয়ার\n\n+\n\n92 kJ\n\nতাপ",
+   "ct": 88,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "CHEM_f05f40b6": {
+   "pred": null,
+   "method": null,
+   "raw": "$n(\\mathrm{CH}_{2}=\\mathrm{CH}_{2})$\n\nইথিলন\n\n$O_{2}$\n\n$200^{\\circ}C$, 1000 atm\n\n$(-\\mathrm{CH}_{2}-\\mathrm{CH}_{2})_{n}$\n\nপালিথন",
+   "ct": 71,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "CHEM_f555ebe2": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "24\n\n52\n\nCr\n\nChromium\n\nকোমিথাম\n\nA",
+   "ct": 20,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "CHEM_fc711770": {
+   "pred": null,
+   "method": null,
+   "raw": "9 19\n\nF\n\nFluorine\n\nকোলাইন\n\n17\n\n35.5 Cl\n\nChlorine\n\nকোলাইন\n\n35 80\n\nBr\n\nBromine\n\nbromine\n\n53 127\n\nI\n\nIodine\n\nআরোডিন\n\n85 210\n\nAt\n\nAstatine\n\nআরস্টাইন\n\n117 294\n\nTs\n\nTennessine\n\nটেনসিন",
+   "ct": 113,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "PHYS_0053e4ac": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_12_166_302_832.jpg\" />\n\n<img src=\"images/bbox_332_166_495_832.jpg\" />\n\n<img src=\"images/bbox_524_166_687_832.jpg\" />\n\n<img src=\"images/bbox_717_166_879_832.jpg\" />",
+   "ct": 103,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "PHYS_04c29525": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_77_46_940_960.jpg\" />\n\n9. 10. 11. 12. 13. 14. 15. 16. 17. 18. 19. 20. 21. 22. 23. 24. 25. 26. 27. 28. 29. 30. 31. 32. 33. 34. 35. 36. 37. 38. 39. 40. 41. 42. 43. 44. 45. 46. 47. 48. 49. 50. 51. 52. 53. 54. 55. 56. 57. 58. 59. 60. 61. 62. 63. 64. 65. 66. 6",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.2
+  },
+  "PHYS_04eb32aa": {
+   "pred": null,
+   "method": null,
+   "raw": "What is the dimension of power from the given formula?\n\n(A)  $[ML^{2}T^{-3}]$\n\n(B)  $[MLT^{-2}]$\n\n(C)  $[ML^{2}T^{-2}]$\n\n(D)  $[ML^{-1}T^{-2}]$\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.\n\n$$ P=\\frac{W}{t} $$",
+   "ct": 116,
+   "finish": "stop",
+   "secs": 2.1
+  },
+  "PHYS_0f23091b": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_37_103_964_940.jpg\" />\n\n$R_{1}=3\\Omega$\n\n $R_{2}=6\\Omega$\n\n $R_{1}=2\\Omega$\n\n $R_{2}=4\\Omega$\n\n $R_{1}=5\\Omega$\n\n $R_{2}=10\\Omega$\n\nAll resistors are equal.",
+   "ct": 93,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "PHYS_1e580e68": {
+   "pred": null,
+   "method": null,
+   "raw": "শ্দের কম্পাক= 1200 Hz\n\nবায়ুতে তাপমাত্র= 30°C\n\nS শ্দের উদ্য\n\n18 m\n\n<img src=\"images/bbox_491_41_832_875.jpg\" />",
+   "ct": 66,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "PHYS_22b920d8": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_46_75_852_866.jpg\" />\n\nBAC",
+   "ct": 27,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "PHYS_22f115e0": {
+   "pred": null,
+   "method": null,
+   "raw": "টেকলি.02: বিভি পদার্থের ঘনশ\n\n<table border=1><tr><td>পদার্থ</td><td>ঘনশ(gm/cc)</td></tr><tr><td>বালাস</td><td>0.00127</td></tr><tr><td>কর</td><td>0.25</td></tr><tr><td>কট</td><td>0.4 - 0.5</td></tr><tr><td>মANবসহ</td><td>0.995</td></tr><tr><td>পাতি</td><td>1.00</td></tr><tr><td>কট</td><td>2.60</td></tr><tr><td>লোহ</td><td>7.80</td></tr><tr><td>পারদ</td><td>13.6</td></tr><tr><td>সোম</td><td>19.30</td></tr></table>",
+   "ct": 248,
+   "finish": "stop",
+   "secs": 3.7
+  },
+  "PHYS_36bd03d5": {
+   "pred": null,
+   "method": null,
+   "raw": "$R = \\rho \\frac{L}{A}$",
+   "ct": 13,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_389293c6": {
+   "pred": "B",
+   "method": "pattern(45)",
+   "raw": "<img src=\"images/bbox_26_21_482_716.jpg\" />\n\n<img src=\"images/bbox_520_21_962_716.jpg\" />\n\nচিবে. 12: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2: 2:",
+   "ct": 256,
+   "finish": "length",
+   "secs": 6.1
+  },
+  "PHYS_3fb79454": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_46_86_910_875.jpg\" />\n\nसमय (s)",
+   "ct": 31,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "PHYS_440399d2": {
+   "pred": null,
+   "method": null,
+   "raw": "$m = \\frac{l'}{l}$",
+   "ct": 10,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "PHYS_578e2467": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_37_79_955_791.jpg\" />\n\nতিচ ০.০১: উন্নতির সাথে বাতকের চাপ কমে যাবে",
+   "ct": 50,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "PHYS_5e45d5ad": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_37_116_195_750.jpg\" />\n\n(0)\n\n(1)\n\n<img src=\"images/bbox_226_116_294_750.jpg\" />\n\n(2)\n\n<img src=\"images/bbox_321_116_390_750.jpg\" />\n\n(3)\n\n<img src=\"images/bbox_416_116_485_750.jpg\" />\n\n(4)\n\n<img src=\"images/bbox_516_116_585_750.jpg\" />\n\n(5)\n\n<img src=\"images/bbox_616_116_685_750.jpg\" />\n\n(6)\n\n<img src=\"images/bbox_716_116_785_750.jpg\" />\n\n(7)\n\n<img src=\"images/bbox_816_116_885_750.jpg\" />\n\n(8)\n\n<img src=\"images/bbox_916_11",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.8
+  },
+  "PHYS_610cd018": {
+   "pred": null,
+   "method": null,
+   "raw": "<table border=1><tr><td>পদার্থ</td><td>আপেরফিক রোথ (Ω m)</td></tr><tr><td>বুপা</td><td>$1.59 \\times 10^{-8}$</td></tr><tr><td>তমা</td><td>$1.68 \\times 10^{-8}$</td></tr><tr><td>সোনা</td><td>$2.44 \\times 10^{-8}$</td></tr><tr><td>গ্রাফাইট</td><td>$2.50 \\times 10^{-6}$</td></tr><tr><td>হিরা</td><td>$1.00 \\times 10^{12}$</td></tr><tr><td>বাতস</td><td>$1.30 \\times 10^{16}$</td></tr></table>",
+   "ct": 217,
+   "finish": "stop",
+   "secs": 3.7
+  },
+  "PHYS_64eb1d83": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_173_55_365_744.jpg\" />\n\n(a)\n\n<img src=\"images/bbox_574_55_765_744.jpg\" />\n\n(b)\n\n-1.5 V\n\n0\n\nV\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.2
+  },
+  "PHYS_713969ca": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_30_116_875_865.jpg\" />\n\ndūyā (m)",
+   "ct": 33,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "PHYS_758565d3": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_30_95_473_932.jpg\" />\n\ns\n\n<img src=\"images/bbox_522_95_941_932.jpg\" />\n\ns\n\ns",
+   "ct": 55,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "PHYS_770a6b25": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_47_66_944_956.jpg\" />\n\n(g)",
+   "ct": 27,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "PHYS_7a000a89": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "$v = f\\lambda$\n\n(B)\n\n $v = \\lambda / f$\n\n(C)\n\n $v = f / \\lambda$\n\n(D)\n\n $v = f + \\lambda$\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}.\n\n$$ v=f\\lambda $$",
+   "ct": 86,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "PHYS_8c0cc89b": {
+   "pred": null,
+   "method": null,
+   "raw": "$P = \\frac{F}{A}$",
+   "ct": 11,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_914cc433": {
+   "pred": "D",
+   "method": "pattern(45)",
+   "raw": "<img src=\"images/bbox_66_111_906_999.jpg\" />\n\nA. 1\n\nB. 2\n\nC. 3\n\nD. 4\n\nE. 5\n\nF. 6\n\nG. 7\n\nH. 8\n\nI. 9\n\nJ. 10\n\nK. 11\n\nL. 12\n\nM. 13\n\nN. 14\n\nO. 15\n\nP. 16\n\nQ. 17\n\nR. 18\n\nS. 19\n\nT. 20\n\nU. 21\n\nV. 22\n\nW. 23\n\nX. 24\n\nY. 25\n\nZ. 26\n\nA. 1\n\nB. 2\n\nC. 3\n\nD. 4\n\nE. 5\n\nF. 6\n\nG. 7\n\nH. 8\n\nI. 9\n\nJ. 10\n\nK. 11\n\nL. 12\n\nM. 13\n\nN. 14\n\nO. 15\n\nP.",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.5
+  },
+  "PHYS_968bda3d": {
+   "pred": null,
+   "method": null,
+   "raw": "$f_s = \\mu_s N$",
+   "ct": 9,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "PHYS_9a270c10": {
+   "pred": null,
+   "method": null,
+   "raw": "$PV = nRT$",
+   "ct": 7,
+   "finish": "stop",
+   "secs": 0.2
+  },
+  "PHYS_a052e9cd": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) λ (Lambda)\n\n(B) μ (Mu)\n\n(C) ν (Nu)\n\n(D) π (Pi)\n\nBased on the information in the image, answer the multiple-choice question above. Write your chosen answer in double curly brackets with the corresponding letter, for example: {{Z}}\n\n<img src=\"images/bbox_82_102_944_944.jpg\" />\n\n$\\rightarrow \\lambda k$\n\n $\\rightarrow \\lambda k$\n\n<img src=\"images/bbox_716_375_944_944.jpg\" />",
+   "ct": 128,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "PHYS_a8e3ee11": {
+   "pred": null,
+   "method": null,
+   "raw": "$T = \\frac{1}{2}mv^{2}$",
+   "ct": 15,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_b19380b6": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_46_56_977_975.jpg\" />\n\nA\n\nh\n\nh\n\nA\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh\n\nh",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.4
+  },
+  "PHYS_c3a9a44e": {
+   "pred": null,
+   "method": null,
+   "raw": "<img src=\"images/bbox_216_111_799_841.jpg\" />\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-\n\n-",
+   "ct": 256,
+   "finish": "length",
+   "secs": 4.0
+  },
+  "PHYS_c54908b6": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "<img src=\"images/bbox_47_66_960_999.jpg\" />\n\nA. 10\n\nB. 10\n\nC. 10\n\nD. 10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n10\n\n1",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.4
+  },
+  "PHYS_c588b606": {
+   "pred": null,
+   "method": null,
+   "raw": "$\\sigma = \\frac{1}{\\rho}$",
+   "ct": 12,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_ed77ebc0": {
+   "pred": null,
+   "method": null,
+   "raw": "$\\gamma = 3\\alpha$",
+   "ct": 9,
+   "finish": "stop",
+   "secs": 0.3
+  }
+ }
+}

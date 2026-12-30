@@ -1,0 +1,65 @@
+{
+  "run": "qwen3vl-8b",
+  "meta_bn": {
+    "model": "qwen3vl-8b",
+    "arm": "bn",
+    "base_url": "http://127.0.0.1:8085/v1",
+    "temperature": 0.0,
+    "max_tokens": 256,
+    "thinking": false,
+    "prompt_file": "prompts/bn_split.txt"
+  },
+  "meta_en": {
+    "model": "qwen3vl-8b",
+    "arm": "en",
+    "base_url": "http://127.0.0.1:8085/v1",
+    "temperature": 0.0,
+    "max_tokens": 256,
+    "thinking": false,
+    "prompt_file": "prompts/en_split.txt"
+  },
+  "majority_class_baseline": {
+    "label": "B",
+    "pct": 39.0
+  },
+  "arms": {
+    "bn": {
+      "n_attempted": 136,
+      "n_extracted": 127,
+      "extraction_rate_pct": 93.4,
+      "n_correct": 114,
+      "accuracy_all_pct": 83.82,
+      "accuracy_all_wilson95_pct": [
+        76.7,
+        89.1
+      ],
+      "accuracy_extracted_pct": 89.76,
+      "n_truncated_at_cap": 11
+    },
+    "en": {
+      "n_attempted": 136,
+      "n_extracted": 125,
+      "extraction_rate_pct": 91.9,
+      "n_correct": 111,
+      "accuracy_all_pct": 81.62,
+      "accuracy_all_wilson95_pct": [
+        74.3,
+        87.2
+      ],
+      "accuracy_extracted_pct": 88.8,
+      "n_truncated_at_cap": 15
+    }
+  },
+  "paired": {
+    "n_paired": 136,
+    "bn_accuracy_pct": 83.82,
+    "en_accuracy_pct": 81.62,
+    "delta_en_minus_bn_pp": -2.21,
+    "flips": {
+      "bn_correct_en_correct": 102,
+      "bn_correct_en_wrong": 12,
+      "bn_wrong_en_correct": 9,
+      "bn_wrong_en_wrong": 13
+    }
+  }
+}

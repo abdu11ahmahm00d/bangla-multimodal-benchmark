@@ -1,0 +1,1101 @@
+{
+ "meta": {
+  "model": "qwen3vl-8b",
+  "arm": "bn",
+  "base_url": "http://127.0.0.1:8085/v1",
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "thinking": false,
+  "prompt_file": "prompts/bn_split.txt"
+ },
+ "items": {
+  "BGS_350b6fd1": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.1
+  },
+  "BGS_a7fe4f76": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.3
+  },
+  "BGS_de095fb7": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.7
+  },
+  "BIO_0554c672": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 14.8
+  },
+  "BIO_063c0779": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 7.7
+  },
+  "BIO_066a2b17": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 76.7
+  },
+  "BIO_09eaa46d": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 84.6
+  },
+  "BIO_0a23e1ba": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 13.4
+  },
+  "BIO_0dc9ed0b": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.0
+  },
+  "BIO_0ed3fe13": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.7
+  },
+  "BIO_0fe596e1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 35.3
+  },
+  "BIO_17867832": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 17.7
+  },
+  "BIO_18fa1b33": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 18.6
+  },
+  "BIO_20c2c908": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.2
+  },
+  "BIO_233153d0": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 21.9
+  },
+  "BIO_244d2b9f": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 16.7
+  },
+  "BIO_25a5e8dc": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 7.9
+  },
+  "BIO_3dbaf513": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 21.7
+  },
+  "BIO_55d67a7e": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.3
+  },
+  "BIO_55f40927": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.7
+  },
+  "BIO_59001526": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 13.3
+  },
+  "BIO_620bf839": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.4
+  },
+  "BIO_658b9459": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 24.0
+  },
+  "BIO_67ea30a1": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 29.4
+  },
+  "BIO_68353e0b": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 19.3
+  },
+  "BIO_69fe7738": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 18.4
+  },
+  "BIO_728dadfd": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 16.5
+  },
+  "BIO_78111d99": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.9
+  },
+  "BIO_7982898c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 31.7
+  },
+  "BIO_7aedbb64": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 37.2
+  },
+  "BIO_82a58281": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.7
+  },
+  "BIO_8a5ebe56": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 13.1
+  },
+  "BIO_8c5beef0": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 56.3
+  },
+  "BIO_8dba8036": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 15.7
+  },
+  "BIO_91925c7e": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 21.4
+  },
+  "BIO_976b749a": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 25.7
+  },
+  "BIO_9a404d86": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 17.5
+  },
+  "BIO_9d49a3cc": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 24.9
+  },
+  "BIO_9f49d7c0": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 20.0
+  },
+  "BIO_a0a36f77": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.0
+  },
+  "BIO_a59bdc05": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 14.6
+  },
+  "BIO_a894f0d3": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.2
+  },
+  "BIO_aab1970f": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 16.2
+  },
+  "BIO_af0df358": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 72.0
+  },
+  "BIO_b1df99ec": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 12.7
+  },
+  "BIO_b5618117": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 13.5
+  },
+  "BIO_be22f59f": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 24.1
+  },
+  "BIO_bf76d95b": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 94.1
+  },
+  "BIO_c4888244": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 8.7
+  },
+  "BIO_ca1f9d32": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 7.8
+  },
+  "BIO_d280433c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 30.5
+  },
+  "BIO_dd07dbc2": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 18.2
+  },
+  "BIO_e59d9a4d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 47.3
+  },
+  "BIO_eaa6adac": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 13.9
+  },
+  "BIO_f75f8be1": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 36.2
+  },
+  "CHEM_006caaed": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 31.5
+  },
+  "CHEM_0305595f": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.6
+  },
+  "CHEM_06da92e5": {
+   "pred": null,
+   "method": null,
+   "raw": "প্রশ্নে দেওয়া হয়েছে:  \n**২৫০ mL ০.১ M দ্রবণ তৈরি করতে w = SVM/1000 সূত্রে V-এর মান কত?**\n\nএখানে,  \n- **S** = সংযুক্ত দ্রবণের মোলারিটি = ০.১ M  \n- **V** = দ্রবণের আয়তন (mL) = ২৫০ mL  \n- **M** = দ্রবণের মোলার ভর (g/mol) — কিন্তু প্রশ্নে M এর মান দেওয়া হয়নি।  \n- **w** = দ্রবণের ভর (g",
+   "ct": 256,
+   "finish": "length",
+   "secs": 25.3
+  },
+  "CHEM_09f79e26": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 9.3
+  },
+  "CHEM_0bda6403": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 29.4
+  },
+  "CHEM_0cc950df": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 32.6
+  },
+  "CHEM_11e9ec41": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 71.8
+  },
+  "CHEM_14335d5a": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 34.4
+  },
+  "CHEM_14c46ff5": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 12.4
+  },
+  "CHEM_18b9ca9e": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 62.5
+  },
+  "CHEM_19627669": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.8
+  },
+  "CHEM_1c955992": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.7
+  },
+  "CHEM_217df875": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 23.5
+  },
+  "CHEM_2da066cd": {
+   "pred": null,
+   "method": null,
+   "raw": "দেওয়া হয়েছে:\n\n- দ্রবণের আয়তন, \\( V = 1 \\) L\n- দ্রবণের মোলারিটি, \\( M = 0.5 \\) M\n- NaOH-এর মোলার ভর, \\( M = 40 \\) g/mol\n\nমোলারিটি (M) এর সংজ্ঞা হলো:\n\n\\[\n\\text{মোলারিটি} = \\frac{\\text{মোল}}{\\text{আয়তন (L)}}\n\\]\n\nসুতরাং, মোল নির্ণয় করার জন্য:\n\n\\[\n\\text{মোল} = \\text{মোলারিটি} \\times \\text{আয়তন} = 0.5 \\times 1 = 0.5 \\text",
+   "ct": 256,
+   "finish": "length",
+   "secs": 10.8
+  },
+  "CHEM_322f21ac": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 11.5
+  },
+  "CHEM_33f182f5": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 43.0
+  },
+  "CHEM_356a178a": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 32.2
+  },
+  "CHEM_45fccc0c": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.4
+  },
+  "CHEM_478e6ee5": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 31.1
+  },
+  "CHEM_483a4d8c": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 118.6
+  },
+  "CHEM_48e13b39": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 7.6
+  },
+  "CHEM_50fff27c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 21.0
+  },
+  "CHEM_51330e0a": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 48.7
+  },
+  "CHEM_52ea37c7": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 31.4
+  },
+  "CHEM_5809d80d": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "CHEM_5a8f13a3": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "দেওয়া হয়েছে:\n\n- যৌগের স্থূল সংকেত: HO\n- আণবিক ভর = 34\n- HO-এর ভর = 17\n\nসূত্রটি হলো:\n\n\\[\nn = \\frac{\\text{যৌগের আণবিক ভর}}{\\text{স্থূল সংকেতের ভর}}\n\\]\n\nএখানে,\n\n\\[\nn = \\frac{34}{17} = 2.0\n\\]\n\nসুতরাং, সঠিক উত্তরটি হলো:\n\n{{B}}",
+   "ct": 191,
+   "finish": "stop",
+   "secs": 9.6
+  },
+  "CHEM_62cc9bc6": {
+   "pred": "A",
+   "method": "pattern(45)",
+   "raw": "NaOH-এ Na-এর শতকরা সংযুক্তি নির্ণয় করতে, আমরা নিম্নলিখিত সূত্র ব্যবহার করব:\n\n\\[\n\\text{শতকরা সংযুক্তি} = \\frac{\\text{মোলার পরমাণুবিক ভর} \\times \\text{পরমাণুর সংখ্যা} \\times 100}{\\text{যৌগের আণবিক ভর}}\n\\]\n\nNaOH-এর আণবিক ভর = Na + O + H = 23 + 16 + 1 = 40\n\nNa-র পরমাণুর সংখ্যা = 1\n\nNa-র মোলার পরমাণুবিক",
+   "ct": 256,
+   "finish": "length",
+   "secs": 20.5
+  },
+  "CHEM_6a5d6bb9": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.5
+  },
+  "CHEM_6ccf5827": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "CHEM_7424d0b1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.4
+  },
+  "CHEM_7f46d08f": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 16.6
+  },
+  "CHEM_846c9fec": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 50.7
+  },
+  "CHEM_86e0e8cb": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 132.3
+  },
+  "CHEM_8859235d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 5.4
+  },
+  "CHEM_8afa4e56": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.6
+  },
+  "CHEM_8d0767e9": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 11.1
+  },
+  "CHEM_94332ba2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "CHEM_a20c4414": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "CHEM_ad691ad1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 56.7
+  },
+  "CHEM_bfec3331": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 7.1
+  },
+  "CHEM_ca10df22": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 16.9
+  },
+  "CHEM_cc953d2c": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 22.6
+  },
+  "CHEM_ce1f3d94": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 8.7
+  },
+  "CHEM_d993e3c1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.2
+  },
+  "CHEM_dab90c00": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "CHEM_df74a6c0": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 48.0
+  },
+  "CHEM_e9d808cc": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 58.5
+  },
+  "CHEM_ea3a9b72": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 22.4
+  },
+  "CHEM_f05f40b6": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.0
+  },
+  "CHEM_f555ebe2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.0
+  },
+  "CHEM_fc711770": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 10.6
+  },
+  "PHYS_0053e4ac": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.8
+  },
+  "PHYS_04c29525": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.7
+  },
+  "PHYS_04eb32aa": {
+   "pred": null,
+   "method": null,
+   "raw": "দেওয়া হয়েছে:  \n\\[ P = \\frac{W}{t} \\]\n\nএখানে,  \n- \\( P \\) = ক্ষমতা  \n- \\( W \\) = কাজ (Work)  \n- \\( t \\) = সময় (Time)\n\n---\n\n**কাজ (Work) এর মাত্রা:**  \nকাজ = শক্তি × সময়, অথবা কাজ = বল × দূরত্ব  \nবলের মাত্রা = [MLT⁻²]  \nদূরত্বের মাত্রা = [L]  \nসুতরাং, কাজের মাত্রা = [MLT⁻²] × [L] = [ML²T⁻²]\n\n**সময়ের মাত্রা:**  \n[ T ]\n\n---\n\n**ক্ষমতার মাত্রা",
+   "ct": 256,
+   "finish": "length",
+   "secs": 11.9
+  },
+  "PHYS_0f23091b": {
+   "pred": null,
+   "method": null,
+   "raw": "ছবিতে দেখানো হয়েছে যে দুটি রোধ, R₁ = 3 Ω এবং R₂ = 6 Ω, সমান্তরালভাবে সংযুক্ত। এই সংযোগের মাধ্যমে বর্তনীতে বিভব পাওয়া যায়। প্রশ্নে বলা হয়েছে যে রোধদ্বয়ের মান কত, যা ছবিতে সরাসরি দেখানো হয়েছে: R₁ = 3 Ω এবং R₂ = 6 Ω।\n\nএই মানগুলো প্রদত্ত অপশন (",
+   "ct": 256,
+   "finish": "length",
+   "secs": 21.0
+  },
+  "PHYS_1e580e68": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "ছবিতে দেখানো হয়েছে যে শব্দের উৎস (S) থেকে দেয়ালের দূরত্ব 18 মিটার। ছবিতে এই দূরত্ব স্পষ্টভাবে চিহ্নিত করা হয়েছে। অন্যান্য তথ্য, যেমন শব্দের কম্পাঙ্ক এবং বাতাসের তাপমাত্রা, এই প্রশ্নের উত্তরের জন্য প্রয়োজন হয় না।\n\nসুতরাং, সঠিক উত্তর হলো (A) 1",
+   "ct": 256,
+   "finish": "length",
+   "secs": 20.7
+  },
+  "PHYS_22b920d8": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 14.5
+  },
+  "PHYS_22f115e0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 13.3
+  },
+  "PHYS_36bd03d5": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "PHYS_389293c6": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 12.5
+  },
+  "PHYS_3fb79454": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 21.6
+  },
+  "PHYS_440399d2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "PHYS_578e2467": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 13.8
+  },
+  "PHYS_5e45d5ad": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 21.2
+  },
+  "PHYS_610cd018": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 13.1
+  },
+  "PHYS_64eb1d83": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 4.2
+  },
+  "PHYS_713969ca": {
+   "pred": null,
+   "method": null,
+   "raw": "ছবিতে দেখানো হয়েছে একটি তরঙ্গের গ্রাফ, যেখানে x-অক্ষে দূরত্ব (মিটার) এবং y-অক্ষে বিস্তার (মিটার) দেখানো হয়েছে।\n\n**ধরুন, তরঙ্গের কম্পাঙ্ক = f Hz**\n\nকম্পাঙ্ক হলো এক সেকেন্ডে কত বার তরঙ্গ পুরোপুরি সম্পন্ন হয়। এটি সম্পূর্ণ তরঙ্গের সংখ্যা দ্বারা নির্ণয় কর",
+   "ct": 256,
+   "finish": "length",
+   "secs": 15.5
+  },
+  "PHYS_758565d3": {
+   "pred": null,
+   "method": null,
+   "raw": "বেগ–সময় গ্রাফে বস্তুর দূরত্ব হলো গ্রাফের অধীনে ক্ষেত্রফল।\n\nদেওয়া হয়েছে:\n- সময় ব্যাপ্তি: 0 থেকে 10 সেকেন্ড\n- বেগের পরিবর্তন: 0 m/s থেকে 200 m/s\n- গ্রাফ সরলরেখা (সরলরেখা বৃদ্ধি) → এটি একটি সমকোণী ত্রিভুজ\n\nত্রিভুজের ক্ষেত্রফল = (1/2) × ভুমি × উচ্চতা\n= (1/",
+   "ct": 256,
+   "finish": "length",
+   "secs": 23.9
+  },
+  "PHYS_770a6b25": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 50.8
+  },
+  "PHYS_7a000a89": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "PHYS_8c0cc89b": {
+   "pred": null,
+   "method": null,
+   "raw": "চাপের সূত্র হলো \\( P = \\frac{F}{A} \\) , যেখানে \\( F \\) হলো বল এবং \\( A \\) হলো ক্ষেত্রফল।\n\nপ্রশ্নে বলা হয়েছে যে একই বল \\( F \\) প্রযুক্ত হলে কোন ক্ষেত্রে চাপ সবচেয়ে বেশি হবে।\n\nএখানে \\( F \\) স্থির থাকবে, তাই চাপ \\( P \\) ক্ষেত্রফল \\( A \\) এর বিপরীত অনুপাতে নির্ভর করে। অর্থাৎ, \\( A \\) যত",
+   "ct": 256,
+   "finish": "length",
+   "secs": 10.1
+  },
+  "PHYS_914cc433": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 18.2
+  },
+  "PHYS_968bda3d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.5
+  },
+  "PHYS_9a270c10": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "PHYS_a052e9cd": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 16.5
+  },
+  "PHYS_a8e3ee11": {
+   "pred": null,
+   "method": null,
+   "raw": "বস্তুটির ভর \\( m = 10 \\, \\text{kg} \\)।  \n10 সেকেন্ড ব্যাপী \\( F = 10 \\, \\text{N} \\) বল প্রযুক্ত হয়েছে।  \nবলের কারণে বস্তুর উপর বলের কার্য (work done) হবে:  \n\\[ W = F \\cdot d \\]  \nযেখানে \\( d \\) হল বস্তুর সরণ।  \n\nবলের কার্য বস্তুর গতিশক্তির পরিবর্তন হিসাবে প্রকাশ করা হয়:  \n\\[ W = \\Delta KE = \\frac{1}{2}mv^2 - 0 \\]  \n(কারণ",
+   "ct": 256,
+   "finish": "length",
+   "secs": 12.0
+  },
+  "PHYS_b19380b6": {
+   "pred": null,
+   "method": null,
+   "raw": "চিত্রে দেখানো হয়েছে একটি বস্তু (A) জলে নিমজ্জিত অবস্থায়। বস্তুটির উপরের পৃষ্ঠে চাপ P₁ এবং নিচের পৃষ্ঠে চাপ P₂ হলো। চিত্রে দেখানো হয়েছে যে বস্তুর উপরের পৃষ্ঠ থেকে জলের পৃষ্ঠ পর্যন্ত দূরত্ব h₁ এবং বস্তুর নিচের পৃষ্ঠ থেকে জলের পৃষ্ঠ পর্যন্ত",
+   "ct": 256,
+   "finish": "length",
+   "secs": 44.8
+  },
+  "PHYS_c3a9a44e": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 6.9
+  },
+  "PHYS_c54908b6": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 16.4
+  },
+  "PHYS_c588b606": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "PHYS_ed77ebc0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.5
+  }
+ }
+}

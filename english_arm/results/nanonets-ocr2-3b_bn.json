@@ -1,0 +1,1101 @@
+{
+ "meta": {
+  "model": "nanonets-ocr2-3b",
+  "arm": "bn",
+  "base_url": "http://127.0.0.1:8085/v1",
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "thinking": false,
+  "prompt_file": "prompts/bn_split.txt"
+ },
+ "items": {
+  "BGS_350b6fd1": {
+   "pred": null,
+   "method": null,
+   "raw": "(B) জলেকেন্দ্রীয় শহীদ মিনার",
+   "ct": 31,
+   "finish": "stop",
+   "secs": 5.0
+  },
+  "BGS_a7fe4f76": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "BGS_de095fb7": {
+   "pred": null,
+   "method": null,
+   "raw": "(১) বুধ",
+   "ct": 10,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "BIO_0554c672": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "BIO_063c0779": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) ইস্ট (Yeast) ও কিছু অবাত ব্যাকটেরিয়ায়",
+   "ct": 42,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "BIO_066a2b17": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "BIO_09eaa46d": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "BIO_0a23e1ba": {
+   "pred": null,
+   "method": null,
+   "raw": "(25-29.9) শরীরের গঠন অতিরিক্ত। ব্যায়াম করে অতিরিক্ত গঠন করমনো প্রয়োজন।",
+   "ct": 80,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "BIO_0dc9ed0b": {
+   "pred": null,
+   "method": null,
+   "raw": "(2) আয়না (Mirror)",
+   "ct": 14,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "BIO_0ed3fe13": {
+   "pred": null,
+   "method": null,
+   "raw": "(১) কৃষকী (২) স্তরের খাদক (৩) মাংসাশী প্রাণী (৪) সংরক্ষিত খাদক",
+   "ct": 69,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "BIO_0fe596e1": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 7.8
+  },
+  "BIO_17867832": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.1
+  },
+  "BIO_18fa1b33": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "BIO_20c2c908": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "BIO_233153d0": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "D",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_244d2b9f": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "BIO_25a5e8dc": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) ফুসফুসীয় শিরা (Pulmonary veins)",
+   "ct": 28,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_3dbaf513": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) নেস্টেড হায়ারার্কি (Nested Hierarchy)",
+   "ct": 29,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "BIO_55d67a7e": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "D",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "BIO_55f40927": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "BIO_59001526": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) জুপ্লাংকটন এবং ছোট মাছ",
+   "ct": 29,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "BIO_620bf839": {
+   "pred": null,
+   "method": null,
+   "raw": "(B) রাইজোবিয়াম ব্যাকটেরিা (Rhizobium)",
+   "ct": 34,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "BIO_658b9459": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_67ea30a1": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "BIO_68353e0b": {
+   "pred": null,
+   "method": null,
+   "raw": "(А)",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_69fe7738": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "C",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "BIO_728dadfd": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "BIO_78111d99": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "D",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "BIO_7982898c": {
+   "pred": null,
+   "method": null,
+   "raw": "(А) Трахеид",
+   "ct": 9,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "BIO_7aedbb64": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "C",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "BIO_82a58281": {
+   "pred": null,
+   "method": null,
+   "raw": "(ব) পেশিতন্তু",
+   "ct": 15,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "BIO_8a5ebe56": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "D",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "BIO_8c5beef0": {
+   "pred": null,
+   "method": null,
+   "raw": "(ক) প্রযুক্তিগত এবং (খ) লাভচেতন",
+   "ct": 33,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "BIO_8dba8036": {
+   "pred": null,
+   "method": null,
+   "raw": "Rr",
+   "ct": 3,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "BIO_91925c7e": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "C",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "BIO_976b749a": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "C",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "BIO_9a404d86": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "BIO_9d49a3cc": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) মাছ ও উভচর",
+   "ct": 14,
+   "finish": "stop",
+   "secs": 1.5
+  },
+  "BIO_9f49d7c0": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "BIO_a0a36f77": {
+   "pred": null,
+   "method": null,
+   "raw": "Acquired immune deficiency syndrome",
+   "ct": 6,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "BIO_a59bdc05": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "C",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "BIO_a894f0d3": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "BIO_aab1970f": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "BIO_af0df358": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 3.0
+  },
+  "BIO_b1df99ec": {
+   "pred": null,
+   "method": null,
+   "raw": "(А)",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "BIO_b5618117": {
+   "pred": null,
+   "method": null,
+   "raw": "J",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "BIO_be22f59f": {
+   "pred": null,
+   "method": null,
+   "raw": "সেন্ট্রিওল",
+   "ct": 11,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "BIO_bf76d95b": {
+   "pred": null,
+   "method": null,
+   "raw": "পরিপাকতন্ত্র",
+   "ct": 13,
+   "finish": "stop",
+   "secs": 5.1
+  },
+  "BIO_c4888244": {
+   "pred": null,
+   "method": null,
+   "raw": "৪টি নিউক্লিয়াস",
+   "ct": 18,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "BIO_ca1f9d32": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "BIO_d280433c": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 6.8
+  },
+  "BIO_dd07dbc2": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 5.2
+  },
+  "BIO_e59d9a4d": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "BIO_eaa6adac": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "C",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "BIO_f75f8be1": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "C",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 7.8
+  },
+  "CHEM_006caaed": {
+   "pred": null,
+   "method": null,
+   "raw": "(ব) আকরিকের কণা ভাসিয়ে তুলতে",
+   "ct": 32,
+   "finish": "stop",
+   "secs": 6.2
+  },
+  "CHEM_0305595f": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) বিষাক্ত পদার্থ",
+   "ct": 18,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "CHEM_06da92e5": {
+   "pred": null,
+   "method": null,
+   "raw": "২৫০ mL",
+   "ct": 8,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "CHEM_09f79e26": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) প্রশমন বিক্রিয়া",
+   "ct": 21,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "CHEM_0bda6403": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "৩",
+   "ct": 3,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "CHEM_0cc950df": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "CHEM_11e9ec41": {
+   "pred": "C",
+   "method": "single-token",
+   "raw": "450°C",
+   "ct": 5,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "CHEM_14335d5a": {
+   "pred": null,
+   "method": null,
+   "raw": "(B) আপেক্ষিক পারমাণবিক ভর",
+   "ct": 25,
+   "finish": "stop",
+   "secs": 3.3
+  },
+  "CHEM_14c46ff5": {
+   "pred": "B",
+   "method": "single-token",
+   "raw": "25%",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "CHEM_18b9ca9e": {
+   "pred": null,
+   "method": null,
+   "raw": "কার্বন দণ্ড",
+   "ct": 12,
+   "finish": "stop",
+   "secs": 4.6
+  },
+  "CHEM_19627669": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "CHEM_1c955992": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) প্রথম অজৈব থেকে জৈব যৌগ সংশ্লেষণ",
+   "ct": 40,
+   "finish": "stop",
+   "secs": 5.1
+  },
+  "CHEM_217df875": {
+   "pred": null,
+   "method": null,
+   "raw": "সাদা",
+   "ct": 5,
+   "finish": "stop",
+   "secs": 2.1
+  },
+  "CHEM_2da066cd": {
+   "pred": "B",
+   "method": "single-token",
+   "raw": "20 g",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "CHEM_322f21ac": {
+   "pred": null,
+   "method": null,
+   "raw": "৫",
+   "ct": 3,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "CHEM_33f182f5": {
+   "pred": "A",
+   "method": "single-token",
+   "raw": "n=1",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "CHEM_356a178a": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "CHEM_45fccc0c": {
+   "pred": null,
+   "method": null,
+   "raw": "11",
+   "ct": 3,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "CHEM_478e6ee5": {
+   "pred": null,
+   "method": null,
+   "raw": "(ব) চুম্বক",
+   "ct": 12,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "CHEM_483a4d8c": {
+   "pred": null,
+   "method": null,
+   "raw": "Cr (Z=24)-এর ইলেকট্রন বিন্যাসে ব্যতিক্রম কী?\n(A) M শেলে 13টি ইলেকট্রন, N শেলে 1টি\n(B) M শেলে 12টি, N শেলে 2টি\n(C) M শেলে 14টি, N শেলে 2টি\n(D) M শেলে 13টি, N শেলে 2টি",
+   "ct": 151,
+   "finish": "stop",
+   "secs": 17.6
+  },
+  "CHEM_48e13b39": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "C",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.5
+  },
+  "CHEM_50fff27c": {
+   "pred": null,
+   "method": null,
+   "raw": "(А)",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "CHEM_51330e0a": {
+   "pred": null,
+   "method": null,
+   "raw": "271 kJ/mol",
+   "ct": 7,
+   "finish": "stop",
+   "secs": 5.9
+  },
+  "CHEM_52ea37c7": {
+   "pred": null,
+   "method": null,
+   "raw": "ক্লোরিন",
+   "ct": 9,
+   "finish": "stop",
+   "secs": 4.3
+  },
+  "CHEM_5809d80d": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "CHEM_5a8f13a3": {
+   "pred": null,
+   "method": null,
+   "raw": "2.0",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "CHEM_62cc9bc6": {
+   "pred": null,
+   "method": null,
+   "raw": "0.575",
+   "ct": 6,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "CHEM_6a5d6bb9": {
+   "pred": null,
+   "method": null,
+   "raw": "1999 kJ/mol",
+   "ct": 8,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "CHEM_6ccf5827": {
+   "pred": null,
+   "method": null,
+   "raw": "H",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "CHEM_7424d0b1": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) বেশি দ্রাবক যোগ করতে হবে",
+   "ct": 29,
+   "finish": "stop",
+   "secs": 3.4
+  },
+  "CHEM_7f46d08f": {
+   "pred": null,
+   "method": null,
+   "raw": "150.0",
+   "ct": 6,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "CHEM_846c9fec": {
+   "pred": null,
+   "method": null,
+   "raw": "(2) কঠিনের গলনাঙ্ক নির্ণয়",
+   "ct": 29,
+   "finish": "stop",
+   "secs": 6.8
+  },
+  "CHEM_86e0e8cb": {
+   "pred": null,
+   "method": null,
+   "raw": "-2",
+   "ct": 3,
+   "finish": "stop",
+   "secs": 15.6
+  },
+  "CHEM_8859235d": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "CHEM_8afa4e56": {
+   "pred": null,
+   "method": null,
+   "raw": "(1) জারণ",
+   "ct": 9,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "CHEM_8d0767e9": {
+   "pred": null,
+   "method": null,
+   "raw": "(1) ক্ষার ধাতু (2) মৃৎক্ষার ধাতু (3) হ্যালোজেন (4) অবস্থান্তর ধাতু",
+   "ct": 69,
+   "finish": "stop",
+   "secs": 6.3
+  },
+  "CHEM_94332ba2": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "C",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "CHEM_a20c4414": {
+   "pred": "A",
+   "method": "single-token",
+   "raw": "10⁻² M",
+   "ct": 6,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "CHEM_ad691ad1": {
+   "pred": null,
+   "method": null,
+   "raw": "18",
+   "ct": 3,
+   "finish": "stop",
+   "secs": 7.0
+  },
+  "CHEM_bfec3331": {
+   "pred": null,
+   "method": null,
+   "raw": "(А) তাপহারী",
+   "ct": 13,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "CHEM_ca10df22": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) কঠিন",
+   "ct": 9,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "CHEM_cc953d2c": {
+   "pred": null,
+   "method": null,
+   "raw": "(ব) এটি আনন্নি যৌগ ও আনন্নি বিচ্ছিন্ন হয়",
+   "ct": 44,
+   "finish": "stop",
+   "secs": 8.5
+  },
+  "CHEM_ce1f3d94": {
+   "pred": "D",
+   "method": "pattern(80)",
+   "raw": "D",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.5
+  },
+  "CHEM_d993e3c1": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "CHEM_dab90c00": {
+   "pred": null,
+   "method": null,
+   "raw": "(B) কম্পাঙ্ক ও তরঙ্গদৈর্ঘ্য",
+   "ct": 28,
+   "finish": "stop",
+   "secs": 4.0
+  },
+  "CHEM_df74a6c0": {
+   "pred": null,
+   "method": null,
+   "raw": "2Mg + O₂ → 2MgO",
+   "ct": 13,
+   "finish": "stop",
+   "secs": 6.3
+  },
+  "CHEM_e9d808cc": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 6.3
+  },
+  "CHEM_ea3a9b72": {
+   "pred": null,
+   "method": null,
+   "raw": "450°C-550°C",
+   "ct": 10,
+   "finish": "stop",
+   "secs": 3.4
+  },
+  "CHEM_f05f40b6": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "CHEM_f555ebe2": {
+   "pred": null,
+   "method": null,
+   "raw": "24",
+   "ct": 3,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "CHEM_fc711770": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "(1)",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "PHYS_0053e4ac": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "PHYS_04c29525": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "PHYS_04eb32aa": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) [ML²T⁻³]",
+   "ct": 10,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "PHYS_0f23091b": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.5
+  },
+  "PHYS_1e580e68": {
+   "pred": "A",
+   "method": "single-token",
+   "raw": "18 m",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "PHYS_22b920d8": {
+   "pred": null,
+   "method": null,
+   "raw": "(2) ঋণাত্মক",
+   "ct": 12,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "PHYS_22f115e0": {
+   "pred": null,
+   "method": null,
+   "raw": "0.995 g/cm³",
+   "ct": 9,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "PHYS_36bd03d5": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) আপেক্ষিক রোধ বা রেজিস্টিভিটি (Resistivity)",
+   "ct": 38,
+   "finish": "stop",
+   "secs": 3.6
+  },
+  "PHYS_389293c6": {
+   "pred": null,
+   "method": null,
+   "raw": "ব্যস্তানুপাতিক",
+   "ct": 16,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "PHYS_3fb79454": {
+   "pred": null,
+   "method": null,
+   "raw": "তাপমাত্রা",
+   "ct": 10,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "PHYS_440399d2": {
+   "pred": "A",
+   "method": "pattern(80)",
+   "raw": "A",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "PHYS_578e2467": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "PHYS_5e45d5ad": {
+   "pred": null,
+   "method": null,
+   "raw": "(0)",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "PHYS_610cd018": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) 2.50 × 10^-6 Ω m",
+   "ct": 17,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "PHYS_64eb1d83": {
+   "pred": null,
+   "method": null,
+   "raw": "(a) +1.5 V",
+   "ct": 8,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "PHYS_713969ca": {
+   "pred": null,
+   "method": null,
+   "raw": "0.5 Hz",
+   "ct": 5,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "PHYS_758565d3": {
+   "pred": "A",
+   "method": "single-token",
+   "raw": "1000m",
+   "ct": 6,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "PHYS_770a6b25": {
+   "pred": null,
+   "method": null,
+   "raw": "গভীরতা",
+   "ct": 8,
+   "finish": "stop",
+   "secs": 3.5
+  },
+  "PHYS_7a000a89": {
+   "pred": null,
+   "method": null,
+   "raw": "v = fλ",
+   "ct": 5,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "PHYS_8c0cc89b": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) বড় ক্ষেত্রফলের উপর বল প্রয়োগ করলে",
+   "ct": 42,
+   "finish": "stop",
+   "secs": 5.1
+  },
+  "PHYS_914cc433": {
+   "pred": null,
+   "method": null,
+   "raw": "(А) আলোর শোষণ",
+   "ct": 16,
+   "finish": "stop",
+   "secs": 2.9
+  },
+  "PHYS_968bda3d": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) স্থিতি ঘর্ষণ",
+   "ct": 16,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "PHYS_9a270c10": {
+   "pred": null,
+   "method": null,
+   "raw": "ধ্রুবক",
+   "ct": 8,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "PHYS_a052e9cd": {
+   "pred": null,
+   "method": null,
+   "raw": "λ",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "PHYS_a8e3ee11": {
+   "pred": null,
+   "method": null,
+   "raw": "0 J",
+   "ct": 3,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "PHYS_b19380b6": {
+   "pred": null,
+   "method": null,
+   "raw": "P1>P2",
+   "ct": 5,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "PHYS_c3a9a44e": {
+   "pred": "B",
+   "method": "pattern(80)",
+   "raw": "B",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "PHYS_c54908b6": {
+   "pred": null,
+   "method": null,
+   "raw": "(A) θi = θr",
+   "ct": 10,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "PHYS_c588b606": {
+   "pred": null,
+   "method": null,
+   "raw": "(B) অনেক কম",
+   "ct": 11,
+   "finish": "stop",
+   "secs": 2.1
+  },
+  "PHYS_ed77ebc0": {
+   "pred": "C",
+   "method": "pattern(80)",
+   "raw": "C",
+   "ct": 2,
+   "finish": "stop",
+   "secs": 1.1
+  }
+ }
+}

@@ -1,0 +1,71 @@
+0.02.191.836 I srv  llama_server: initializing ...
+0.02.191.877 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.02.206.843 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.02.228.599 I srv    load_model: loading model 'D:\llms\embeddinggemma-2\embeddinggemma-2-Q8_0.gguf'
+0.04.252.409 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.04.252.527 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.04.327.406 W load: '</s>' is a normal token here, removing it from EOG list
+0.04.901.268 I cmn          init: llama threadpool init, n_threads = 4
+0.04.901.884 W init: embeddings required but some input tokens were not marked as outputs -> overriding
+0.05.498.192 W srv    load_model: speculative decoding not supported by this context
+0.05.498.209 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 8192, kv_unified = 'true'
+0.05.499.740 W srv          init: --cache-idle-slots requires --cache-ram, disabling
+0.05.533.757 I srv  server_run_i: model loaded
+0.05.533.778 I srv  server_on_li: listening on http://0.0.0.0:8081
+5.01.375.653 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+5.01.375.669 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+5.01.493.484 I slot      release: id  0 | task 0 | stop processing: n_tokens = 498, truncated = 0
+5.02.051.147 I slot get_availabl: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+5.02.051.172 I slot launch_slot_: id  1 | task 2 | processing task, is_child = 0
+5.02.123.672 I slot      release: id  1 | task 2 | stop processing: n_tokens = 494, truncated = 0
+74.42.137.105 I slot get_availabl: id  2 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+74.42.137.117 I slot launch_slot_: id  2 | task 4 | processing task, is_child = 0
+74.42.165.899 I slot      release: id  2 | task 4 | stop processing: n_tokens = 218, truncated = 0
+84.40.177.400 I slot get_availabl: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+84.40.177.435 I slot launch_slot_: id  3 | task 6 | processing task, is_child = 0
+84.40.243.176 I slot      release: id  3 | task 6 | stop processing: n_tokens = 410, truncated = 0
+88.55.800.117 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 299307306
+88.55.800.158 I slot launch_slot_: id  0 | task 8 | processing task, is_child = 0
+88.56.071.150 I slot      release: id  0 | task 8 | stop processing: n_tokens = 583, truncated = 0
+92.52.735.019 I slot get_availabl: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 299937494
+92.52.735.047 I slot launch_slot_: id  1 | task 10 | processing task, is_child = 0
+92.52.848.568 I slot      release: id  1 | task 10 | stop processing: n_tokens = 686, truncated = 0
+95.47.533.236 I slot get_availabl: id  2 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 4479979722
+95.47.533.272 I slot launch_slot_: id  2 | task 12 | processing task, is_child = 0
+95.47.605.165 I slot      release: id  2 | task 12 | stop processing: n_tokens = 401, truncated = 0
+101.00.593.542 I slot get_availabl: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 5078057005
+101.00.593.557 I slot launch_slot_: id  3 | task 14 | processing task, is_child = 0
+101.00.650.348 I slot      release: id  3 | task 14 | stop processing: n_tokens = 474, truncated = 0
+110.28.595.628 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 5333884978
+110.28.595.638 I slot launch_slot_: id  0 | task 16 | processing task, is_child = 0
+110.28.624.195 I slot      release: id  0 | task 16 | stop processing: n_tokens = 239, truncated = 0
+110.44.172.975 I slot get_availabl: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 5570662401
+110.44.172.984 I slot launch_slot_: id  1 | task 18 | processing task, is_child = 0
+110.44.202.752 I slot      release: id  1 | task 18 | stop processing: n_tokens = 15, truncated = 0
+110.58.587.644 I slot get_availabl: id  2 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 5745418993
+110.58.587.652 I slot launch_slot_: id  2 | task 20 | processing task, is_child = 0
+110.58.599.164 I slot      release: id  2 | task 20 | stop processing: n_tokens = 16, truncated = 0
+111.04.729.512 I slot get_availabl: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 6058464169
+111.04.729.528 I slot launch_slot_: id  3 | task 22 | processing task, is_child = 0
+111.04.746.590 I slot      release: id  3 | task 22 | stop processing: n_tokens = 9, truncated = 0
+124.38.741.036 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 6626438018
+124.38.741.074 I slot launch_slot_: id  0 | task 24 | processing task, is_child = 0
+124.38.955.640 I slot      release: id  0 | task 24 | stop processing: n_tokens = 1009, truncated = 0
+160.49.996.855 I slot get_availabl: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 6642016575
+160.49.996.886 I slot launch_slot_: id  1 | task 26 | processing task, is_child = 0
+160.50.185.958 I slot      release: id  1 | task 26 | stop processing: n_tokens = 1085, truncated = 0
+169.17.488.089 I slot get_availabl: id  2 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 6656412985
+169.17.488.102 I slot launch_slot_: id  2 | task 28 | processing task, is_child = 0
+169.17.598.205 I slot      release: id  2 | task 28 | stop processing: n_tokens = 750, truncated = 0
+185.45.379.752 I slot get_availabl: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 6662560413
+185.45.379.781 I slot launch_slot_: id  3 | task 30 | processing task, is_child = 0
+185.45.418.766 I slot      release: id  3 | task 30 | stop processing: n_tokens = 222, truncated = 0
+186.02.742.204 I slot get_availabl: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 7476769465
+186.02.742.237 I slot launch_slot_: id  0 | task 32 | processing task, is_child = 0
+186.03.089.188 I slot      release: id  0 | task 32 | stop processing: n_tokens = 1416, truncated = 0
+196.19.147.847 I slot get_availabl: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 9647999789
+196.19.147.860 I slot launch_slot_: id  1 | task 34 | processing task, is_child = 0
+196.19.231.051 I slot      release: id  1 | task 34 | stop processing: n_tokens = 515, truncated = 0
+196.19.733.150 I slot get_availabl: id  2 | task -1 | selected slot by LRU, n_tokens = 0, t_last = 10155412032
+196.19.733.165 I slot launch_slot_: id  2 | task 36 | processing task, is_child = 0
+196.19.787.122 I slot      release: id  2 | task 36 | stop processing: n_tokens = 484, truncated = 0

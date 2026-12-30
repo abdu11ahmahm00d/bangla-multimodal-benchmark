@@ -1,0 +1,312 @@
+{
+  "dataset": {
+    "n": 136,
+    "majority_class_baseline_pct": 39.0,
+    "en_text": "machine-translated, not human-verified",
+    "figure_text": "Bangla in both arms",
+    "en_input": "formats_en/integrated_mm"
+  },
+  "split_mm": [
+    {
+      "model": "Gemini 3.1 Flash Lite",
+      "backend": "hosted, Google AI Studio direct",
+      "bn": {
+        "acc_pct": 96.32,
+        "wilson95_pct": [91.7, 98.4],
+        "n_extracted": 132,
+        "extraction_rate_pct": 97.1,
+        "n_truncated": 4
+      },
+      "en": {
+        "acc_pct": 89.71,
+        "wilson95_pct": [83.5, 93.8],
+        "n_extracted": 125,
+        "extraction_rate_pct": 91.9,
+        "n_truncated": 13
+      },
+      "delta_pp": -6.62,
+      "flips": {
+        "both_right": 121,
+        "bn_only_right": 10,
+        "en_only_right": 1,
+        "both_wrong": 4
+      }
+    },
+    {
+      "model": "Qwen3-VL-8B",
+      "backend": "local llama.cpp, GGUF Q4_K_M",
+      "bn": {
+        "acc_pct": 83.82,
+        "wilson95_pct": [76.7, 89.1],
+        "n_extracted": 127,
+        "extraction_rate_pct": 93.4,
+        "n_truncated": 11
+      },
+      "en": {
+        "acc_pct": 81.62,
+        "wilson95_pct": [74.3, 87.2],
+        "n_extracted": 125,
+        "extraction_rate_pct": 91.9,
+        "n_truncated": 15
+      },
+      "delta_pp": -2.21,
+      "flips": {
+        "both_right": 102,
+        "bn_only_right": 12,
+        "en_only_right": 9,
+        "both_wrong": 13
+      }
+    },
+    {
+      "model": "Nanonets-OCR2-3B",
+      "backend": "local llama.cpp, GGUF Q4_K_M",
+      "bn": {
+        "acc_pct": 32.35,
+        "wilson95_pct": [25.1, 40.6],
+        "n_extracted": 60,
+        "extraction_rate_pct": 44.1,
+        "n_truncated": 0
+      },
+      "en": {
+        "acc_pct": 76.47,
+        "wilson95_pct": [68.7, 82.8],
+        "n_extracted": 132,
+        "extraction_rate_pct": 97.1,
+        "n_truncated": 0
+      },
+      "delta_pp": 44.12,
+      "flips": {
+        "both_right": 41,
+        "bn_only_right": 3,
+        "en_only_right": 63,
+        "both_wrong": 29
+      }
+    },
+    {
+      "model": "LFM3-VL-2B",
+      "backend": "local llama.cpp, GGUF Q4_K_M",
+      "bn": {
+        "acc_pct": 52.21,
+        "wilson95_pct": [43.9, 60.4],
+        "n_extracted": 135,
+        "extraction_rate_pct": 99.3,
+        "n_truncated": 1
+      },
+      "en": {
+        "acc_pct": 74.26,
+        "wilson95_pct": [66.3, 80.9],
+        "n_extracted": 136,
+        "extraction_rate_pct": 100.0,
+        "n_truncated": 0
+      },
+      "delta_pp": 22.06,
+      "flips": {
+        "both_right": 63,
+        "bn_only_right": 8,
+        "en_only_right": 38,
+        "both_wrong": 27
+      }
+    },
+    {
+      "model": "Qwen3.5-4B",
+      "backend": "local llama.cpp, GGUF Q4_K_M",
+      "bn": {
+        "acc_pct": 62.5,
+        "wilson95_pct": [54.1, 70.2],
+        "n_extracted": 92,
+        "extraction_rate_pct": 67.6,
+        "n_truncated": 50
+      },
+      "en": {
+        "acc_pct": 68.38,
+        "wilson95_pct": [60.2, 75.6],
+        "n_extracted": 97,
+        "extraction_rate_pct": 71.3,
+        "n_truncated": 50
+      },
+      "delta_pp": 5.88,
+      "flips": {
+        "both_right": 69,
+        "bn_only_right": 16,
+        "en_only_right": 24,
+        "both_wrong": 27
+      }
+    },
+    {
+      "model": "Gemma-4-E4B",
+      "backend": "local llama.cpp, GGUF Q4_K_M",
+      "bn": {
+        "acc_pct": 47.79,
+        "wilson95_pct": [39.6, 56.1],
+        "n_extracted": 78,
+        "extraction_rate_pct": 57.4,
+        "n_truncated": 72
+      },
+      "en": {
+        "acc_pct": 34.56,
+        "wilson95_pct": [27.1, 42.9],
+        "n_extracted": 60,
+        "extraction_rate_pct": 44.1,
+        "n_truncated": 92
+      },
+      "delta_pp": -13.24,
+      "flips": {
+        "both_right": 40,
+        "bn_only_right": 25,
+        "en_only_right": 7,
+        "both_wrong": 64
+      }
+    },
+    {
+      "model": "OvisOCR2",
+      "backend": "local llama.cpp, GGUF Q4_K_M",
+      "bn": {
+        "acc_pct": 2.94,
+        "wilson95_pct": [1.1, 7.3],
+        "n_extracted": 18,
+        "extraction_rate_pct": 13.2,
+        "n_truncated": 55
+      },
+      "en": {
+        "acc_pct": 5.15,
+        "wilson95_pct": [2.5, 10.2],
+        "n_extracted": 29,
+        "extraction_rate_pct": 21.3,
+        "n_truncated": 50
+      },
+      "delta_pp": 2.21,
+      "flips": {
+        "both_right": 2,
+        "bn_only_right": 2,
+        "en_only_right": 5,
+        "both_wrong": 127
+      }
+    }
+  ],
+  "ocr": [
+    {
+      "system": "DeepSeek V4.1 Flash",
+      "reference": "figure-only",
+      "n": 136,
+      "input": "EN page (D)",
+      "recall": 72.4,
+      "f1": 33.4,
+      "cer_seq": 867.3,
+      "bagcer": 13.8,
+      "wer": 503.3,
+      "bleu": 16.8,
+      "anls_w": 4.3,
+      "anls_c": 4.2
+    },
+    {
+      "system": "Tesseract ben+eng",
+      "reference": "figure-only",
+      "n": 136,
+      "input": "EN page (D)",
+      "recall": 25.1,
+      "f1": 12.6,
+      "cer_seq": 861.7,
+      "bagcer": 43.7,
+      "wer": 500.7,
+      "bleu": 4.5,
+      "anls_w": 0.0,
+      "anls_c": 0.0
+    },
+    {
+      "system": "RapidOCR",
+      "reference": "figure-only",
+      "n": 136,
+      "input": "EN page (D)",
+      "recall": 16.6,
+      "f1": 10.6,
+      "cer_seq": 804.8,
+      "bagcer": 50.9,
+      "wer": 388.7,
+      "bleu": 4.3,
+      "anls_w": 0.4,
+      "anls_c": 0.4
+    },
+    {
+      "system": "dots.ocr",
+      "reference": "figure-only",
+      "n": 136,
+      "input": "EN page (D)",
+      "recall": 20.0,
+      "f1": 9.7,
+      "cer_seq": 858.1,
+      "bagcer": 51.8,
+      "wer": 467.1,
+      "bleu": 4.5,
+      "anls_w": 0.9,
+      "anls_c": 1.6
+    },
+    {
+      "system": "DeepSeek V4.1 Flash",
+      "reference": "full page",
+      "n": 136,
+      "input": "EN page (D)",
+      "recall": 91.8,
+      "f1": 91.7,
+      "cer_seq": 9.3,
+      "bagcer": 4.3,
+      "wer": 13.9,
+      "bleu": 86.5,
+      "anls_w": 86.9,
+      "anls_c": 91.1
+    },
+    {
+      "system": "dots.ocr",
+      "reference": "full page",
+      "n": 136,
+      "input": "EN page (D)",
+      "recall": 74.7,
+      "f1": 80.4,
+      "cer_seq": 29.0,
+      "bagcer": 19.4,
+      "wer": 33.0,
+      "bleu": 63.8,
+      "anls_w": 59.6,
+      "anls_c": 67.2
+    },
+    {
+      "system": "Tesseract ben+eng",
+      "reference": "full page",
+      "n": 136,
+      "input": "EN page (D)",
+      "recall": 71.2,
+      "f1": 72.6,
+      "cer_seq": 31.8,
+      "bagcer": 17.1,
+      "wer": 45.3,
+      "bleu": 56.7,
+      "anls_w": 41.2,
+      "anls_c": 61.7
+    },
+    {
+      "system": "RapidOCR",
+      "reference": "full page",
+      "n": 136,
+      "input": "EN page (D)",
+      "recall": 54.4,
+      "f1": 61.9,
+      "cer_seq": 31.0,
+      "bagcer": 21.3,
+      "wer": 52.5,
+      "bleu": 52.1,
+      "anls_w": 28.4,
+      "anls_c": 64.3
+    }
+  ],
+  "ocr_notes": {
+    "question_recall_en": {
+      "DeepSeek V4.1 Flash": 99.4,
+      "dots.ocr": 98.9
+    },
+    "figure_recall": {
+      "DeepSeek V4.1 Flash": 72.4,
+      "dots.ocr": 20.0,
+      "Tesseract ben+eng": 25.1,
+      "RapidOCR": 16.6
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "model": "dots.ocr",
+  "arm": "en",
+  "stage": "ocr-page then qa-text",
+  "page_dir": "C:\\Users\\YourName\\Documents\\3rd_paper\\formats_en\\integrated_mm",
+  "temperature": 0.0,
+  "max_tokens": {
+   "ocr": 2048,
+   "qa": 256
+  },
+  "note": "transcription-arm diagnostic, not Split-MM"
+ },
+ "items": {
+  "BGS_350b6fd1": {
+   "pred": null,
+   "method": null,
+   "raw": "",
+   "ct": 2,
+   "finish": "stop",
+   "ocr": "What does the mentioned picture indicate?\n\nA. Jatiyo Smriti Soudho\n\nB. Jalokendriyo Shaheed Minar\n\nC. Prothom Shaheed Minar\n\nD. Suhrawardy Udyan",
+   "ocr_ct": 52,
+   "ocr_finish": "stop",
+   "secs": 2.3
+  },
+  "BGS_a7fe4f76": {
+   "pred": null,
+   "method": null,
+   "raw": "",
+   "ct": 2,
+   "finish": "stop",
+   "ocr": "What is the important reason for human habitation on planet 'B'\ncompared to planet 'C'?\n\nA. Due to the percentage of nitrogen and oxygen being higher than other gases\n\nB. The percentage of carbon dioxide is unchanged\n\nC. The heat emitted from the sun is unbearable for humans\n\nD. The troposphere layer is located at the highest level",
+   "ocr_ct": 75,
+   "ocr_finish": "stop",
+   "secs": 6.0
+  },
+  "BGS_de095fb7": {
+   "pred": null,
+   "method": null,
+   "raw": "",
+   "ct": 2,
+   "finish": "stop",
+   "ocr": "With which planet is the stimulus similar?\n\nA. Mercury\n\nB. Venus\n\nC. Earth\n\nD. Mars",
+   "ocr_ct": 25,
+   "ocr_finish": "stop",
+   "secs": 1.9
+  },
+  "BIO_0554c672": {
+   "pred": null,
+   "method": null,
+   "raw": "",
+   "ct": 2,
+   "finish": "stop",
+   "ocr": "When the volume of the thoracic cavity increases during inhalation, what change occurs in the internal air pressure of the lungs, causing air to enter?\n\nA. The air pressure inside the lungs decreases compared to the atmospheric pressure\n\nB. The internal pressure of the lungs doubles compared to the outside\n\nC. The internal pressure remains unchanged\n\nD. The formation of a vacuum in the lungs stops",
+   "ocr_ct": 80,
+   "ocr_finish": "stop",
+   "secs": 6.5
+  }
+ }
+}

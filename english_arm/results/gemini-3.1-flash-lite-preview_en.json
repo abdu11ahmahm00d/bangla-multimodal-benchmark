@@ -1,0 +1,1101 @@
+{
+ "meta": {
+  "model": "gemini-3.1-flash-lite-preview",
+  "arm": "en",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "thinking": false,
+  "prompt_file": "prompts/en_split.txt"
+ },
+ "items": {
+  "BGS_350b6fd1": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The image shows the first Shaheed Minar, which was built in 1952 at the Dhaka Medical College premises to commemorate the martyrs of the Language Movement.\n\n{{C}}",
+   "ct": 38,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "BGS_a7fe4f76": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, planet B represents Earth (the third planet from the Sun), which is known to support human life. The primary reason for this, among the choices provided, is the composition of its atmosphere, which contains the necessary gases (nitrogen and oxygen) in proportions suitable for human respiration.\n\n{{A}}",
+   "ct": 65,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "BGS_de095fb7": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the information provided in the image:\n\n1.  **ব্যাস : ৪৮৫০ কি. মি.** (Diameter: 4850 km)\n2.  **সূর্য থেকে দূরত্ব : ৫.৮ কোটি কি. মি.** (Distance from the Sun: 58 million km)\n3.  **ক্ষুদ্রতম গ্রহ** (Smallest planet)\n\nThese characteristics correspond to the planet **Mercury**. Mercury has a diameter of approximately 4,879 km, is located about 58 million km from the Sun, and is the smallest planet in our solar system.\n\n{{A}}",
+   "ct": 128,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "BIO_0554c672": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the principles of respiratory mechanics shown in the image, when the thoracic cavity expands (as seen on the left side during inhalation), the volume of the lungs increases. According to Boyle's Law, an increase in volume leads to a decrease in internal air pressure. This drop in pressure relative to the outside atmospheric pressure causes air to flow into the lungs.\n\n{{A}}",
+   "ct": 76,
+   "finish": "stop",
+   "secs": 3.3
+  },
+  "BIO_063c0779": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The chemical equation provided in the image represents **alcoholic fermentation**, a type of anaerobic respiration where glucose is broken down into ethyl alcohol (ethanol), carbon dioxide, and energy.\n\nThis specific process is characteristic of yeast and certain anaerobic bacteria. In contrast, lactic acid fermentation (which does not produce $CO_2$) occurs in human muscle cells and some bacteria.\n\nTherefore, the correct option is:\n\n{{A}}",
+   "ct": 84,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "BIO_066a2b17": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided chart, we can compare the nutritional requirements for a normal woman (the right side of the table) with those for a pregnant or lactating mother (the left side of the table).\n\nLooking at the categories:\n*   **Protein (fish/meat):** The values for pregnant/lactating mothers (20, 25, 30) are higher than those for a normal woman (20, 22.5, 25).\n*   **Energy-rich foods (like pulses/dal):** The values for pregnant/lactating mothers (50, 60, 80) are higher than those for a normal woman (50, 50, 60).\n*   **Other nutrients:** Similar trends of increased requirements are visible across the categories (e.g., milk, fats/oils).\n\nThis indicates that the principle followed is to increase the amount of food rich in calories and protein to meet the extra demands of pregnancy and lactation.\n\n{{A}}",
+   "ct": 217,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "BIO_09eaa46d": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the nutritional principles associated with the low-calorie vegetables listed in the table (such as Water spinach, Malabar spinach, and Cabbage), these foods are essential in a balanced diet because they provide necessary micronutrients and fiber without contributing excessive calories, which helps in maintaining healthy weight and blood pressure.\n\n{{B}}",
+   "ct": 65,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "BIO_0a23e1ba": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided table, the last row corresponds to a BMI value of \"40 এর উপরে\" (above 40). The text in the corresponding action column states: \"অতিরিক্ত মোটাত্ব। মৃত্যুঝুঁকির আশঙ্কা। ডাক্তারের পরামর্শের প্রয়োজন।\"\n\nTranslating this to English:\n- \"অতিরিক্ত মোটাত্ব\" = Extreme obesity\n- \"মৃত্যুঝুঁকির আশঙ্কা\" = Risk of death\n- \"ডাক্তারের পরামর্শের প্রয়োজন\" = Need to consult a doctor\n\nComparing this to the given options, option (B) matches this information.\n\n{{B}}",
+   "ct": 121,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "BIO_0dc9ed0b": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image of the microscope, the part used to reflect and focus light onto the object is the mirror, which is located near the base of the instrument.\n\n{{B}}",
+   "ct": 38,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "BIO_0ed3fe13": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided flowchart, the top-level box \"বাস্তুতন্ত্রের উপাদানসমূহ\" (Components of an ecosystem) branches into three main categories:\n\n1.  **জড় উপাদান** (Abiotic components)\n2.  **ভৌত উপাদান** (Physical components)\n3.  **জীব উপাদান** (Biotic components)\n\nComparing this to the given options:\n(A) Only producers and consumers - Incorrect.\n(B) Water, air, and soil - Incorrect.\n(C) Abiotic components, physical components, and biotic components - Correct.\n(D) Herbivores and carnivores - Incorrect.\n\n{{C}}",
+   "ct": 137,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "BIO_0fe596e1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the forearm bones are labeled as \"রেডিয়াস\" (Radius) and \"আলনা\" (Ulna). In anatomical terms, the radius is located on the thumb side, and the ulna is located on the little finger side.\n\nTherefore, the correct option is:\n\n{{B}}",
+   "ct": 66,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "BIO_17867832": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The standard procedure for sterilizing equipment and culture media in an autoclave for tissue culture is to use a temperature of 121° Celsius at a pressure of 15 pounds per square inch (psi) for approximately 15 to 20 minutes. This ensures the destruction of all microorganisms, including bacterial spores.\n\nComparing this to the given options:\n(A) 100° Celsius is insufficient for complete sterilization.\n(B) 121° Celsius and 15 psi for 20 minutes is the standard scientific protocol.\n(C) Cold air at 50° Celsius does not sterilize.\n(D) 200° Celsius is excessively high and would damage the culture medium.\n\nTherefore, the correct option is {{B}}.",
+   "ct": 162,
+   "finish": "stop",
+   "secs": 4.3
+  },
+  "BIO_18fa1b33": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The cerebrum is composed of an outer layer of gray matter, known as the cerebral cortex, and an inner layer of white matter, often referred to as the cerebral medulla.\n\nBased on the options provided:\n(A) Gray matter or cortex and White matter or medulla - This correctly identifies the outer and inner layers.\n\n{{A}}",
+   "ct": 69,
+   "finish": "stop",
+   "secs": 3.4
+  },
+  "BIO_20c2c908": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the label \"অ্যামনিয়ন\" (Amnion) points to the sac surrounding the fetus, and the text below it describes the fluid that protects the fetus from shock and injury.\n\n{{B}}",
+   "ct": 48,
+   "finish": "stop",
+   "secs": 3.6
+  },
+  "BIO_233153d0": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "The process described, where one male gamete fuses with the egg cell to form a zygote and the other fuses with the secondary (polar) nuclei to form the endosperm, is a unique characteristic of angiosperms known as double fertilization.\n\n{{D}}",
+   "ct": 52,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "BIO_244d2b9f": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The spinal cord (labeled as \"মেরুরজ্জু\" in the image) connects to the brain and passes through a large opening at the base of the skull known as the **foramen magnum**.\n\n{{B}}",
+   "ct": 44,
+   "finish": "stop",
+   "secs": 3.9
+  },
+  "BIO_25a5e8dc": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided diagram of the human heart:\n\n1.  The question asks for the blood vessel entering the **left atrium** (labeled as \"বাম অলিন্দ\" in the image) that carries oxygen-rich blood from the lungs.\n2.  Looking at the right side of the diagram (the red-colored section representing oxygenated blood), the vessels entering the left atrium are labeled as \"**ফুসফুসীয় শিরা**\" (Pulmonary veins).\n3.  The pulmonary veins are responsible for transporting oxygenated blood from the lungs to the left atrium of the heart.\n\nTherefore, the correct option is (A).\n\n{{A}}",
+   "ct": 134,
+   "finish": "stop",
+   "secs": 3.0
+  },
+  "BIO_3dbaf513": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The image displays the biological classification hierarchy, where each level is a subset of the one above it (e.g., Phylum is a subset of Kingdom, Class is a subset of Phylum, etc.). This structure is known as a **Nested Hierarchy**.\n\n{{A}}",
+   "ct": 56,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "BIO_55d67a7e": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "In flowering plants, after the process of fertilization, the ovule develops into a seed, and the ovary matures to become the fruit.\n\nBased on the provided options:\n(A) Ovule into fruit and ovary into seed (Incorrect)\n(B) Both transform into leaves (Incorrect)\n(C) The ovule gets destroyed (Incorrect)\n(D) Ovule into seed and ovary into fruit (Correct)\n\n{{D}}",
+   "ct": 91,
+   "finish": "stop",
+   "secs": 5.9
+  },
+  "BIO_55f40927": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The phenomenon described as an increase in chromosome number in a cell during cell division, which can lead to the origin of new species (particularly in plants), is known as **polyploidy**.\n\n{{B}}",
+   "ct": 41,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "BIO_59001526": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided food web diagram:\n\n1.  The **green producer component** is the \"শেবাল\" (algae).\n2.  Looking at the arrows originating from the algae, there are two arrows pointing directly to other organisms:\n    *   One arrow points to the **Zooplankton** (জুপ্ল্যাংকটন).\n    *   One arrow points to the **small fish** (ছোট মাছ).\n\nTherefore, the two aquatic animals directly supplied with food by the green producer are the zooplankton and the small fish.\n\n{{A}}",
+   "ct": 117,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "BIO_620bf839": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the plant marked 'ক' (Ka) shows root nodules, which are characteristic of leguminous plants. These nodules house nitrogen-fixing bacteria that live in a symbiotic relationship with the plant. The specific bacteria responsible for this process are *Rhizobium*.\n\n{{B}}",
+   "ct": 61,
+   "finish": "stop",
+   "secs": 4.0
+  },
+  "BIO_658b9459": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the process shows a diploid parent cell (2n) dividing into four haploid daughter cells (n). This reduction in chromosome number is the defining characteristic of meiosis.\n\n{{C}}",
+   "ct": 43,
+   "finish": "stop",
+   "secs": 5.4
+  },
+  "BIO_67ea30a1": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The hormone secreted by the adrenal glands (labeled as \"অ্যাড্রেনাল\" in the image) that helps the body cope with mental and physical stress in emergency situations is Adrenalin (also known as Epinephrine).\n\n{{A}}",
+   "ct": 49,
+   "finish": "stop",
+   "secs": 5.2
+  },
+  "BIO_68353e0b": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "The hydrochloric acid (HCl) secreted by the gastric glands in the stomach (labeled as \"পাকস্থলী\" in the image) serves two primary functions:\n1. It creates an acidic environment that kills harmful bacteria ingested with food.\n2. It converts the inactive enzyme pepsinogen into its active form, pepsin, which is necessary for protein digestion.\n\nComparing this to the given options:\n(A) Incorrect, as HCl makes the medium acidic, not alkaline.\n(B) Incorrect, as fat absorption primarily occurs in the small intestine.\n(C) Incorrect, as HCl is not involved in bone growth.\n(D) Correct, as it accurately describes the destruction of germs and the activation of pepsinogen.\n\n{{D}}",
+   "ct": 155,
+   "finish": "stop",
+   "secs": 6.1
+  },
+  "BIO_78111d99": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the DNA molecule is shown wrapping around spherical protein clusters. The labels in the image identify these structures in Bengali: \"হিস্টোন\" (Histone) and \"নিউক্লিওজোম\" (Nucleosome). Therefore, the DNA is arranged around histone proteins.\n\n{{D}}",
+   "ct": 64,
+   "finish": "stop",
+   "secs": 3.0
+  },
+  "BIO_7982898c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image and botanical descriptions:\n\n1.  **Tracheids** are elongated cells with tapering (narrow and pointed) ends. They are characterized by the presence of pits on their lateral walls, which allow for the lateral conduction of water between adjacent cells.\n2.  **Vessels** are generally wider, tube-like structures with open or perforated ends.\n3.  **Xylem fibers** are typically very narrow, thick-walled, and primarily provide structural support rather than water conduction.\n\nThe description \"two narrow and pointed ends and allows water to pass through lateral paired pits\" specifically identifies the **Tracheid** (labeled as \"ট্রাকিড\" in the image).\n\n{{A}}",
+   "ct": 148,
+   "finish": "stop",
+   "secs": 5.3
+  },
+  "BIO_7aedbb64": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "In the Hatch and Slack cycle (also known as the C4 pathway), carbon dioxide is first fixed by phosphoenolpyruvate (PEP) to form oxaloacetic acid (OAA). Since oxaloacetic acid contains four carbon atoms, it is the first stable product of this pathway.\n\n{{C}}",
+   "ct": 62,
+   "finish": "stop",
+   "secs": 6.7
+  },
+  "BIO_82a58281": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image and biological definitions, a ligament is the fibrous connective tissue that connects bone to bone, providing stability and preventing displacement at joints. The image labels the structure connecting the bones as \"লিগামেন্ট\" (Ligament).\n\n{{C}}",
+   "ct": 53,
+   "finish": "stop",
+   "secs": 4.6
+  },
+  "BIO_8a5ebe56": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "Based on the anatomical function described, the structure that closes the posterior passage of the nasal cavity (the nasopharynx) during swallowing to prevent food from entering the nasal cavity is the soft palate (which includes the uvula).\n\n{{D}}",
+   "ct": 49,
+   "finish": "stop",
+   "secs": 2.9
+  },
+  "BIO_8c5beef0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The middle lamella (labeled as \"মধ্য পর্দা\" in the provided image) is the layer that cements the cell walls of two adjoining plant cells together. Biologically, it is primarily composed of pectin (specifically calcium and magnesium pectates).\n\nTherefore, the correct option is:\n\n{{C}}",
+   "ct": 60,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "BIO_8dba8036": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the child who is \"severely affected (Thalassemia Major)\" is represented by the completely red human figure. Looking at the genetic diagram above this figure, the genotype is shown as two red circles labeled 'r' and 'r'. This indicates the presence of two defective recessive alleles.\n\nTherefore, the correct option is:\n\n{{A}}",
+   "ct": 75,
+   "finish": "stop",
+   "secs": 12.3
+  },
+  "BIO_91925c7e": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the smooth tissue covering the ends of the bones in the synovial joint is labeled as \"তরুণাস্থি\" (Bengali for cartilage). This corresponds to option (C).\n\n{{C}}",
+   "ct": 45,
+   "finish": "stop",
+   "secs": 7.5
+  },
+  "BIO_976b749a": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, step 2 explicitly states: \"রেস্ট্রিকশন এনজাইমের সাহায্যে উভয় DNA-কে খণ্ডিত করণ\" (Cutting both DNAs with the help of restriction enzymes). Restriction enzymes are commonly referred to as \"molecular scissors\" because they cut DNA at specific sequences.\n\n{{C}}",
+   "ct": 65,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "BIO_9a404d86": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the movement of the arm is controlled by the antagonistic action of the biceps and triceps muscles.\n\n1.  **Bending the arm (left side of the image):** The biceps muscle (orange) contracts, and the triceps muscle (blue) relaxes.\n2.  **Straightening the arm (right side of the image):** The triceps muscle (blue) contracts, and the biceps muscle (orange) relaxes and extends.\n\nTherefore, when straightening a bent arm, the triceps contracts and the biceps relaxes.\n\n{{A}}",
+   "ct": 119,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "BIO_9d49a3cc": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "Based on the provided phylogenetic tree:\n\n1.  Locate the \"reptiles\" (সরীসৃপ) on the left branch of the vertebrate (মেরুদণ্ডী) lineage.\n2.  Observe the main stem of the vertebrates continuing upward from the reptiles.\n3.  The branch splits into two distinct paths above the reptiles: one leading to the birds (পাখি) and the other leading to the mammals (স্তন্যপায়ী).\n\nTherefore, the two advanced classes shown to have originated from the branches above the reptiles are Birds (Aves) and Mammals (Mammalia).\n\n{{D}}",
+   "ct": 128,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "BIO_9f49d7c0": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the anatomical path of urine excretion in the human body, after urine is collected in the collecting duct of the nephron, it flows into the renal pelvis, travels down the ureter to the urinary bladder for storage, and is finally expelled through the urethra.\n\n{{A}}",
+   "ct": 57,
+   "finish": "stop",
+   "secs": 4.1
+  },
+  "BIO_a0a36f77": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The image shows the structure of the Human Immunodeficiency Virus (HIV), which is the virus that causes AIDS. The acronym AIDS stands for Acquired Immune Deficiency Syndrome.\n\n{{C}}",
+   "ct": 37,
+   "finish": "stop",
+   "secs": 3.5
+  },
+  "BIO_a59bdc05": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the DNA base pairing rules are illustrated in the diagram on the left and summarized in the legend on the right.\n\n1.  The legend shows that **G** (Guanine) is represented by the color **red**.\n2.  The legend shows that **C** (Cytosine) is represented by the color **blue**.\n3.  In the DNA ladder diagram, every time a red block labeled 'G' appears, it is paired with a blue block labeled 'C'.\n\nTherefore, the blue-colored base paired opposite the red-colored base 'G' is Cytosine (C).\n\n{{A}}",
+   "ct": 135,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "BIO_a894f0d3": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the parasitic plant (Cuscuta/Swarnalata) uses a specialized organ to penetrate the host plant and absorb nutrients. In the cross-sectional diagram on the right, this organ is explicitly labeled as \"হস্টোরিয়াম\" (Haustorium).\n\n{{A}}",
+   "ct": 64,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "BIO_aab1970f": {
+   "pred": "D",
+   "method": "pattern(45)",
+   "raw": "To determine the correct answer, let's analyze the dental arrangement shown in the image for one jaw:\n\n1.  **Incisors (কর্তন দাঁত):** There are 4 incisors in the front.\n2.  **Canines (ছেদন দাঁত):** There is 1 canine on each side, totaling 2.\n3.  **Premolars (অগ্রপেষণ):** There are 2 premolars on each side, totaling 4.\n4.  **Molars (পেষণ দাঁত + আক্কেল দাঁত):** There are 2 molars (preshon) and 1 wisdom tooth (akkel) on each side, totaling 6 molars per jaw.\n\nAdding these up: 4 (incisors) + 2 (canines) + 4 (premolars) + 6 (molars) = 16 teeth in one jaw.\nSince there are two jaws (upper and lower), the total number of permanent teeth is 16 × 2 = 32.\n\nComparing this to the given options:\n(A) 16 teeth in each jaw, total 32 teeth",
+   "ct": 252,
+   "finish": "length",
+   "secs": 4.2
+  },
+  "BIO_af0df358": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided food pyramid image, the layer directly above the carbohydrate layer (শর্করা গ্রুপ) is labeled as the \"Vitamin and Mineral group\" (ভিটামিন ও খনিজ গ্রুপ), which includes vegetables and fruits. These food items are essential for providing the body with necessary vitamins, minerals, and dietary fiber, which are crucial for metabolism and disease prevention.\n\n{{B}}",
+   "ct": 78,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "BIO_b1df99ec": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the labels in the plant cell (left) point to the nuclear membrane and nucleolus using the term \"লুপ্তপ্রায়\" (luptapray), which translates to \"nearly vanished\" or \"disappearing.\" This indicates that during the pro-metaphase stage, these structures are in the process of disintegration.\n\nTherefore, the correct option is:\n\n{{C}}",
+   "ct": 82,
+   "finish": "stop",
+   "secs": 4.2
+  },
+  "BIO_b5618117": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image and biological classification:\n\n1.  **Metacentric** chromosomes have the centromere located exactly in the middle, resulting in two equal arms. During anaphase, these chromosomes appear as a **V shape**.\n2.  The image explicitly lists \"V আকৃতি\" (V shape) next to the icon representing a chromosome with a central centromere.\n\nTherefore, the chromosome with the centromere in the middle resembles a V shape.\n\n{{C}}",
+   "ct": 103,
+   "finish": "stop",
+   "secs": 4.4
+  },
+  "BIO_be22f59f": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "Guard cells are specialized plant cells that contain chloroplasts, which are the organelles responsible for photosynthesis (the process of producing food).\n\n{{D}}",
+   "ct": 29,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "BIO_bf76d95b": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the system responsible for excreting harmful nitrogenous waste products is the **Excretory system** (labeled as \"রেচনতন্ত্র\" in Bengali).\n\n{{C}}",
+   "ct": 40,
+   "finish": "stop",
+   "secs": 5.1
+  },
+  "BIO_c4888244": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, which illustrates the development of the female gametophyte (embryo sac) in angiosperms, the final stage shows the mature embryo sac.\n\nIn a typical mature embryo sac (Polygonum type), there are:\n*   3 antipodal cells at the chalazal end (3 nuclei).\n*   2 synergid cells and 1 egg cell at the micropylar end (3 nuclei).\n*   1 central cell containing 2 polar nuclei (which fuse to form a secondary nucleus).\n\nCounting these, there are 8 nuclei in total (3 + 3 + 2 = 8). The image shows the progression from a single nucleus through mitotic divisions to the final 8-nucleate stage.\n\n{{C}}",
+   "ct": 156,
+   "finish": "stop",
+   "secs": 3.7
+  },
+  "BIO_ca1f9d32": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The animal shown in the figure is a tiger, which is a heterotroph. Heterotrophs are organisms that cannot produce their own food through photosynthesis and must consume other organisms for energy.\n\nThe primary reason animals are heterotrophic is that they lack **plastids** (specifically chloroplasts), which are the organelles responsible for photosynthesis in plants and algae. Without plastids, the animal cannot convert light energy into chemical energy, necessitating a heterotrophic mode of nutrition.\n\n*   (A) Lacking a cell wall is a characteristic of animal cells, but it is not the reason for heterotrophy.\n*   (C) Animals have mitochondria to perform cellular respiration.\n*   (D) Animals are eukaryotes and possess a nucleus.\n\nTherefore, the correct answer is:\n\n{{B}}",
+   "ct": 161,
+   "finish": "stop",
+   "secs": 7.0
+  },
+  "BIO_d280433c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The provided image illustrates the microscopic structure of the lungs, specifically focusing on the bronchioles, alveoli, and the surrounding capillary network involved in gas exchange. While the image itself does not explicitly label the lobes of the lungs, it is a standard biological fact that the human right lung is divided into three lobes (superior, middle, and inferior) and the left lung is divided into two lobes (superior and inferior) to accommodate the space occupied by the heart.\n\nBased on standard anatomical knowledge:\n\n{{A}}",
+   "ct": 103,
+   "finish": "stop",
+   "secs": 3.8
+  },
+  "BIO_dd07dbc2": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the BMI categories are labeled in Bengali. The second category from the left, labeled \"সঠিক ওজন\" (which translates to \"correct weight\" or \"normal weight\"), corresponds to the BMI range of 18.5 - 24.9. In medical and health contexts, this range is considered the ideal indicator for a healthy, disease-free life.\n\n{{B}}",
+   "ct": 84,
+   "finish": "stop",
+   "secs": 4.0
+  },
+  "BIO_e59d9a4d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided images, Figure 2.01 (the plant cell) explicitly labels a \"কোষপ্রাচীর\" (cell wall), which provides structural support and a fixed shape. Figure 2.02 (the animal cell) lacks this structure, allowing for a more irregular shape.\n\n{{A}}",
+   "ct": 64,
+   "finish": "stop",
+   "secs": 6.2
+  },
+  "BIO_eaa6adac": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "To determine the trophic level of the snake in the given food chain 'Green plant -> Snail -> Frog -> Snake -> Peacock', we analyze the sequence:\n\n1.  **Green plant**: Producer (1st trophic level)\n2.  **Snail**: Primary consumer (2nd trophic level) - eats the producer.\n3.  **Frog**: Secondary consumer (3rd trophic level) - eats the primary consumer.\n4.  **Snake**: Tertiary consumer (4th trophic level) - eats the secondary consumer.\n5.  **Peacock**: Quaternary consumer (5th trophic level) - eats the tertiary consumer.\n\nIn this specific chain, the snake acts as the tertiary consumer.\n\n{{C}}",
+   "ct": 150,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "BIO_f75f8be1": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided chart, carbohydrates are classified into monosaccharides (single monomer), disaccharides (two monomers), and polysaccharides (many monomers). In the human digestive system, complex carbohydrates (disaccharides and polysaccharides) must be broken down into their simplest form—monosaccharides—to be absorbed. Among the options provided, glucose is the monosaccharide listed in the chart.\n\n{{C}}",
+   "ct": 78,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "CHEM_006caaed": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The image shows the \"Froth Flotation\" process (labeled in Bengali as \"তেল ফেনা ভাসমান প্রণালি\"). In this metallurgical process, pine oil or similar oils are used to make the ore particles hydrophobic (water-repellent). These oil-coated ore particles attach to air bubbles and float to the surface as a froth, allowing them to be separated from the gangue (impurities) that remains in the water.\n\nTherefore, the role of the oil is to help float the ore particles.\n\n{{B}}",
+   "ct": 109,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "CHEM_0305595f": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The symbol shown is the \"Harmful\" or \"Irritant\" hazard symbol (often represented by an \"X\" in a square or diamond). Under the older European classification system (which this symbol represents), it indicates substances that can cause irritation or have harmful effects.\n\n{{B}}",
+   "ct": 59,
+   "finish": "stop",
+   "secs": 3.3
+  },
+  "CHEM_06da92e5": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "In the formula $w = \\frac{SVM}{1000}$:\n*   $w$ is the mass of the solute in grams.\n*   $S$ is the molarity (concentration) of the solution.\n*   $V$ is the volume of the solution in milliliters (mL).\n*   $M$ is the molar mass of the solute.\n\nThe question asks for the value of $V$ to prepare 250 mL of a solution. By definition, $V$ represents the volume of the solution in mL. Therefore, for a 250 mL solution, $V = 250.0$.\n\n{{D}}",
+   "ct": 141,
+   "finish": "stop",
+   "secs": 2.2
+  },
+  "CHEM_09f79e26": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "When sodium hydroxide (NaOH), a base, is mixed with hydrochloric acid (HCl), an acid, they react to form water and a salt (sodium chloride). This type of chemical reaction is known as a neutralization reaction.\n\n{{A}}",
+   "ct": 48,
+   "finish": "stop",
+   "secs": 30.8
+  },
+  "CHEM_0bda6403": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The elements shown in the image (Lanthanum through Europium) belong to the **lanthanide series** of the periodic table. These elements are characterized by the filling of the 4f electron subshell.\n\nIn chemistry, the lanthanides typically exhibit a common oxidation state of +3, which corresponds to the loss of their two 6s electrons and one 5d or 4f electron. Consequently, they are generally considered to have **3** valence electrons available for bonding.\n\n{{B}}",
+   "ct": 105,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "CHEM_0cc950df": {
+   "pred": null,
+   "method": null,
+   "raw": "Based on the provided image, which illustrates a classic experiment to determine the conditions necessary for the rusting of iron, we can analyze the conclusions:\n\n1.  **The Experiment:**\n    *   **Tube 1 (Air + Anhydrous $CaCl_2$):** The iron nail is in dry air. No rusting occurs, showing that moisture is necessary.\n    *   **Tube 2 (Boiled water):** The iron nail is in water with no dissolved oxygen (boiled to remove air). No rusting occurs, showing that oxygen is necessary.\n    *   **Tube 3 (Boiled water + Oil layer + Air):** The oil prevents oxygen from dissolving in the water. No rusting occurs, confirming oxygen is required.\n    *   **Tube 4 (Oxygen + Water):** The iron nail is in contact with both oxygen and water. Rusting occurs.\n\n2.  **Evaluating the statements:**\n    *   **(i) Oxygen is essential for rusting:** This is correct, as shown by the lack of rust in the absence of oxygen.\n    *   **(ii) Salt acts as a catalyst:** The provided image does not contain any salt or mention salt in the experimental setup. Therefore",
+   "ct": 252,
+   "finish": "length",
+   "secs": 3.5
+  },
+  "CHEM_11e9ec41": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the reaction chamber where $SO_2$ is converted to $SO_3$ (using a vanadium pentoxide catalyst) is labeled with a temperature of **450°C**.\n\n{{C}}",
+   "ct": 48,
+   "finish": "stop",
+   "secs": 7.7
+  },
+  "CHEM_14335d5a": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The text in the image, \"কোনো মৌলের আপেক্ষিক পারমাণবিক ভর হচ্ছে:\", translates to \"The relative atomic mass of an element is:\".\n\nThe formula provided is:\n(Mass of one atom of the element) / (1/12 of the mass of one carbon-12 atom)\n\nThis is the standard definition for relative atomic mass.\n\n{{B}}",
+   "ct": 82,
+   "finish": "stop",
+   "secs": 3.4
+  },
+  "CHEM_14c46ff5": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "To calculate the percentage yield, we use the formula provided in the image:\n\n$$\\text{Percentage Yield} = \\frac{\\text{Actual Yield}}{\\text{Theoretical Yield}} \\times 100$$\n\nGiven:\n*   Actual yield = 8 g\n*   Theoretical yield = 10 g\n\nCalculation:\n$$\\text{Percentage Yield} = \\frac{8}{10} \\times 100 = 0.8 \\times 100 = 80\\%$$\n\nLooking at the provided options, they represent the decimal form of the ratio (Actual Yield / Theoretical Yield):\n$8 / 10 = 0.8$\n\nTherefore, the correct option is (C).\n\n{{C}}",
+   "ct": 156,
+   "finish": "stop",
+   "secs": 3.0
+  },
+  "CHEM_18b9ca9e": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the label \"কার্বন ক্যাথোড\" (Carbon cathode) points to the lining of the container, which is described as \"গ্রাফাইটের আস্তরণ যুক্ত স্টিলের পাত্র\" (Steel container with graphite lining). In the Hall-Héroult process shown, the carbon lining of the pot acts as the cathode.\n\nTherefore, the correct option is:\n\n{{B}}",
+   "ct": 83,
+   "finish": "stop",
+   "secs": 3.6
+  },
+  "CHEM_19627669": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The formula shown in the image is $n = \\frac{w}{M}$, where:\n*   **$n$** represents the **number of moles**.\n*   **$w$** represents the given mass (weight) of the substance.\n*   **$M$** represents the molar mass of the substance.\n\nTherefore, this formula is used to determine the number of moles.\n\n{{B}}",
+   "ct": 87,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "CHEM_1c955992": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The reaction shown is the Wöhler synthesis, where ammonium cyanate ($\\text{NH}_4\\text{CNO}$), an inorganic compound, is heated to produce urea ($\\text{H}_2\\text{N-CO-NH}_2$), an organic compound. This experiment, performed by Friedrich Wöhler in 1828, is historically significant because it disproved the theory of \"vitalism,\" which held that organic compounds could only be produced by living organisms. It was the first time an organic compound was synthesized from inorganic precursors in a laboratory.\n\n{{A}}",
+   "ct": 121,
+   "finish": "stop",
+   "secs": 3.6
+  },
+  "CHEM_217df875": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Ammonia ($NH_3$) is a colorless gas. In the provided image, the gas collection tube is shown as empty, which is the standard way to represent a colorless gas in a laboratory setup diagram.\n\n{{B}}",
+   "ct": 46,
+   "finish": "stop",
+   "secs": 4.6
+  },
+  "CHEM_2da066cd": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "To find the grams of NaOH required, we use the formula provided in the image:\n\n$$w = \\frac{S \\times V \\times M}{1000}$$\n\nWhere:\n*   **S** = Molarity (0.5 M)\n*   **V** = Volume in mL (1 L = 1000 mL)\n*   **M** = Molar mass (40 g/mol)\n\nPlugging the values into the formula:\n$$w = \\frac{0.5 \\times 1000 \\times 40}{1000}$$\n\nThe 1000 in the numerator and denominator cancel out:\n$$w = 0.5 \\times 40$$\n$$w = 20 \\text{ g}$$\n\nComparing this result to the given options:\n(A) 10 g\n(B) 20 g\n(C) 30 g\n(D) 40 g\n\nThe correct answer is **20 g**.\n\n{{B}}",
+   "ct": 226,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "CHEM_322f21ac": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The image shows Group 16 of the periodic table (the chalcogens), starting with Oxygen (atomic number 8).\n\nTo find the number of valence electrons for Oxygen:\n1. The atomic number is 8.\n2. The electron configuration is $1s^2 2s^2 2p^4$.\n3. The valence shell is the second shell ($n=2$), which contains $2 + 4 = 6$ electrons.\n\nElements in the same group of the periodic table have the same number of valence electrons. Therefore, all elements in this group have 6 valence electrons.\n\n{{B}}",
+   "ct": 132,
+   "finish": "stop",
+   "secs": 3.7
+  },
+  "CHEM_33f182f5": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "According to Bohr's model, energy levels closer to the nucleus have lower energy. As shown in the image, the $n=1$ level is closer to the nucleus than the $n=2$ level. Therefore, an electron has less energy in the $n=1$ level.\n\n{{A}}",
+   "ct": 64,
+   "finish": "stop",
+   "secs": 5.9
+  },
+  "CHEM_356a178a": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The image shows a classic chemistry experiment demonstrating the diffusion of gases. In this setup, cotton plugs soaked in hydrochloric acid (HCl) and ammonium hydroxide ($NH_4OH$) are placed at opposite ends of a glass tube. The vapors of these substances diffuse through the air in the tube and react when they meet to form a white ring of solid ammonium chloride ($NH_4Cl$).\n\nSince the experiment involves the movement and mixing of gaseous particles, it is an example of the diffusion of gases.\n\n{{C}}",
+   "ct": 104,
+   "finish": "stop",
+   "secs": 4.0
+  },
+  "CHEM_45fccc0c": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the isotope is sodium-23 ($^{23}_{11}\\text{Na}$).\n\n*   The **mass number (A)**, which is the total number of protons and neutrons, is **23**.\n*   The **atomic number (Z)**, which is the number of protons, is **11**.\n\nTo find the neutron number (N), you subtract the atomic number from the mass number:\nN = A - Z\nN = 23 - 11 = 12\n\nTherefore, the neutron number is 12.0.\n\n{{B}}",
+   "ct": 130,
+   "finish": "stop",
+   "secs": 3.4
+  },
+  "CHEM_478e6ee5": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the image provided, the process is labeled as \"চৌম্বকীয় পৃথকীকরণ\" (Magnetic Separation). The diagram shows a conveyor belt system where a magnetic roller is used to separate magnetic materials from non-magnetic materials. Therefore, a magnet is used in this process.\n\n{{B}}",
+   "ct": 61,
+   "finish": "stop",
+   "secs": 3.3
+  },
+  "CHEM_483a4d8c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided table, for the element Chromium (Cr) with atomic number 24, the electron distribution in the shells is:\n- K shell: 2\n- L shell: 8\n- M shell: 13\n- N shell: 1\n\nThis corresponds to 13 electrons in the M shell and 1 electron in the N shell.\n\n{{A}}",
+   "ct": 82,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "CHEM_48e13b39": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on historical knowledge regarding the elements shown in the image (Copper, Silver, and Gold), all three have been used extensively for making coins since ancient times.\n\n{{C}}",
+   "ct": 36,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "CHEM_50fff27c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "In a blast furnace, coke serves two primary purposes:\n1. **Fuel:** It burns in the hot air blast to produce heat, which is necessary to maintain the high temperatures required for the smelting process.\n2. **Reducing Agent:** It reacts to form carbon monoxide, which reduces the iron ore (iron oxides) into metallic iron.\n\nTherefore, the correct role of coke is as both a fuel and a reducing agent.\n\n{{A}}",
+   "ct": 91,
+   "finish": "stop",
+   "secs": 5.5
+  },
+  "CHEM_51330e0a": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the table provided:\n\n*   The bond energy of **C=C** is **615 kJ/mol**.\n*   The bond energy of **C-C** is **344 kJ/mol**.\n\nTo find the difference:\n615 kJ/mol - 344 kJ/mol = 271 kJ/mol.\n\nComparing this result to the given options:\n(A) 271 kJ/mol\n(B) 344 kJ/mol\n(C) 615 kJ/mol\n(D) 96 kJ/mol\n\nThe correct option is (A).\n\n{{A}}",
+   "ct": 142,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "CHEM_52ea37c7": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the anode is represented by the positive (+) electrode. The arrow pointing away from the positive electrode indicates the production of \"ক্লোরিন গ্যাস\" (Chlorine gas).\n\n{{B}}",
+   "ct": 43,
+   "finish": "stop",
+   "secs": 3.5
+  },
+  "CHEM_5a8f13a3": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "To find the value of $n$, we use the formula provided in the image:\n\n$$n = \\frac{\\text{Molecular mass of the compound}}{\\text{Mass of the empirical formula}}$$\n\nGiven:\n*   Molecular mass of the compound = 34\n*   Mass of the empirical formula (HO) = 17\n\nPlugging these values into the formula:\n$$n = \\frac{34}{17}$$\n$$n = 2.0$$\n\nComparing this result to the given options:\n(A) 1.0\n(B) 2.0\n(C) 3.0\n(D) 4.0\n\nThe correct option is (B).\n\n{{B}}",
+   "ct": 154,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "CHEM_62cc9bc6": {
+   "pred": "A",
+   "method": "pattern(45)",
+   "raw": "To find the percentage composition of Na in NaOH, we use the formula provided in the image:\n\n**Percentage composition = (Atomic mass of element × Number of atoms × 100) / Molecular mass of compound**\n\n1.  **Calculate the molecular mass of NaOH:**\n    Molecular mass = (Atomic mass of Na) + (Atomic mass of O) + (Atomic mass of H)\n    Molecular mass = 23 + 16 + 1 = 40\n\n2.  **Apply the formula for Na:**\n    *   Atomic mass of Na = 23\n    *   Number of atoms of Na in NaOH = 1\n    *   Molecular mass of NaOH = 40\n\n    Percentage of Na = (23 × 1 × 100) / 40\n    Percentage of Na = 2300 / 40\n    Percentage of Na = 57.5%\n\n3.  **Convert to decimal form (as presented in the options):**\n    57.5% = 57.5 / 100 = 0.575\n\nComparing this result to the given options:\n(",
+   "ct": 252,
+   "finish": "length",
+   "secs": 1.9
+  },
+  "CHEM_6ccf5827": {
+   "pred": null,
+   "method": null,
+   "raw": "To determine which element is reduced, we need to look at the oxidation states of the elements in the reaction:\n$\\text{Mg} + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{MgSO}_4 + \\text{H}_2$\n\n1.  **Magnesium (Mg):** On the left, it is an element, so its oxidation state is 0. On the right, in $\\text{MgSO}_4$, it is part of an ionic compound as $\\text{Mg}^{2+}$, so its oxidation state is +2. Since the oxidation state increased (0 to +2), Mg is **oxidized**.\n2.  **Hydrogen (H):** On the left, in $\\text{H}_2\\text{SO}_4$, hydrogen has an oxidation state of +1. On the right, in $\\text{H}_2$, it is an element, so its oxidation state is 0. Since the oxidation state decreased (+1 to 0), H is **reduced**.\n3.  **Sulfur (S) and Oxygen (O):** Their oxidation states remain the same on both sides (+6 for S and -2 for O).\n\nReduction",
+   "ct": 252,
+   "finish": "length",
+   "secs": 2.3
+  },
+  "CHEM_7424d0b1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "To prepare a concentrated solution (a solution with a high amount of solute relative to the solvent), you need to increase the amount of solute in the mixture.\n\n{{B}}",
+   "ct": 35,
+   "finish": "stop",
+   "secs": 7.2
+  },
+  "CHEM_7f46d08f": {
+   "pred": null,
+   "method": null,
+   "raw": "To find the relative atomic mass of element 'X', we use the weighted average of the masses of its isotopes based on their percentage abundance.\n\nThe formula for relative atomic mass is:\n$$\\text{Relative Atomic Mass} = \\frac{(\\text{Mass}_1 \\times \\text{Percentage}_1) + (\\text{Mass}_2 \\times \\text{Percentage}_2)}{100}$$\n\nFrom the table:\n- Isotope 1: Mass = 146, Percentage = 25%\n- Isotope 2: Mass = 154, Percentage = 75%\n\nCalculation:\n$$\\text{Relative Atomic Mass} = \\frac{(146 \\times 25) + (154 \\times 75)}{100}$$\n$$\\text{Relative Atomic Mass} = \\frac{3650 + 11550}{100}$$\n$$\\text{Relative Atomic Mass} = \\frac{15200}{100}$$\n$$\\text{Relative Atomic Mass} = 152.0$$\n\nComparing this result to the given options:\n(A) 148.0",
+   "ct": 252,
+   "finish": "length",
+   "secs": 4.3
+  },
+  "CHEM_846c9fec": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the text at the bottom reads \"চিত্র ২.০৬: ইউরিয়ার গলনাঙ্ক নির্ণয়\", which translates to \"Figure 2.06: Determination of melting point of urea\". Urea is a solid substance, and the experimental setup (heating a solid on a watch glass with a thermometer) is used to determine its melting point.\n\nTherefore, the correct option is:\n\n{{B}}",
+   "ct": 88,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "CHEM_86e0e8cb": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided table, the last row states: \"কিন্তু পার-অক্সাইডে অক্সিজেনের জারণ সংখ্যা -১ হয়\" (but in peroxides, the oxidation number of oxygen is -1) and lists $H_2O_2$ as an example of a peroxide with $O = -1$.\n\nTherefore, the oxidation number of O in $H_2O_2$ is -1.\n\n{{B}}",
+   "ct": 91,
+   "finish": "stop",
+   "secs": 4.6
+  },
+  "CHEM_8859235d": {
+   "pred": null,
+   "method": null,
+   "raw": "To determine the correct answer, let's analyze the chemical reaction provided:\n\n1.  **Identify the compounds:**\n    *   The starting material is propyne ($\\text{CH}_3\\text{-C}\\equiv\\text{CH}$).\n    *   When propyne reacts with $\\text{Br}_2$ (an addition reaction), it forms **X**, which is 1,2-dibromopropene ($\\text{CH}_3\\text{-CBr=CHBr}$).\n    *   When **X** reacts further with $\\text{Br}_2$, it forms **Y**, which is 1,1,2,2-tetrabromopropane ($\\text{CH}_3\\text{-CBr}_2\\text{-CHBr}_2$).\n\n2.  **Evaluate the statements for compound X (1,2-dibromopropene):**\n    *   **(i) Undergoes addition reaction:** Yes, because it contains a double bond ($\\text{C=C}$), it can undergo further addition reactions with $\\text{Br}_2$ to form Y.\n    *   **(ii) Is used in plastic manufacturing:** This statement is generally associated with simple",
+   "ct": 252,
+   "finish": "length",
+   "secs": 3.0
+  },
+  "CHEM_8afa4e56": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The chemical equation shows a chlorine atom (Cl) gaining an electron ($e^-$) to become a chloride ion ($\\text{Cl}^-$). \n\nIn chemistry, the gain of electrons is defined as **reduction**. This can be remembered by the mnemonic \"OIL RIG\" (Oxidation Is Loss, Reduction Is Gain).\n\n{{B}}",
+   "ct": 70,
+   "finish": "stop",
+   "secs": 3.9
+  },
+  "CHEM_8d0767e9": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The elements shown in the image are Beryllium (Be), Magnesium (Mg), Calcium (Ca), Strontium (Sr), Barium (Ba), and Radium (Ra). These elements constitute Group 2 of the periodic table, which are known as the alkaline earth metals.\n\n{{B}}",
+   "ct": 60,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "CHEM_94332ba2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, each hydrogen atom starts with one valence electron (represented by the dot next to each H). When they form an H₂ molecule, they share their electrons to form a covalent bond (represented by the two dots between the H atoms).\n\nIn a covalent bond, the atoms share electrons rather than one atom gaining electrons from the other. Therefore, neither hydrogen atom \"gains\" an electron in the sense of an ionic transfer; they simply share the pair. Since the question asks how many electrons each H atom gains, the answer is 0.\n\n{{A}}",
+   "ct": 119,
+   "finish": "stop",
+   "secs": 3.7
+  },
+  "CHEM_a20c4414": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the formula provided in the image:\n$$\\text{pH} = -\\log[\\text{H}^+]$$\n\nGiven that $\\text{pH} = 2$, we can substitute this into the equation:\n$$2 = -\\log[\\text{H}^+]$$\n\nMultiply both sides by $-1$:\n$$-2 = \\log[\\text{H}^+]$$\n\nTo solve for $[\\text{H}^+]$, rewrite the logarithmic equation in exponential form (using base 10):\n$$[\\text{H}^+] = 10^{-2} \\text{ M}$$\n\nComparing this result to the given options:\n(A) $10^{-1} \\text{ M}$\n(B) $10^{-2} \\text{ M}$\n(C) $10^{-3} \\text{ M}$\n(D) $10^{-4} \\text{ M}$\n\nThe correct option is (B).\n\n{{B}}",
+   "ct": 209,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "CHEM_ad691ad1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided table, for the energy level $n = 3$, the subshells are $3s$, $3p$, and $3d$. The number of electrons in these subshells are 2, 6, and 10, respectively.\n\nThe total number of electrons is calculated as:\n$2 + 6 + 10 = 18$\n\nThis corresponds to option (B).\n\n{{B}}",
+   "ct": 92,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "CHEM_bfec3331": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the formula for the change in enthalpy ($\\Delta H$) is:\n$\\Delta H = \\text{Total internal energy of products } (H_2) - \\text{Total internal energy of reactants } (H_1)$\n\nIf $\\Delta H$ is negative, it means that $H_2 < H_1$. This indicates that the products have less energy than the reactants, meaning energy has been released into the surroundings. A reaction that releases energy is known as an exothermic reaction.\n\n{{B}}",
+   "ct": 111,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "CHEM_ca10df22": {
+   "pred": null,
+   "method": null,
+   "raw": "Based on the provided image:\n\n*   The first box shows a **solid**, which maintains its own shape and does not take the shape of the container.\n*   The second box shows a **liquid**, which takes the shape of the bottom of the container.\n*   The third box shows a **gas**, which expands to fill the entire volume and shape of the container.\n\nBoth liquids and gases take the shape of the container they are in. However, looking at the options provided, if the question implies which states *can* take the shape of a container, both (B) and (C) are correct. Given the standard format of such questions, if only one answer is expected and considering the gas fills the *entire* container while the liquid only fills the bottom, both are technically correct. However, since the question asks \"In which state...\", and both liquid and gas exhibit this property, if the intended answer must be a single choice, there may be an ambiguity. \n\nRe-evaluating the options:\n(A) Solid - Incorrect\n(B) Liquid - Correct\n(C) Gaseous - Correct\n(D) Solid and gaseous - Incorrect (Solid does not)\n\nSince both (B",
+   "ct": 252,
+   "finish": "length",
+   "secs": 2.8
+  },
+  "CHEM_cc953d2c": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, which shows sodium chloride (NaCl) dissociating into sodium ions ($Na^+$) and chloride ions ($Cl^-$) in an aqueous solution to conduct electricity, the correct explanation is that it is an ionic compound that dissociates into ions.\n\n{{B}}",
+   "ct": 58,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "CHEM_ce1f3d94": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the chemical equation provided in the image, $\\text{CuSO}_4 + 5\\text{H}_2\\text{O} \\rightarrow \\text{CuSO}_4 \\cdot 5\\text{H}_2\\text{O}$, the $5\\text{H}_2\\text{O}$ represents five molecules of water that are chemically bonded within the crystal structure of the copper sulfate. This is known as water of crystallization.\n\n{{C}}",
+   "ct": 99,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "CHEM_d993e3c1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The reaction shown in the image is:\n$^2_1\\text{H} + ^3_1\\text{H} \\rightarrow ^4_2\\text{He} + ^1_0\\text{n} + \\text{energy}$\n\nIn this reaction, two light atomic nuclei (deuterium and tritium) combine to form a heavier nucleus (helium) and release a neutron along with a large amount of energy. This process is known as **nuclear fusion**.\n\n{{B}}",
+   "ct": 105,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "CHEM_e9d808cc": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the crude petroleum (অপরিশোধিত পেট্রোলিয়াম) is shown entering a vessel labeled \"চুল্লি\" (furnace) before it enters the fractional distillation tower. Therefore, it is heated in the furnace.\n\n{{A}}",
+   "ct": 55,
+   "finish": "stop",
+   "secs": 13.1
+  },
+  "CHEM_ea3a9b72": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the information provided in the image, the temperature required for the reaction is listed as 450°C–550°C.\n\n{{C}}",
+   "ct": 35,
+   "finish": "stop",
+   "secs": 36.3
+  },
+  "CHEM_f05f40b6": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the reaction shows $n$ molecules of ethylene ($\\text{CH}_2=\\text{CH}_2$), which are monomers, combining under high temperature and pressure to form a long chain of polyethylene ($-\\text{CH}_2-\\text{CH}_2-_n$), which is a polymer. This process is known as polymerization.\n\nTherefore, the correct description is that numerous monomers combine to form a polymer.\n\n{{A}}",
+   "ct": 93,
+   "finish": "stop",
+   "secs": 2.9
+  },
+  "CHEM_f555ebe2": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the number 24 represents the atomic number (number of protons), and the number 52 represents the mass number of Chromium.\n\n{{B}}",
+   "ct": 37,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "CHEM_fc711770": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The elements shown in the image are Fluorine (F), Chlorine (Cl), Bromine (Br), Iodine (I), Astatine (At), and Tennessine (Ts). These elements are collectively known as the halogens, which are located in Group 17 of the periodic table.\n\n{{C}}",
+   "ct": 65,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "PHYS_0053e4ac": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The concept of connecting cells in series and parallel to obtain different voltages is a fundamental topic in the study of electric circuits, which falls under the chapter of **Current Electricity**.\n\n{{A}}",
+   "ct": 38,
+   "finish": "stop",
+   "secs": 2.1
+  },
+  "PHYS_04c29525": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The image shows a classic physics experiment demonstrating that sound requires a medium to travel. An electric bell is placed inside a glass jar connected to a vacuum pump. As the air is removed from the jar, the sound of the bell becomes fainter and eventually disappears, even though the bell is still physically ringing. This happens because sound waves are mechanical waves that need particles (like air molecules) to vibrate and transmit energy. In a vacuum, there are no particles to carry the sound.\n\nTherefore, the correct answer is:\n\n{{A}}",
+   "ct": 108,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "PHYS_04eb32aa": {
+   "pred": null,
+   "method": null,
+   "raw": "To find the dimension of power ($P$) from the formula $P = \\frac{W}{t}$:\n\n1.  **Identify the dimensions of the components:**\n    *   $W$ represents Work (or Energy). The dimension of Work is Force $\\times$ Displacement. Since Force is $[MLT^{-2}]$ and Displacement is $[L]$, the dimension of Work is $[MLT^{-2}] \\times [L] = [ML^2T^{-2}]$.\n    *   $t$ represents time. The dimension of time is $[T]$.\n\n2.  **Calculate the dimension of Power:**\n    *   $P = \\frac{[ML^2T^{-2}]}{[T]}$\n    *   $P = [ML^2T^{-2} \\times T^{-1}]$\n    *   $P = [ML^2T^{-3}]$\n\nComparing this result to the given options:\n(A) $[ML^2T^{-3}]$\n(B) $[MLT^{-2}]$\n(C) $[ML^2T^{-2}]$\n(D) $[ML^{-1}T^{-2}]$\n\nThe correct dimension is $[ML^2T^{-3",
+   "ct": 252,
+   "finish": "length",
+   "secs": 3.1
+  },
+  "PHYS_0f23091b": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided circuit diagram, the values of the resistors are explicitly labeled next to their respective symbols:\n\n*   The resistor $R_1$ is labeled as **$3\\ \\Omega$**.\n*   The resistor $R_2$ is labeled as **$6\\ \\Omega$**.\n\nComparing these values to the given options:\n(A) $R_1 = 3\\ \\Omega$ and $R_2 = 6\\ \\Omega$\n(B) $R_1 = 2\\ \\Omega$ and $R_2 = 4\\ \\Omega$\n(C) $R_1 = 5\\ \\Omega$ and $R_2 = 10\\ \\Omega$\n(D) All resistors are equal.\n\nThe values match option (A).\n\n{{A}}",
+   "ct": 175,
+   "finish": "stop",
+   "secs": 6.0
+  },
+  "PHYS_1e580e68": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, there is a label indicating the distance between the sound source (S) and the wall. The arrow points from the wall to the sound source with the text \"18 m\" written below it. This directly indicates that the distance from the sound source to the wall is 18 meters.\n\n{{A}}",
+   "ct": 69,
+   "finish": "stop",
+   "secs": 2.3
+  },
+  "PHYS_22b920d8": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "In a velocity-time graph, the acceleration is represented by the slope of the line.\n\n*   **Part B** of the graph is a horizontal line, meaning the velocity is constant over time.\n*   Since the velocity is not changing, the slope of the line is zero.\n*   Therefore, the acceleration is zero.\n\n{{C}}",
+   "ct": 73,
+   "finish": "stop",
+   "secs": 5.2
+  },
+  "PHYS_22f115e0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided table, the row labeled \"পানি\" (water) shows a density of 1.00 gm/cc (which is equivalent to g/cm³).\n\n{{C}}",
+   "ct": 41,
+   "finish": "stop",
+   "secs": 5.0
+  },
+  "PHYS_36bd03d5": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The equation shown is $R = \\rho \\frac{L}{A}$, which is the standard formula for the electrical resistance ($R$) of a conductor. In this context:\n*   $R$ is the resistance.\n*   $\\rho$ (rho) is the **resistivity** of the material.\n*   $L$ is the length of the conductor.\n*   $A$ is the cross-sectional area.\n\nTherefore, the symbol 'ρ' indicates resistivity.\n\n{{A}}",
+   "ct": 106,
+   "finish": "stop",
+   "secs": 11.4
+  },
+  "PHYS_389293c6": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The image illustrates Boyle's Law, which states that for a fixed amount of gas at a constant temperature, the pressure and volume are inversely proportional. When pressure is increased (by adding a weight to the piston), the volume of the gas decreases.\n\n{{B}}",
+   "ct": 54,
+   "finish": "stop",
+   "secs": 6.2
+  },
+  "PHYS_3fb79454": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided graph, the y-axis is labeled with the Bengali word \"তাপমাত্রা\" (which translates to \"Temperature\") and includes the unit \"°C\" (degrees Celsius). Therefore, the y-axis indicates temperature.\n\n{{B}}",
+   "ct": 52,
+   "finish": "stop",
+   "secs": 7.5
+  },
+  "PHYS_440399d2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the formula for magnification is $m = \\frac{l'}{l}$. This corresponds to option (A).\n\n{{A}}",
+   "ct": 33,
+   "finish": "stop",
+   "secs": 4.3
+  },
+  "PHYS_578e2467": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the provided graph, the horizontal axis represents height (in km) and the vertical axis represents atmospheric pressure (in atm). As you move from left to right along the horizontal axis (increasing height), the curve on the graph moves downward, indicating that the atmospheric pressure is decreasing.\n\nTherefore, the correct conclusion is that if height increases, atmospheric pressure decreases.\n\n{{B}}",
+   "ct": 77,
+   "finish": "stop",
+   "secs": 5.1
+  },
+  "PHYS_5e45d5ad": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The image shows a mass attached to a spring undergoing vertical motion. The sequence from (0) to (9) depicts the mass moving from its equilibrium position, reaching its maximum displacement (amplitude $a$), returning through equilibrium, reaching the opposite maximum displacement, and returning again. This represents the various positions and velocities of a mass-spring system during a cycle of simple harmonic motion.\n\nTherefore, the phases represent states at different moments of a complete oscillation.\n\n{{A}}",
+   "ct": 95,
+   "finish": "stop",
+   "secs": 3.8
+  },
+  "PHYS_610cd018": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided table, the row labeled \"গ্রাফাইট\" (Graphite) corresponds to a resistivity value of $2.50 \\times 10^{-6} \\ \\Omega \\text{ m}$.\n\nComparing this to the given options:\n(A) $2.50 \\times 10^{-6} \\ \\Omega \\text{ m}$\n(B) $1.59 \\times 10^{-8} \\ \\Omega \\text{ m}$\n(C) $1.00 \\times 10^{12} \\ \\Omega \\text{ m}$\n(D) $1.30 \\times 10^{16} \\ \\Omega \\text{ m}$\n\nThe correct option is (A).\n\n{{A}}",
+   "ct": 166,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "PHYS_64eb1d83": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, figure (a) shows a battery connected to a ground reference. The long line of the battery symbol is connected to the terminal, and the short line is connected to the ground. The label \"+1.5 V\" is explicitly written next to the terminal in figure (a).\n\n{{A}}",
+   "ct": 66,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "PHYS_713969ca": {
+   "pred": null,
+   "method": null,
+   "raw": "To determine the frequency of the wave, we must first analyze the information provided in the graph.\n\n1.  **Analyze the graph:** The horizontal axis represents distance (in meters). The graph shows a wave pattern where one full cycle (wavelength, $\\lambda$) spans from 0 to 2 meters (or from 2 to 4 meters). Therefore, the wavelength $\\lambda = 2$ meters.\n2.  **Evaluate the question:** The question asks for the frequency ($f$). However, the graph provided is a **displacement vs. distance** graph (a snapshot of the wave in space), not a **displacement vs. time** graph.\n3.  **Identify missing information:** To calculate frequency ($f$), we typically need the wave speed ($v$) using the formula $v = f\\lambda$ or the period ($T$) using $f = 1/T$. Since the graph does not provide time information or wave speed, we must look at the context of the provided options.\n4.  **Re-evaluating the context:** In many textbook problems of this type, if the graph is intended to represent a wave where the horizontal axis is treated as time (seconds) rather than distance (meters),",
+   "ct": 252,
+   "finish": "length",
+   "secs": 3.3
+  },
+  "PHYS_758565d3": {
+   "pred": null,
+   "method": null,
+   "raw": "To find the distance covered by the object during the time interval 0–10 s from a velocity-time graph, we calculate the area under the curve for that interval.\n\n1.  **Identify the shape:** The graph shows a triangle with a base along the time axis from 0 to 10 s and a height along the velocity axis from 0 to 200 m/s.\n2.  **Calculate the area:** The area of a triangle is given by the formula:\n    $$\\text{Area} = \\frac{1}{2} \\times \\text{base} \\times \\text{height}$$\n3.  **Substitute the values:**\n    $$\\text{Area} = \\frac{1}{2} \\times 10\\text{ s} \\times 200\\text{ m/s}$$\n    $$\\text{Area} = 5 \\times 200 = 1000\\text{ m}$$\n\nThis calculation is also supported by the position-time graph on the right, which shows that at $t = 10\\text{ s}$, the position is $1.0\\text{ km}$, which is",
+   "ct": 252,
+   "finish": "length",
+   "secs": 3.5
+  },
+  "PHYS_770a6b25": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "To determine what the horizontal axis represents, we look at the label below the x-axis in the provided image.\n\n1.  The label on the horizontal axis is written in Bengali as \"গভীরতা (km)\".\n2.  \"গভীরতা\" translates to \"Depth\" in English, and the unit \"(km)\" stands for kilometers, which is a unit of distance/depth.\n3.  The vertical axis is labeled \"পানির চাপ (atm)\", which translates to \"Water pressure (atm)\".\n\nTherefore, the horizontal axis represents depth.\n\n{{B}}",
+   "ct": 119,
+   "finish": "stop",
+   "secs": 4.2
+  },
+  "PHYS_7a000a89": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the relationship between wave velocity ($v$), frequency ($f$), and wavelength ($\\lambda$) is given by the equation $v = f\\lambda$.\n\nComparing this to the given options:\n(A) $v=f\\lambda$\n(B) $v=\\lambda/f$\n(C) $v=f/\\lambda$\n(D) $v=f+\\lambda$\n\nThe correct option is (A).\n\n{{A}}",
+   "ct": 99,
+   "finish": "stop",
+   "secs": 3.9
+  },
+  "PHYS_8c0cc89b": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the formula $P = \\frac{F}{A}$, pressure ($P$) is inversely proportional to the area ($A$) when the force ($F$) is constant. This means that as the area decreases, the pressure increases. Therefore, the pressure will be the highest when the force is applied on the smallest area.\n\n{{B}}",
+   "ct": 70,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "PHYS_914cc433": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The formation of multiple images when an object is placed between two parallel mirrors is due to the light reflecting back and forth between the two surfaces. Each time the light reflects off a mirror, it creates a new image of the object. This process is known as **repeated reflection** (or multiple reflections).\n\nTherefore, the correct option is:\n\n{{B}}",
+   "ct": 72,
+   "finish": "stop",
+   "secs": 2.6
+  },
+  "PHYS_968bda3d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The formula shown in the image is $f_s = \\mu_s N$. \n\nIn physics, this is the standard equation for the maximum force of **static friction**, where:\n*   $f_s$ represents the force of static friction.\n*   $\\mu_s$ represents the coefficient of static friction.\n*   $N$ represents the normal force.\n\nTherefore, the correct option is:\n\n{{A}}",
+   "ct": 92,
+   "finish": "stop",
+   "secs": 1.8
+  },
+  "PHYS_9a270c10": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the ideal gas law equation provided in the image, $PV = nRT$:\n\n*   **$P$** is pressure\n*   **$V$** is volume\n*   **$n$** is the number of moles (which is constant if the mass of the gas remains constant)\n*   **$R$** is the universal gas constant\n*   **$T$** is temperature (which is stated to remain constant)\n\nSince $n$, $R$, and $T$ are all constant, the product $nRT$ is constant. Therefore, $PV$ must also be constant. This relationship is known as Boyle's Law.\n\n{{A}}",
+   "ct": 144,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "PHYS_a052e9cd": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the symbol used to indicate the wavelength of the sound waves is λ. This corresponds to option (A).\n\n{{A}}",
+   "ct": 31,
+   "finish": "stop",
+   "secs": 3.6
+  },
+  "PHYS_a8e3ee11": {
+   "pred": null,
+   "method": null,
+   "raw": "To find the kinetic energy of the object after 20 seconds, we follow these steps:\n\n1.  **Calculate the acceleration:**\n    Using Newton's second law, $F = ma$:\n    $10\\text{ N} = 10\\text{ kg} \\times a$\n    $a = 1\\text{ m/s}^2$\n\n2.  **Calculate the velocity after 10 seconds:**\n    The force is applied for 10 seconds. Since the object starts from rest ($u = 0$):\n    $v = u + at$\n    $v = 0 + (1\\text{ m/s}^2 \\times 10\\text{ s}) = 10\\text{ m/s}$\n\n3.  **Determine the velocity after 20 seconds:**\n    The force is only applied for the first 10 seconds. After 10 seconds, the force is removed, so the acceleration becomes 0. The object will continue to move at a constant velocity of $10\\text{ m/s}$ for the remaining 10 seconds.\n    Therefore, at $t =",
+   "ct": 252,
+   "finish": "length",
+   "secs": 3.0
+  },
+  "PHYS_b19380b6": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "In a fluid at rest, the pressure at a certain depth $h$ is given by the formula $P = \\rho gh$, where $\\rho$ is the density of the fluid, $g$ is the acceleration due to gravity, and $h$ is the depth from the surface.\n\nLooking at the provided image:\n1. The upper surface of the object is at a depth $h_1$. Therefore, the pressure on the upper surface is $P_1 = \\rho gh_1$.\n2. The lower surface of the object is at a depth $h_2$. Therefore, the pressure on the lower surface is $P_2 = \\rho gh_2$.\n\nSince the lower surface is deeper than the upper surface ($h_2 > h_1$), it follows that $P_2 > P_1$. This difference in pressure is what creates the buoyant force acting on the submerged object.\n\n{{C}}",
+   "ct": 194,
+   "finish": "stop",
+   "secs": 7.8
+  },
+  "PHYS_c3a9a44e": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "Based on the principles of physics regarding liquid-in-glass thermometers, when the thermometer is first heated, the glass bulb expands before the liquid (mercury) inside has a chance to expand. This causes the liquid level to drop momentarily before it begins to rise due to the liquid's own expansion.\n\nIn diagrams illustrating this phenomenon, the point where the liquid level dips is attributed to the expansion of the container (the glass bulb).\n\n{{B}}",
+   "ct": 92,
+   "finish": "stop",
+   "secs": 2.8
+  },
+  "PHYS_c54908b6": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The image illustrates the law of reflection, which states that when a light ray strikes a surface, the angle of incidence (\\(\\theta_i\\)) is equal to the angle of reflection (\\(\\theta_r\\)). Both angles are measured relative to the normal (the vertical line labeled \"অভিলম্ব\").\n\nAccording to the law of reflection:\n\\(\\theta_i = \\theta_r\\)\n\nTherefore, the correct relationship is:\n\n{{C}}",
+   "ct": 94,
+   "finish": "stop",
+   "secs": 5.1
+  },
+  "PHYS_c588b606": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the formula $\\sigma = \\frac{1}{\\rho}$ shows that conductivity ($\\sigma$) is inversely proportional to resistivity ($\\rho$). \n\nConductive materials like silver or copper have extremely low resistivity, which, according to this formula, results in a very high conductivity. Conversely, insulators have extremely high resistivity, resulting in very low conductivity. Therefore, the conductivity of pure conductive materials is much higher than that of ordinary insulators.\n\n{{A}}",
+   "ct": 95,
+   "finish": "stop",
+   "secs": 4.5
+  },
+  "PHYS_ed77ebc0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, which explicitly states the relationship $\\gamma = 3\\alpha$, the correct option is:\n\n{{C}}",
+   "ct": 28,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "BIO_69fe7738": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the F2 generation is produced by the self-pollination of the F1 hybrid (Tt). When crossing Tt × Tt, the resulting genotypes are:\n\n1.  **TT** (Homozygous dominant)\n2.  **Tt** (Heterozygous)\n3.  **tt** (Homozygous recessive)\n\nAs shown at the bottom of the diagram, there are three distinct genetic combinations (genotypes) present in the offspring.\n\n{{C}}",
+   "ct": 105,
+   "finish": "stop",
+   "secs": 3.9
+  },
+  "BIO_728dadfd": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "Based on the provided image, the step labeled \"Ga\" (which corresponds to the bottom-right image labeled \"নিলয়ের সিস্টোল\" or Ventricular Systole) shows the contraction of the ventricles. During this phase, blood is pumped out of the heart into the two main arteries: the aorta (which carries oxygenated blood to the body) and the pulmonary artery (which carries deoxygenated blood to the lungs).\n\nTherefore, the correct option is (A).\n\n{{A}}",
+   "ct": 101,
+   "finish": "stop",
+   "secs": 3.0
+  },
+  "CHEM_5809d80d": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The formula $n = \\frac{V}{22.4}$ is used to calculate the number of moles ($n$) of a gas by dividing its volume ($V$, in liters) by the molar volume of an ideal gas at Standard Temperature and Pressure (STP). By definition, one mole of an ideal gas occupies 22.4 liters at STP, which is defined as 0°C (273.15 K) and 1 atm of pressure.\n\nTherefore, the correct condition is STP.\n\n{{B}}",
+   "ct": 112,
+   "finish": "stop",
+   "secs": 2.1
+  },
+  "CHEM_6a5d6bb9": {
+   "pred": null,
+   "method": null,
+   "raw": "To calculate the total bond energy of the products for the reaction $\\text{CH}_4 + \\text{Cl}_2 \\rightarrow \\text{CH}_3\\text{Cl} + \\text{HCl}$, we identify the bonds present in the product molecules:\n\n**1. Identify the bonds in the products:**\n*   **$\\text{CH}_3\\text{Cl}$:** Contains 3 C–H bonds and 1 C–Cl bond.\n*   **$\\text{HCl}$:** Contains 1 H–Cl bond.\n\n**2. Use standard bond energy values (typical values used in chemistry problems):**\n*   C–H bond energy $\\approx 414 \\text{ kJ/mol}$\n*   C–Cl bond energy $\\approx 326 \\text{ kJ/mol}$\n*   H–Cl bond energy $\\approx 431 \\text{ kJ/mol}$\n\n**3. Calculate the total bond energy ($B_2$):**\n*   Energy of $\\text{CH}_3\\text{Cl} = (3 \\times 414) + 326 = 1242 + 32",
+   "ct": 252,
+   "finish": "length",
+   "secs": 2.7
+  },
+  "CHEM_dab90c00": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The formula shown is $h\\nu = \\frac{hc}{\\lambda}$. \n\nIn this equation:\n*   $h$ is Planck's constant.\n*   $\\nu$ (nu) represents **frequency**.\n*   $c$ is the speed of light.\n*   $\\lambda$ (lambda) represents **wavelength**.\n\nThe equation is derived from the relationship $c = \\lambda\\nu$, which shows the inverse relationship between frequency and wavelength. Therefore, the formula establishes a relationship between frequency and wavelength.\n\n{{B}}",
+   "ct": 114,
+   "finish": "stop",
+   "secs": 4.8
+  },
+  "CHEM_df74a6c0": {
+   "pred": null,
+   "method": null,
+   "raw": "To determine the balanced chemical equation for the reaction between magnesium (Mg) and oxygen (O₂), we look at the stoichiometry of the reaction.\n\n1.  **Identify the reactants and products:** Magnesium reacts with oxygen to form magnesium oxide (MgO).\n2.  **Balance the atoms:**\n    *   On the left side, we have one Mg atom and two O atoms (in O₂).\n    *   On the right side, the product is MgO, which contains one Mg atom and one O atom.\n    *   To balance the oxygen atoms, we need two MgO molecules: **Mg + O₂ → 2MgO**.\n    *   Now, to balance the magnesium atoms, we need two Mg atoms on the left: **2Mg + O₂ → 2MgO**.\n\nChecking the options:\n(A) Mg + O₂ → MgO (Unbalanced)\n(B) 2Mg + O₂ → 2MgO (Balanced)\n(C) Mg + 2O₂ → MgO₂ (Incorrect formula/unbalanced)\n(D) 2Mg + 2O₂ → 2MgO (Unbalanced)\n\nThe balanced equation is 2Mg + O₂",
+   "ct": 252,
+   "finish": "length",
+   "secs": 4.0
+  }
+ }
+}

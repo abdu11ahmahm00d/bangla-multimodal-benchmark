@@ -1,0 +1,1101 @@
+{
+ "meta": {
+  "model": "lfm3-vl-2b",
+  "arm": "bn",
+  "base_url": "http://127.0.0.1:8085/v1",
+  "temperature": 0.0,
+  "max_tokens": 256,
+  "thinking": false,
+  "prompt_file": "prompts/bn_split.txt"
+ },
+ "items": {
+  "BGS_350b6fd1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BGS_a7fe4f76": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BGS_de095fb7": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "প্রশ্নের বিশ্লেষণ: ছবিতে দেওয়া তথ্য অনুযায়ী, বাগানের ব্যালেন্স ৮৫০ কি.মি. এবং সুর্যের প্রদর্শনা ৬.৫ কেপিটি কি.মি.। এটি মূলত শুক্রবারের সাথে সাদৃশ্যপূর্ণ গ্রহের সম্পর্কে নির্দেশ করে।\n\nউত্তর: শুক্রবারের সাথে সাদৃশ্যপূর্ণ গ্রহ হলো শুক্র।\n\nআমার উত্তর সংশ্লিষ্ট অক্ষরসহ ডাবল কোঁকড়া বন্ধনীতে লিখি: {{B}}",
+   "ct": 194,
+   "finish": "stop",
+   "secs": 2.7
+  },
+  "BIO_0554c672": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_063c0779": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_066a2b17": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "BIO_09eaa46d": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "BIO_0a23e1ba": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_0dc9ed0b": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_0ed3fe13": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_0fe596e1": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "BIO_17867832": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_18fa1b33": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_20c2c908": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_233153d0": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "BIO_244d2b9f": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_25a5e8dc": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_3dbaf513": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_55d67a7e": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_55f40927": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_59001526": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_620bf839": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_658b9459": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "BIO_67ea30a1": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "BIO_68353e0b": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_69fe7738": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_728dadfd": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_78111d99": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_7982898c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_7aedbb64": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "BIO_82a58281": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_8a5ebe56": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_8c5beef0": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "BIO_8dba8036": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_91925c7e": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_976b749a": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_9a404d86": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_9d49a3cc": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "BIO_9f49d7c0": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "BIO_a0a36f77": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_a59bdc05": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "BIO_a894f0d3": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_aab1970f": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_af0df358": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "BIO_b1df99ec": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "BIO_b5618117": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "BIO_be22f59f": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "BIO_bf76d95b": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 3.2
+  },
+  "BIO_c4888244": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "BIO_ca1f9d32": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.2
+  },
+  "BIO_d280433c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "BIO_dd07dbc2": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "BIO_e59d9a4d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.5
+  },
+  "BIO_eaa6adac": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "BIO_f75f8be1": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.9
+  },
+  "CHEM_006caaed": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.6
+  },
+  "CHEM_0305595f": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "CHEM_06da92e5": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "CHEM_09f79e26": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "CHEM_0bda6403": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_0cc950df": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "CHEM_11e9ec41": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "CHEM_14335d5a": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_14c46ff5": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_18b9ca9e": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "CHEM_19627669": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_1c955992": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_217df875": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The image shows an ammonia gas (NH₃) being passed into a test tube containing NH₄Cl + CaO. When ammonia reacts with ammonium chloride in the presence of calcium oxide, it forms white precipitate of ammonium carbonate (NH₄CO₃). Therefore, the color of the ammonia gas is white. \n\n{{A}}",
+   "ct": 72,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "CHEM_2da066cd": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_322f21ac": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_33f182f5": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "CHEM_356a178a": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "CHEM_45fccc0c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_478e6ee5": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "CHEM_483a4d8c": {
+   "pred": "C",
+   "method": "single-token",
+   "raw": "{{Cr}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.4
+  },
+  "CHEM_48e13b39": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_50fff27c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "CHEM_51330e0a": {
+   "pred": "C",
+   "method": "single-token",
+   "raw": "{{C=C}}",
+   "ct": 5,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "CHEM_52ea37c7": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "CHEM_5809d80d": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_5a8f13a3": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_62cc9bc6": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_6a5d6bb9": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_6ccf5827": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.3
+  },
+  "CHEM_7424d0b1": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_7f46d08f": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_846c9fec": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "This image is used to test the specific gravity of liquids. The apparatus shown is a hydrometer, which measures the density of a liquid by comparing its weight to a standard sample of known density. Therefore, the correct answer is (A) তরলের স্ফুটনাঙ্ক নির্ণয়।\n\n{{A}}",
+   "ct": 72,
+   "finish": "stop",
+   "secs": 2.0
+  },
+  "CHEM_86e0e8cb": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 2.4
+  },
+  "CHEM_8859235d": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_8afa4e56": {
+   "pred": null,
+   "method": null,
+   "raw": "প্রশমন",
+   "ct": 5,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "CHEM_8d0767e9": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "CHEM_94332ba2": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_a20c4414": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_ad691ad1": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "CHEM_bfec3331": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_ca10df22": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "CHEM_cc953d2c": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.7
+  },
+  "CHEM_ce1f3d94": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_d993e3c1": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_dab90c00": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "CHEM_df74a6c0": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.0
+  },
+  "CHEM_e9d808cc": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 1.1
+  },
+  "CHEM_ea3a9b72": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "CHEM_f05f40b6": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "CHEM_f555ebe2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The image shows the chemical symbol Cr and the atomic number 24. Therefore, the correct answer is (A) 24.\n{{A}}",
+   "ct": 30,
+   "finish": "stop",
+   "secs": 0.8
+  },
+  "CHEM_fc711770": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "PHYS_0053e4ac": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_04c29525": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "PHYS_04eb32aa": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_0f23091b": {
+   "pred": "D",
+   "method": "pattern(90)",
+   "raw": "{\"step-by-step explanation\": \"The circuit shows two resistors, R_1 and R_2, connected in parallel across a 2V source. In a parallel configuration, the voltage across each resistor is the same as the source voltage. Here, both R_1 and R_2 are connected directly across the 2V battery, so they must have the same voltage drop. The problem asks for the values of R_1 and R_2, but since they are in parallel, we can infer that they are equal in value if no other information is given about their individual resistances. Looking at the options provided, only option (D) states that all resistors are equal.\", \"final answer\": \"D\", \"end-of-thought: The key concept here is understanding how resistors in parallel behave with respect to voltage and current. Since both R_1 and R_2 are connected across the same voltage source, they must have the same voltage drop, which implies they are equal if no other information is given.\", \"note: The question seems to be asking for a specific numerical value of R_1 and R_2, but without additional information about their individual resistances, we can only conclude that they are equal in this configuration.\"",
+   "ct": 256,
+   "finish": "length",
+   "secs": 5.2
+  },
+  "PHYS_1e580e68": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_22b920d8": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_22f115e0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "PHYS_36bd03d5": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "PHYS_389293c6": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "PHYS_3fb79454": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "The y-axis represents temperature in degrees Celsius (°C), so the correct answer is (B).{{B}}",
+   "ct": 23,
+   "finish": "stop",
+   "secs": 1.7
+  },
+  "PHYS_440399d2": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "PHYS_578e2467": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "PHYS_5e45d5ad": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "PHYS_610cd018": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "PHYS_64eb1d83": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_713969ca": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_758565d3": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "PHYS_770a6b25": {
+   "pred": "D",
+   "method": "pattern(100)",
+   "raw": "{{D}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.9
+  },
+  "PHYS_7a000a89": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "The image shows a mathematical equation: v = fλ. This represents the relationship between wave velocity (v), frequency (f), and wavelength (λ). The correct formula is v = fλ, which corresponds to option (A). \n\n{{A}}",
+   "ct": 52,
+   "finish": "stop",
+   "secs": 1.3
+  },
+  "PHYS_8c0cc89b": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_914cc433": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "PHYS_968bda3d": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_9a270c10": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_a052e9cd": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "PHYS_a8e3ee11": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.4
+  },
+  "PHYS_b19380b6": {
+   "pred": "B",
+   "method": "pattern(100)",
+   "raw": "{{B}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "PHYS_c3a9a44e": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "The image shows a thermometer with two points labeled in Bengali. The upper point is labeled \"গ্রুবী বিন্দু\" (freezing point) and the lower point is labeled \"পম্মা\" (boiling point). The question asks what the B points indicate, with options related to natural expansion, liquid level dropping due to container expansion, boiling point, or stable temperature. Given that the image shows a thermometer with labels for freezing and boiling points, the correct answer is the boiling point of water, which corresponds to option (C). Therefore, the answer in the required format is: {{C}}.",
+   "ct": 131,
+   "finish": "stop",
+   "secs": 3.1
+  },
+  "PHYS_c54908b6": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.6
+  },
+  "PHYS_c588b606": {
+   "pred": "A",
+   "method": "pattern(100)",
+   "raw": "{{A}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  },
+  "PHYS_ed77ebc0": {
+   "pred": "C",
+   "method": "pattern(100)",
+   "raw": "{{C}}",
+   "ct": 4,
+   "finish": "stop",
+   "secs": 0.5
+  }
+ }
+}
