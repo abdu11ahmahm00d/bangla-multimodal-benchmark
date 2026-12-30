@@ -16,9 +16,13 @@ No commits, no pushes, no changes to existing result files or `master.json`.
   (frozen T-004 pilot, verified disjoint). Test accuracy 73.5% (147/200,
   95% CI [67.0, 79.5]), extraction 100%; paired vs qwen C_BN +0.00 points,
   CI [-8.0, +8.0] — a tie, not a win. 78 min wall clock, 5.18 GB peak VRAM,
-  29.9M trainable parameters, early stop after 2 epochs. Artifacts in
-  `kaggle/output/`, write-up in `eval/PROPOSED_MODEL.md` §9 and
-  `tasks/scheduled/T-012.md`.
+  29.9M trainable parameters, early stop after 2 epochs. Write-up in
+  `eval/PROPOSED_MODEL.md` §9 and `tasks/scheduled/T-012.md`; adapter published
+  public at `abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b` on Hugging Face,
+  with predictions/scores/metrics kept in `kaggle/output/` and `eval/`. Local
+  adapter and checkpoint copies were deleted after publishing (317 MB freed
+  together with the two built dataset payloads); both are recoverable by
+  `snapshot_download` or `kaggle kernels output`.
 
 Next: owner sign-off on the negative result, then it feeds the writing task.
 Board closure needs the T-012 issue (#11) moved to Done.

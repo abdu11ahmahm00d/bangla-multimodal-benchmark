@@ -108,3 +108,14 @@ Written to `/kaggle/working/`:
 - `qwen25vl3b_mcran_lora_scores.json` — scores
 - `metrics.json` — train/val sizes, accuracy, params, wall clock, peak VRAM
 - `checkpoint/` — resumable checkpoint
+
+After the 2026-12-31 run the local copies of `adapter_best/` and `checkpoint/`
+(125 MB each) and the 33 MB built payloads (`bangla_mcq_t012/`, `ds_upload/`)
+were deleted to free disk. Nothing is lost:
+
+- Adapter: public on Hugging Face, re-download with
+  `python -c "from huggingface_hub import snapshot_download as s; print(s('abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b'))"`,
+  or pull the run again with `kaggle kernels output amaggle/bangla-mcq-t012-qlora -p output`.
+- Dataset payloads: `python build_dataset.py --zip` (or without `--zip`).
+- Predictions, scores and `metrics.json` are kept locally, and copies are tracked
+  in `eval/qwen25vl3b_mcran_lora*.json`.

@@ -188,9 +188,14 @@ Bundle: `kaggle/` (builder, training script, metadata).
 2026-12-31 01:43 Dhaka. Wall clock 4,680 s (78 min), peak VRAM 5.18 GB,
 trainable parameters 29,933,568 of 2,063,958,016 (1.45%). Artifacts in
 `kaggle/output/`: `metrics.json`, `qwen25vl3b_mcran_lora.json`,
-`qwen25vl3b_mcran_lora_scores.json`, adapter, checkpoint. Tracked copies of the
+`qwen25vl3b_mcran_lora_scores.json`. Tracked copies of the
 three result files live in `eval/` (`qwen25vl3b_mcran_lora.json`,
-`qwen25vl3b_mcran_lora_scores.json`, `qwen25vl3b_mcran_lora_metrics.json`).
+`qwen25vl3b_mcran_lora_scores.json`, `qwen25vl3b_mcran_lora_metrics.json`). The
+adapter and checkpoint folders were deleted from disk once the adapter was
+published: it is public on Hugging Face (below) and the run can be re-pulled
+with `kaggle kernels output`, so 250 MB of local duplicates earned nothing.
+Only aggregate files were kept local, plus the per-item predictions, which must
+stay private.
 
 **Published.** The adapter is a public model repo on Hugging Face:
 [`abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b`](https://huggingface.co/abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b)
