@@ -1,31 +1,168 @@
-# WORK_QUEUE - T-012 proposed model training (2026-12-30)
+# WORK_QUEUE - remaining project tasks (2027-01-01)
 
-Canonical state: `AGENTS.md` plus this file. Task spec: `tasks/scheduled/T-012.md`,
-decision note: `eval/PROPOSED_MODEL.md`.
+Canonical state: `AGENTS.md` and this file. Task specs live in `tasks/scheduled/`;
+analysis spec: `SPEC_SECONDARY_ANALYSES.md`; rubric: `eval/EVAL_RUBRIC.md`.
 
-Scope: T-012 training run only. Owner chose QLoRA on Qwen2.5-VL-3B-Instruct.
-No commits, no pushes, no changes to existing result files or `master.json`.
+Repo: `C:\Users\YourName\Documents\3rd_paper`, branch `main`, run location Local.
+Python: `python` (3.11; numpy 1.26.4, scipy 1.17.1, matplotlib 3.10.9). Use
+`py -X utf8` / `PYTHONIOENCODING=utf-8` when printing Bangla. Read data files as
+UTF-8 (default cp1252 mangles Bangla).
 
-- [x] 1. T-002 judge pass. Done; human review pending.
-- [x] 2. T-003 translation. Done; board closed.
-- [x] 3. T-007 English conditions. Done; board closed.
-- [x] 4. T-012 decision note. Done: `eval/PROPOSED_MODEL.md`.
-- [x] 5. **T-012 training (Kaggle T4).** Done 2026-12-31 01:43 Dhaka. Dataset
-  `amaggle/bangla-mcq-t012` (v2, private, 402 files), kernel
-  `amaggle/bangla-mcq-t012-qlora` v2 COMPLETE. Train 1,216 / val 135 / test 200
-  (frozen T-004 pilot, verified disjoint). Test accuracy 73.5% (147/200,
-  95% CI [67.0, 79.5]), extraction 100%; paired vs qwen C_BN -2.0 points,
-  CI [-10.0, +6.0] (C_BN 75.5% after the 2027-01-01 parser fix, 100%
-  extraction) — meets the within-5-points bar, not a win. 78 min wall clock, 5.18 GB peak VRAM,
-  29.9M trainable parameters, early stop after 2 epochs. Write-up in
-  `eval/PROPOSED_MODEL.md` §9 and `tasks/scheduled/T-012.md`; adapter published
-  public at `abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b` on Hugging Face,
-  with predictions/scores/metrics kept in `kaggle/output/` and `eval/`. Local
-  adapter and checkpoint copies were deleted after publishing (317 MB freed
-  together with the two built dataset payloads); both are recoverable by
-  `snapshot_download` or `kaggle kernels output`.
+Global rules:
+- No commits, no pushes.
+- Do not modify existing result files, `stale/`, or canonical docs
+  (`PROJECT_LOG.md`, `tasks/`, `README.md`, `BASELINE.md`, `SPEC*.md`).
+  Create only the files named under each item (plus ticking its checkbox here
+  and appending to `BLOCKERS.md` when genuinely blocked).
+- Every item: do it, verify the artefact on disk, tick `[x]`, then start the
+  next item in the same turn. Never stop to ask; if blocked, append a dated
+  entry with the exact error to `BLOCKERS.md`, mark the item `[!]`, continue.
+- A long run (item 3) must be checkpointed and resumable; never run it as one
+  unbounded command.
+- Report back only: items done, items blocked, next item.
 
-Next: owner sign-off on the negative result, then it feeds the writing task.
-Board closure needs the T-012 issue (#11) moved to Done.
+## Model server (needed by items 2 and 3)
+
+A llama.cpp `llama-server` is already running on port 8085 with the T-004 model
+and flags (health: `http://127.0.0.1:8085/health` returns `{"status":"ok"}`).
+If it is down, start it exactly like this (PowerShell):
+    Start-Process 'C:\Users\YourName\llama-cuda-new2\llama-server.exe' -ArgumentList @(
+      '-m','D:\llms\chat\qwen3.5-4b-hauhaucs\qwen3.5-4b-hauhaucs-Q4_K_M.gguf',
+      '--mmproj','D:\llms\chat\qwen3.5-4b-hauhaucs\mmproj-qwen3.5-4b-BF16.gguf',
+      '-ngl','99','-fa','on','-ctk','q8_0','-ctv','q8_0','-c','8192','-n','256','-np','1',
+      '--jinja','--temp','0','--host','127.0.0.1','--port','8085') -WindowStyle Minimized
+and wait for /health. Request shape is the one in `eval/pilot_format.py::ask`:
+OpenAI-compatible `/v1/chat/completions`, model `qwen3.5-4b-hauhaucs`, temperature
+0.0, max_tokens 256, stream false, `chat_template_kwargs: {enable_thinking: false}`,
+timeout 180 s; image as base64 data URL.
+
+## Items
+
+- [x] 1. T-011 ROC/AUC and convergence curve (`tasks/scheduled/T-011.md`)
+  Input: `eval/qwen3.5-4b-hauhaucs_t001_confD2.json` (dict keyed by item id, file
+  order = run order, n=200; each value: pred, conf 0-100, gt, raw, ... ; 0
+  unparseable confidence per `eval/CONFIDENCE_D2.md`).
+  Deliverables: `eval/auc_convergence.py`, `eval/auc_convergence.png` (two
+  panels), `eval/AUC_CONVERGENCE.md`.
+  Protocol:
+  - Drop items with unparseable `conf` (report count, expect 0). Label 1 if
+    pred == gt else 0. Score = conf/100. Never flip AUC below 0.5.
+  - ROC by sweeping thresholds over observed scores, AUC by trapezoid rule.
+    95% CI: bootstrap over items, 1,000 resamples, seed 20261005 recorded.
+  - Panel 2: AUC and running accuracy on the first k items for k = 10,20,...,200
+    in the file's item order (no reshuffle between k). Report the smallest k
+    after which AUC moves < 0.02 over the trailing 20 items; state the exact
+    rule you used. Both axes labelled, n in notes/caption.
+  - Gate: if the AUC CI includes 0.5, write the exact sentence "no evidence the
+    model distinguishes its own correct answers" in the md and stop there.
+  Verify: script reruns clean; png exists and opens (>10 KB); md states n,
+  dropped, AUC, CI, seed, convergence k, and gate outcome.
+
+- [x] 2. T-005 option shuffle on Split-MM (`tasks/scheduled/T-005.md`,
+  context `eval/POSITION_BIAS.md`, `SPEC_SECONDARY_ANALYSES.md` §5)
+  Inputs: `eval/qwen3.5-4b-hauhaucs_t001.json` (the 200 pilot ids, gt, and
+  unshuffled C predictions - baseline C accuracy 75.5%), `pipeline/out/master.json`
+  (records: id, question, option_a..d, ground_truth, img), `eval/pilot_format.py`
+  (copy format C prompt construction exactly: body = question + '\n' +
+  '(A) ...\n(B) ...\n(C) ...\n(D) ...\n' + PROMPT; send that text plus the
+  source figure `r['img']`; same model, flags, temp 0, thinking off, max_tokens
+  256), `eval/extract_answer.py` (extract + score).
+  Experiment: Split-MM only, same 200 ids. For each permutation, permute the 4
+  option contents uniformly at random across the labels A-D per item (seed
+  recorded; keep question and figure identical). Rebuild the prompt text with
+  the new letter->content map, remap the key (new letter whose content is the
+  original correct option), extract the chosen letter, and score letter->content
+  (not letter-to-letter). Run at least 3 permutations (use seeds 20261006,
+  20261007, 20261008 or similar; one file per seed).
+  Deliverables: `eval/shuffle_run.py` (resumable per item),
+  `eval/shuffle_<seed>.json` for >=3 seeds (per item: permutation new->source
+  letter, remapped key, raw, pred, method, ct, finish, secs; plus seed and item
+  order), `eval/SHUFFLE_RESULTS.md`.
+  Report in the md, over all 3 permutations pooled and per permutation:
+  1. paired accuracy delta vs unshuffled C (75.5%) with 95% CI (bootstrap over
+     items, 10,000 resamples, seed 20261005, percentile, recomputed per metric);
+     include overall shuffled accuracy and extraction rate;
+  2. same-content consistency: share of items whose chosen option *content*
+     equals the unshuffled C chosen content (map letter->content in both);
+  3. per-position accuracy (accuracy by the letter/position where the correct
+     option sits) and TVD between predicted-letter and key-letter distributions
+     (state TVD = 0.5*sum|p-q|). Also the predicted-letter distribution per
+     permutation to show whether the A-skew disappeared.
+  Expect ~600 calls (~10-25 min total); checkpoint after each item.
+  Verify: 3 json files with 200 items each; md numbers recomputed from files;
+  no other files changed.
+
+- [!] 3. T-009 full-set ablation, 1,551 questions x 4 formats
+  (`tasks/scheduled/T-009.md`, protocol `eval/RUN_qwen3.5-4b.md`,
+  `eval/EVAL_RUBRIC.md`)
+  Inputs: `pipeline/out/master.json` (1,551 records; all have renders in
+  `formats/text_in_image_mm/<id>.png` and `formats/integrated_mm/<id>.png`; source
+  figure path in `r['img']`), `eval/pilot_format.py` (exact protocol; format
+  specs A/B/C/D identical to T-004), server on 8085.
+  Task: the long GPU loop (6,204 calls, ~5-6 h at ~2-3 s/call) is driven by the
+  orchestrator in its own shell (`py -X utf8 eval/fullset_run.py run --budget
+  20000`, repo root). DO NOT start `eval/fullset_run.py run` yourself and do
+  not kill the python process running it. The driver checkpoints every item to
+  `eval/qwen3.5-4b-hauhaucs_full.json` (schema identical to
+  `eval/qwen3.5-4b-hauhaucs_t001.json`, one entry per id, formats A-D).
+  Output files: `eval/qwen3.5-4b-hauhaucs_full.json`,
+  `eval/qwen3.5-4b-hauhaucs_full_scores.json`, `eval/FULLSET_RESULTS.md`
+  (produced by `eval/fullset_run.py report`).
+  If `eval/qwen3.5-4b-hauhaucs_full.json` has fewer than 1,551 items right now:
+  mark this item `[!]` (in progress in orchestrator shell; do NOT add a
+  BLOCKERS.md entry for it) and continue to item 4. Once it has 1,551 items:
+  run `py -X utf8 eval/fullset_run.py report`, verify the md numbers against the
+  files, tick this item `[x]`, and update the full-set row in
+  `eval/RESULTS_TABLES.md` if that file exists.
+  The md must report: per-format n (1,551), accuracy, extraction rate,
+  acc|parsed, mean completion tokens; paired contrasts vs C with 95% CI
+  (bootstrap over items, 10,000 resamples, seed 20261005, percentile); pilot
+  (200 ids, C 75.5%) vs full-set accuracy delta with CI; sanity gates (using the
+  T-001 repeat value for G5 since no new repeat is run - say so); extraction
+  >= 95%; 6,204 scored outputs; wall clock in Dhaka time.
+  Verify: full json has 1,551 ids x 4 formats, no errors/missing; scores file
+  recomputed; gates ADMISSIBLE; md numbers match files.
+
+- [ ] 4. T-010 results tables, transfer verdicts, figures
+  (`tasks/scheduled/T-010.md`, `SPEC_SECONDARY_ANALYSES.md`,
+  `eval/EVAL_RUBRIC.md`)
+  Inputs (read only): `eval/RUN_qwen3.5-4b_t001.md`, `eval/POSITION_BIAS.md`,
+  `eval/SHUFFLE_RESULTS.md` (item 2), `eval/CONFIDENCE_D.md`,
+  `eval/CONFIDENCE_D2.md`, `eval/TRANSLATION_RESULTS.md`,
+  `eval/PROPOSED_MODEL.md`, `eval/FULLSET_RESULTS.md` (item 3),
+  `SPEC_SECONDARY_ANALYSES.md` (VMMU numbers table §2), `eval/EVAL_RUBRIC.md`.
+  Deliverables: `eval/RESULTS_TABLES.md`, `eval/fig_position_accuracy.png`,
+  `eval/fig_translation_contrasts.png`, `eval/make_figures.py`.
+  Content:
+  - Main MCQ table: A/B/C/D (n=200, accuracy, 95% CI, extraction) from
+    RUN_qwen3.5-4b_t001.md; T-012 QLoRA row (n=200, 73.5%, CI, extraction 100%)
+    from eval/PROPOSED_MODEL.md; C_EN/A_EN rows from TRANSLATION_RESULTS.md;
+    full-set row from FULLSET_RESULTS.md; C_BN baseline 75.5% (parser-corrected).
+    Every row cites artefact path, n, CI and extraction rate.
+  - VMMU-vs-ours transfer table, one row per analysis (option shuffle,
+    image-required, verbalized confidence/ECE, English translation): VMMU
+    number, our number, verdict transfers / does not transfer / untestable,
+    artefact path, n and CI. Use the VMMU numbers in SPEC_SECONDARY_ANALYSES.md
+    §2. T-008 (image-required) is untestable until human labels exist: say
+    exactly that and name the missing condition; do not invent a number.
+  - Figures: `fig_position_accuracy.png` = accuracy by ground-truth letter for
+    A/B/C/D (POSITION_BIAS.md §2 table); `fig_translation_contrasts.png` = the
+    paired translation contrasts with 95% CI error bars
+    (TRANSLATION_RESULTS.md). Caption/alt text with n. Point to existing
+    `eval/CONFIDENCE_D2.png` for the reliability diagram rather than redrawing
+    it.
+  Verify: every table row has artefact + n + (CI or extraction); both pngs open
+  (>10 KB) and match the md numbers; no existing file modified.
+
+- [!] 5. Blocked check: T-008 human labels and parked OCR rows
+  Read `eval/IMAGE_REQUIRED_HUMAN_REVIEW.csv`: count rows with a non-empty
+  `human_label`. If 0 filled (current state), it is blocked: append one dated
+  entry to `BLOCKERS.md` ("2027-01-01 - T-008 waits on T-002 human labels, 0/200
+  filled") only if no equivalent entry exists, mark this item `[!]`, and stop.
+  If labels are filled, follow `tasks/scheduled/T-008.md` to write
+  `eval/IMAGE_REQUIRED.md` (A/B/C/D accuracy per label with n, CI, majority
+  baseline; C-D contrast per subset; A-arm floor statement).
+  Do NOT attempt the parked OCR rows (dots.ocr weights deleted; DeepSeek EN page
+  needs a free-tier app session).
 
 Report back only: items done, items blocked, next item.

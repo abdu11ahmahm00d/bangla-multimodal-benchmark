@@ -88,3 +88,12 @@ design unaffected.
 The figure pixels are unchanged. `BASELINE.md` §8 specifies exactly that: translate
 question and options, keep the visual crop. Any text inside a diagram stays Bangla
 (the same asymmetry VMMU accepted).
+
+---
+
+## 2027-01-01 - T-008 waits on T-002 human labels, 0/200 filled
+
+**Status:** BLOCKED - OPEN.
+**Source artefact:** `eval/IMAGE_REQUIRED_HUMAN_REVIEW.csv` (200 rows, `human_label` empty on all 200).
+
+T-008 (image-required vs text-sufficient split) cannot run until the T-002 human labels are filled. Parked OCR rows (dots.ocr weights deleted; DeepSeek EN page needs a free-tier app session) were not attempted.

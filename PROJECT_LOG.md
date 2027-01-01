@@ -718,3 +718,38 @@ vs 47.0%, mean confidence 77.0% vs 88.6%, ECE 46.0 vs 42.1 points.
 - The pre-T-001 published files (`eval/qwen3.5-4b-hauhaucs.json` and
   `_scores.json`) still hold 4 unparsed replies from that run and were left
   untouched: they record a different render and are reference-only.
+
+## 2027-01-01 - T-011 and T-005 results (Freebuff session 1)
+
+T-011 (optional) ROC/AUC on the format-D verbalized confidence
+(`eval/AUC_CONVERGENCE.md`, `eval/auc_convergence.py`, `eval/auc_convergence.png`;
+source `eval/qwen3.5-4b-hauhaucs_t001_confD2.json`, n=200, 0 dropped):
+- AUC **0.6444**, 95% CI [0.5732, 0.7150] (bootstrap over items, 1,000
+  resamples, seed 20261005). The CI excludes 0.5, so the gate sentence ("no
+  evidence the model distinguishes its own correct answers") is not triggered:
+  stated confidence ranks correct above incorrect answers better than chance,
+  but weakly.
+- Convergence on the first k items in run order, k = 10..200: settling
+  **k = 190** (delta < 0.02 over trailing 20 items for every later grid point;
+  delta at k=200 is 0.01996). Stage-1 accuracy 47.0%.
+- Independent recompute by the orchestrator matched AUC to 4 decimals and the
+  CI to +-0.004 (bootstrap stream ordering only).
+
+T-005 option shuffle, Split-MM only, same 200 ids, 3 permutations
+(`eval/SHUFFLE_RESULTS.md`, `eval/shuffle_run.py`,
+`eval/shuffle_20261006.json`, `eval/shuffle_20261007.json`,
+`eval/shuffle_20261008.json`; 200 items each, 100% extraction):
+- accuracy 76.5% / 74.0% / 73.0%, pooled **74.5%** (447/600) vs unshuffled C
+  75.5%; paired delta **-1.0 pp, 95% CI [-7.0, +5.2]** (pooled, 10,000
+  resamples, seed 20261005; per seed +1.0 [-6.5, +8.5], -1.5 [-8.5, +5.5],
+  -2.5 [-10.0, +5.0]). Shuffling the options does not change accuracy.
+- same-content consistency 67.0% / 69.5% / 63.5%, pooled **66.7%** (400/600):
+  one third of the chosen contents change when the letters move.
+- per-position accuracy (pooled): A 96.5% (137/142), B 77.2% (105/136), C 62.8%
+  (98/156), D 64.5% (107/166). A strong A-position advantage survives shuffling.
+- predicted-letter distribution (pooled) 248/127/115/110 vs key 142/136/156/166,
+  **TVD 0.177** (per seed 0.170/0.190/0.180; unshuffled C reference 0.165). The
+  A skew is a position preference, not an option-content effect.
+- VMMU reference (`SPEC_SECONDARY_ANALYSES.md` 5): shuffle -0.33 pp. Ours -1.0
+  pp pooled; both null.
+- Orchestrator recompute from the three json files matched every number above.
