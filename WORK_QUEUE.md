@@ -99,19 +99,12 @@ timeout 180 s; image as base64 data URL.
   `formats/text_in_image_mm/<id>.png` and `formats/integrated_mm/<id>.png`; source
   figure path in `r['img']`), `eval/pilot_format.py` (exact protocol; format
   specs A/B/C/D identical to T-004), server on 8085.
-  Task: the long GPU loop (6,204 calls, ~5-6 h at ~2-3 s/call) is driven by the
-  orchestrator in its own shell (`py -X utf8 eval/fullset_run.py run --budget
-  20000`, repo root). DO NOT start `eval/fullset_run.py run` yourself and do
-  not kill the python process running it. The driver checkpoints every item to
-  `eval/qwen3.5-4b-hauhaucs_full.json` (schema identical to
-  `eval/qwen3.5-4b-hauhaucs_t001.json`, one entry per id, formats A-D).
-  Output files: `eval/qwen3.5-4b-hauhaucs_full.json`,
-  `eval/qwen3.5-4b-hauhaucs_full_scores.json`, `eval/FULLSET_RESULTS.md`
-  (produced by `eval/fullset_run.py report`).
-  If `eval/qwen3.5-4b-hauhaucs_full.json` has fewer than 1,551 items right now:
-  mark this item `[!]` (in progress in orchestrator shell; do NOT add a
-  BLOCKERS.md entry for it) and continue to item 4. Once it has 1,551 items:
-  run `py -X utf8 eval/fullset_run.py report`, verify the md numbers against the
+  PARKED BY ORCHESTRATOR: the orchestrator runs this long GPU loop in its own
+  shell. Do NOT read, poll, sleep, wait or check `eval/qwen3.5-4b-hauhaucs_full.json`,
+  do NOT run `eval/fullset_run.py` at all, do NOT start any background command
+  or sleep for it. This item stays [!] until the orchestrator finishes it.
+  Once `eval/qwen3.5-4b-hauhaucs_full.json` holds 1,551 items: run
+  `py -X utf8 eval/fullset_run.py report`, verify the md numbers against the
   files, tick this item `[x]`, and update the full-set row in
   `eval/RESULTS_TABLES.md` if that file exists.
   The md must report: per-format n (1,551), accuracy, extraction rate,
@@ -123,7 +116,7 @@ timeout 180 s; image as base64 data URL.
   Verify: full json has 1,551 ids x 4 formats, no errors/missing; scores file
   recomputed; gates ADMISSIBLE; md numbers match files.
 
-- [ ] 4. T-010 results tables, transfer verdicts, figures
+- [x] 4. T-010 results tables, transfer verdicts, figures
   (`tasks/scheduled/T-010.md`, `SPEC_SECONDARY_ANALYSES.md`,
   `eval/EVAL_RUBRIC.md`)
   Inputs (read only): `eval/RUN_qwen3.5-4b_t001.md`, `eval/POSITION_BIAS.md`,
