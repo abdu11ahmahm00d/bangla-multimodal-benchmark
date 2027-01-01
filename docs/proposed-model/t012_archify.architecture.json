@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "T-012 QLoRA model architecture",
+    "quality_profile": "showcase",
+    "viewBox": [1040, 556],
+    "views": [
+      {
+        "id": "inference-path",
+        "label": "Inference path",
+        "focus": ["item", "processor", "vision", "llm", "lora", "reply", "parser"],
+        "note": "Figure crop and Bangla stem are encoded, then the frozen LLM plus LoRA adapters emits one braced letter."
+      },
+      {
+        "id": "training-signal",
+        "label": "Training signal",
+        "focus": ["labels", "lora", "llm"],
+        "note": "Cross-entropy covers only the answer span; the LoRA adapters are the trainable weights."
+      }
+    ]
+  },
+  "components": [
+    { "id": "item", "type": "external", "label": "MCQ item", "sublabel": "figure + Bangla stem + A-D", "pos": [24, 252], "size": [152, 72] },
+    { "id": "processor", "type": "frontend", "label": "Processor", "sublabel": "resize 448 px + chat template", "pos": [208, 252], "size": [152, 72] },
+    { "id": "vision", "type": "backend", "label": "Vision tower", "sublabel": "ViT, frozen", "pos": [420, 120], "size": [160, 72] },
+    { "id": "llm", "type": "backend", "label": "LLM backbone", "sublabel": "frozen, 4-bit NF4", "pos": [640, 252], "size": [160, 72] },
+    { "id": "lora", "type": "backend", "label": "LoRA adapters", "sublabel": "r=16, alpha=32, 29.93 M", "pos": [440, 400], "size": [160, 72] },
+    { "id": "reply", "type": "external", "label": "Generated reply", "sublabel": "max 8 tokens, e.g. {A}", "pos": [868, 252], "size": [148, 72] },
+    { "id": "parser", "type": "backend", "label": "Answer parser", "sublabel": "regex -> A/B/C/D", "pos": [868, 400], "size": [148, 72] },
+    { "id": "labels", "type": "database", "label": "Answer labels", "sublabel": "loss on {A} span only", "pos": [204, 400], "size": [152, 72] }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Qwen2.5-VL-3B-Instruct - QLoRA",
+      "wraps": ["vision", "llm", "lora"],
+      "pad": 24
+    }
+  ],
+  "connections": [
+    { "id": "item-to-processor", "from": "item", "to": "processor" },
+    { "id": "processor-to-vision", "from": "processor", "to": "vision", "label": "pixels" },
+    { "id": "processor-to-llm", "from": "processor", "to": "llm", "label": "text tokens", "labelAt": [384, 338] },
+    { "id": "vision-to-llm", "from": "vision", "to": "llm", "label": "visual tokens" },
+    { "id": "lora-to-llm", "from": "lora", "to": "llm", "label": "q,k,v,o + MLP" },
+    { "id": "llm-to-reply", "from": "llm", "to": "reply", "label": "generate", "variant": "emphasis" },
+    { "id": "reply-to-parser", "from": "reply", "to": "parser", "label": "raw reply", "labelAt": [942, 338] },
+    { "id": "labels-to-lora", "from": "labels", "to": "lora", "label": "gradients", "variant": "dashed" }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Trained adapter",
+      "items": [
+        "Qwen2.5-VL-3B-Instruct, 2.06 B frozen base loaded 4-bit NF4",
+        "LoRA r=16, alpha=32, dropout 0.05, 29.93 M trainable (1.45%)",
+        "78 min on one Kaggle T4, 5.18 GB peak VRAM, seed 20261005",
+        "Public adapter: abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b"
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Held-out result (n = 200)",
+      "items": [
+        "Accuracy 73.5% (147/200), macro F1 73.9%",
+        "Extraction 100%, best adapter is epoch 0",
+        "Split: 1,216 train / 135 val / 200 pilot test"
+      ]
+    }
+  ]
+}
