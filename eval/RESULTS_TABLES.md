@@ -18,7 +18,10 @@ Q4_K_M on llama.cpp port 8085, temp 0, thinking off, max_tokens 256.
 | T-007 A_EN text-only, English | figure not used | 200 | 83.0% | [77.5, 88.0] | 100.0% | `eval/qwen3.5-4b-hauhaucs_en.json`, `eval/TRANSLATION_RESULTS.md` |
 | T-007 C_EN split-MM, English | figure crop | 200 | 87.5% | [82.5, 92.0] | 97.5% | `eval/qwen3.5-4b-hauhaucs_en.json`, `eval/TRANSLATION_RESULTS.md` |
 | T-012 QLoRA Qwen2.5-VL-3B (fine-tuned) | figure crop | 200 | 73.5% | [67.0, 79.5] | 100.0% | `eval/PROPOSED_MODEL.md` §9, `eval/qwen25vl3b_mcran_lora.json`, `eval/qwen25vl3b_mcran_lora_scores.json` |
-| T-009 full-set ablation, A/B/C/D | 4 formats | 1,551 | not available | not available | not available | `eval/FULLSET_RESULTS.md` - NOT YET PRODUCED: T-009 is parked (item 3 open), so this row has no number and is not quoted |
+| T-009 A_BN full set, text-only | figure not used | 1,551 | 79.9% | [77.9, 81.9] | 100.0% | `eval/FULLSET_RESULTS.md` |
+| T-009 B_BN full set, text-in-image | page render | 1,551 | 50.4% | [48.0, 52.9] | 100.0% | `eval/FULLSET_RESULTS.md` |
+| **T-009 C_BN full set, split-MM (baseline full set)** | figure crop | 1,551 | **81.0%** | [79.0, 82.9] | 100.0% | `eval/FULLSET_RESULTS.md` |
+| T-009 D_BN full set, integrated-MM | page render | 1,551 | 55.0% | [52.5, 57.4] | 100.0% | `eval/FULLSET_RESULTS.md`, `eval/qwen3.5-4b-hauhaucs_full_scores.json` |
 
 Notes:
 - C_BN is the T-004 baseline at 75.5% after the 2027-01-01 parser fix
@@ -29,9 +32,14 @@ Notes:
 - The T-007 English rows' CIs were recomputed for this table from
   `eval/qwen3.5-4b-hauhaucs_en.json`; point accuracy and extraction match
   `eval/TRANSLATION_RESULTS.md`.
-- 200-item pilot comparisons are paired on identical ids. Full-set numbers, when
-  T-009 finishes, live in `eval/FULLSET_RESULTS.md` and are not comparable to
-  the pilot rows without the paired pilot-vs-full contrast stated there.
+- 200-item pilot comparisons are paired on identical ids. The T-009 full-set rows
+  (n = 1,551) come from `eval/FULLSET_RESULTS.md` (run `eval/qwen3.5-4b-hauhaucs_full.json`,
+  scores `eval/qwen3.5-4b-hauhaucs_full_scores.json`): 6,204 scored outputs, extraction
+  100.0% every format, all sanity gates PASS (ADMISSIBLE). They are not directly
+  comparable to the pilot rows: on the 200 pilot ids the full-set re-run reproduces
+  pilot C exactly (75.5%, paired delta +0.0 pp, 95% CI [-2.5, +2.5]), so the overall
+  full-set C 81.0% vs pilot 75.5% (+5.5 pp) is a sample-composition difference - the
+  pilot is a balanced stratified subset - not a re-run discrepancy.
 
 ## 2. VMMU-vs-ours transfer table
 

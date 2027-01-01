@@ -778,3 +778,33 @@ T-005 option shuffle, Split-MM only, same 200 ids, 3 permutations
   A_EN 83.0 [77.5, 88.0]; ECE CI [35.5, 48.9]; position table and translation
   contrasts matched exactly. Fixed one alt-text sentence (C is highest on gt A,
   B and D; A is highest on gt C).
+
+## 2027-01-01 - T-009 full-set ablation complete (1,551 x 4)
+
+- `eval/qwen3.5-4b-hauhaucs_full.json` (new, 1,551 items x 4 formats = 6,204
+  outputs), driver `eval/fullset_run.py` (new), scores
+  `eval/qwen3.5-4b-hauhaucs_full_scores.json`, report `eval/FULLSET_RESULTS.md`
+  (new). Protocol identical to T-004 (`eval/pilot_format.py`): same prompt,
+  qwen3.5-4b-hauhaucs Q4_K_M on llama.cpp :8085, temp 0, thinking off
+  (chat_template_kwargs enable_thinking=false), max_tokens 256.
+- Per-format accuracy (%): A text-only 79.9, B text-in-image 50.4,
+  C split-MM 81.0, D integrated-MM 55.0. Extraction 100.0% every format,
+  6,204 scored outputs. Paired contrasts vs C: A -1.1 pp [-2.8, +0.5],
+  B -30.6 [-33.4, -27.7], D -26.0 [-28.9, -23.1] (10,000 bootstrap resamples,
+  seed 20261005, percentile).
+- Pilot vs full: on the same 200 pilot ids the full-set C matches pilot C exactly
+  (75.5%, paired delta +0.0 pp, 95% CI [-2.5, +2.5]). Overall full-set C 81.0%
+  (n=1,551) vs pilot 75.5% (n=200) = +5.5 pp, a sample-composition difference
+  (the pilot is a balanced stratified subset), not a re-run drift.
+- Sanity gates (`eval/sanity_gates.py`, G5 using the T-001 repeat 100.0%): G0-G6
+  all PASS, verdict ADMISSIBLE. Wall clock finished 2027-01-01 18:41:59 Dhaka;
+  summed per-call model time 255.4 min.
+- Reliability note: the :8085 server crashed once near the end (items 1448-1550,
+  all four formats erroring), so 104 items (103 all-error + 1 partial) were
+  removed and re-run after restarting the server; the committed run file has no
+  errors, every reply finished "stop", and re-extraction from the raw replies
+  reproduces every stored prediction (0 mismatches). Orchestrator recompute
+  matched every accuracy, extraction, CI, contrast and gate exactly.
+- `eval/RESULTS_TABLES.md`: the "not available" T-009 row is replaced with the
+  four n=1,551 rows (accuracy, 95% CI, extraction) and the pilot-vs-full note.
+  `WORK_QUEUE.md` item 3 ticked.

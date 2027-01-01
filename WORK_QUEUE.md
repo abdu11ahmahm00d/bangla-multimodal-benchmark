@@ -92,7 +92,7 @@ timeout 180 s; image as base64 data URL.
   Verify: 3 json files with 200 items each; md numbers recomputed from files;
   no other files changed.
 
-- [!] 3. T-009 full-set ablation, 1,551 questions x 4 formats
+- [x] 3. T-009 full-set ablation, 1,551 questions x 4 formats
   (`tasks/scheduled/T-009.md`, protocol `eval/RUN_qwen3.5-4b.md`,
   `eval/EVAL_RUBRIC.md`)
   Inputs: `pipeline/out/master.json` (1,551 records; all have renders in
@@ -115,6 +115,11 @@ timeout 180 s; image as base64 data URL.
   >= 95%; 6,204 scored outputs; wall clock in Dhaka time.
   Verify: full json has 1,551 ids x 4 formats, no errors/missing; scores file
   recomputed; gates ADMISSIBLE; md numbers match files.
+  DONE 2027-01-01 18:42 Dhaka (orchestrator): 1,551/1,551 items, 6,204 outputs,
+  every format extraction 100%, all gates PASS (ADMISSIBLE); report written to
+  `eval/FULLSET_RESULTS.md`. The :8085 server crashed once near the end (items
+  1448-1550), so those 104 items were re-run after restarting the server before
+  the report; the committed run file has no errors.
 
 - [x] 4. T-010 results tables, transfer verdicts, figures
   (`tasks/scheduled/T-010.md`, `SPEC_SECONDARY_ANALYSES.md`,
