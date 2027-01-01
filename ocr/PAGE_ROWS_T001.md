@@ -69,26 +69,29 @@ full n = 136.
 
 ## dots.ocr, page input
 
-Runner: `ocr/dots_ocr.py` (llama.cpp on port 8083, `dots.ocr` Q4_K_M, prompt
-"Use OCR mode to extract the text from the image."). **BLOCKED** — not
-re-measured. Port 8083 does not answer and the weights are gone from this disk:
+Runner: `ocr/dots_ocr_t001.py` (llama.cpp on port 8083, `dots.ocr` Q4_K_M plus the
+Q8_0 vision projector, prompt "Use OCR mode to extract the text from the image."),
+136 calls over the current `formats/integrated_mm/*.png`, checkpointed after every
+item. New files: `ocr/dots_ocr_page_t001_run.json`,
+`ocr/dots_ocr_page_t001_scores.json` (scored by `ocr/score_dots_page_t001.py`
+against `ocr/ocr_page_reference.json`). n = 136. Input: page (D), T-001 layout.
+No errors, no empty transcripts; every hyp non-empty. Re-measured 2027-01-01
+after the weights were re-downloaded to `D:\llms\Offlines`; the earlier attempt
+on 2026-12-30 was blocked because port 8083 was down and the weights were gone.
 
-```
-URLError: <urlopen error [WinError 10061] No connection could be made because
-the target machine actively refused it>
-ls: cannot access 'D:/llms/vision/dots-ocr': No such file or directory
-```
+| metric | old (pre-T-001) | new (T-001) | change |
+|---|---|---|---|
+| Recall | 71.0 | 73.9 | +2.9 |
+| F1 | 74.0 | 77.0 | +3.0 |
+| CER-seq | 35.3 | 35.7 | +0.4 |
+| bagCER | 23.6 | 22.0 | −1.6 |
+| WER | 36.3 | 35.5 | −0.8 |
+| BLEU | 56.0 | 58.6 | +2.6 |
+| ANLS-W | 58.5 | 59.4 | +0.9 |
+| ANLS-C | 62.3 | 62.2 | −0.1 |
 
-No server was started or reconfigured. Old numbers (current `ocr/OCR_TABLE.md`,
-table B, n = 136, page (D)) remain the only evidence for this row:
-
-| metric | old (pre-T-001) | new (T-001) |
-|---|---|---|
-| Recall | 71.0 | blocked |
-| F1 | 74.0 | blocked |
-| CER-seq | 35.3 | blocked |
-| bagCER | 23.6 | blocked |
-| WER | 36.3 | blocked |
-| BLEU | 56.0 | blocked |
-| ANLS-W | 58.5 | blocked |
-| ANLS-C | 62.3 | blocked |
+Moved by more than 1 point: **yes** — Recall (+2.9), F1 (+3.0), bagCER (−1.6),
+BLEU (+2.6). CER-seq, WER, ANLS-W and ANLS-C moved by 1 point or less. The new
+numbers come from a single fresh 136-call run and were independently recomputed
+from the raw hyps with `ocr/full_table.py` (all eight metrics matched the score
+file exactly).

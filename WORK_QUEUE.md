@@ -193,5 +193,10 @@ timeout 180 s; image as base64 data URL.
   exits 0; both weight files exist with plausible sizes; tick this item `[x]`.
   (The 136-call run itself is done later by the orchestrator when the GPU is
   free.)
+  DONE 2027-01-01 19:0x Dhaka (orchestrator): dots.ocr served on :8083
+  (Q4_K_M + Q8_0 mmproj), 136/136 page calls, 0 errors, 0 empty transcripts.
+  Scored against `ocr/ocr_page_reference.json`: Recall 73.9, F1 77.0,
+  CER-seq 35.7, bagCER 22.0, WER 35.5, BLEU 58.6, ANLS-W 59.4, ANLS-C 62.2;
+  new row filled in `ocr/PAGE_ROWS_T001.md`, `OCR_TABLE.md` left untouched.
 
 Report back only: items done, items blocked, next item.

@@ -808,3 +808,20 @@ T-005 option shuffle, Split-MM only, same 200 ids, 3 permutations
 - `eval/RESULTS_TABLES.md`: the "not available" T-009 row is replaced with the
   four n=1,551 rows (accuracy, 95% CI, extraction) and the pilot-vs-full note.
   `WORK_QUEUE.md` item 3 ticked.
+
+## 2027-01-01 - dots.ocr page row re-measured on T-001 layout
+
+- Weights re-downloaded to `D:\llms\Offlines` (Q4_K_M 1.12 GB, mmproj-Q8_0
+  1.34 GB); served on llama.cpp :8083 and run over the 136 T-001 page renders
+  with `ocr/dots_ocr_t001.py` (OCR-mode prompt "Use OCR mode to extract the text
+  from the image.", temp 0). Finished 2027-01-01 19:22 Dhaka. Artefacts:
+  `ocr/dots_ocr_page_t001_run.json`, `ocr/dots_ocr_page_t001_scores.json`,
+  scorer `ocr/score_dots_page_t001.py`.
+- Metrics (n=136, page D): Recall 73.9, F1 77.0, CER-seq 35.7, bagCER 22.0,
+  WER 35.5, BLEU 58.6, ANLS-W 59.4, ANLS-C 62.2. Versus the pre-T-001 table B
+  row: Recall +2.9, F1 +3.0, bagCER -1.6, BLEU +2.6; CER-seq, WER, ANLS-W and
+  ANLS-C within 1 point. 0 errors, 0 empty transcripts; independent recompute
+  from raw hyps matched the score file on all eight metrics.
+- `ocr/PAGE_ROWS_T001.md` dots section updated from BLOCKED to the measured row;
+  `ocr/OCR_TABLE.md` (canonical pre-T-001) left untouched; `BLOCKERS.md`
+  resolution noted; `WORK_QUEUE.md` item 6 records the run.

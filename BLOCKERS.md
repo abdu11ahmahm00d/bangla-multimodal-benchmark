@@ -97,3 +97,14 @@ question and options, keep the visual crop. Any text inside a diagram stays Bang
 **Source artefact:** `eval/IMAGE_REQUIRED_HUMAN_REVIEW.csv` (200 rows, `human_label` empty on all 200).
 
 T-008 (image-required vs text-sufficient split) cannot run until the T-002 human labels are filled. Parked OCR rows (dots.ocr weights deleted; DeepSeek EN page needs a free-tier app session) were not attempted.
+
+## 2027-01-01 - dots.ocr page row resolved
+
+**Status:** RESOLVED (2027-01-01).
+The `dots.ocr` page-input row on the T-001 layout was blocked on 2026-12-30
+(weights deleted, port 8083 down). The weights were re-downloaded to
+`D:\llms\Offlines` and the row re-measured with `ocr/dots_ocr_t001.py`: 136/136
+items, 0 errors, Recall 73.9, F1 77.0, CER-seq 35.7, bagCER 22.0, WER 35.5,
+BLEU 58.6, ANLS-W 59.4, ANLS-C 62.2. See `ocr/PAGE_ROWS_T001.md` and
+`PROJECT_LOG.md`. The DeepSeek V4.1 Flash EN page row remains blocked (needs a
+free-tier app session).
