@@ -158,4 +158,35 @@ timeout 180 s; image as base64 data URL.
   Do NOT attempt the parked OCR rows (dots.ocr weights deleted; DeepSeek EN page
   needs a free-tier app session).
 
+- [x] 6. OCR extra prep: dots.ocr T-001 page row (no GPU work)
+  Parked row `dots.ocr, page input` in `ocr/PAGE_ROWS_T001.md` (weights were
+  deleted from disk).
+  Step A - weights: from the repo root run `py -X utf8 ocr/fetch_models.py`.
+  It downloads `dots.ocr.Q4_K_M.gguf` and `dots.ocr.mmproj-Q8_0.gguf` into
+  `D:\llms\Offlines` (uses the HF token from `secrets_loader.py`; the Ovis
+  downloads in the same script may be skipped or take extra time - fine).
+  Verify both dots files exist there and print their sizes (expect the Q4_K_M
+  gguf > 1.5 GB, the mmproj > 300 MB). Give the download a generous timeout
+  (10-20 min) and do not kill it mid-way; if it fails, append the exact error
+  to `BLOCKERS.md`, mark this item `[!]`, and finish.
+  Step B - runner: write `ocr/dots_ocr_t001.py`, a copy of `ocr/dots_ocr.py`
+  with only these changes: the run file is
+  `ocr/dots_ocr_page_t001_run.json` (new; never write
+  `ocr/dots_ocr_run.json`), and the scoring tail at the end of the script is
+  dropped (scoring is step C). Keep: reading renders from
+  `formats/integrated_mm/<qid>.png` (same path, current T-001 renders), the
+  same PROMPT, URL port 8083, checkpoint after every item, budget argument,
+  entry fields (hyp/model/secs/error). Do NOT run it.
+  Step C - scorer: write `ocr/score_dots_page_t001.py` = same code as
+  `ocr/score_t001_page.py` but calling only
+  `evaluate('dots_ocr_page_t001_run.json', 'dots_ocr_page_t001_scores.json')`.
+  Do NOT run it (the run file does not exist yet).
+  Do NOT start any llama-server (port 8083 or any other) - the GPU is busy with
+  T-009. Do NOT edit `ocr/PAGE_ROWS_T001.md`, `OCR_TABLE.md` or any existing
+  file.
+  Verify: `py -X utf8 -m py_compile ocr/dots_ocr_t001.py ocr/score_dots_page_t001.py`
+  exits 0; both weight files exist with plausible sizes; tick this item `[x]`.
+  (The 136-call run itself is done later by the orchestrator when the GPU is
+  free.)
+
 Report back only: items done, items blocked, next item.
