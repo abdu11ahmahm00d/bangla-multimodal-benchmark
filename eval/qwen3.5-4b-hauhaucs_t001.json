@@ -1777,8 +1777,8 @@
    },
    "C": {
     "raw": "{ড}",
-    "pred": null,
-    "method": null,
+    "pred": "D",
+    "method": "pattern(80)",
     "ct": 4,
     "finish": "stop",
     "secs": 473.9
@@ -3727,8 +3727,8 @@
    },
    "C": {
     "raw": "{ব}",
-    "pred": null,
-    "method": null,
+    "pred": "B",
+    "method": "pattern(80)",
     "ct": 4,
     "finish": "stop",
     "secs": 1213.4
@@ -4897,8 +4897,8 @@
    },
    "C": {
     "raw": "{ড}",
-    "pred": null,
-    "method": null,
+    "pred": "D",
+    "method": "pattern(80)",
     "ct": 4,
     "finish": "stop",
     "secs": 1534.3
@@ -6028,8 +6028,8 @@
    },
    "C": {
     "raw": "{ব}",
-    "pred": null,
-    "method": null,
+    "pred": "B",
+    "method": "pattern(80)",
     "ct": 4,
     "finish": "stop",
     "secs": 1918.3

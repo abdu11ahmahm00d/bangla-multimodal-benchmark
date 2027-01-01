@@ -589,14 +589,15 @@ Artefacts: `eval/qwen3.5-4b-hauhaucs_t001.json`,
 |---|---|---|---|---|
 | A text-only | 76.5% | 100.0% | 76.5% | 4.0 |
 | B text-in-image | 46.0% | 100.0% | 46.0% | 4.0 |
-| C split-MM | 73.5% | 98.0% | 75.0% | 4.0 |
+| C split-MM | 75.5% | 100.0% | 75.5% | 4.0 |
 | D integrated-MM | 47.0% | 100.0% | 47.0% | 4.0 |
 
-Paired vs C: A − C +3.0 [−2.4, +8.4] not resolved; B − C −27.5 [−36.4, −18.6]
-RESOLVED; D − C −26.5 [−35.6, −17.4] RESOLVED. Agreement A↔C 82.5%, B↔C 40.5%,
-D↔C 38.0%.
+Paired vs C: A − C +1.0 [−4.5, +6.5] not resolved; B − C −29.5 [−38.0, −21.0]
+RESOLVED; D − C −28.5 [−37.5, −19.5] RESOLVED. Agreement A↔C 83.5%, B↔C 41.5%,
+D↔C 39.0%. (C row, contrasts and agreement rescored 2027-01-01 after the
+parser fix.)
 
-Sanity gates: G0 PASS (200), G1 PASS (91.7%), G2 PASS (98.0% worst), G3 PASS
+Sanity gates: G0 PASS (200), G1 PASS (91.7%), G2 PASS (100.0% worst), G3 PASS
 (0.0%), G4 PASS (TVD 0.12), G5 PASS (100.0% on 12 items × 4 formats), G6 PASS
 (4 distinct). Verdict: ADMISSIBLE.
 
@@ -608,7 +609,8 @@ A 75.5%, B 45.5%, C 74.5%, D 48.5%.
 T-005 position bias, from `eval/qwen3.5-4b-hauhaucs_t001.json` (n=200,
 options in fixed source order; `eval/POSITION_BIAS.md`): every format rejects
 the uniform 25% letter share (A χ²=34.92 p=1.27e-07; B χ²=44.28 p=1.32e-09;
-C χ²=56.78 p=2.87e-12; D χ²=29.40 p=1.85e-06). Formats A, B and C favour
+C χ²=54.04 p=1.10e-11; D χ²=29.40 p=1.85e-06; C rescored 2027-01-01 after the
+parser fix). Formats A, B and C favour
 letter A at 40.0%, 37.0% and 45.0% of items; format D favours B at 39.0%.
 Majority-label shares: A 40.0%, B 37.0%, C 45.0%, D 39.0%, all above the 31.0%
 true majority baseline. Accuracy by ground-truth letter D is 23/39 (59.0%) in
@@ -665,18 +667,18 @@ vs 47.0%, mean confidence 77.0% vs 88.6%, ECE 46.0 vs 42.1 points.
 - Test accuracy **73.5% (147/200), 95% CI [67.0, 79.5]**, extraction 100%
   (all 200 outputs a single braced letter, 4 distinct strings). Macro F1 73.9%
   (CI [67.4, 79.7]) and macro recall 74.3% (CI [68.0, 80.1]) against C_BN's
-  73.5% and 71.3%; weighted F1 73.6%. Model size 2.06 B parameters, 29.93 M
-  trainable, 114.3 MB adapter. Paired against
-  qwen C_BN: **+0.00 points, 95% CI [-8.0, +8.0]**, not excluding zero. Per-item
-  agreement 59.5% (both right 112, ours only 35, baseline only 35, both wrong
-  18), so the tie is aggregate, not agreement.
+  75.5% and 73.6% (C_BN revised 2027-01-01, see below); weighted F1 73.6%.
+  Model size 2.06 B parameters, 29.93 M trainable, 114.3 MB adapter. Paired
+  against qwen C_BN: **-2.0 points, 95% CI [-10.0, +6.0]**, not excluding zero.
+  Per-item agreement 61.5% (both right 116, ours only 31, baseline only 35,
+  both wrong 18).
 - Compute: 78 min wall clock, 5.18 GB peak VRAM, 29,933,568 trainable of
   2,063,958,016. Early stop after 2 epochs (val 80.74% then 78.52%); the adapter
   fits the 1,216 training items almost exactly, so the best adapter is epoch 0
   and more capacity is not the lever — more data is.
-- Error redistribution, not removal: Biology +13.9 and photo +10.5, Chemistry
-  -15.4 and formula -15.4 against C_BN. Clears the majority floor (31.0%) and
-  meets the pre-registered threshold (within 5 points of C_BN, actual 0.0)
+- Error redistribution, not removal: Biology +11.1 and photo +5.3, Chemistry
+  -17.3 and formula -17.9 against C_BN. Clears the majority floor (31.0%) and
+  meets the pre-registered threshold (within 5 points of C_BN, actual -2.0)
   without improving on the baseline.
 - Bundle in `kaggle/` (builder, training script with a `TRAIN_MAX_SECONDS`
   guard, kernel metadata, README); artifacts in `kaggle/output/`. Runbook
@@ -686,5 +688,33 @@ vs 47.0%, mean confidence 77.0% vs 88.6%, ECE 46.0 vs 42.1 points.
   `abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b`, so it can be shared by link
   instead of carried locally: adapter, tokenizer/processor configs, model card,
   aggregate metrics, training script. Per-item predictions were left out on
-  purpose — publishing them would release the pilot's answer key, and that set
+  purpose - publishing them would release the pilot's answer key, and that set
   is the benchmark's held-out test data.
+
+## 2027-01-01 - C_BN baseline parser fix (owner decision)
+
+- Owner chose to fix the parser rather than keep the frozen row: 4 C_BN replies
+  in the T-001 record were correct answers written as Bangla-script Latin
+  letters (`{ড}` = D, `{ব}` = B) that `eval/extract_answer.py` could not map
+  (ক/খ/গ/ঘ only). Added `ড`→D and `ব`→B to `BN_LETTER`; tests added to
+  `eval/test_extract.py` (46/46 pass). Vendored copy in
+  `english_arm/extract_answer.py` synced; 0 of 400 EN replies change under the
+  new mapping.
+- Rescored `eval/qwen3.5-4b-hauhaucs_t001.json` and
+  `eval/qwen3.5-4b-hauhaucs_t001_scores.json` from the stored raw replies (only
+  the 4 C predictions changed). C_BN: 73.5% (147/200, 98% extraction) ->
+  **75.5% (151/200, 100% extraction)**, 95% CI [69.5, 81.5], macro P 82.0,
+  macro R 73.6, macro F1 75.1, weighted F1 75.0. A_BN, B, D unchanged.
+- Ripples propagated: `eval/PROPOSED_MODEL.md` §9 (table, per-class, paired
+  stats, per-subject and per-visual-type tables, reading),
+  `tasks/scheduled/T-012.md`, this log, `WORK_QUEUE.md`,
+  `eval/RUN_qwen3.5-4b_t001.md` (C row, format contrasts A-C +1.0 CI
+  [-4.5, +6.5] not resolved; B-C -29.5 resolved; D-C -28.5 resolved),
+  `eval/POSITION_BIAS.md`, `eval/TRANSLATION_RESULTS.md` (C_BN 75.5,
+  C_EN - C_BN +12.0 CI [+5.5, +18.5], 37/13/150, C_BN - A_BN -1.0).
+- T-012 vs C_BN paired difference becomes **-2.0 points, 95% CI [-10.0, +6.0]**
+  (both right 116, ours only 31, baseline only 35, both wrong 18; agreement
+  61.5%). The fine-tune still meets the within-5-points threshold.
+- The pre-T-001 published files (`eval/qwen3.5-4b-hauhaucs.json` and
+  `_scores.json`) still hold 4 unparsed replies from that run and were left
+  untouched: they record a different render and are reference-only.

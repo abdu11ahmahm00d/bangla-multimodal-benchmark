@@ -34,18 +34,24 @@ majority baseline:   31.0%      random: 25.0%
 |---|---|---|---|---|
 | A text-only | 76.5% | 100.0% | 76.5% | 4.0 |
 | B text-in-image | 46.0% | 100.0% | 46.0% | 4.0 |
-| **C split-MM** | **73.5%** | 98.0% | 75.0% | 4.0 |
+| **C split-MM** | **75.5%** | 100.0% | 75.5% | 4.0 |
 | D integrated-MM | 47.0% | 100.0% | 47.0% | 4.0 |
 
 Paired, identical questions:
 
 | contrast | diff | 95% CI | verdict |
 |---|---|---|---|
-| A − C | **+3.0** | [−2.4, +8.4] | not resolved |
-| B − C | **−27.5** | [−36.4, −18.6] | **RESOLVED** |
-| D − C | **−26.5** | [−35.6, −17.4] | **RESOLVED** |
+| A − C | **+1.0** | [−4.5, +6.5] | not resolved |
+| B − C | **−29.5** | [−38.0, −21.0] | **RESOLVED** |
+| D − C | **−28.5** | [−37.5, −19.5] | **RESOLVED** |
 
-Agreement: A↔C 165/200 (82.5%), B↔C 81/200 (40.5%), D↔C 76/200 (38.0%).
+Agreement: A↔C 167/200 (83.5%), B↔C 83/200 (41.5%), D↔C 78/200 (39.0%).
+
+Revised 2027-01-01: `eval/extract_answer.py` now maps ড→D and ব→B. The four
+previously unparsed C replies were correct answers in Bangla-script Latin
+letters, so the C row, the three contrasts and agreement were rescored from the
+same raw replies (C 73.5%→75.5%, extraction 98.0%→100.0%). The published
+pre-T-001 files listed above are still unmodified.
 
 ## Gates
 
@@ -53,7 +59,7 @@ Agreement: A↔C 165/200 (82.5%), B↔C 81/200 (40.5%), D↔C 76/200 (38.0%).
 |---|---|---|---|
 | G0 sample non-empty | ≥1 | 200 | PASS |
 | G1 Bangla language floor | ≥10% prose | 91.7% | PASS |
-| G2 extraction rate | ≥90% every format | 98.0% worst (split-MM) | PASS |
+| G2 extraction rate | ≥90% every format | 100.0% worst (all formats) | PASS |
 | G3 degeneracy | <5% runaway | 0.0% | PASS |
 | G4 key independence | TVD ≤0.25 | 0.12 | PASS |
 | G5 self-consistency | ≥95% repeat | 100.0% (48/48, 12 items × 4 formats) | PASS |
@@ -79,14 +85,14 @@ numbers.
 |---|---|---|---|
 | A text-only | 75.5% | 76.5% | +1.0 |
 | B text-in-image | 45.5% | 46.0% | +0.5 |
-| C split-MM | 74.5% | 73.5% | −1.0 |
+| C split-MM | 74.5% | 75.5% | +1.0 |
 | D integrated-MM | 48.5% | 47.0% | −1.5 |
 
 | contrast | published (pre-T-001) | T-001 re-run |
 |---|---|---|
-| A − C | +1.0 [−4.2, +6.2], not resolved | +3.0 [−2.4, +8.4], not resolved |
-| B − C | −29.0 [−38.1, −19.9], RESOLVED | −27.5 [−36.4, −18.6], RESOLVED |
-| D − C | −26.0 [−34.6, −17.4], RESOLVED | −26.5 [−35.6, −17.4], RESOLVED |
-| Agreement A↔C / B↔C / D↔C | 86.0% / 49.0% / 55.0% | 82.5% / 40.5% / 38.0% |
+| A − C | +1.0 [−4.2, +6.2], not resolved | +1.0 [−4.5, +6.5], not resolved |
+| B − C | −29.0 [−38.1, −19.9], RESOLVED | −29.5 [−38.0, −21.0], RESOLVED |
+| D − C | −26.0 [−34.6, −17.4], RESOLVED | −28.5 [−37.5, −19.5], RESOLVED |
+| Agreement A↔C / B↔C / D↔C | 86.0% / 49.0% / 55.0% | 83.5% / 41.5% / 39.0% |
 
 The direction of every resolved contrast is unchanged: B and D stay far below C.

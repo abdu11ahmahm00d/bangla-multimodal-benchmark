@@ -24,6 +24,8 @@ CASES = [
     ('B', 'B'),
     # --- indices, both numeral systems
     ('1', 'A'), ('2', 'B'), ('১', 'A'), ('২', 'B'), ('৩', 'C'), ('৪', 'D'),
+    # --- Bangla-script Latin letters (T-004 pilot C_BN replies)
+    ('{ড}', 'D'), ('{ব}', 'B'),
     # --- markup
     ('\\boxed{B}', 'B'), ('\\textbf{খ}', 'B'),
     # --- double curly braces (the Split-MM prompt's requested format)
@@ -43,6 +45,7 @@ CASES = [
     ('আমি মনে করি উত্তর হবে।', None),
     ('এই চিত্রে ক, খ, গ এবং ঘ চিহ্ন দেখা যাচ্ছে।', None),
     ('৫, ৭ এবং ৯ সংখ্যাগুলো চিত্রে দেখা যাচ্ছে।', None),
+    ('চিত্রে ডান পাশে বাম দিক দেখানো হয়েছে।', None),
     ('The answer is 42 because there are 42 protons and 24 electrons', None),
     ('', None), (None, None),
 ]

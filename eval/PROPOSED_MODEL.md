@@ -45,7 +45,7 @@ visual-type skew and the flowchart gap; figures need resizing; text is short
 | 1 | MCRAN (IEEE Access 2025) | ViT-B/16 + BanglaBERT-base, 3 cross-modal attention paths, gated fusion, 140-class answer head | ~200M | Native (BanglaBERT) | 17.8k BVQA pairs | Full training needs 16 GB (per README); 8 GB only if encoders frozen | Bangla-native; fusion design is a real "proposed model" | Open-ended 140-class head, not MCQ; no released checkpoint; domain shift from captioned photos to exam figures; needs 16 GB |
 | 2 | Fine-tuned small open VLM (Qwen2.5-VL-3B or Qwen3-VL-2B/4B) | Vision encoder + LLM, LoRA/QLoRA, prompt carries question + 4 options + figure, predicts letter | 2-4B | Multilingual (Bangla via pretraining) | Hundreds to thousands of MCQ pairs | QLoRA 4-bit fits 8 GB; full fine-tune does not | Strongest expected accuracy; standard recipe; handles figure + text; BanglaMedVQA shows LoRA reaches ~58% on Bangla medical VQA | Less novel; English-heavy pretraining; may overfit 1,351 items; 7B needs more than 8 GB |
 | 3 | Modernised MCRAN-style fusion (SigLIP + BanglaBERT/XLM-R, cross-attention, gated fusion, 4-way head) | Frozen dual encoders, trainable fusion + 4-way head | ~200-300M | Depends on text encoder (BanglaBERT for native) | 1,351 MCQ pairs | Fits 8 GB with frozen encoders | Light, fast, novel, defensible as a proposed model; ChitroJera reports dual encoders strong in Bangla VQA | Weaker on multi-step diagram questions; 1,351 items is small; needs careful option encoding |
-| 4 | English-translated pipeline (T-003 translations + English encoder/VLM) | Same as 2 or 3 but on English text | Depends on base | Via translation | Translations already done | Depends on base | Follows the comparative paper's finding that translated pipelines are stronger; T-007 shows English raises accuracy (C_EN 87.5 vs C_BN 73.5) | Translation noise; second moving part; not Bangla-native; limits the "Bangla model" claim |
+| 4 | English-translated pipeline (T-003 translations + English encoder/VLM) | Same as 2 or 3 but on English text | Depends on base | Via translation | Translations already done | Depends on base | Follows the comparative paper's finding that translated pipelines are stronger; T-007 shows English raises accuracy (C_EN 87.5 vs C_BN 75.5) | Translation noise; second moving part; not Bangla-native; limits the "Bangla model" claim |
 | 5 | MedGemma 4B / Qwen2.5-VL-7B (BanglaMedVQA finding) | VLM, LoRA | 4-7B | Multilingual | Domain medical | 4B fits 8 GB with QLoRA; 7B borderline | Top fine-tuned models in Bangla medical VQA (~58%) | Medical domain mismatch; 7B may not fit 8 GB |
 
 Candidate families 2-5 are supported by the T-012 landscape (ChitroJera, the
@@ -139,8 +139,8 @@ training time and GPU used.
 
 Baselines to report in the same table:
 - Majority floor: 31.0% (predict A) / 25.5% (predict train majority B).
-- T-004 qwen baseline: C_BN 73.5%, A 76.5% (from
-  `eval/qwen3.5-4b-hauhaucs_t001_scores.json`).
+- T-004 qwen baseline: C_BN 75.5% (parser-corrected 2027-01-01; 73.5% as
+  registered), A 76.5% (from `eval/qwen3.5-4b-hauhaucs_t001_scores.json`).
 - T-007 English: C_EN 87.5%, A_EN 83.0% (from
   `eval/qwen3.5-4b-hauhaucs_en_scores.json`).
 
@@ -231,7 +231,7 @@ per metric.
 | System | n | Input | Accuracy | 95% CI | Macro P | Macro R | Macro F1 | Extraction |
 |---|---|---|---|---|---|---|---|---|
 | Majority class (A) | 200 | figure crop | 31.0% | — | — | 31.0% | — | — |
-| T-004 qwen C_BN | 200 | figure crop | 73.5% | [67.5, 79.5] | 81.8% | 71.3% | 73.5% | 98% (196/200) |
+| T-004 qwen C_BN | 200 | figure crop | 75.5% | [69.5, 81.5] | 82.0% | 73.6% | 75.1% | 100% |
 | **T-012 QLoRA Qwen2.5-VL-3B** | 200 | figure crop | **73.5%** | [67.0, 79.5] | 75.9% | **74.3%** | **73.9%** | **100%** |
 | T-004 qwen A_BN | 200 | page | 76.5% | [70.5, 82.0] | 81.5% | 75.0% | 76.6% | 100% |
 
@@ -240,47 +240,51 @@ weighted F1 73.6%. Micro F1 equals accuracy (73.5%) for single-label four-way
 scoring, so it adds nothing here. Parameter counts and compute are in
 `metrics.json`: 2.06 B total, 29.9 M trainable, 78 min, 5.18 GB peak VRAM.
 
-Per class, ours against the frozen C_BN record:
+Per class, ours against C_BN:
 
 | Class | n | Ours P | Ours R | Ours F1 | C_BN F1 |
 |---|---|---|---|---|---|
 | A | 62 | 88.4% | 61.3% | 72.4% | 75.0% |
-| B | 51 | 60.6% | 84.3% | 70.5% | 81.6% |
+| B | 51 | 60.6% | 84.3% | 70.5% | 82.2% |
 | C | 48 | 74.0% | 77.1% | 75.5% | 64.9% |
-| D | 39 | 80.6% | 74.4% | 77.3% | 76.7% |
+| D | 39 | 80.6% | 74.4% | 77.3% | 78.1% |
 
 Confusion matrix, rows = gold, columns = predicted A/B/C/D: A 38/14/7/3,
 B 2/43/5/1, C 2/6/37/3, D 1/8/1/29. The model over-predicts B (71 predictions
 against 51 gold items), which is where its precision drops, and under-predicts A
 (43 against 62), which is where its recall drops; macro recall is nevertheless
-3.0 points above C_BN's.
+0.7 points above C_BN's.
 
-Our model and C_BN land on the same accuracy from different per-item answers:
-both right 112, ours only 35, baseline only 35, both wrong 18. Paired difference
-**+0.00 points, 95% CI [-8.0, +8.0]** (10,000 resamples, seed 20261005), which
-does not exclude zero. The tie is aggregate, not agreement: per-item agreement is
-59.5%. All 200 outputs were a single braced letter (only 4 distinct strings), so
-extraction is 100% and second-guesses none of the 53 errors.
+Our model sits 2.0 points below C_BN on accuracy, from different per-item
+answers: both right 116, ours only 31, baseline only 35, both wrong 18. Paired
+difference **-2.0 points, 95% CI [-10.0, +6.0]** (10,000 resamples, seed
+20261005), which does not exclude zero. Per-item agreement is 61.5%. All 200
+outputs were a single braced letter (only 4 distinct strings), so extraction is
+100% and second-guesses none of the 53 errors.
 
-**Parser note on the baseline.** The frozen C_BN row has 4 unparsed replies, which
-is why its extraction is 98%, not 100%: `BIO_6b1f95c0` and `BIO_99f29bf7` answered
-`{ড}` (gold D), and `CHEM_b6f36e3f` and `PHYS_c7802a80` answered `{ব}` (gold B) —
-the Latin letters D and B written in Bangla script. `eval/extract_answer.py`
-maps only ক/খ/গ/ঘ, so `_canon` returns None for ড and ব. All four are correct
-answers, so mapping them gives C_BN 151/200 = 75.5% (macro F1 75.1%, macro recall
-73.6%, extraction 100%) and moves the paired difference to **-2.0 points, 95% CI
-[-10.0, +6.0]**. The canonical T-004 row above is left frozen pending an owner
-decision on that parser gap; both readings keep the two systems inside each
-other's interval, and the interval excludes nothing either way.
+**Parser fix on the baseline (2027-01-01).** The T-004 C_BN record had 4
+unparsed replies, all of them correct answers, written as Bangla-script Latin
+letters: `BIO_6b1f95c0` and `BIO_99f29bf7` answered `{ড}` (gold D), and
+`CHEM_b6f36e3f` and `PHYS_c7802a80` answered `{ব}` (gold B).
+`eval/extract_answer.py` mapped only ক/খ/গ/ঘ, so `_canon` returned None for ড
+and ব. On the owner's decision the parser now maps those two letters (test
+cases in `eval/test_extract.py`), and `eval/qwen3.5-4b-hauhaucs_t001.json` plus
+its scores file were rescored from the stored raw replies. C_BN moves from
+73.5% (98% extraction) to 75.5% (100% extraction; macro F1 75.1%, macro recall
+73.6%), the canonical T-004 row above, `eval/RUN_qwen3.5-4b_t001.md`,
+`eval/POSITION_BIAS.md` and `eval/TRANSLATION_RESULTS.md` were updated, and the
+paired difference to T-012 became **-2.0 points, 95% CI [-10.0, +6.0]**. The
+published pre-T-001 files (`eval/qwen3.5-4b-hauhaucs.json` and its scores) were
+left untouched; they record a different render and are reference-only.
 
 Where the two systems differ, the fine-tune shifts errors between topics rather
 than removing them:
 
 | Subject | n | Ours | C_BN | Δ |
 |---|---|---|---|---|
-| Biology | 72 | 90.3% | 76.4% | +13.9 |
-| Chemistry | 52 | 55.8% | 71.2% | -15.4 |
-| Physics | 70 | 71.4% | 74.3% | -2.9 |
+| Biology | 72 | 90.3% | 79.2% | +11.1 |
+| Chemistry | 52 | 55.8% | 73.1% | -17.3 |
+| Physics | 70 | 71.4% | 75.7% | -4.3 |
 | BGS | 6 | 50.0% | 50.0% | 0.0 |
 
 | Visual type | n | Ours | C_BN | Δ |
@@ -288,16 +292,15 @@ than removing them:
 | circuit | 10 | 90.0% | 100.0% | -10.0 |
 | diagram | 39 | 74.4% | 79.5% | -5.1 |
 | flowchart | 5 | 100.0% | 80.0% | +20.0 |
-| formula | 39 | 61.5% | 76.9% | -15.4 |
-| graph | 31 | 64.5% | 54.8% | +9.7 |
-| photo | 38 | 84.2% | 73.7% | +10.5 |
+| formula | 39 | 61.5% | 79.5% | -17.9 |
+| graph | 31 | 64.5% | 58.1% | +6.5 |
+| photo | 38 | 84.2% | 78.9% | +5.3 |
 | table | 38 | 73.7% | 71.1% | +2.6 |
 
-**Reading.** The fine-tune clears the majority floor and sits exactly on the
-qwen C_BN baseline as frozen (-2.0 points if the four Bangla-script letters are
-mapped), so it meets the pre-registered success threshold in §7 (within 5 points
-of C_BN) without improving on it; it relocates errors (Biology and photo up,
-Chemistry and formula down). With 1,216 items against a 29.9M-parameter adapter
+**Reading.** The fine-tune clears the majority floor and sits 2.0 points below
+the qwen C_BN baseline, so it meets the pre-registered success threshold in §7
+(within 5 points of C_BN) without improving on it; it relocates errors (Biology
+and photo up, Chemistry and formula down). With 1,216 items against a 29.9M-parameter adapter
 the model memorises the training set by epoch 1, so more capacity is not the
 lever — more data, or a cheaper adapter at lower effective capacity, would be.
 The comparison is reported as measured rather than tuned against the pilot.

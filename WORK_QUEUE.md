@@ -14,8 +14,9 @@ No commits, no pushes, no changes to existing result files or `master.json`.
   `amaggle/bangla-mcq-t012` (v2, private, 402 files), kernel
   `amaggle/bangla-mcq-t012-qlora` v2 COMPLETE. Train 1,216 / val 135 / test 200
   (frozen T-004 pilot, verified disjoint). Test accuracy 73.5% (147/200,
-  95% CI [67.0, 79.5]), extraction 100%; paired vs qwen C_BN +0.00 points,
-  CI [-8.0, +8.0] — a tie, not a win. 78 min wall clock, 5.18 GB peak VRAM,
+  95% CI [67.0, 79.5]), extraction 100%; paired vs qwen C_BN -2.0 points,
+  CI [-10.0, +6.0] (C_BN 75.5% after the 2027-01-01 parser fix, 100%
+  extraction) — meets the within-5-points bar, not a win. 78 min wall clock, 5.18 GB peak VRAM,
   29.9M trainable parameters, early stop after 2 epochs. Write-up in
   `eval/PROPOSED_MODEL.md` §9 and `tasks/scheduled/T-012.md`; adapter published
   public at `abdu11ahmahm00d/bangla-mcq-qlora-qwen2.5-vl-3b` on Hugging Face,

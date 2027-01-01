@@ -25,14 +25,14 @@
  },
  "C": {
   "n": 200,
-  "accuracy_all": 73.5,
-  "extraction_rate": 98.0,
-  "accuracy_of_extracted": 75.0,
-  "n_extracted": 196,
-  "n_correct": 147,
+  "accuracy_all": 75.5,
+  "extraction_rate": 100.0,
+  "accuracy_of_extracted": 75.5,
+  "n_extracted": 200,
+  "n_correct": 151,
   "n_wrong_but_extracted": 49,
   "methods": {
-   "pattern(80)": 196
+   "pattern(80)": 200
   }
  },
  "D": {

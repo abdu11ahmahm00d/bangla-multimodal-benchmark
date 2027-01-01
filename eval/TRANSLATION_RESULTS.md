@@ -18,7 +18,7 @@ Model: qwen3.5-4b-hauhaucs, Q4_K_M, temperature 0, thinking off, max_tokens 256,
 | condition | language | n | accuracy % | extraction % |
 |---|---|---|---|---|
 | A_BN | Bangla | 200 | 76.5 | 100.0 |
-| C_BN | Bangla | 200 | 73.5 | 98.0 |
+| C_BN | Bangla | 200 | 75.5 | 100.0 |
 | A_EN | English | 200 | 83.0 | 100.0 |
 | C_EN | English | 200 | 87.5 | 97.5 |
 
@@ -28,13 +28,13 @@ Bootstrap: 10,000 paired resamples over items, seed 20261005, 95% percentile int
 
 | contrast | delta (points) | 95% CI | wins / losses / ties |
 |---|---|---|---|
-| C_EN - C_BN | +14.0 | [+7.0, +21.0] | 41 / 13 / 146 |
+| C_EN - C_BN | +12.0 | [+5.5, +18.5] | 37 / 13 / 150 |
 | A_EN - A_BN | +6.5 | [+1.0, +12.0] | 22 / 9 / 169 |
 | C_EN - A_EN | +4.5 | [-0.5, +9.5] | 18 / 9 / 173 |
 
 ## Reading
 
-Translation raises both conditions for this model. `C_EN - C_BN` is the VMMU translation contrast; here it moves up, not down. `A_EN - A_BN` shows the no-vision language effect. `C_EN - A_EN` is the visual-evidence gain after translation; compare with the Bangla `C_BN - A_BN` difference of -3.0 points.
+Translation raises both conditions for this model. `C_EN - C_BN` is the VMMU translation contrast; here it moves up, not down. `A_EN - A_BN` shows the no-vision language effect. `C_EN - A_EN` is the visual-evidence gain after translation; compare with the Bangla `C_BN - A_BN` difference of -1.0 points (C_BN is 75.5% after the 2027-01-01 parser fix).
 
 A translation that helps this much is worth a sanity read, not distrust by default: the audit sample is aligned and the extraction rate is similar in both languages. The prompt changed only language and example letter (`{ক}` to `{A}`); all other run flags are identical to T-004.
 

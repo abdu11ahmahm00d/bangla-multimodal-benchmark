@@ -12,6 +12,8 @@ We report both, always.
 Accepted answer forms
   Bengali letters   ক খ গ ঘ        (the convention in the source textbooks)
   Latin letters     A B C D
+  Bangla-script Latin letters  ব (B) and ড (D), as the model wrote them
+                    in the T-004 pilot (e.g. "{ব}" for the letter B)
   Bengali digits    ১ ২ ৩ ৪
   Latin digits      1 2 3 4
 Optionally wrapped in brackets, LaTeX, or a trailing period.
@@ -22,7 +24,8 @@ number that is part of a quantity. Those are guesses dressed as extractions.
 import re
 
 BN_LETTER = {'ক': 'A', 'খ': 'B', 'গ': 'C', 'ঘ': 'D',
-             'কা': 'A', 'খা': 'B', 'গা': 'C', 'ঘা': 'D'}
+             'কা': 'A', 'খা': 'B', 'গা': 'C', 'ঘা': 'D',
+             'ব': 'B', 'ড': 'D'}
 DIGIT = {'১': '1', '২': '2', '৩': '3', '৪': '4',
          '১ম': '1', '২য়': '2', '৩য়': '3', '৪র্থ': '4'}
 OPT = 'ABCD'
